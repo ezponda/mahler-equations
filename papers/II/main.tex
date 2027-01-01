@@ -16,70 +16,35 @@
 \section*{Use of AI and formal verification}\phantomsection\label{verification}
 \addcontentsline{toc}{section}{Use of AI and formal verification}
 \paragraph{Use of AI.}
-ChatGPT and Codex contributed to the mathematical arguments,
-computations, drafting and revision. Codex proposed the examples in
-Section~\ref{sec:tests}. Claude reviewed arguments and proposed
-variations in the weights, substitutions and inputs. AI tools also
-assisted with the Lean formalization. The comparison of constant
-and variable weights and the local rank calculation were developed
-with ChatGPT and Codex. Claude contributed to the audit and revision
-of these additions, including Proposition~\ref{loc:nonzero} and the
-division of the proof of Theorem~\ref{mixed:weights} into lemmas. The
-author reviewed the stable version II-R10 of this article. The
-additions made since II-R10 await the author's review.
+The author used AI tools to develop and check mathematical arguments,
+perform computations, prepare the Lean formalization and write and
+revise the manuscript. The author has reviewed an earlier draft.
+Review of the subsequent additions is pending.
 
 \paragraph{Formal verification.}
-A separate formalization in Lean~4.34.1 with Mathlib (revision
-\texttt{d13f23b7}) checks both assertions of the \MainThm{} and the
-extension to other contracting places in Remark~\ref{core:places}. The
-formal statement uses infinite sums for values. Separate lemmas
-establish absolute convergence for each fixed order of differentiation.
-The proofs use only the standard axioms of Lean and build independently
-of the companion article. The formal proof of Theorem~\ref{mult:estimate}
-uses finite projection and a Hilbert function calculation.
-Lemmas~\ref{mult:cut} and~\ref{mult:projection} are proved separately. The
-appendix formalization, on which the formal proofs of the \MainThm{} and
-of Theorem~\ref{mixed:weights} depend, uses material from \mbox{OpenAI's} Lean
-library \cite{OAILib}. Proposition~\ref{core:criterion} is stated here for
-formal series, whereas its formal counterpart uses convergence on the
-disc.
+The accompanying partial formalization in Lean~4.34.1 with Mathlib
+(revision \texttt{d13f23b7}) includes both assertions of the
+\MainThm{}, the extension to other contracting places in
+Remark~\ref{core:places} and the mixed result of
+Theorem~\ref{mixed:weights}. The formal statements use sums of series
+for values and Euler derivatives in the argument. The passage to
+ordinary derivatives on the complex disc is treated separately.
+The proof of Theorem~\ref{mult:estimate} uses finite projection and
+a Hilbert function calculation, using the Lean library \cite{OAILib}.
 
-Theorem~\ref{mixed:weights} is checked at every infinite and every
-finite place, with values as sums of the series, together with
-Lemmas~\ref{mixed:diff}, \ref{mixed:diffgen} and~\ref{mixed:transport}.
-At a finite place the values lie in any complete ultrametric extension
-of $\Q_p$ containing $K$.
-Lemma~\ref{mixed:gluing} is checked when $d_0\ne0$ at every site, the
-case used for the theorem. Lemma~\ref{mixed:reduction} is checked for
-the constant system and, for the joint system, at Witt level zero.
-For the higher Witt levels of the joint system the formal proof of
-Lemma~\ref{mixed:gluing} uses induction on the levels in place of
-Lemma~\ref{mixed:reduction}. It still requires $d_0\ne0$ even on
-chains of length one.
+The file \texttt{ArticleII/Main.lean} contains the principal
+statements. Further results in \texttt{ArticleII/Results.lean} include
+\hyperref[main:zerotest]{Theorem Z}, a finite bound for the test,
+the joint genericity result of Lemma~\ref{mixed:gluing} and
+Corollary~\ref{ext:longer-test}. The formal treatment of the joint
+system in Lemma~\ref{mixed:reduction} uses a common grid for the
+variable blocks. For Proposition~\ref{profiles:centres} the
+formalization describes the exceptional points in terms of a finite set.
+An algorithm computing the finite set of centres is outside its scope.
 
-The derivatives in the formal statements of the \MainThm{} are Euler
-derivatives $\theta^j$. In the complex disc the passage to ordinary
-derivatives is checked separately. Corollaries~\ref{ex:universal}
-and~\ref{ext:example} and the first statement of the abstract are checked for
-the holomorphic solutions on the disc and their ordinary derivatives.
-Proposition~\ref{loc:nonzero}, Corollary~\ref{core:hyper} with
-hypertranscendence, the ranks in~\eqref{main:worked} and the example of
-Section~\ref{main:twin} are also checked. The checks do not include, among
-other statements, Corollary~\ref{ext:longer-test},
-Proposition~\ref{profiles:centres}, the examples in
-Section~\ref{sec:tests} or the reduction of the local matrices to Smith
-form.
-
-One file of the Lean project, \texttt{Principal.lean}, restates the
-principal results in the order of the text, with a glossary of the
-notation, for comparison with this article.
-For the version covered by the correspondence maps, the formal
-statements were compared with the printed ones using Codex and Claude,
-and those added since II-R10 using Claude only. Kernel checking alone
-does not verify that correspondence. This revision includes changes
-made after those maps were prepared. In particular, we claim no separate
-formal verification of the \hyperref[main:zerotest]{opening test on zeros}.
-The Lean project is separate from the present manuscript.
+Lean verifies the formal statements. Establishing their correspondence
+with the printed statements requires a separate comparison.
+The written proofs are independent of the formalization.
 
 \phantomsection\label{references}\addcontentsline{toc}{section}{References}
 \begingroup\small

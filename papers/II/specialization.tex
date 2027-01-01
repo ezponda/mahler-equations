@@ -132,25 +132,25 @@ The integer coefficient of a monomial enters only once.
 Take $B_k$ a sufficiently large fixed multiple of
 $1+d\log(w+2)+\log((1+H/G)D_d)$. By (i), $\log(w+2)$ is polynomially
 bounded in $k$, and $\log D_d\le (t+d)\log 2$. Thus $B_k=o(G)$.
-The last comparison works at any place \(v\) with
-\(\kappa=-\log|\alpha|_v>0\), using the above choice of \(\rho\)
-for that place. Here \(v\) is the given infinite place.
+The last comparison works at any place \(\omega\) with
+\(\kappa=-\log|\alpha|_\omega>0\), using the above choice of \(\rho\)
+for that place. Here \(\omega\) is the given infinite place.
 Use absolute values extending those of \(\Q\) and local weights
 \(n_s=[E_s:\Q_{p(s)}]/e\), where \(p(s)\) is the place below \(s\)
 and \(\Q_\infty=\mathbb R\). For a positive integer \(a_w\)
 clearing \(c_w\) with \(\log a_w=O(d\log(w+2))\), the product
 formula gives
 \[
- -n_v\log|c_w|_v
- \le\sum_{s\ne v}n_s\log^+|c_w|_s
+ -n_\omega\log|c_w|_\omega
+ \le\sum_{s\ne\omega}n_s\log^+|c_w|_s
  \le\log a_w+\log^+\|c_w\|
  \le\rho G+B_k.
 \]
-Since \(n_v\ge1/e\), we have
-\(|c_w|_v\ge\exp(-e(\rho G+B_k))\).
+Since \(n_\omega\ge1/e\), we have
+\(|c_w|_\omega\ge\exp(-e(\rho G+B_k))\).
 For \(i\ge1\) we also have
 \[
- |c_{w+i}|_v\le
+ |c_{w+i}|_\omega\le
  \exp\big(\rho G+B_k(1+\log(i+1))\big).
 \]
 This follows from the house at infinite places and the common
@@ -160,7 +160,7 @@ denominator through \(w+i\) at finite places, using
 division by \(x^w\) at \(x=\alpha^G\) has absolute value at most
 \[
  \sum_{i\ge1}\exp\big(\rho G+B_k+(B_k-\kappa G)i\big)
- \le 2\exp\big((\rho-\kappa)G+2B_k\big)<|c_w|_v
+ \le 2\exp\big((\rho-\kappa)G+2B_k\big)<|c_w|_\omega
 \]
 for large \(k\), as \((e+1)\rho<\kappa\) and \(B_k=o(G)\).
 But $Q_k(\alpha^G,Z)=P_k(\alpha,Z)$ is divisible by $W_k$,
@@ -308,11 +308,11 @@ part of (K2) at the indicated indices.
 All subsequent transport stays at $s=0$ in the same blocks.
 
 \begin{remark}[Other contracting places]\label{core:places}
-Let $v$ be a place of $E$ with $0<|\alpha|_v<1$, finite or infinite and
+Let $\omega$ be a place of $E$ with $0<|\alpha|_\omega<1$, finite or infinite and
 with no restriction on the other absolute values of $\alpha$. Fix an
-embedding of $K$ into the completion $\C_v$ of an algebraic closure of
-$E_v$ that extends $E\subset E_v$. Then the \MainThm\ holds for the
-$v$-adic values, with $|\alpha|_v^{q^H}$ in place of $|\alpha|^{q^H}$ in
+embedding of $K$ into the completion $\C_\omega$ of an algebraic closure of
+$E_\omega$ that extends $E\subset E_\omega$. Then the \MainThm\ holds for the
+$\omega$-adic values, with $|\alpha|_\omega^{q^H}$ in place of $|\alpha|^{q^H}$ in
 the choice of $H$, and so does Corollary~\ref{ext:lift}, whose proof uses
 only the \MainThm.
 \end{remark}
@@ -323,17 +323,17 @@ induced by the fixed embedding and the local and global degrees of
 this enlarged field. In the application to the \MainThm{} we have
 $C=1$. By (ii) the coefficients through index $T$ of the series have common
 denominators dividing $a^{\lceil c\log(T+2)\rceil}$, so at a finite place
-their $v$-adic size is at most $a(T+2)^{c\log a}$ and the series converge
-for $|x|_v<1$. The transport in the proof of the \MainThm\ consists of
+their $\omega$-adic size is at most $a(T+2)^{c\log a}$ and the series converge
+for $|x|_\omega<1$. The transport in the proof of the \MainThm\ consists of
 identities between convergent power series evaluated at the points $x_h$
-and of algebraic computations, so it holds $v$-adically. Lemmas
+and of algebraic computations, so it holds $\omega$-adically. Lemmas
 \ref{core:height} and~\ref{arith:box}, condition (i) and the pivot
 condition do not involve the place. A zero of a weight at
 $\alpha^{q^Hn}$ is a nonzero root of absolute value at most
-$|\alpha|_v^{q^H}$ at $v$, which gives the choice of $H$.
+$|\alpha|_\omega^{q^H}$ at $\omega$, which gives the choice of $H$.
 
-Take \(\kappa=-\log|\alpha|_v\) and \(0<\rho<\kappa/(e+1)\) for
+Take \(\kappa=-\log|\alpha|_\omega\) and \(0<\rho<\kappa/(e+1)\) for
 the enlarged field. The comparison of the first coefficient
 with the tail in the proof of Proposition~\ref{core:criterion}
-then applies at \(v\) and gives the same contradiction.
+then applies at \(\omega\) and gives the same contradiction.
 \end{proof}

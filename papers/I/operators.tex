@@ -9,7 +9,7 @@ $S$, $|S|$ & a finite set of primes and its cardinality\\
 $V_p$ & $V_pf(z)=f(z^p)$\\
 $\mathcal F$ & the family of normalized solutions (Section~\ref{opening})\\
 $h(\cdot)$ & absolute logarithmic Weil height\\
-$n_v$ & local degree, $\sum_vn_v\log|x|_v=0$ (Section~\ref{engine-sec})\\
+$n_v$ & normalized local degree, $\sum_vn_v\log|x|_v=0$ (Section~\ref{engine-sec})\\
 $H$ & a height or scale parameter\\
 \midrule
 $\iota$, $\Theta_{k,\chi}$ & the seeds \eqref{seeds}; $\Theta$ denotes a seed of either kind\\
@@ -141,9 +141,15 @@ gives a further contracting place.
 
 Condition \eqref{mark} holds at $1/b$ for every integer $b\ge2$,
 at $1/\sqrt2$ with $e=2$, and at reciprocals of Pisot and Salem numbers.
-At $2/3$ part~(c) yields the real or the $2$-adic place, possibly both.
+At $2/3$ Theorem~\ref{main}(c) yields the real or the $2$-adic place, possibly both.
 When the exponent differences of the operators span at most two
 dimensions, Theorem~A(1) gives both places.
+
+The restriction on the point in hypothesis (P) of
+\cite[Section~1]{LitParameters} is the case $e=1$ of \eqref{mark}.
+That hypothesis also imposes regularity conditions along the orbit.
+Theorem~1.4 of the same preprint treats a prescribed place under
+a different set of hypotheses, including a degree bound.
 
 \begin{cor}[Scalar equations]\label{scalar}
 Let $0\ne P\in A$ and let $R\in K(z)$ be regular at zero with $R(0)=0$
@@ -349,9 +355,9 @@ in the given complex embedding, without \eqref{mark}.
 
 Condition (i) covers both $G$ and $\sum_{a,c\ge0}z^{2^a3^c}$, giving
 transcendence at $2/3$. Additional primes in the seed conductors
-do not affect the support test. Corollaries~\ref{liftdegree}
-and~\ref{jetcor} apply, since passing to Euler derivatives
-preserves the support restriction.
+do not affect the support test. The rank argument of Corollary~\ref{liftdegree}
+gives lifting here too. The proof of Corollary~\ref{jetcor} carries over
+because Euler differentiation preserves the support condition.
 
 Theorem~\ref{face} lets the condition among (i)--(iii) vary with the
 dilation, for a fixed face and distinguished prime, while

@@ -1,6 +1,6 @@
 \title{\bfseries\Large Mahler Equations in Several Bases:\\Algebraic Independence via Witt Vectors}
 \author{Alberto Ezpondaburu}
-\date{\small II-R11 \enspace$\cdot$\enspace Revised text}
+\date{\small 1 January 2027}
 \maketitle
 \begin{abstract}
 Let $U(0)=0$ and $U(z)=z/(1-z)+(1-z)U(z^2)+U(z^6)$.
@@ -8,27 +8,29 @@ For every nonzero algebraic $\alpha$ in the open unit disc, the
 values of $U$ and all its derivatives at $\alpha,\alpha^3,\alpha^5,\ldots$
 are jointly algebraically independent.
 
-We study Mahler equations with polynomial weights coupling
-$z\mapsto z^q$ and $z\mapsto z^{q\ell}$, where $q\ge2$ and $\ell$ is a
-prime not dividing $q$. We allow rational inputs, two parameters and
-further substitutions $z\mapsto z^{qd}$. Under explicit conditions on
-the reductions and parameters, a nonvanishing condition on the weights
-gives joint algebraic independence at the powers $\alpha^n$ with $n$
-prime to $q$, including mixed derivatives in the argument and parameters.
+We study equations with polynomial coefficients $A+wD$ and $vB$
+at the substitutions $z^q$ and $z^{q\ell}$, where $q\ge2$ and $\ell$
+is a prime not dividing $q$. Further substitutions $z^{qd}$, with
+$d>1$ prime to $q\ell$, have coefficients $\ell P_d$. The inputs are
+$p(z)/(1-z^a)^b$ with $p(0)=0$ and $a,b\ge1$. The polynomials
+$A,B,D,P_d,p$ have rational coefficients integral at $\ell$.
+Our reduction hypotheses require in particular that $A$ be
+nonconstant modulo $\ell$.
 
-Without the nonvanishing condition, iteration expresses each admissible
-finite list as an affine function of independent observations at higher
-powers. The matrix determines the transcendence degree and the ideal of
-relations. Its rank can drop by cancellation between two nonzero path
-weights. Even then, relations among scalar values lift to functional
-identities after dilation. For a class of constant weights we prove that adjoining
-values of the constant equations introduces no relations beyond those
-within the two families, even when distinct constant weights have the
-same reduction.
+The algebraic parameters satisfy $|v|_\ell=1$ and $|w|_\ell<1$
+in a common embedding. Under the reduction hypotheses, a nonvanishing
+condition along the orbit gives joint algebraic independence at $\alpha^n$ with
+$(n,q)=1$, including mixed derivatives in the argument and parameters.
+Without that condition, an explicit matrix determines the transcendence
+degree and the ideal of relations for each admissible finite list.
+Cancellation between nonzero path weights can lower the rank.
+Relations among scalar values lift to functional identities after
+dilation. Adjoining values from a class of constant-coefficient
+equations introduces no relations beyond those within each family.
 
-Modulo $\ell$, Frobenius relates the two principal substitutions.
-Witt vectors separate the dilates and derivatives identified by
-reduction. A multiplicity estimate with explicit dependence on the
+Reduction modulo $\ell$ relates the two principal substitutions by
+Frobenius. Witt vectors separate the dilates and derivatives identified
+by reduction. A multiplicity estimate with explicit dependence on the
 dimension controls the resulting systems.
 \end{abstract}
 
@@ -36,7 +38,7 @@ dimension controls the resulting systems.
 \medskip\tableofcontents\endgroup
 \clearpage
 
-\section{Equations with polynomial weights and their values}\label{main:sec}
+\section{Introduction}\label{main:sec}
 Let $U(0)=0$ and $U(z)=z/(1-z)+(1-z)U(z^2)+U(z^6)$. For algebraic
 $\alpha$ with $0<|\alpha|<1$ this equation expresses $U(\alpha)$ in
 terms of $U(\alpha^2)$ and $U(\alpha^6)$. Yet no nontrivial algebraic relation holds among
@@ -47,10 +49,11 @@ Let $K=\K\subset\C$, $\theta=z\,d/dz$ and $\Theta_{0,1}(z)=z/(1-z)$. For an
 integer $d\ge1$ write $V_df(z)=f(z^d)$. Throughout, $q\ge2$ is an
 integer and $\ell$ a prime not dividing $q$.
 
-\paragraph{Two substitutions and a test on zeros.}\phantomsection\label{main:zerotest}
+\phantomsection\label{main:zerotest}
 \addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
-\addcontentsline{toc}{subsection}{Two substitutions and a test on zeros}
+\addcontentsline{toc}{subsection}{Theorem Z. A test on zeros}
 \addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
+\begin{zerothm}[A test on zeros]
 Let $A,B\in\Z_{(\ell)}[z]$ with $\bar A=1-z$ and $\bar B(1)\ne0$,
 where bars denote reduction modulo $\ell$. Let $F$ be the solution of
 \[
@@ -64,32 +67,17 @@ is algebraically independent over $K$.
 \item There is no pair $(\beta,k)\in\C\times\Z_{\ge0}$ with
 $0<|\beta|<1$ and $A(\beta)=B(\beta^{\ell^k})=0$.
 \end{enumerate}
+\end{zerothm}
 Independence is asserted separately at each point. The test is finite.
 For each candidate $\beta$ the moduli $|\beta|^{\ell^k}$ eventually
 fall below those of all nonzero roots of $B$.
 
-\begin{proof}
-In \eqref{ext:system} take one index, input $\Theta_{0,1}$, weights
-$A_c=A$, $B_c=B$, $D_c=1$, no extra substitutions and the node
-$(v,w)=(1,0)$, permitted for every embedding. The only root of $\bar A$
-is the simple fixed point $1$, free in the sense of
-Section~\ref{loc:easy}. Thus (H1) holds by Lemma~\ref{loc:finite}
-and (H2) holds at $1$. Proposition~\ref{loc:H} gives \ref{main:R1}
-and \ref{main:R2}.
-
-For \ref{main:R3} the expression
-$f(z)-\bar A(z)f(z^q)-\bar B(z)f(z^q)^\ell$ is regular at $1$ if $f$
-is. If $f$ has a pole of order $s>0$ there, so does $f(z^q)$ since
-$\ell\nmid q$. Since $\bar B(1)\ne0$, the last term has pole order
-$\ell s$, greater than the pole orders of both other terms.
-Thus the expression cannot be a nonzero multiple of $z/(1-z)$, which has a simple pole. At each $\alpha$, all sufficiently
-high powers $\alpha^{q^i}$ satisfy the pivot condition
-\eqref{main:pivot}, since the nonzero roots of $B$ are bounded away
-from zero. The \MainThm{} therefore gives independence at these levels
-for all orders. Corollary~\ref{profiles:test} with no extra letters
-now gives both implications. In particular a forbidden pair gives a
-failure at $\beta$ itself, which is algebraic as a root of $A$.
-\end{proof}
+The proof follows Corollary~\ref{profiles:test} in
+Section~\ref{profiles:losssec}. To see why a forbidden pair matters,
+evaluate the equation at $\beta,\beta^\ell,\ldots,\beta^{\ell^k}$.
+The two zeros remove the outside terms, leaving at most $k$ values
+on the right for $k+1$ equations with algebraic offsets.
+Thus independence fails at $\beta$ itself.
 
 For $q=2$, $\ell=3$, $A=(1-z)(1-3z)$ and $B=1-3^t z$ with integral
 $t\ge1$, the only candidate is $\beta=1/3$. Thus the test fails
@@ -315,6 +303,16 @@ $a_d$. For a positive integer $d$ let $\nu(d)$ be its vector of prime
 exponents. A letter $d$ is a \emph{vertex} if $\nu(d)$ is a vertex of
 the convex hull of the vectors $\nu(d')$ of all letters; only finitely
 many prime coordinates are involved.
+
+First consider the node $(v,w)=(1,0)$ and take only derivatives in
+the argument. Under the reduction hypotheses, independence at all
+$\alpha^n$ with $(n,q)=1$ follows if, for each equation and each
+level $i$, some vertex weight is nonzero at every $\alpha^{q^i n}$
+with $(n,q)=1$. The vertex may change with the level. Even when
+this condition fails, iteration to a common level gives the rank and
+all relations for each admissible finite list. Both conclusions
+extend to mixed derivatives as follows.
+
 \begin{mainthm}[Independence and rank at algebraic points]\phantomsection\label{ext:class}
 Assume \ref{main:R1}, \ref{main:R2} and \ref{main:R3}, together with the standing condition
 $\bar A_c\bar B_c\bar D_c\ne0$ of Section~\ref{main:tests}. Let $\alpha\in K$, $0<|\alpha|<1$,
@@ -322,7 +320,7 @@ and fix any collection of permitted nodes for each $c$.
 
 \leavevmode\phantomsection\label{main:independence}%
 \addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
-\addcontentsline{toc}{subsection}{Main Theorem. Independence with a pivot}
+\addcontentsline{toc}{subsection}{Main Theorem. Independence and rank at algebraic points}
 \emph{Independence with a pivot.} Suppose that for each index and chosen node
 \begin{equation}\label{main:pivot}
  \forall i\ge0\quad \exists\ \text{a vertex } d\quad
@@ -338,7 +336,6 @@ inputs $g\in\mathcal G_c$ and chosen nodes at the same $\jmath$.
 There is no restriction on $\jmath(\alpha)$.
 
 \leavevmode\phantomsection\label{main:rank}%
-\addcontentsline{toc}{subsection}{Main Theorem. Rank and relations without a pivot assumption}
 \addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
 \emph{Rank at every point.} Do not assume \eqref{main:pivot} at $\alpha$. Let
 $u=(u_1,\ldots,u_N)$ be finitely many of the numbers
@@ -586,13 +583,6 @@ Even for constant weights the transcendence of $F_{2,3,5}(2/3)$, in the
 given complex embedding, remains open for the solution of
 $F_{2,3,5}(0)=0$ and
 $F_{2,3,5}-V_2F_{2,3,5}-V_3F_{2,3,5}-V_5F_{2,3,5}=z/(1-z)$.
-
-\paragraph{Use of AI and formal verification.}
-AI systems contributed to the mathematical arguments and to the text
-of this article, and a Lean formalization covers the \MainThm{} and
-Theorem~\ref{mixed:weights}. The
-\hyperref[verification]{note preceding the references} describes
-both, including the scope of the formalization.
 
 \subsection{Notation and terms}\label{main:notation}
 The following notation is used throughout.

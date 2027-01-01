@@ -266,6 +266,29 @@ $1,\ell,\ldots,\ell^k$ supported on at most $k$ columns. Their
 offsets are algebraic, giving a dependence even for $k=0$.
 \end{proof}
 
+\begin{proof}[Proof of {\hyperref[main:zerotest]{Theorem Z}}]
+In \eqref{ext:system} take one index, input $\Theta_{0,1}$, weights
+$A_c=A$, $B_c=B$, $D_c=1$, no extra substitutions and the node
+$(v,w)=(1,0)$, permitted for every embedding. The only root of $\bar A$
+is the simple fixed point $1$, free in the sense of
+Section~\ref{loc:easy}. Thus (H1) holds by Lemma~\ref{loc:finite}
+and (H2) holds at $1$. Proposition~\ref{loc:H} gives \ref{main:R1}
+and \ref{main:R2}.
+
+For \ref{main:R3} the expression
+$f(z)-\bar A(z)f(z^q)-\bar B(z)f(z^q)^\ell$ is regular at $1$ if $f$
+is. If $f$ has a pole of order $s>0$ there, so does $f(z^q)$ since
+$\ell\nmid q$. Since $\bar B(1)\ne0$, the last term has pole order
+$\ell s$, greater than the pole orders of both other terms.
+Thus the expression cannot be a nonzero multiple of $z/(1-z)$, which has a simple pole. At each $\alpha$, all sufficiently
+high powers $\alpha^{q^i}$ satisfy the pivot condition
+\eqref{main:pivot}, since the nonzero roots of $B$ are bounded away
+from zero. The \MainThm{} therefore gives independence at these levels
+for all orders. Corollary~\ref{profiles:test} with no extra letters
+now gives both implications. In particular a forbidden pair gives a
+failure at $\beta$ itself, which is algebraic as a root of $A$.
+\end{proof}
+
 For instance take $q=2$, $\ell=3$, $g=\Theta_{0,1}$, $A=(1-z)(1-3z)$,
 $B=1-3^t z$ with integral $t\ge1$ and no extra branches.
 The residual tests are those of Corollary~\ref{ex:universal}
@@ -344,3 +367,18 @@ disc, since $|x|\le r<1$ and $x^h=y$ imply $|y|\le r^h$.
 Conversely, dependence of a list need not give an algebraic
 coordinate. In Example~\ref{ex:paths} both values are
 transcendental and are affine functions of the same value at $\alpha^6$.
+
+\paragraph{Two questions.}
+Can one recognize independence directly from the functions,
+without choosing a presentation that passes the reduction tests?
+Section~\ref{sec:tests} shows that the tests need not hold in
+a given presentation. A second question concerns substitutions
+without a common factor. For example, let
+\[
+ F(z)=\frac{z}{1-z}+F(z^2)+(1+z)F(z^3),\qquad F(0)=0.
+\]
+Is $F(2/3)$ transcendental in the real embedding?
+The two exponents admit no common factor $q\ge2$, and the
+coefficient of $F(z^3)$ varies with $z$. Thus neither the
+\MainThm{} nor the constant-coefficient criterion of
+\cite[Theorem~A(1)]{main:companion} applies directly.

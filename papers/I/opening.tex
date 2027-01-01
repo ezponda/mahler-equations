@@ -16,7 +16,7 @@ regular algebraic point is the specialization of a relation among the
 functions; see \cite{Mahler,NLNM,Ad19} for Mahler's method. In \eqref{pas} two
 multiplicatively independent substitutions occur in the same
 equation, and $G$ satisfies no linear Mahler equation in any single
-base (Remark~\ref{one}). The answer is yes by Theorem~A(1).
+base (Remark~\ref{one}). The answer is yes.
 
 Let $K=\overline{\Q}\subset\C$ and put $V_d f(z)=f(z^d)$.
 Given a finite set $S$ of primes, consider the equation
@@ -50,9 +50,11 @@ reducing the numerators
   1,\ X,\ Y\qquad\text{modulo } 1-X-Y.
 \]
 Substitution of $Y=1-X$ leaves $1,X,1-X$. Their span has dimension
-two, and any two of them form a basis.
-The question about the three values is therefore a special case
-of the following conjecture.
+two, and any two of them form a basis. For the values there are
+two proofs. Theorem~A(1) uses the two exponent directions and
+avoids linear forms in logarithms. Theorem~\ref{sp:t} uses the
+polynomial right-hand side and allows any number of directions.
+Both prove the following conjecture for this list.
 
 \begin{conjC}[Rank preservation]\phantomsection\label{conjC}
 Let $f_1,\ldots,f_t\in\mathcal F$ and let $\alpha\in K$ with
@@ -76,7 +78,9 @@ embedding of $\Q(\alpha)$ into a completed algebraic closure.
 For each nonzero algebraic $\alpha$ admitting a contracting place, we
 can choose one such place where the rank formula holds for \emph{every}
 finite list, even as the prime set varies (Theorem~\ref{main}(c)
-and Corollary~\ref{singleorbit}). The choice precedes the list.
+and Corollary~\ref{singleorbit}). The place is chosen after fixing
+the point and the embeddings, but before choosing the list.
+
 Can we prescribe the place? Conjecture~C asks this for the given
 complex embedding. It is equivalent to lifting relations after
 adjoining dilates (Proposition~\ref{equivCL}). The next theorem gives
@@ -209,8 +213,11 @@ $300$ numbers of transcendence degree $57$ (Corollary~\ref{rectangle}).
 \end{minipage}\par
 
 \paragraph{Geometry of the support.}
-Part~I also proves rank preservation at every contracting place under
-conditions on the dilations that occur, in any number of directions.
+The main geometric criterion is Theorem~\ref{thin}. It applies at
+every contracting place and allows arbitrarily many directions.
+Its hypothesis concerns the dilations that actually occur in the
+whole list. Theorem~A(1) gives a sufficient condition that can be
+checked directly on the equations.
 A \emph{seed} is one of the rational functions that are dilated:
 $\iota(z)=z$, or $\Theta_{k,\chi}(z)=\sum_{t\ge1}t^k\chi(t)z^t$, the
 kernel of a twisted Lambert series, where $k\ge0$ is an integer and
@@ -471,6 +478,57 @@ integral combination of the sums choose an inclusion-maximal $S$
 with nonzero coefficient. That coefficient survives at every positive
 power of $\prod_{p\in S}p$. Our proof uses neither criterion.
 
+For arbitrary $S$, the coefficient of $z^n$ in either series depends
+only on which prime divisors of $n$ belong to $S$.
+
+\begin{cor}[Infinite prime sets]\label{infiniteprimes}
+There is a set $\mathcal P$ of upper relative density one among the
+primes, with $\sum_{p\in\mathcal P}1/p=\infty$, such that at every
+contracting place of every nonzero algebraic $\alpha$ each of the
+families
+\[
+  \bigl(G_S(\alpha)\bigr)_S,\qquad \bigl(T_S(\alpha)\bigr)_S,
+  \qquad S\ne\varnothing,\quad S\setminus\mathcal P\ \text{finite},
+\]
+is algebraically independent over $K$. If $\alpha$ has a contracting
+place, the two families are jointly algebraically independent at one
+such place. Under the hypothesis of Theorem~A(2) this holds in the
+given complex embedding, in particular at $\alpha=1/b$ for integers $b\ge2$.
+\end{cor}
+\begin{proof}
+For the families indexed by finite sets use Theorem~A(3) and Corollary~\ref{smoothlambert}
+(with Corollary~\ref{valfinite} at finite places). The ranks add because
+the seeds $z$ and $z/(1-z)$ belong to distinct summands in
+Section~\ref{operatorspace}. For each eligible $\alpha$ fix one place
+$v_\alpha$ for all finite lists at once. Apply Theorem~\ref{main}(c)
+to a contracting complex image and pull back the place to $\Q(\alpha)$,
+or use Corollary~\ref{singleorbit} if no such image exists. Under
+\eqref{mark} take the given place by Theorem~\ref{main}(b).
+
+Enumerate the countably many tests given by a nonzero polynomial
+over $\Q$, a nonzero algebraic $\alpha$, a contracting place $v$ of
+$\Q(\alpha)$ and a choice of $G$ or $T$ for each variable. Mixed tests
+require $v=v_\alpha$. Start with $x_1=2$. Apply the first $j$ tests to
+all tuples of nonempty subsets of the primes up to $x_j$, distinct
+within each family. Choose $y_j>x_j^2$ so that these finitely many
+results remain nonzero upon adding arbitrary primes above $y_j$ to
+each set. Continuity suffices since each series changes by at most
+$\sum_{n>y_j} n^2|\alpha|_v^n$, as both counts are at most $n^2$
+(for $G$ use induction and $\sum_p p^{-2}<1$).
+
+Since $\sum_p1/p$ diverges, choose $x_{j+1}$ so the primes in $(y_j,x_{j+1}]$ have reciprocal sum
+at least $j$. They number more than $j y_j$, so the union $\mathcal P$
+of these blocks has upper relative density one. For each fixed tuple,
+eventually $x_j$ exceeds every exception outside $\mathcal P$ and
+all primes needed to witness nonemptiness and distinctness within
+each family. The tuple then avoids $(x_j,y_j]$ and passes every applicable
+test among the first $j$. This suffices since $K/\Q$ is algebraic.
+\end{proof}
+With primes coloured by membership in $S$, the result stated in the
+preprint \cite[Theorem~1]{PrimePatterns} would give irrationality of
+$T_S(1/b)$ for any nonempty $S$ and integer $b\ge2$. Our selection leaves
+arbitrarily long gaps and does not apply to the set of all primes.
+
 For one prime the series are $M_p$-functions \cite{AF}. For
 weights each depending on the valuation at one prime, the linear
 disjointness theorem \cite[Theorem~1.1(b)]{Dis} reduces
@@ -519,7 +577,14 @@ transformation, Nishioka \cite[Theorem~1 and its corollary, pp.~51--52]{N96}
 treats systems with a constant matrix and a rational inhomogeneous term.
 Under her hypotheses on the system and the complex point, linear
 independence modulo rational functions implies algebraic independence
-of the corresponding values. See also \cite{N90c,N94}. Philippon's lifting theorem \cite{P}
+of the corresponding values. See also \cite{N90c,N94}.
+For a single base, Litsey \cite[Theorem~1.3]{LitProducts} describes
+the ideal of relations for weighted products together with a linear
+system with constant matrix. The parameter derivatives studied in
+\cite{LitParameters} arise from deformations of product equations.
+In Corollary~\ref{app:weightder} the parameters instead weight
+the terms of a sum over several substitutions.
+Philippon's lifting theorem \cite{P}
 and its homogeneous refinement \cite{AF17} relate functional identities
 to identities at regular points. Adamczewski and Faverjon \cite{AF}
 prove purity for separate systems with pairwise multiplicatively
@@ -578,10 +643,12 @@ in several commuting $V_p$ need not give such a reduction.
 If every symbol of a list is a sum of rational functions of monomials
 $X^a$ with $a$ in finitely many primitive directions, then each function of the
 list is a finite sum of $M_{s(a)}$-functions, and distinct primitive directions
-give pairwise multiplicatively independent bases $s(a)$. For such
-functions the algebras of values at the complex place are linearly
-disjoint over $K$ \cite[Theorem~1.1(b)]{Dis}. Theorem~\ref{face} does not
-use this: its gap argument also gives the finite contracting places and
+give pairwise multiplicatively independent bases $s(a)$. Group the
+summands by primitive direction $a$. At any fixed algebraic $\alpha$
+with $0<|\alpha|<1$, the $K$-algebras generated by their values, one
+algebra per direction, are linearly disjoint over $K$
+\cite[Theorem~1.1(b)]{Dis}. The gap argument of Theorem~\ref{face}
+also gives the finite contracting places and
 the bound of Theorem~\ref{localbound}, and it covers supports on a
 two-prime face, which meet infinitely many rays.
 For integer polynomials of bounded degree and logarithmic coefficient
@@ -627,11 +694,14 @@ equivalent to Conjecture~C (Proposition~\ref{equivCL}). Whenever rank
 is preserved, the lift can be chosen without additional dilates. The companion proves a
 lifting theorem under residual hypotheses for substitutions
 $z^q,z^{q\ell},z^{qd}$ with a common factor $q$ in their exponents.
-In both papers the final calculation expresses the values as affine
-functions of independent quantities. Here the linear part can be
-chosen independently of the point whenever rank is preserved.
-In~\cite{II} its rank can drop at a point by cancellation.
-Neither paper uses the other's main theorem in its proofs.
+In both papers the final calculation has the form $y=b+M\xi$,
+where $\xi$ has algebraically independent coordinates. Here one
+chooses $M$ by expressing the classes in a basis before evaluating
+at the point. The task is to prove independence of the corresponding
+basis values. In~\cite{II}, iteration gives independent coordinates at
+higher powers of the point. The entries of $M$ depend on the point,
+and cancellation can lower its rank. Neither paper uses the other's
+main theorem in its proofs.
 
 \paragraph{What remains open.}
 The solution $F_{2,3,5}$ of
@@ -713,10 +783,3 @@ For rational operators a common place works for every list
 (Theorem~\ref{main}(c)). For general weights the place may
 depend on the list (Theorem~\ref{descent}), and the place attaining
 the quantitative maximum may even depend on the polynomial.
-
-\paragraph{Use of AI and formal verification.}
-AI systems contributed to the mathematical arguments and to the text
-of this article. The \hyperref[verification]{note preceding the
-references} describes this contribution and the formal verification,
-including which statements are covered and on which external formal
-statements they depend.

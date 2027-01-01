@@ -1,4 +1,8 @@
 \section{Lifting and independence along orbits}\label{sec:orbits}
+We first use the transport matrix to lift relations and to extend
+the range of labels. Theorem~\ref{mixed:weights} then treats constant
+and variable coefficients together. The final two subsections
+examine which reduction tests can be weakened.
 \subsection{Lifting relations without increasing the degree}\label{core:liftsec}
 \begin{corollary}[Lifting within the observed system]\label{ext:lift}
 Take a finite list $u(z)$ from the \MainThm{} at the
@@ -271,9 +275,9 @@ For the variable equations \eqref{ext:system} assume
 $\bar A_c\bar B_c\bar D_c\ne0$ and \textup{(R1)--(R3)}, and take
 permitted nodes for one common embedding $\jmath$. Let $\alpha\in K$,
 let $E$ be a number field containing $\alpha$,
-and let $v$ be a place of $E$, finite or infinite, with
-$0<|\alpha|_v<1$. Take all values in an embedding of $K$ into $\C_v$
-extending $E\subset E_v$, as in Remark~\ref{core:places}.
+and let $\omega$ be a place of $E$, finite or infinite, with
+$0<|\alpha|_\omega<1$. Take all values in an embedding of $K$ into $\C_\omega$
+extending $E\subset E_\omega$, as in Remark~\ref{core:places}.
 \begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
 \item Let $u$ be any finite list of numbers $W_i(\alpha^n)$, $n\ge1$,
 and $u'$ any finite list from the rank assertion of the \MainThm{} at
@@ -314,7 +318,7 @@ multiplication by finitely many initial labels, condition (ii) of
 \cite[Theorem~\CompFace]{main:companion} therefore holds. It gives the
 rank and ideal in the complex disc, and
 \cite[Section~\CompLocal]{main:companion} gives them at every place with
-$|\alpha|_v<1$, together with a lower bound at fixed degree. The joint
+$|\alpha|_\omega<1$, together with a lower bound at fixed degree. The joint
 formulas in (i) and the joint independence in (ii) do not follow from
 the main theorem of either article. The proof below does not use the
 companion article.
@@ -637,7 +641,7 @@ generic, as in the proof of Proposition~\ref{norm:fiber}.
 
 \begin{lemma}[Independence of the divided differences]\label{mixed:transport}
 Let $S_1,\ldots,S_r$ be any weight operators, possibly repeated.
-Fix $E,\alpha,v$ and the embedding as in Theorem~\ref{mixed:weights}. The numbers $W_{[j]}(\alpha^n)$,
+Fix $E,\alpha,\omega$ and the embedding as in Theorem~\ref{mixed:weights}. The numbers $W_{[j]}(\alpha^n)$,
 $1\le j\le r$, $n\ge1$, $q\nmid n$, are algebraically independent over
 $K$. Under the hypotheses of Theorem~\ref{mixed:weights} on the variable
 equations and nodes, if \eqref{main:pivot} holds, they remain so
@@ -722,8 +726,8 @@ polynomially bounded in $T+2$ at every embedding, and one fixed integer
 to a power $O(\log(T+2))$ clears all denominators. Dilation preserves
 the bounds, so these estimates combine with those of
 Section~\ref{core:proofsec} for the variable rectangles. They also give
-convergence on the open unit disc at $v$.
-Proposition~\ref{core:criterion}, with the comparison at $v$ of
+convergence on the open unit disc at $\omega$.
+Proposition~\ref{core:criterion}, with the comparison at $\omega$ of
 Remark~\ref{core:places} for the field $E$, excludes the transported
 relation.
 \end{proof}
@@ -743,7 +747,7 @@ distinct. Expand every entry of $u$ by \eqref{mixed:back} and write
 every resulting label as $q^hn$ with $q\nmid n$. Choose one $H$ at
 least as large as all $h$ on both sides such that \eqref{main:pivot}
 holds at $\alpha^{q^H}$ for the finitely many variable nodes. This is
-possible by taking $|\alpha|_v^{q^H}$ below the $v$-adic absolute values
+possible by taking $|\alpha|_\omega^{q^H}$ below the $\omega$-adic absolute values
 of all nonzero roots of the relevant $B_c$, so that the letter $\ell$
 serves as vertex thereafter. Transport each row $H-h$ steps, by
 \eqref{mixed:chain} on the constant side and as in the rank assertion

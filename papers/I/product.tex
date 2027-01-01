@@ -140,11 +140,17 @@ In this basis the original functions have a coefficient matrix of
 rank $r$, up to rational functions regular in the disc. At the selected
 place these rational functions contribute a translation over the
 embedded $K$. Thus \hyperref[affine]{affine elimination} gives the
-degree and \eqref{ideal}. If no place worked for all families, take one
-failing finite list per place and form the union, with a single enlarged
-prime set. Construct a fresh auxiliary family for the union. Success
-for it implies success for every sublist, a contradiction. This proves
-part~(c) with the quantifiers in the stated order.
+degree and \eqref{ideal}.
+
+Fix the embeddings at all contracting places of $\Q(\alpha)$.
+There are only finitely many such places. If none worked for every
+list, choose a failing finite list at each place and take their union
+over a common finite alphabet. Apply the preceding argument anew to
+this union. At the resulting place the values of any basis of its
+classes are algebraically independent, by affine elimination.
+A basis of any chosen sublist extends to such a basis. Thus every
+chosen sublist has the required rank there, contradicting the choice
+made for that place. This proves part~(c).
 
 \begin{principle}[Rotation of classes]\label{rotclasses}
 On the union of the spaces of series over all finite prime sets,
