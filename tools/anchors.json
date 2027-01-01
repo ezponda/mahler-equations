@@ -1,0 +1,286 @@
+{
+  "entries": {
+    "MahlerEquations.ArticleI.opening_series_relations": {
+      "file": "main.tex",
+      "line": 73,
+      "anchor": "\\begin{abstract}"
+    },
+    "MahlerEquations.ArticleI.smooth_exponent_series_transcendental": {
+      "file": "opening.tex",
+      "line": 569,
+      "anchor": "Another example is $f(z)=\\sum_{a,b\\ge0}z^{2^a3^b}$, for which"
+    },
+    "MahlerEquations.ArticleI.functional_rank_eq_class_rank": {
+      "file": "opening.tex",
+      "line": 33,
+      "anchor": "\\paragraph{Functional rank.}"
+    },
+    "MahlerEquations.ArticleI.rank_preservation": {
+      "file": "opening.tex",
+      "line": 98,
+      "anchor": "\\phantomsection\\label{toc:rank}\\begin{introthm}[Rank preservation at algebraic points]"
+    },
+    "MahlerEquations.ArticleI.valuation_weights_rank_and_ideal": {
+      "file": "opening.tex",
+      "line": 402,
+      "anchor": "\\begin{valtheorem}[Rank for valuation weights]"
+    },
+    "MahlerEquations.ArticleI.valuation_polynomials_rank": {
+      "file": "opening.tex",
+      "line": 428,
+      "anchor": "\\begin{cor}[Weighted valuations]\\label{valuation}"
+    },
+    "MahlerEquations.ArticleI.valuation_monomials_algebraicIndependent": {
+      "file": "opening.tex",
+      "line": 428,
+      "anchor": "\\begin{cor}[Weighted valuations]\\label{valuation}"
+    },
+    "MahlerEquations.ArticleI.smooth_lambert_sums_algebraicIndependent": {
+      "file": "opening.tex",
+      "line": 448,
+      "anchor": "\\begin{cor}[Lambert sums with restricted prime factors]\\label{smoothlambert}"
+    },
+    "MahlerEquations.ArticleI.smooth_lambert_sums_one_half": {
+      "file": "opening.tex",
+      "line": 448,
+      "anchor": "\\begin{cor}[Lambert sums with restricted prime factors]\\label{smoothlambert}"
+    },
+    "MahlerEquations.ArticleI.exists_symbols": {
+      "file": "operators.tex",
+      "line": 39,
+      "anchor": "nonzero entries, defines"
+    },
+    "MahlerEquations.ArticleI.symbols_functional_rank": {
+      "file": "operators.tex",
+      "line": 68,
+      "anchor": "\\begin{thm}[Rank of a list of rational operators]\\label{main}"
+    },
+    "MahlerEquations.ArticleI.symbols_values_of_pisot_salem": {
+      "file": "operators.tex",
+      "line": 68,
+      "anchor": "\\begin{thm}[Rank of a list of rational operators]\\label{main}"
+    },
+    "MahlerEquations.ArticleI.symbols_values_at_common_place": {
+      "file": "operators.tex",
+      "line": 68,
+      "anchor": "\\begin{thm}[Rank of a list of rational operators]\\label{main}"
+    },
+    "MahlerEquations.ArticleI.symbols_values_of_two_prime_faces": {
+      "file": "operators.tex",
+      "line": 334,
+      "anchor": "\\begin{thm}[Two-prime face criterion]\\label{face}"
+    },
+    "MahlerEquations.ArticleI.zero_estimate_of_fixed_list": {
+      "file": "orders.tex",
+      "line": 16,
+      "anchor": "\\begin{thm}[Order of contact]"
+    },
+    "MahlerEquations.ArticleI.symbols_values_of_strict_cover": {
+      "file": "transfer.tex",
+      "line": 227,
+      "anchor": "\\begin{thm}[Strict cover criterion]\\label{paircones}"
+    },
+    "MahlerEquations.ArticleI.lower_bound_of_strict_cover": {
+      "file": "local.tex",
+      "line": 20,
+      "anchor": "\\begin{thm}[Lower bounds at a prescribed place]\\label{localbound}"
+    },
+    "MahlerEquations.ArticleI.lower_bound_of_two_prime_faces": {
+      "file": "local.tex",
+      "line": 20,
+      "anchor": "\\begin{thm}[Lower bounds at a prescribed place]\\label{localbound}"
+    },
+    "MahlerEquations.ArticleI.lower_bound_of_common_prime": {
+      "file": "local.tex",
+      "line": 158,
+      "anchor": "\\paragraph{One common prime.}\\phantomsection\\label{commonprime}"
+    },
+    "MahlerEquations.ArticleI.rank_preservation_of_finite_trace": {
+      "file": "opening.tex",
+      "line": 236,
+      "anchor": "\\begin{thinintro}[Finite trace of the limiting support]"
+    },
+    "MahlerEquations.ArticleI.finite_trace_values_and_bound": {
+      "file": "thin.tex",
+      "line": 105,
+      "anchor": "\\begin{thm}[Finite trace of the limiting support]\\label{thin}"
+    },
+    "MahlerEquations.ArticleI.finite_trace_linear_bound": {
+      "file": "thin.tex",
+      "line": 105,
+      "anchor": "\\begin{thm}[Finite trace of the limiting support]\\label{thin}"
+    },
+    "MahlerEquations.ArticleI.polynomial_seed_values": {
+      "file": "sparse.tex",
+      "line": 25,
+      "anchor": "\\begin{thm}[Values for polynomial right-hand sides]\\label{sp:t}"
+    },
+    "MahlerEquations.ArticleI.polynomial_seed_lower_bound": {
+      "file": "sparse.tex",
+      "line": 25,
+      "anchor": "\\begin{thm}[Values for polynomial right-hand sides]\\label{sp:t}"
+    },
+    "MahlerEquations.ArticleI.three_prime_series_transcendental": {
+      "file": "sparse.tex",
+      "line": 47,
+      "anchor": "For example, $B=(1-\\sum_i X_i)^{-1}$ has nonzero class when $S\\ne\\varnothing$."
+    },
+    "MahlerEquations.ArticleI.polynomial_seed_values_at_place": {
+      "file": "sparse.tex",
+      "line": 507,
+      "anchor": "\\begin{cor}[Polynomial right-hand sides at contracting places]\\label{sp:finite}"
+    },
+    "MahlerEquations.ArticleI.polynomial_seed_lower_bound_at_place": {
+      "file": "sparse.tex",
+      "line": 507,
+      "anchor": "\\begin{cor}[Polynomial right-hand sides at contracting places]\\label{sp:finite}"
+    },
+    "MahlerEquations.ArticleI.valuation_weights_at_place": {
+      "file": "values.tex",
+      "line": 176,
+      "anchor": "\\begin{cor}[Valuation weights at a finite place]\\label{valfinite}"
+    },
+    "MahlerEquations.ArticleI.common_place_of_contracting_place": {
+      "file": "question.tex",
+      "line": 154,
+      "anchor": "\\begin{orbitcor}[A single orbit]\\label{singleorbit}"
+    },
+    "MahlerEquations.ArticleII.opening_series_algebraicIndependent": {
+      "file": "opening.tex",
+      "line": 5,
+      "anchor": "\\begin{abstract}"
+    },
+    "MahlerEquations.ArticleII.universal_example_algebraicIndependent": {
+      "file": "opening.tex",
+      "line": 167,
+      "anchor": "\\begin{corollary}[Two substitutions]\\label{ex:universal}"
+    },
+    "MahlerEquations.ArticleII.weighted_example_algebraicIndependent": {
+      "file": "opening.tex",
+      "line": 190,
+      "anchor": "\\begin{corollary}[Different equations at one point]\\label{ext:example}"
+    },
+    "MahlerEquations.ArticleII.solves_iff": {
+      "file": "opening.tex",
+      "line": 224,
+      "anchor": "\\begin{equation}\\label{ext:system}"
+    },
+    "MahlerEquations.ArticleII.residual_hypotheses_iff": {
+      "file": "opening.tex",
+      "line": 249,
+      "anchor": "\\subsection{Conditions on the reduced equations}\\label{main:tests}"
+    },
+    "MahlerEquations.ArticleII.pivot_iff": {
+      "file": "opening.tex",
+      "line": 327,
+      "anchor": "\\begin{equation}\\label{main:pivot}"
+    },
+    "MahlerEquations.ArticleII.vertex_iff": {
+      "file": "opening.tex",
+      "line": 315,
+      "anchor": "exponents. A letter $d$ is a \\emph{vertex} if $\\nu(d)$ is a vertex of"
+    },
+    "MahlerEquations.ArticleII.value_iff": {
+      "file": "opening.tex",
+      "line": 333,
+      "anchor": "(\\theta^jF_{c,g;v,w}^{[r,s]})(\\alpha^n),\\qquad"
+    },
+    "MahlerEquations.ArticleII.value_at_place_iff": {
+      "file": "specialization.tex",
+      "line": 310,
+      "anchor": "\\begin{remark}[Other contracting places]\\label{core:places}"
+    },
+    "MahlerEquations.ArticleII.independence_with_pivot": {
+      "file": "opening.tex",
+      "line": 323,
+      "anchor": "\\leavevmode\\phantomsection\\label{main:independence}%"
+    },
+    "MahlerEquations.ArticleII.rank_and_ideal_without_pivot": {
+      "file": "opening.tex",
+      "line": 340,
+      "anchor": "\\leavevmode\\phantomsection\\label{main:rank}%"
+    },
+    "MahlerEquations.ArticleII.main_theorem_at_finite_place": {
+      "file": "specialization.tex",
+      "line": 310,
+      "anchor": "\\begin{remark}[Other contracting places]\\label{core:places}"
+    },
+    "MahlerEquations.ArticleII.divisor_class_nonvanishing": {
+      "file": "local.tex",
+      "line": 154,
+      "anchor": "\\begin{proposition}[Nonvanishing of the divisor classes]\\label{loc:nonzero}"
+    },
+    "MahlerEquations.ArticleII.regular_value_iff": {
+      "file": "consequences.tex",
+      "line": 7,
+      "anchor": "to a functional relation regular at $\\alpha$ of the same total"
+    },
+    "MahlerEquations.ArticleII.lifting_of_relations": {
+      "file": "consequences.tex",
+      "line": 3,
+      "anchor": "\\begin{corollary}[Lifting within the observed system]\\label{ext:lift}"
+    },
+    "MahlerEquations.ArticleII.lifting_of_relations_at_finite_place": {
+      "file": "consequences.tex",
+      "line": 3,
+      "anchor": "\\begin{corollary}[Lifting within the observed system]\\label{ext:lift}"
+    },
+    "MahlerEquations.ArticleII.functions_algebraicIndependent": {
+      "file": "consequences.tex",
+      "line": 37,
+      "anchor": "\\begin{corollary}[Differential independence]\\label{core:hyper}"
+    },
+    "MahlerEquations.ArticleII.hypertranscendental": {
+      "file": "consequences.tex",
+      "line": 37,
+      "anchor": "\\begin{corollary}[Differential independence]\\label{core:hyper}"
+    },
+    "MahlerEquations.ArticleII.constant_weight_equation": {
+      "file": "consequences.tex",
+      "line": 256,
+      "anchor": "S_i=a_i+b_iV_\\ell+\\ell\\sum_{d\\in I_i}c_{id}V_d,\\qquad"
+    },
+    "MahlerEquations.ArticleII.mixed_weights": {
+      "file": "consequences.tex",
+      "line": 269,
+      "anchor": "\\begin{theorem}[Mixed weights]\\label{mixed:weights}"
+    },
+    "MahlerEquations.ArticleII.mixed_weights_at_finite_place": {
+      "file": "consequences.tex",
+      "line": 269,
+      "anchor": "\\begin{theorem}[Mixed weights]\\label{mixed:weights}"
+    },
+    "MahlerEquations.ArticleII.mixed_example_algebraicIndependent": {
+      "file": "opening.tex",
+      "line": 570,
+      "anchor": "For example, take $q=2$, $\\ell=3$ and"
+    },
+    "MahlerEquations.ArticleII.mixed_example_ranks": {
+      "file": "opening.tex",
+      "line": 580,
+      "anchor": "By parts (i) and (ii) of that theorem, in \\eqref{main:worked} adjoining"
+    },
+    "MahlerEquations.ArticleII.multiplicity_estimate": {
+      "file": "mult.tex",
+      "line": 49,
+      "anchor": "\\begin{theorem}[Multiplicity estimate]\\label{mult:estimate}"
+    },
+    "MahlerEquations.ArticleII.multiplicity_estimate_logarithmic": {
+      "file": "mult.tex",
+      "line": 49,
+      "anchor": "\\begin{theorem}[Multiplicity estimate]\\label{mult:estimate}"
+    }
+  },
+  "I": {
+    "title": "Rank and Algebraic Relations among Values",
+    "pdf": "Mahler-I-R9.pdf",
+    "summary": "Start with Theorem A for rank preservation and Theorem B for valuation weights. Section 9 separates finite trace from the stronger linear estimate. For the first N powers, see [Corollary 16.2](grids.tex#L67).",
+    "note": "The input column follows the source annotations. Input (a) is Evertse and input (b) is the logarithmic lower bound from Matveev. “None” refers to these two inputs. [PublishedInputs.lean](../../lean/MahlerEquations/ArticleI/PublishedInputs.lean) isolates the hypotheses and supplies the alternative statements for Theorem 9.2(b)."
+  },
+  "II": {
+    "title": "Algebraic Independence via Witt Vectors",
+    "pdf": "Mahler-II-R11.pdf",
+    "summary": "Read the two parts of the Main Theorem together. The pivot gives independence. Without a pivot the rank and the ideal of relations are determined by transport. Theorem 5.6 combines constant and variable weights.",
+    "note": "The input column follows the source annotations. The OpenAI library supplies formalized commutative algebra used in Appendix A. A dash indicates that the declaration has no separate input annotation. See the [dependency notes](../../lean/DEPENDENCIES.md)."
+  }
+}
