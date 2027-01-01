@@ -24,9 +24,9 @@
 \usepackage{fancyhdr,xcolor,tikz,booktabs,array,longtable}
 \setcounter{tocdepth}{1}
 \definecolor{ink}{RGB}{27,66,100}
-\usepackage[colorlinks,allcolors=ink,pdftitle={Mahler Equations in Several Bases: Rank and Algebraic Relations among Values},pdfauthor={Alberto Ezpondaburu},pdfsubject={Specialization and the ideal of algebraic relations},pdfkeywords={Mahler's method, multiplicatively independent bases, algebraic independence, specialization, Lambert series, Pisot numbers, p-adic transcendence},pdfdisplaydoctitle=true,bookmarksnumbered=true,bookmarksdepth=2]{hyperref}
+\usepackage[colorlinks,allcolors=ink,pdftitle={Mahler Equations in Several Bases: Rank and Algebraic Relations among Values},pdfauthor={Alberto Ezpondaburu Merino},pdfsubject={Specialization and the ideal of algebraic relations},pdfkeywords={Mahler's method, multiplicatively independent bases, algebraic independence, specialization, Lambert series, Pisot numbers, p-adic transcendence},pdfdisplaydoctitle=true,bookmarksnumbered=true,bookmarksdepth=2]{hyperref}
 \pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\small\itshape Mahler equations in several bases and relations among values}
+\fancyhead[L]{\small\itshape Mahler Equations in Several Bases: Rank and Algebraic Relations among Values}
 \fancyhead[R]{\small\thepage}
 \renewcommand{\headrulewidth}{0.25pt}
 \raggedbottom
@@ -65,7 +65,7 @@
 \allowdisplaybreaks[2]
 \setlength{\emergencystretch}{1.2em}
 \title{\vspace{-2.6em}\bfseries\Large Mahler Equations in Several Bases:\\Rank and Algebraic Relations among Values}
-\author{Alberto Ezpondaburu}
+\author{Alberto Ezpondaburu Merino}
 \date{\small 1 January 2027}
 \begin{document}
 \maketitle\vspace{-2.3em}
@@ -76,29 +76,30 @@ $\alpha$ in the open unit disc, any two of $G(\alpha)$, $G(\alpha^2)$ and
 $G(\alpha^3)$ are algebraically independent. The equation generates all
 relations among the three values.
 
-More generally, we consider linear equations with constant coefficients
-in several substitutions $z\mapsto z^d$ and rational right-hand sides
-whose finite poles are roots of unity. For solutions over
-$\overline{\mathbb Q}$ vanishing at zero, the transcendence degree of
-any finite list over $\overline{\mathbb Q}(z)$ equals its linear rank
-modulo rational functions.
+We study linear equations with constant coefficients in several
+substitutions $z\mapsto z^d$ and rational right-hand sides whose finite
+poles are roots of unity. Let $K=\overline{\Q}$. For any finite list
+of solutions in $zK[[z]]$, the transcendence degree over $K(z)$
+equals the $K$-linear rank modulo $K(z)$.
 
-For each nonzero algebraic $\alpha$ admitting a place with $|\alpha|_v<1$,
-one such place preserves this rank simultaneously for all lists. We establish the
-rank formula at every such place for polynomial right-hand sides
-and, independently, for lists whose limiting prime proportions meet
-some coordinate face in only finitely many points. The latter case
-includes lists with at most two exponent directions in total,
-regardless of the number of primes. At reciprocals of Pisot or Salem
-numbers we obtain the formula in the given complex embedding for all lists.
+For each nonzero algebraic $\alpha$ with a contracting place
+($|\alpha|_v<1$), one such place preserves this rank for every list.
+Every contracting place works for polynomial right-hand sides or
+when the limiting prime proportions of the support meet a coordinate
+face in finitely many points. The latter includes lists with at most two
+exponent directions, regardless of the number of primes. At reciprocals
+of Pisot or Salem numbers all lists preserve their rank in the given
+complex embedding.
 
-As an application, we restrict the Lambert series
-$\sum_{d\ge1}z^d/(1-z^d)$ to indices $d$ whose prime factors all lie
-in a set $S$. At each algebraic $\alpha$ with $0<|\alpha|<1$, the
-resulting values are algebraically independent as $S$ ranges over all
-nonempty finite sets of primes. A diagonal argument extends this
-conclusion to all nonempty subsets of a fixed set of primes of upper
-relative density one. At $\alpha=1/2$ this gives $2^{\aleph_0}$
+Theorem~B treats series whose coefficients are polynomials in finitely
+many prime valuations, possibly varying by residue class. At each contracting place the transcendence degree of the values
+equals the rank of the coefficient sequences modulo periodic ones. Restricting
+$\sum_{d\ge1}z^d/(1-z^d)$ to $d$ with all prime factors in a finite set $S$
+gives the coefficient $\prod_{p\in S}(1+\nu_p(n))$ at $z^n$.
+For algebraic $\alpha$ with $0<|\alpha|<1$, the values are algebraically
+independent as $S$ ranges over all nonempty finite sets of primes.
+This extends to all nonempty subsets of a suitable set of primes of
+upper relative density one. At $\alpha=1/2$ we obtain $2^{\aleph_0}$
 algebraically independent subsums of the Erd\H{o}s--Borwein series.
 \end{abstract}
 
@@ -131,7 +132,7 @@ algebraically independent subsums of the Erd\H{o}s--Borwein series.
 \vspace{2pt}\noindent\textbf{V.\ Applications and limits}\par
 \lineentry{applications}
 \lineentry{question}
-\vspace{2pt}\noindent\hyperref[verification]{Formal verification and acknowledgements}\tocdots\makebox[1.6em][r]{\pageref{verification}}\par
+\vspace{2pt}\noindent\hyperref[verification]{Verification and methodology}\tocdots\makebox[1.6em][r]{\pageref{verification}}\par
 \noindent\hyperref[references]{References}\tocdots\makebox[1.6em][r]{\pageref{references}}\par
 \endgroup
 
@@ -167,42 +168,27 @@ algebraically independent subsums of the Erd\H{o}s--Borwein series.
 \input{question}
 
 \par\bigskip
-\pdfbookmark[1]{Formal verification and acknowledgements}{notes}
-\section*{Formal verification and acknowledgements}\phantomsection\label{verification}
+\pdfbookmark[1]{Verification and methodology}{notes}
+\section*{Verification and methodology}\phantomsection\label{verification}
 \paragraph{Formal verification.}
-The written proofs use two published results in the forms stated in
-Section~\ref{normal}. Input~(a) is Evertse's corollary on sums of
-$S$-units, and input~(b) is the lower bound for linear forms in
-logarithms obtained from Matveev's theorem. For Theorem~A, case~(1)
-uses neither input, case~(2) uses~(a) and case~(3) uses~(b).
-Theorem~B and the common-prime bound use neither. In
-Theorem~\ref{thin}, only the linear estimate in part~(b) uses
-Evertse's corollary, through Lemma~\ref{ev}.
+The Lean~4.34.1 formalization (Mathlib \texttt{d13f23b7}) covers
+Theorems~A, B, \ref{main} and \ref{thin}, including all three parts of
+the last theorem and the extensions of A(1), A(3) and~B to every
+contracting place. It does not cover Corollary~\ref{infiniteprimes}.
 
-The accompanying partial formalization in Lean~4.34.1 with Mathlib
-(revision \texttt{d13f23b7}) includes Theorems~A and~B,
-Theorem~\ref{main} and all three parts of Theorem~\ref{thin}.
-The statements include the extensions of A(1), A(3) and~B to every
-contracting place. Values at a place are defined by the series there.
-Corollary~\ref{infiniteprimes} is outside this Lean distribution.
-The principal statements are in \texttt{ArticleI/Main.lean}, with
-further results in \texttt{ArticleI/Results.lean}.
-The file \texttt{PublishedInputs.lean} gives versions with the
-published inputs as explicit hypotheses. In particular it derives
-the linear estimate of Theorem~\ref{thin} from input~(a).
+\texttt{PublishedInputs.lean} makes the inputs of Section~\ref{normal}
+explicit. It derives Theorem~\ref{thin}(b) from Evertse's corollary
+via Lemma~\ref{ev}. Supplementary proofs use the effective subspace
+theorem in \cite[project~11]{AAC} and adapt \cite{LeanMatveev} to the
+real rational case of \cite{BMS}. We have not independently reviewed
+the imported proof of the effective subspace theorem.
 
-The distribution also includes supplementary proofs using the effective
-subspace theorem of project~11 in \cite{AAC} and an adaptation of
-\cite{LeanMatveev} for the real rational case of \cite{BMS}. We have
-not independently reviewed the imported proof of the effective
-subspace theorem. The written arguments are independent of these
-formal developments.
+The written proofs are independent of the formalization.
+The proofs sometimes differ in Sections~\ref{ordersec}
+and~\ref{thinsec}, notably for the adapted lists in
+Proposition~\ref{thinrank}.
 
-The formal proofs in Sections~\ref{ordersec} and~\ref{thinsec} sometimes
-differ from the written arguments, notably in the treatment of adapted
-lists in Proposition~\ref{thinrank}. Lean verifies the formal statements.
-Establishing their correspondence with the printed statements requires
-a separate comparison.
+Lean sources and build instructions: \url{https://github.com/ezponda/mahler-equations}.
 
 \paragraph{Use of AI.}
 I used ChatGPT, Codex and Claude to help formulate and check mathematical
@@ -210,4 +196,7 @@ arguments, carry out computations, draft and revise the manuscript,
 and formalize proofs in Lean.
 
 \input{references}
+\par\nobreak
+{\footnotesize\indent\textit{Email address}:\space
+\texttt{a.ezpondaburu@gmail.com}\par}
 \end{document}

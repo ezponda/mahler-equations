@@ -1,19 +1,21 @@
 \section{Specialization under a finite coordinate trace}\label{thinsec}
-Theorem~\ref{paircones} encloses the limiting directions of the support
-in finitely many regions $x\ge b_i$ of total cost less than one.
-The three alternatives of Theorem~\ref{face} place limiting directions
-on a two-prime face, in a region $x_p\ge c>0$, or among finitely many
-ray directions. Here we fix a prime $p$ and require that only finitely
-many limiting directions have $x_p=0$. We adapt the auxiliary
-polynomial of Section~\ref{pointsec}, replacing the separated shifts
-of \eqref{shifts} by short packets of shifts. Several families of
-divisibility regions give simultaneous phases, and each summand of a
-shift can violate the condition for at most one family. Taking a
-weighted sum of the Taylor coefficients in each packet can reduce
-the rank. Rotations of $p$-power order act diagonally on
-these sums, and a linear form of the Pl\"unnecke inequality shows
-that enough rank survives. A second proof replaces Lemma~\ref{ev} by
-a comparison of determinants at nested scales.
+Fix a prime $p$. We now allow the limiting directions to fill regions
+of the simplex, provided that only finitely many of them have $x_p=0$.
+Instead of separating all the shifts in \eqref{shifts}, we group nearby
+shifts into short packets. Several families of divisibility regions
+give simultaneous phases, and each summand of a shift can violate
+the condition for at most one family. This separates the packets
+(Lemma~\ref{thinpack}).
+
+The difficulty is cancellation within a packet. We keep only one
+weighted sum per packet, so we must show that these sums still
+distinguish enough auxiliary polynomials. Rotations of $p$-power
+order act diagonally on the sums. A linear Pl\"unnecke inequality
+then gives the required rank (Proposition~\ref{thinrank}), and we
+use the gap after the first packet with nonzero sum
+(Lemma~\ref{thintransfer}). A comparison of determinants at nested
+scales lets us dispense with Lemma~\ref{ev} at the cost of a weaker
+lower bound.
 
 \subsection{Limiting support and traces}\label{thindef}
 Let $\Delta_S=\{x\in[0,1]^S:\sum_\ell x_\ell=1\}$. For a dilation
@@ -965,10 +967,6 @@ which commute with $\mathcal O$. The claim gives
 $\dim\mathcal O^{l+1}X\le K_*\dim\mathcal O^lX$, and the assertion
 follows by induction.
 \end{proof}
-
-The commutation is used in the identity
-$\mathcal Oc_iX=c_i\mathcal OX$; no other property of the operators
-enters.
 
 \begin{prop}[Rank after compression]\label{thinrank}
 For every $H\ge H_0$ at which every family satisfies \eqref{thinNR},

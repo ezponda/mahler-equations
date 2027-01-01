@@ -353,12 +353,13 @@ Every index detected by Lemma~\ref{edgedetection} has dilation
 divisible by $Q$. We shall exclude such indices for each constant
 row $([z^k]A_i)_{i>0}$ separately.
 
-The choices below are uniform in the coefficients of the putative
-identity. First $J,c$ and the support bound determine $J'$ and $\rho$.
-The cutoff $\rho \beta^n/2$ then determines $J''$ and $\rho'$ in step 3.
-We may therefore take any fixed $0<\delta<\min(\rho/2,\rho')$ before
-testing an identity at large $n$. Step 2 uses the principal part of
-the sum, and step 3 compares its polynomial part at infinity.
+We choose $\delta$ independently of the coefficients of the $A_i$.
+In step~1 the support bound, $J$ and $c$ determine $J'$ and $\rho$.
+The resulting lower bound $\rho\beta^n$ controls the size of the
+fibres in step~2. In step~3 we use the same $\rho$ to obtain $J''$
+and $\rho'$ from the support estimate. Thus we can fix
+$0<\delta<\min(\rho/2,\rho')$ before testing any identity at large $n$.
+
 \emph{1. Location of the contributors.}
 Take $C_1\ge0$ such that $L(\mathbf b)\le \sigma a+C_1$ on the
 support, and put $C_2=(J+c)\sum_{j\in P_+}\log j$.
@@ -701,7 +702,7 @@ unions $\mathcal L_n$ decrease in the fixed space $U^*$. We can
 assume $V\ne0$. By Lemma~\ref{stab}, for some $n_0$ all
 $\mathcal L_n$ with $n\ge n_0$ have the same maximal subspaces
 $M_1,\ldots,M_h$. At each such level choose $c_j(n)$ with
-$M_j=L_{n,c_j(n)}$. Only the subspaces need to stabilize.
+$M_j=L_{n,c_j(n)}$. The subspaces are now fixed, but $c_j(n)$ may still vary with $n$.
 
 Suppose $v\in V$ satisfies $g_nv\in W$ at such a level.
 For every $\ell\in L_{n,c}$ we have $\ell(g_nv)=c\ell(v)$,

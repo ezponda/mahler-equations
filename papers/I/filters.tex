@@ -1,4 +1,11 @@
 \section{Isolating a Taylor coefficient}\label{filters}
+To lower the degree we need a gap just before a chosen index $x$,
+followed by coefficients that we can identify. We construct a
+polynomial filter that produces both features at once. We group the indices by
+divisibility so that one factor clears several denominators at once.
+None of the integers defining the groups is a multiple of the
+target $Q$.
+
 Fix the degree bound $D\ge1$. Enlarge $S$ if needed so that
 $|S|\ge2$, extending the weights by zero. For any large target
 $Q\in\sm$ put
@@ -152,8 +159,6 @@ take $L=Q$, $\gamma=\eps=(2D+3)\rho$. The bound on
 the product of the parts outside $S$ permits this choice even when
 $x>Q$. Comparing each term with $x$ shows that its
 modulus is at least $xQ^{-(4D+6)\rho}\gg Q^{1/2+\rho}$ by \eqref{parameters}.
-Here and in Section~\ref{window} the exponent
-$\gamma/(\gamma+\eps)$ in the proof of Lemma~\ref{ev} is just $1/2$.
 This excludes $h$ and every minus term, the latter bounded by
 $O(Q^{1/2})$. Thus some plus terms sum to $x$. The remaining
 nonnegative terms sum to $h$, which is impossible if $h<0$.

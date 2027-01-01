@@ -1,6 +1,6 @@
 # Mahler equations in several bases
 
-Alberto Ezpondaburu · [ORCID](https://orcid.org/0009-0003-9211-2498)
+Alberto Ezpondaburu Merino · [ORCID](https://orcid.org/0009-0003-9211-2498)
 
 When do algebraic relations among values of a power series come from relations among the functions themselves? These two papers study the question for equations involving several substitutions of the form $z \mapsto z^d$.
 
@@ -9,9 +9,9 @@ When do algebraic relations among values of a power series come from relations a
 | I. Rank and Algebraic Relations among Values | [Mahler-I.pdf](papers/Mahler-I.pdf) | [Source](papers/I/main.tex) | [Statements and proofs](papers/I/README.md) |
 | II. Algebraic Independence via Witt Vectors | [Mahler-II.pdf](papers/Mahler-II.pdf) | [Source](papers/II/main.tex) | [Statements and proofs](papers/II/README.md) |
 
-**Paper I** treats constant coefficients. It computes the functional rank and gives conditions under which evaluation at an algebraic point preserves that rank. [Corollary 1.3](papers/I/opening.tex#L484) applies the finite results to infinite sets of primes.
+**Paper I** treats constant coefficients. It computes the functional rank and gives conditions under which evaluation at an algebraic point preserves that rank. [Corollary 1.3](papers/I/opening.tex#L479) applies the finite results to infinite sets of primes.
 
-**Paper II** treats polynomial coefficients under arithmetic hypotheses on the coefficients and substitutions. Reduction modulo a prime and Witt vectors give criteria for algebraic independence of values and derivatives. [Theorem Z](papers/II/opening.tex#L56) illustrates the method.
+**Paper II** treats polynomial coefficients under arithmetic hypotheses on the coefficients and substitutions. Reduction modulo a prime and Witt vectors give criteria for algebraic independence of values and derivatives. [Theorem Z](papers/II/opening.tex#L58) illustrates the method.
 
 ## Formalization
 

@@ -13,38 +13,38 @@
 \input{mult.tex}
 
 \clearpage
-\section*{Formal verification and acknowledgements}\phantomsection\label{verification}
-\addcontentsline{toc}{section}{Formal verification and acknowledgements}
+\section*{Verification and methodology}\phantomsection\label{verification}
+\addcontentsline{toc}{section}{Verification and methodology}
 \paragraph{Formal verification.}
-The accompanying partial formalization in Lean~4.34.1 with Mathlib
-(revision \texttt{d13f23b7}) includes both assertions of the
+The Lean~4.34.1 formalization (Mathlib \texttt{d13f23b7}) covers both assertions of the
 \MainThm{}, the extension to other contracting places in
 Remark~\ref{core:places} and the mixed result of
-Theorem~\ref{mixed:weights}. The formal statements use sums of series
-for values and Euler derivatives in the argument. The passage to
-ordinary derivatives on the complex disc is treated separately.
-The proof of Theorem~\ref{mult:estimate} uses finite projection and
-a Hilbert function calculation, using the Lean library \cite{OAILib}.
+Theorem~\ref{mixed:weights}.
+\texttt{ArticleII/Results.lean} also includes \hyperref[main:zerotest]{Theorem Z},
+a finite bound for the test, Lemma~\ref{mixed:gluing} and
+Corollary~\ref{ext:longer-test}.
 
-The file \texttt{ArticleII/Main.lean} contains the principal
-statements. Further results in \texttt{ArticleII/Results.lean} include
-\hyperref[main:zerotest]{Theorem Z}, a finite bound for the test,
-the joint genericity result of Lemma~\ref{mixed:gluing} and
-Corollary~\ref{ext:longer-test}. The formal treatment of the joint
-system in Lemma~\ref{mixed:reduction} uses a common grid for the
-variable blocks. For Proposition~\ref{profiles:centres} the
-formalization describes the exceptional points in terms of a finite set.
-An algorithm computing the finite set of centres is outside its scope.
+The formal statements use sums of series for values and Euler
+derivatives. The passage to ordinary derivatives on the complex disc
+is treated separately. For the \hyperlink{fixedsecond}{fixed second parameter} in
+Section~\ref{core:proofsec}, the formal proof assumes $w_0$ rational.
+For Proposition~\ref{profiles:centres} it describes the exceptional
+points in terms of a finite set without formalizing the algorithm
+that computes the centres.
 
-Lean verifies the formal statements. Establishing their correspondence
-with the printed statements requires a separate comparison.
-The written proofs are independent of the formalization.
+The written proofs are independent of the formalization. The formal proof of
+Lemma~\ref{mixed:reduction} uses a common grid for the variable blocks.
+The formal proof of Theorem~\ref{mult:estimate} uses finite projection
+and a Hilbert function calculation with the Lean library \cite{OAILib}.
+
+Lean sources and build instructions: \url{https://github.com/ezponda/mahler-equations}.
 
 \paragraph{Use of AI.}
 I used ChatGPT, Codex and Claude to help formulate and check mathematical
 arguments, carry out computations, draft and revise the manuscript,
 and formalize proofs in Lean.
 
+\clearpage
 \phantomsection\label{references}\addcontentsline{toc}{section}{References}
 \begingroup\small
 \begin{thebibliography}{99}
@@ -52,4 +52,7 @@ and formalize proofs in Lean.
 \setlength{\baselineskip}{12.5pt}
 \input{references.tex}
 \end{thebibliography}\endgroup
+\par\nobreak
+{\footnotesize\indent\textit{Email address}:\space
+\texttt{a.ezpondaburu@gmail.com}\par}
 \end{document}

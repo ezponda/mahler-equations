@@ -138,11 +138,19 @@ Thus $G(z)=U(z,\mathbf g(z))$ vanishes at every $\rho^m=\alpha$ with
 $m\in\mathcal I$, since $W_m(\rho,\mathbf g(\rho))=0$.
 
 \smallskip\noindent\emph{The circular mean.}
+To use Jensen's formula we must control the zero at the origin.
+We can move the circle close enough to the unit circle to make
+the contribution of this zero negligible. The cost in the upper
+bound for the mean depends on how close we have to go.
+
 The \hyperref[valcontact]{order estimate} gives
 $w=\operatorname{ord}_0G\le\exp(x^A)$ for some fixed $A\ge1$, since
 $k+d+\log M_*+b(D+1)+\log(H+1)=O(x^{|S|-1})$. Choose
 $\delta\in[1,2]/(N+w+1)^2$ so that $G$ has no zero on
-$|z|=\exp(-\delta)$. Then $\log(1/\delta)=O(x^A)$. Write $\mathbb E$ for normalized angular mean.
+$|z|=\exp(-\delta)$. Then $w\delta=o(1)$ and $\log(1/\delta)=O(x^A)$. The latter
+quantity enters the estimate for the mean through one more logarithm,
+which is why an exponential bound for $w$ suffices. Write $\mathbb E$
+for normalized angular mean.
 
 Write $n=hv$ with $h\in M_S$ and $v$ satisfying $g\nmid v$ for every $g\in S$. This condition is periodic modulo $\prod_{g\in S}g$.
 For fixed $h$ the weights depend only on $v\bmod M_1$, $M_1=M\prod_{g\in S}g$.

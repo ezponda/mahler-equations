@@ -58,6 +58,10 @@ nonzero diagonal.
 
 
 \subsection{Labels sharing prime factors with the base}\label{core:composite}
+When $q$ is composite, removing all possible factors of $q$ from
+a label need not leave a label prime to $q$. The issue is whether
+the divisor classes still separate the additional labels.
+
 Write $a_p=\nu_p(q)$ for $p\mid q$, let $g_*=\gcd_{p\mid q}a_p$
 and put $Q=q^{1/g_*}$. For a label $n$ put
 $u(n)=\prod_{p\mid q}p^{\nu_p(n)}$.
@@ -510,7 +514,7 @@ $P$, cancel the degrees $\ell D$ and $D$ in that variable successively
 on the left. By additivity what remains is a multiple of $\sigma P$ of
 degree less than $D$ in that variable, hence zero. This gives
 \eqref{mixed:add}. The linear part of $L$ is invertible, so
-$\lambda\ne0$. Nothing changes for the constant system alone.
+$\lambda\ne0$.
 \end{proof}
 
 \begin{lemma}[Genericity of the constant system]\label{mixed:diffgen}
@@ -574,7 +578,7 @@ $a$ by an integer prime to $qh$ in the same class modulo $h$, by the
 Chinese remainder theorem. At this root $R$ is regular, $\mu\ne0$ and
 the pole of $\mu(\sigma Z)^\ell$ dominates that of $\lambda\sigma Z$.
 Thus $Z$ has a pole there as well. Iteration gives infinitely many
-poles, a contradiction. The argument applies also for composite $q$.
+poles, a contradiction.
 \end{proof}
 
 \begin{lemma}[Joint genericity]\label{mixed:gluing}
@@ -649,6 +653,10 @@ together with all observations in the independence assertion of the
 \MainThm{}.
 \end{lemma}
 \begin{proof}
+The arithmetic criterion is the same as in Section~\ref{core:proofsec}.
+Here we must preserve rank for two different sets of labels and
+obtain one contact bound for the combined tuple.
+
 Take a nonzero relation over $K$ of degree $u_0\ge1$ among finitely many
 observations of the indicated kinds with distinct indices. If only
 variable observations occur, the \MainThm{} and Remark~\ref{core:places}
@@ -767,9 +775,20 @@ combined matrix and to each block proves both formulas.
 \end{proof}
 
 \subsection{Independence when a residual test fails}\label{sec:tests}
-We give three families for which exactly one residual test fails.
-In each case both conclusions of the \MainThm{} still hold. In
-particular, changing the presentation of a family can affect the tests.
+The tests depend on how the equations are written. Each family
+below fails just one test but satisfies both conclusions of the
+\MainThm{}.
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Failed test & Obstruction & How to recover independence\\
+\midrule
+(R1) & Equal divisor classes & Rescale one solution\\
+(R2)(b) & Zero logarithmic derivative & Restrict to labels $3n$\\
+(R3) & Input in the image of $T$ & Decompose the input before reduction\\
+\bottomrule
+\end{tabular}
+\end{center}
 
 Take $q=2$, $\ell=3$ and write $H_g$ for the normalized solution of
 \[

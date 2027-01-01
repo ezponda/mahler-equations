@@ -199,7 +199,7 @@ and the last vector is zero for $N=1$.
 In an $\ell$-torsion-free ring with an endomorphism $\psi$ lifting
 Frobenius, a ghost list $b_s$ comes from integral coordinates if
 $b_s\equiv\psi b_{s-1}\pmod{\ell^s}$ for $s>0$. This is the
-$\ell$-typical case of Dwork's lemma (see \cite[Lemma~1, p.~1]{norm:witt} and, for
+$\ell$-typical case of Dwork's lemma (see \cite[Lemma~1.1]{norm:witt} and, for
 big Witt vectors, \cite[Lemma~9.93]{norm:haz}). We recall the proof
 of the direction we use. Indeed,
 $\psi Z_i\equiv Z_i^\ell\bmod\ell$, and each raising to the
@@ -348,8 +348,9 @@ with its last column determined by $P$, so on the $V$-factor
 The argument allows repeated roots of $\bar P$.
 
 Lift the entries of $M$ by $[\,\cdot\,]$ and act on the $V$-factor
-of each reduced Witt column. The determinant is a unit. The resulting
-polynomial group automorphism commutes with $\sigma$, so we keep the
+of each reduced Witt column. Since the lifted determinant is a unit,
+this gives a polynomial group automorphism commuting with $\sigma$.
+We keep the
 same notation for the transformed maps and tuple. We call the
 coordinates of argument order $j=0$ \emph{scalar}, with all parameter
 positions and Witt levels. A \emph{chain} is a quadruple $(c,g,m,\nu)$
@@ -500,8 +501,9 @@ with $\Sigma L_0=L_0\sigma \Sigma$ belongs to $\F_\ell^\times$.
 We use two expansions of left fractions, as twisted Laurent series
 bounded below and as such series bounded above. In either case an
 inverse is obtained by extracting the extreme monomial and using a
-geometric series, since Frobenius on $\Omega$ is bijective. Nonzero
-polynomials $P,Q$ have a common left multiple $UP=VQ$. Take
+geometric series, since Frobenius on $\Omega$ is bijective. The left
+Ore condition holds here. To find a common left multiple $UP=VQ$ of
+nonzero polynomials $P,Q$, take
 $\deg U\le\deg Q$, $\deg V\le\deg P$ in $\tau$ and solve the
 homogeneous linear system with one more unknown than equations;
 both multipliers are nonzero for a nontrivial solution. So left
@@ -564,6 +566,12 @@ chains of length greater than one. Then the scalar projection $\pi X$ is
 generic on $G_0$ over $\Omega$.
 \end{lemma}
 \begin{proof}
+
+A first dependence would cut out a hypersurface. We first show
+that translations force it to be a coset and that the dependence
+already occurs at Witt level zero. Its equation then gives an
+additive polynomial identity. Only at that point do we use the
+local obstructions to exclude the identity.
 
 Consider an initial segment in the scalar ordering of
 Lemma~\ref{norm:diag}. It is a product of truncated Witt groups,
@@ -820,6 +828,11 @@ If $\pi X$ is generic on $G_0$ over $\Omega$, then for every $r\ge1$ the
 locus of $X$ over $\Omega$ is invariant under translation by $K_r$.
 \end{lemma}
 \begin{proof}
+A translation by a scalar kernel point fixes the scalar output. To lift
+this automorphism while fixing the full output, we must show that
+adjoining the derivative coordinates does not lower the degree of
+the scalar extension.
+
 Put \(F=\Omega(\pi X)\), \(E=\Omega(X)\) and
 \(F_r=\Omega(\sigma^r\pi X)\). The relation \(\pi X=\Phi_0^{[r]}(\sigma^r\pi X)\)
 and finiteness give a finite extension \(F_r/F\).

@@ -3,7 +3,7 @@ type: software
 title: "Mahler Equations in Several Bases: Lean Formalization"
 message: "For mathematical results, cite the relevant paper by title and date. For the Lean formalization, include the Git commit."
 authors:
-  - family-names: "Ezpondaburu"
+  - family-names: "Ezpondaburu Merino"
     given-names: "Alberto"
     orcid: "https://orcid.org/0009-0003-9211-2498"
 repository-code: "https://github.com/ezponda/mahler-equations"

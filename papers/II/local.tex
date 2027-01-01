@@ -1,5 +1,11 @@
 \section{Local obstructions for the reduced equations}\label{loc:sec}
 
+Section~\ref{main:tests} formulates the tests in terms of divisors
+and rational functions. The Witt argument needs obstructions over
+an algebraic closure of the rational function field, after dilation
+by $m$. We show how a failure over that closure would violate one
+of the original tests. We then give finite procedures for the tests.
+
 Put \(C=\overline{\F}_{\ell}\), \(k=C(x)\), let \(\mathcal L\) be an
 algebraic closure of \(C((x))\), and let \(\Omega\) be the algebraic
 closure of \(k\) in \(\mathcal L\). The substitution \(x\mapsto x^q\),
@@ -131,7 +137,9 @@ for a constant $\gamma$. This realizes any violation of (R1) as a
 violation of (K1): a proportionality after clearing the rational ratio,
 and a vanishing class with $R=a_{c,m}$, $e=1$ and $e'=0$.
 
-On finitely supported functions with values in $\Q$ put
+To compare divisor classes we choose one representative in each
+class by averaging over preimages. On finitely supported functions
+with values in $\Q$ put
 \[
  Vu(y)=q^{-1}\sum_{z^q=y}u(z),\qquad
  R_q(d)=d-(P_q-1)(1-V)^{-1}Vd .
@@ -203,7 +211,7 @@ $u=v_0=0$ solves the pair. The longer test of
 Corollary~\ref{ext:longer-test} then has the solution
 $u_0=\cdots=u_h=0$ as well. Thus $\bar D_c\ne0$ need not be checked
 separately where the pair or the longer test is assumed. The variant
-with a fixed second parameter in Section~\ref{core:proofsec} does not
+with a \hyperlink{fixedsecond}{fixed second parameter} in Section~\ref{core:proofsec} does not
 require it.
 
 Second, given (R2)(b), condition (R1) reduces to its comparison of

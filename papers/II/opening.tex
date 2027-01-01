@@ -1,5 +1,5 @@
 \title{\bfseries\Large Mahler Equations in Several Bases:\\Algebraic Independence via Witt Vectors}
-\author{Alberto Ezpondaburu}
+\author{Alberto Ezpondaburu Merino}
 \date{\small 1 January 2027}
 \maketitle
 \begin{abstract}
@@ -8,29 +8,31 @@ For every nonzero algebraic $\alpha$ in the open unit disc, the
 values of $U$ and all its derivatives at $\alpha,\alpha^3,\alpha^5,\ldots$
 are jointly algebraically independent.
 
-We study equations with polynomial coefficients $A+wD$ and $vB$
-at the substitutions $z^q$ and $z^{q\ell}$, where $q\ge2$ and $\ell$
-is a prime not dividing $q$. Further substitutions $z^{qd}$, with
-$d>1$ prime to $q\ell$, have coefficients $\ell P_d$. The inputs are
-$p(z)/(1-z^a)^b$ with $p(0)=0$ and $a,b\ge1$. The polynomials
-$A,B,D,P_d,p$ have rational coefficients integral at $\ell$.
-Our reduction hypotheses require in particular that $A$ be
-nonconstant modulo $\ell$.
+Theorem~Z gives a finite test when the two exponents are $q,q\ell$,
+where $q\ge2$ and $\ell$ is a prime not dividing $q$. Keep the input
+$z/(1-z)$ and take weights $A,B\in\Z_{(\ell)}[z]$ with $A\equiv1-z$
+and $B(1)\not\equiv0$ modulo $\ell$. The values and derivatives at
+the powers $\alpha^n$ with $(n,q)=1$ are algebraically independent
+for every such $\alpha$ separately if and only if no root $\beta$ of
+$A$ with $0<|\beta|<1$ satisfies $B(\beta^{\ell^k})=0$ for any
+integer $k\ge0$.
 
-The algebraic parameters satisfy $|v|_\ell=1$ and $|w|_\ell<1$
-in a common embedding. Under the reduction hypotheses, a nonvanishing
-condition along the orbit gives joint algebraic independence at $\alpha^n$ with
-$(n,q)=1$, including mixed derivatives in the argument and parameters.
-Without that condition, an explicit matrix determines the transcendence
-degree and the ideal of relations for each admissible finite list.
-Cancellation between nonzero path weights can lower the rank.
-Relations among scalar values lift to functional identities after
-dilation. Adjoining values from a class of constant-coefficient
+For a wider class of equations with polynomial weights and rational
+inputs we impose conditions on their reductions modulo $\ell$,
+including nonconstancy of the reduced short weight. Further
+substitutions $z^{qd}$ with $(d,q\ell)=1$ have weights divisible by
+$\ell$. For each admissible finite list an explicit matrix determines
+the transcendence degree and all relations, even when nonzero path
+weights cancel. Under a nonvanishing condition along the orbit we
+obtain joint independence, including mixed derivatives in the argument
+and in parameters subject to $\ell$-adic restrictions. Relations among
+scalar values lift to functional identities after dilation. We also
+give conditions under which adjoining values from constant-weight
 equations introduces no relations beyond those within each family.
 
-Reduction modulo $\ell$ relates the two principal substitutions by
-Frobenius. Witt vectors separate the dilates and derivatives identified
-by reduction. A multiplicity estimate with explicit dependence on the
+Reduction links the two principal substitutions by Frobenius.
+Witt vectors separate the dilates and derivatives that reduction
+identifies. A multiplicity estimate with explicit dependence on the
 dimension controls the resulting systems.
 \end{abstract}
 
@@ -68,9 +70,10 @@ is algebraically independent over $K$.
 $0<|\beta|<1$ and $A(\beta)=B(\beta^{\ell^k})=0$.
 \end{enumerate}
 \end{zerothm}
-Independence is asserted separately at each point. The test is finite.
-For each candidate $\beta$ the moduli $|\beta|^{\ell^k}$ eventually
-fall below those of all nonzero roots of $B$.
+The assertion concerns one point $\alpha$ at a time. To check (ii)
+we need only finitely many $k$ for each root $\beta$ of $A$ in the
+punctured disc, since $|\beta|^{\ell^k}$ eventually falls below the
+modulus of every nonzero root of $B$.
 
 The proof follows Corollary~\ref{profiles:test} in
 Section~\ref{profiles:losssec}. To see why a forbidden pair matters,
@@ -128,10 +131,10 @@ the depth of the dilates holds uniformly on the unit disc
 the substitutions $z\mapsto z^d$, $d\in D$, are not powers of a single
 one.
 
-The dilates cannot be omitted. In the example \eqref{main:worked} below
+Example \eqref{main:worked} illustrates the role of the dilates. There
 the functions $F$, $V_4F$ and $V_{36}F$ are algebraically independent
-over $K(z)$, yet their values at $-1/2$ satisfy an affine relation; it
-is the specialization of the identity \eqref{main:two}, which also
+over $K(z)$, yet their values at $-1/2$ satisfy an affine relation.
+This relation is the specialization of the identity \eqref{main:two}, which also
 involves $V_{12}F$. The conjecture makes no regularity assumption on
 $\alpha$: where weights vanish along the orbit, the values may have
 lower rank than the functions (Section~\ref{profiles}), and the lifted
@@ -148,9 +151,8 @@ Corollary~\ref{ext:lift} proves \ConjL\ for finite lists of scalar
 values $F_{c,g;v,w}(\alpha^{q^i n})$ from~\eqref{ext:system} with
 $i\ge0$, $n\ge1$ and $(n,q)=1$, at permitted nodes for one common
 embedding $\jmath$ (Section~\ref{main:eqsec}). The lifted relation
-has the same total degree in the observation variables. The independence
-assertion of the \MainThm{} assumes a pivot. Lifting also applies at
-points where the rank drops.
+has the same total degree in the observation variables, even at points
+where the rank drops.
 
 \begin{corollary}[Two substitutions]\label{ex:universal}
 Let $\ell$ be prime, $q\ge2$ an integer prime to $\ell$, and
@@ -188,12 +190,15 @@ In particular the values $G_{c,e}(2/3)$ are algebraically independent.
 \end{corollary}
 Here $1+z^c$ has no zero in the open unit disc. Thus the long
 substitution supplies a nonzero coefficient at every step.
+
 Ordinary derivatives give the same conclusion in both corollaries,
 since the change to Euler derivatives at a nonzero algebraic point
 is triangular with nonzero algebraic diagonal.
-Independence of an indexed family means independence of every finite
-subfamily with distinct indices. Both corollaries follow from the
-\MainThm\ below; Section~\ref{main:verif} checks its hypotheses.
+We always test independence on finite subfamilies with distinct indices.
+Section~\ref{main:verif} checks the hypotheses of the \MainThm\ for both
+examples. At the level of functions, $U$ is hypertranscendental and
+for each integer $b\ge2$ the iterates $U(z^{b^i})$, $i\ge0$, are algebraically
+independent over $\C(z)$ (Corollaries~\ref{core:hyper} and~\ref{core:orbit}).
 
 \subsection{The equations}\label{main:eqsec}
 Fix one embedding $\jmath:K\to\overline{\Q}_\ell$, independently of the
@@ -235,11 +240,14 @@ $z$ and the parameters, and we may put
 Derivatives are always taken before evaluating at a power of the point.
 
 \subsection{Conditions on the reduced equations}\label{main:tests}
-The conditions (R1)--(R3) test the chosen presentation
-\eqref{ext:system}. They imply the local assertions (K1)--(K3) used in
-the proof (Proposition~\ref{loc:criterion}). The cycle and pole tests
-(H1)--(H3) of Section~\ref{loc:easy} are sufficient for (R1)--(R3),
-respectively. Bars denote reduction to $C=\overline{\F}_{\ell}$. We require
+Three obstructions can arise after reduction. Two dilated short
+weights may become equivalent up to powers and a multiplicative
+coboundary. A first derivative may be absorbed by the original
+system. A combination of the inputs may already have a rational
+solution. The following tests exclude these possibilities for
+the chosen presentation \eqref{ext:system}.
+
+Bars denote reduction to $C=\overline{\F}_{\ell}$. We require
 $\bar A_c\bar B_c\bar D_c\ne0$ for every $c$. At one index we write
 $A,B,D$ for these three reductions, and we set $\sigma f(X)=f(X^q)$.
 For $m\in\mathcal M_*$ let $P_m u(y)=u(y^m)$ on finitely supported
@@ -265,34 +273,19 @@ retaining the indices even if some reductions coincide. The equation
 \]
 has no solution $f\in C(X)$ regular at zero with $f(0)=0$.
 \end{enumerate}
-For distinct pairs $(c,m)$, (R1) rules out a quotient of positive powers of the dilated short
-weights $\bar A_c(X^m)$ of the form $\sigma f/f$, so that the short
-weights are separated by their divisors
-(Proposition~\ref{loc:exact}). The nonvanishing clause of (R1) is
-implied by (R2)(b), by Proposition~\ref{loc:nonzero}. For a single
-index (R2)(b) implies all of (R1), and (R2)(a) implies
-$\bar D_c\ne0$; see the
-\hyperref[loc:redundant]{paragraph after Proposition~\ref*{loc:nonzero}}.
-We state the three conditions in full although they overlap. (R2) says that the reduced equation does
-not absorb the first derivative in the parameter $w$ (the pair) or the
-first derivative in the argument (the last equation). (R3) says that no
-nontrivial combination of reduced inputs is of the form $T(f)$ with
-$f\in C(X)$ regular at zero and $f(0)=0$. Each test can fail separately while the conclusion still holds
-(Section~\ref{sec:tests}).
+All three tests are decidable for finite data. Once the classes in
+(R1) are nonzero, at most one comparison remains per pair of indices.
+For infinite data we apply the tests to every finite subfamily.
+The insolubility required in (R2)(b) already implies nonvanishing
+in (R1), and all of (R1) in the single-index case.
 
-For finitely many indices and finite input lists, Section~\ref{loc:sec}
-gives finite tests for (R1)--(R3). Once nonvanishing has been checked
-at each index, (R1) requires at most one comparison per pair of distinct
-indices. For infinite families the conditions
-must hold on every finite subfamily. The same section gives sufficient
-conditions (H1)--(H3) in terms of cycles of roots of unity and pole orders
-(Corollary~\ref{loc:Hcor}). Example~\ref{loc:pair} shows what is gained
-by testing the two equations of (R2) together, and
-Example~\ref{loc:nonperiod} treats an infinite list of polynomial
-inputs whose short weight has no periodic root.
-Corollary~\ref{ext:longer-test} allows a longer system in (R2)(a).
-In Example~\ref{ext:third-test} the first two equations are
-solvable together and the third rules out every solution.
+Section~\ref{loc:sec} gives the tests and simpler sufficient conditions
+(H1)--(H3) in terms of cycles and poles. The distinction between
+sufficiency and necessity matters here. In Section~\ref{sec:tests}
+each test fails in turn while both conclusions of the \MainThm{}
+still hold. For (R2)(a) a longer system can sometimes decide the
+question when the displayed pair has a solution
+(Corollary~\ref{ext:longer-test}).
 
 \subsection{Transport and rank}\label{main:transport}
 At each node write $a_1=A_c+wD_c$, $a_\ell=v B_c$ and
@@ -352,18 +345,18 @@ $b$ and $M$ have entries in $K$. Then
 \]
 where $I_K(u)$ denotes the ideal of polynomials vanishing at $u$.
 \end{mainthm}
-We call \eqref{main:pivot} the \emph{pivot condition}. For prime $q$
-the second assertion covers every positive label; for $q=4$, say, the
-label $2$ is not covered, and Proposition~\ref{core:labels} extends the
-admissible labels. With a single input and no further substitutions,
-taking $j=r=s=0$ gives independence of the values at all labels prime
-to $q$ under \eqref{main:pivot}. The letters $1$ and $\ell$ are always
-vertices, since they minimize $\log d$ and maximize $\nu_\ell(d)$
-respectively. At a fixed node only finitely many levels $i$ need to be
-checked, because the nonzero roots of the weights have positive
-modulus. The vertex may change with the level and the node, but at a
-given level it must serve every label $n$: the next example shows that
-a nonzero weight chosen separately at each label does not suffice.
+We call \eqref{main:pivot} the \emph{pivot condition}. The letters
+$1$ and $\ell$ are vertices since they minimize $\log d$ and maximize
+$\nu_\ell(d)$ respectively. At a fixed node only finitely many levels
+need checking. Eventually all arguments lie closer to zero than any
+nonzero root of a weight.
+
+For prime $q$ the rank assertion covers every positive label. For
+$q=4$ it misses the label $2$. Proposition~\ref{core:labels} gives
+extensions for composite bases. In the independence assertion, the
+vertex can vary with the node and level, but must work for all labels
+at that level. The next example shows what goes wrong if we choose
+a different vertex for each label.
 
 \begin{example}[Two surviving paths with the same endpoint]\label{ex:paths}
 Let $q=2$, $\ell=3$, $g=\Theta_{0,1}$, $A=(1-z)(1-3z)$,
@@ -454,35 +447,32 @@ $F(\alpha^{12})$. At $-1/2$ neither path has zero weight, yet their
 sum vanishes. Since $c$ has a simple zero there, differentiating the
 two-step identity recovers the missing value from the three
 observations and their first derivatives.
-The rank formula \eqref{profiles:smithformula} shows why one dimension is still lost at
-every finite derivative cutoff.
+Recovering that value leaves a loss at the highest derivative
+order. Formula~\eqref{profiles:smithformula} gives rank $3J+2$
+for the $3J+3$ observations through order $J$.
 
 \subsection{Scope and method}\label{main:scope}
-Mahler's method goes back to \cite{main:Mah29}. For
-background on several variables see Masser \cite{main:Mas82} and
-Loxton and van der Poorten \cite{main:lvdp}. For separate one-base equations the algebras of
-values at the same nonzero algebraic point of the disc are linearly
-disjoint over $K$ when the bases are pairwise multiplicatively
-independent \cite[Theorem~1.1(b)]{main:dis}. Here the substitutions
-are coupled in a single equation.
-Nishioka's theorem relates the transcendence degree of the values of a
-one-base system at a regular algebraic point to that of the functions
-\cite{main:Nishioka}; for Mahler's method in one variable see
-\cite{main:NLNM,main:Ad19}. The lifting and purity theorems of Adamczewski and
-Faverjon treat systems in several variables and separate relations
-across suitable families of transformations \cite{main:AF}. Lifting
-theorems at regular points are due to Philippon \cite{main:P} and to
-Adamczewski and Faverjon \cite{main:AF17}; Brechler \cite{main:Bre}
-treats multivariate systems, and \cite{main:AF24} removes the
-regularity assumption in one base. Distinct substitutions alone do not rule out a one-base
-equation for a particular solution. Corollary~\ref{core:orbit}
-rules one out under the hypotheses of the \MainThm. A second
-constraint comes from the rationality theorem of Adamczewski and Bell: a
-power series over $K$ satisfying one-base Mahler equations in two
-multiplicatively independent bases is rational \cite{main:AB}. See also \cite{main:ss}. In
-particular a power series in a finite-dimensional $K(z)$-subspace of
-$K((z))$ stable under both substitutions is rational, since the
-iterates of each substitution are linearly dependent over $K(z)$.
+\paragraph{One substitution.}
+For a one-base system at a regular algebraic point, Nishioka's theorem
+\cite{main:Nishioka} relates the transcendence degree of the values
+to that of the functions. Philippon \cite{main:P} and Adamczewski and
+Faverjon \cite{main:AF17} lift relations at regular points. The latter
+authors remove the regularity assumption in \cite{main:AF24}.
+For the origins and development of the method see
+\cite{main:Mah29,main:NLNM,main:Ad19}.
+
+\paragraph{Separate systems.}
+In several variables the lifting and purity theorems of Adamczewski
+and Faverjon \cite{main:AF} separate relations across suitable families
+of transformations. For background see \cite{main:Mas82,main:lvdp} and
+for multivariate lifting see \cite{main:Bre}. For separate one-base
+equations in pairwise multiplicatively independent bases, the algebras
+of values at a common nonzero algebraic point of the disc are linearly
+disjoint over $K$ \cite[Theorem~1.1(b)]{main:dis}. A series over $K$
+satisfying Mahler equations in two independent bases is rational
+\cite{main:AB} (see also \cite{main:ss} on consistent systems). This
+applies in particular to series in a finite-dimensional $K(z)$-space
+stable under both substitutions, by linear dependence of the iterates.
 
 Adamczewski, Dreyfus, Hardouin and Wibmer \cite{main:adhw} compare
 solutions of separate linear equations. Medvedev, Nguyen and Scanlon
@@ -491,6 +481,8 @@ type. For differential independence in one base see
 \cite{main:dhr,main:adh}. Fernandes \cite{main:fer} studies lifting
 over fields of positive characteristic; here the residue field serves
 instead to bound an order of vanishing in characteristic zero.
+
+\paragraph{Coupled substitutions.}
 Kubota \cite{main:kubota} considered, among other examples, a sequence
 of powers chosen successively from two and three. In
 \eqref{main:coupled}, by contrast, each step produces several
@@ -500,22 +492,23 @@ For each permitted pair $(v,t)$, Corollary~\ref{core:orbit} rules
 out even a polynomial relation among distinct iterates of $F_{v,t}$
 in any single base.
 
+\paragraph{From reduction to specialization.}
 All substitutions in \eqref{ext:system} have the common factor $q$.
 After $k$ steps there is a single contracting argument
 $\alpha^{q^k}$, with polynomially many relative labels. In the
 coordinates of Section~\ref{norm:paramsec}, reduction modulo $\ell$
 turns the long substitution into Frobenius after the short one, and
 the further substitutions reappear at higher Witt levels.
-Section~\ref{loc:sec} supplies three local obstructions.
-Section~\ref{norm:sec} combines them with the multiplicity estimate of
-Appendix~\ref{mult:sec} to bound the order of contact, and
-Section~\ref{core:spec} compares the first nonzero coefficient of an
-auxiliary series with its tail at the prescribed point. For every nonzero
-test polynomial of degree at most $D\ge2$, Corollary~\ref{norm:return}
-bounds $\log(2+w_0)$ polynomially in $\log D$, the number of labels and
-their maximum logarithm, where $w_0$ is the order of contact.
-It therefore applies, in the same embedding, to the auxiliary polynomial of
-Lemma~\ref{arith:box}, whose degree grows with the depth.
+The local conditions of Section~\ref{loc:sec} rule out a first
+dependence among the Witt coordinates. The number of coordinates
+grows with the depth, so a contact estimate for one fixed system
+would not suffice. The dimension dependence in Appendix~\ref{mult:sec}
+allows us to bound $\log(2+w_0)$, where $w_0$ is the order of contact,
+polynomially in the logarithm of the degree, the number of labels
+and their maximum logarithm (Corollary~\ref{norm:return}). This lets
+us compare the first nonzero term with the tail at $\alpha^{q^k}$
+even as the auxiliary degree grows (Section~\ref{core:spec}).
+
 Section~\ref{profiles} uses independence at sufficiently deep levels
 to describe the exceptional values of a single equation and to bound
 the loss of rank. Without a common factor, that is for coprime steps,
@@ -550,7 +543,7 @@ $\ell$ is used to prove their independence. Corollary~\ref{ext:lift}
 then lifts relations for the covered observations, and
 Remark~\ref{core:places} treats other contracting places.
 
-Neither article uses the other's main theorem. Tests (R1) and (R2)(b)
+Tests (R1) and (R2)(b)
 fail when the reduced short weight $\bar A_c$ is constant, so they
 exclude equations whose weights are all constant. A constant long
 weight is allowed, as for $U$. Theorem~\ref{mixed:weights} treats both kinds of
