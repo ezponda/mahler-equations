@@ -1,0 +1,43 @@
+\begin{center}
+\begin{tikzpicture}[x=1.69cm,y=1.69cm,font=\footnotesize]
+\begin{scope}[xshift=-4.65cm]
+\draw[black!42,line width=.55pt] (0.0000,1.5200)--(-0.8800,0.0000)--(0.8800,0.0000)--cycle;
+\draw[ink,line width=1.45pt,line cap=round] (0.0000,1.5200)--(-0.2118,1.1541);
+\draw[ink,line width=1.45pt,line cap=round] (0.0000,1.5200)--(0.2791,1.0380);
+\draw[ink,line width=1.45pt,line cap=round] (-0.8800,0.0000)--(-0.7814,0.1703);
+\draw[ink,line width=1.45pt,line cap=round] (-0.8800,0.0000)--(-0.4812,0.0000);
+\draw[ink,line width=1.45pt,line cap=round] (0.8800,0.0000)--(0.8102,0.1205);
+\draw[ink,line width=1.45pt,line cap=round] (0.8800,0.0000)--(0.6686,0.0000);
+\node[above,inner sep=2pt] at (0.0000,1.5200) {$e_2$};
+\node[left,inner sep=2pt] at (-0.8800,0.0000) {$e_3$};
+\node[right,inner sep=2pt] at (0.8800,0.0000) {$e_5$};
+\node[below] at (0,-.32) {\textbf{Strict cover}};
+\end{scope}
+\begin{scope}[xshift=0.0cm]
+\draw[black!42,line width=.55pt] (0.0000,1.5200)--(-0.8800,0.0000)--(0.8800,0.0000)--cycle;
+\draw[ink,fill=ink!14,line width=.85pt] (-0.5396,0.5880)--(0.6151,0.4576)--(0.1660,0.0000)--cycle;
+\fill[ink] (-0.5396,0.5880) circle(1.45pt) node[left,inner sep=3pt] {$x(6)$};
+\fill[ink] (0.6151,0.4576) circle(1.45pt) node[right,inner sep=3pt] {$x(10)$};
+\fill[ink] (0.1660,0.0000) circle(1.45pt) node[below,inner sep=2pt] {$x(15)$};
+\node[above,inner sep=2pt] at (0.0000,1.5200) {$e_2$};
+\node[left,inner sep=2pt] at (-0.8800,0.0000) {$e_3$};
+\node[right,inner sep=2pt] at (0.8800,0.0000) {$e_5$};
+\node[below] at (0,-.32) {\textbf{Finite trace}};
+\end{scope}
+\begin{scope}[xshift=4.65cm]
+\draw[black!42,line width=.55pt] (0.0000,1.5200)--(-0.8800,0.0000)--(0.8800,0.0000)--cycle;
+\draw[ink,fill=ink!14,line width=.85pt] (0.0000,1.5200)--(-0.8800,0.0000)--(0.8800,0.0000)--cycle;
+\node[above,inner sep=2pt] at (0.0000,1.5200) {$e_2$};
+\node[left,inner sep=2pt] at (-0.8800,0.0000) {$e_3$};
+\node[right,inner sep=2pt] at (0.8800,0.0000) {$e_5$};
+\node[below] at (0,-.32) {\textbf{Full simplex}};
+\end{scope}
+\end{tikzpicture}\par\smallskip
+\begin{minipage}{.94\linewidth}\small
+\textit{Three limiting supports for $S=\{2,3,5\}$}
+(Remark~\ref{thinscope}). The six segments on the left admit a strict
+cover, though every trace contains a segment. The middle triangle
+meets the face $x_2=0$ only at $x(15)$ and admits no strict cover.
+On the right all three traces are edges.
+\end{minipage}
+\end{center}

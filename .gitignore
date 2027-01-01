@@ -1,0 +1,14 @@
+.DS_Store
+.lake/
+.lean/
+*.olean
+*.ilean
+*.trace
+__pycache__/
+*.pyc
+papers/**/*.aux
+papers/**/*.out
+papers/**/*.toc
+papers/**/*.log
+papers/**/main.pdf
+papers/**/*.synctex.gz

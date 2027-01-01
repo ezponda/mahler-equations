@@ -1,0 +1,93 @@
+\begin{principle}[Simultaneous elimination]\label{simelim}
+Let $Y$ have length $a$ and let $X_1,\ldots,X_k$ be disjoint blocks of
+length $r>0$, with $t=a+r$, $k=2t$. Suppose $P_i\in K[z,Y,X_i]$ has
+positive degree in $X_i$, degree at most $d$ in $(Y,X_i)$ and degree
+at most $h$ in $z$. There exist nonzero polynomials $D(z,Y)$ and
+$B(z,Z_2,\ldots,Z_k)$ such that
+\[
+  D(z,Y)B(z,X_2-X_1,\ldots,X_k-X_1)\in(P_1,\ldots,P_k).
+\]
+Put $L=r(k-1)$ and $l=2kL^2d^3$. Both degrees in $z$ are at
+most $klh$, and both degrees in the remaining variables are at most $kld$.
+\end{principle}
+\begin{proof}
+A common linear change over $K$ makes each $P_i$ of degree
+$m_i=\deg_{X_i}P_i$ in the last variable $u_i$ of its block. Indeed
+the product of the top forms over $K(z,Y)$ is nonzero and $K$ is
+infinite. The leading coefficients $c_i$ lie in $K[z,Y]$.
+
+Expand the monomials of degree at most $l$ in the differences and
+reduce each $u_i^{m_i}$ by $P_i$ over $K(z,Y)$. Total block degree
+does not increase and the sum of the $u_i$-exponents drops at each
+step. Hence $D=(\prod_i c_i)^l$ clears both remainders and quotients.
+Padding each reduction path by its unused factors shows that the
+degrees in $Y,z$ are at most $kld,klh$.
+
+Put $R=k(r-1)$ and $H=klh$. Expand the cleared remainders in
+$Y$ and the block variables. There are $\binom{l+L}L$ columns and
+at most $d^k(kld+1)^a\binom{l+R}R$ rows over $K[z]$, since the
+$R$ unrestricted block variables have total degree at most $l$.
+As $L-R=t+a$, the ratio is at least
+\[
+  \frac{(l/L)^{t+a}}{d^{2t}(2kld)^a}=(2kLd)^r\ge4 .
+\]
+Replace each column by its $H+1$ multiples by $1,z,\ldots,z^H$.
+Reading coefficients over $K$ costs at most $2H+1$ rows per old
+row. Thus a nontrivial dependence remains, even if $h=0$.
+Its coefficients give $B\ne0$, since the original difference
+monomials with the indicated powers of $z$ are distinct. The cleared
+division identities give the ideal membership with the same $D$.
+Undoing the linear change preserves the bounds.
+\end{proof}
+
+\begin{lem}[Elimination after rotation]\label{rotatedelim}
+Keep $a,r,t,k,d,L,l$ as in Lemma~\ref{simelim}. Let $\mathbf y,\mathbf x$
+be tuples in $K[[z]]$ of lengths $a,r$ and let $\xi_1=1,\ldots,\xi_k$
+be roots of unity. Suppose that for each $i$
+\[
+ \mathbf y(\xi_i z)-\mathbf y(z)=A_i(z)/Q_i(z),\qquad Q_i(0)\ne0,
+\]
+where the entries of $A_i$ and the common denominator $Q_i$ have
+degree at most $b_0$. Put $\mathbf u_i=\mathbf x(\xi_i z)-\mathbf x(z)$.
+For $U\in K[z,Y,X]$ of positive $X$-degree, $z$-degree at most $h$
+and tuple degree at most $d$, there are nonzero polynomials $D,B$
+of $z$-degree at most $kl(h+db_0)$ and tuple degree at most $kld$
+such that
+\[
+ \ord_0 U(z,\mathbf y,\mathbf x)
+ \le \ord_0 D(z,\mathbf y)+\ord_0 B(z,\mathbf u_2,\ldots,\mathbf u_k).
+\]
+\end{lem}
+\begin{proof}
+Apply Lemma~\ref{simelim} to the polynomials
+\[
+ P_i(z,Y,X_i)=Q_i(z)^d U(\xi_i z,Y+A_i(z)/Q_i(z),X_i).
+\]
+Translation is invertible over $K(z)$, so each $P_i$ retains positive
+block degree. Its $z$-degree is at most $h+db_0$. At $Y=\mathbf y(z)$,
+$X_i=\mathbf x(\xi_i z)$ each $P_i$ has the order of the original
+series, since $Q_i$ is a unit. Every element of their ideal has
+at least that order after evaluation. Apply this to the product
+$DB$ in Lemma~\ref{simelim}, including the case of infinite order.
+\end{proof}
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{fixedorder}]
+Induct on $|T|$. With $T$ empty all classes are zero. Choose a basis
+$\mathbf y$ for the intersection of our span with $I_p$, of length
+$a$, and complete it by $\mathbf x$ of length $r$. The case of a
+polynomial in $\mathbf y$ alone is Proposition~\ref{fixedspace}. Otherwise choose
+$2(a+r)$ independent rotated copies of $\mathbf x$ modulo $I_p$,
+including the identity, by Lemma~\ref{rotcopies} applied to the span
+$V$ of $\mathbf x$ modulo $I_p$ with $k=2(a+r)$. The rotations are
+fixed independently of $H$, so the rational increments of $\mathbf y$
+have a fixed degree bound after taking common denominators, all units
+at zero. Lemma~\ref{rotatedelim} bounds the order by the sum of two
+orders. The first factor is a polynomial
+in $z$ and $\mathbf y$ of $z$-degree $O_d(H+1)$ and $\mathbf y$-degree
+$O_d(1)$, so its order is $O_d(H+1)$ by Proposition~\ref{fixedspace}. The differences in the second have
+denominators in $T\setminus\{p\}$ and are independent modulo rational
+functions by projection onto each copy other than the first modulo
+$I_p$. Induction therefore gives the same bound for the second
+factor. The degree bounds are uniform for the fixed list and $d$,
+and no evaluated leading coefficient has been divided out.
+\end{proof}

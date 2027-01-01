@@ -1,0 +1,540 @@
+\section{A uniform multiplicity estimate}\label{mult:sec}
+
+In Corollary~\ref{norm:return}, and again in
+Lemma~\ref{mixed:transport}, we apply a multiplicity estimate
+to a system whose dimension grows with the Witt length $N$.
+The bound needed there concerns the logarithm of the order of
+vanishing. We give the estimate with explicit dependence on the
+dimension, the degree of the test polynomial and the degree of the map.
+
+For multiplicity estimates see Nesterenko \cite{mult:nesterenko},
+Philippon \cite{mult:philippon} and the volume \cite{mult:np}.
+In characteristic zero, Nishioka~\cite[Theorem, pp.~249--250]{mult:nishioka}
+and T\"opfer~\cite[Theorem~1]{mult:topfer} give explicit zero estimates
+for systems $y(x^q)=R(x,y(x))$ of $t$ algebraically independent
+formal power series when the
+numerators and a common denominator of $R$ have degree at most $r$ in
+$Y$ and $r^t<q$. If the finite map $\Phi_x$ below is affine, its inverse
+has this form with $r=1$. Their bounds then grow as $O(D^{t+1})$ for
+fixed $t,q,\Delta$, a sharper dependence on $D$ than in
+Theorem~\ref{mult:estimate}. For an earlier approach to algebraic
+independence by Mahler's method see Kubota~\cite{main:Kub77}.
+Zorin's unconditional estimates in arbitrary characteristic
+\cite[Theorem~1.3]{mult:zorin11}, \cite[Theorem~5.8]{mult:zorin12}
+treat systems expressing $y(p(x))$ by a projective linear map of $y(x)$.
+The more general criterion in \cite[Theorem~5.7]{mult:zorin12}
+requires, in particular, bounds on contact with invariant varieties.
+For a multiplicity estimate for Mahler-type equations over an
+arbitrary field see also Pellarin's survey~\cite{main:Pel}
+(Theorem~17 in the version arXiv:1005.1216v2).
+Here the equation gives $y(x)$ in terms of $y(x^q)$ by a finite
+polynomial map. Such a map need not be birational, so $y(x^q)$ need not be rational
+in $y(x)$ over $C(x)$. This can occur even for
+\'etale maps such as $Y\mapsto Y+Y^3$ in characteristic three, which
+has the form $Y\mapsto aY+bY^\ell$ of the reduced equations in
+Section~\ref{norm:sec}.
+Litsey's preprint \cite[Theorems~4.1, 4.11 and~4.15]{mult:litsey}
+gives related zero estimates in characteristic zero, including
+rational maps in this direction. The proof of
+Corollary~\ref{norm:return} requires an estimate in positive
+characteristic after reduction, with explicit control as the
+dimension grows. Our proof uses the given map directly.
+
+The argument compares two varieties of equal dimension and high
+contact. A separating equation gives a cut. In the absence of such
+an equation we enlarge the variety. The same normalized degree will
+decrease in both operations.
+
+\pagebreak
+\begin{theorem}[Multiplicity estimate]\label{mult:estimate}
+Fix an integer \(q\ge2\). Let \(C\) be an algebraically closed field
+of characteristic zero or of prime characteristic \(\ell\nmid q\).
+Let \(y\in C[[x]]^t\), \(t\ge1\), have algebraically independent
+coordinates over \(C(x)\). Suppose that
+\[
+ y(x)=\Phi_x(y(x^q)),\qquad \Phi_x\in C(x)[Y_1,\ldots,Y_t]^t,
+\]
+and that \(\Phi_x\) defines a finite morphism of affine \(t\)-space over
+\(C(x)\), possibly inseparable. Take integers \(D,\Delta\ge2\). Suppose the map
+\((x,Y)\mapsto(x,\Phi_x(Y))\) has a common denominator \(d_0(x)\) with
+\(d_0(0)\ne0\), and that \(d_0(x)\), \(xd_0(x)\) and all \(d_0(x)\Phi_{x,i}(Y)\) have total
+degree at most \(\Delta\). Set
+\[
+ \begin{gathered}
+ n=t+1,\qquad c=8n^2,\qquad L=q\Delta^n,\qquad
+ K_*=2n!\,c^{n(n+1)},\\
+ C_0=D L^2K_*^2,\qquad B_r=C_0^{r^2}\quad(0\le r\le n).
+ \end{gathered}
+\]
+Every nonzero \(P\in C[x,Y_1,\ldots,Y_t]\) of total degree at most \(D\)
+satisfies
+\begin{equation}\label{mult:explicit}
+ \ord_x P(x,y(x))\le D(nB_n)^{2n^2}.
+\end{equation}
+For fixed dimension this bound is polynomial in \(D,q,\Delta\).
+Uniformly in the dimension one has
+\[
+ \log\big(2+\ord_x P(x,y(x))\big)
+ \ll n^4\big(\log D+\log q+n\log\Delta+n^2\log(2n)\big)
+\]
+with an absolute constant. For fixed \(q\) this is \(O(N^7)\) when
+\(t=O(N)\), \(\log D=O(N)\) and \(\log\Delta=O(N^2)\).
+\end{theorem}
+
+In Corollary~\ref{norm:return} the map is separable. After the
+change of Witt coordinates its Jacobian in the fibre variables is
+triangular with nonzero diagonal by Lemma~\ref{norm:diag}. The
+corollary uses the uniform logarithmic bound above with \(t\)
+polynomially bounded in the number of labels and their maximum
+logarithm.
+
+In the application in characteristic \(\ell\), we make the general
+linear choices below over the infinite field
+\(\overline{\mathbb F}_{\ell}\). Extending a
+finite residue field to this closure preserves finiteness of the
+map by base change and leaves the order of the reduced evaluation
+unchanged. Proposition~\ref{norm:fiber} supplies independence over
+the extended constants in Corollary~\ref{norm:return}.
+
+Write \(\nu(Q)=\ord_x Q(x,y(x))\), with \(\nu(0)=+\infty\). For a
+proper irreducible closed subset \(V\subset\mathbb A^n_C\) put
+\[
+ \mu(V)=\min_{Q\in I(V)}\nu(Q).
+\]
+We call \(\mu(V)\) the \emph{contact} of \(V\) with the arc
+\((x,y(x))\). Independence makes this minimum finite. It is positive precisely when
+\(V\) contains \((0,y(0))\). If \(\mu(V)>1\), the coordinate \(x\)
+is dominant on \(V\), since otherwise it is constant there and that
+constant must be zero.
+
+Degrees are those of projective closures. Write \(h_X(m)\) for the
+dimension over \(C\) of restrictions to \(X\) of polynomials of total
+degree at most \(m\). By homogenization this is the Hilbert function of
+the projective closure. For \(d=\dim X\) its leading term is
+\((\deg X)m^d/d!\). We use the following elementary form of
+B\'ezout's theorem. For irreducible \(X\) a nonempty proper cut by a
+hypersurface of degree \(e\) has pure dimension \(d-1\) and the sum of
+the degrees of its components is at most \(e\deg X\). Indeed, in the
+homogeneous coordinate domain multiplication by the homogenized equation
+is injective. The difference of Hilbert polynomials at \(m\) and \(m-e\)
+gives degree \(e\deg X\) for the projective cut. The principal ideal
+theorem gives the dimension, and the degree counts the components with
+their generic lengths. The latter assertion also follows by a graded
+prime filtration, retaining the terms of largest dimension. Discarding
+components at infinity and replacing the remaining lengths by one can
+only decrease the sum.
+
+\subsection{Comparison under the power map}\label{mult:comparesec}
+
+\begin{lemma}[Comparison under the power map]\label{mult:compare}
+If \(\mu(V)>1\), there is an irreducible \(W\ne V\) with
+\[
+ \dim W=\dim V,\qquad \deg W\le L\deg V,\qquad \mu(W)\ge\mu(V).
+\]
+\end{lemma}
+
+\begin{proof}
+Use coordinates \((s,Y)\) on the source of the maps
+\[
+ u(s,Y)=(s^q,Y),\qquad v(s,Y)=(s,\Phi_s(Y)).
+\]
+Write \(A=C[V]\) and let \(\bar x\) be the parameter in \(A\).
+The coordinate algebra of the scheme \(u^{-1}V\) is
+\(A[s]/(s^q-\bar x)\). It is free over \(A\) and embeds into its
+localization over \(\Frac A\). There the polynomial \(s^q-\bar x\)
+is separable since \(\bar x\ne0\) and \(q\) is invertible in \(C\).
+Thus the algebra is reduced, even though its fibre at
+zero need not be reduced. Every component \(U\) dominates \(V\)
+because each nonzero element of \(A\) acts injectively and hence belongs
+to no minimal prime. The map to \(V\) is finite, so
+\(\dim U=\dim V\). The cylinder \(V\times\mathbb A^1\) has degree
+\(\deg V\), as adjoining one variable sums its Hilbert function.
+Cutting by \(s^q-x\) bounds the degree of the component over
+\(U\) by \(q\deg V\). Forgetting \(x\) projects this component
+linearly onto \(U\) without changing dimension. Pullback injects
+polynomial restrictions on \(U\) into those of the same degree bound
+on the component. Comparing leading terms gives \(\deg U\le q\deg V\).
+
+Let \(W\) be the closure of \(v(U\cap\{d_0(s)\ne0\})\).
+Both \(U\) and \(W\) dominate the parameter line. Over \(C(s)\) the
+restriction to the generic fibre of \(U\) is finite onto its image,
+since a quotient of a finite algebra is finite over the image of the
+base ring. More explicitly, localizing at the nonzero elements of
+\(C[s]\) commutes with the kernel of the pullback on coordinate
+rings, so the image ring on this fibre has fraction field \(C(W)\).
+Its inclusion in the localized ring of \(U\) is integral. Hence the two function fields have the same transcendence
+degree over \(C(s)\), giving \(\dim W=\dim U\). (On fibre coordinates
+\(a,b\), the map
+\((a,b)\mapsto(a,ab)\), which contracts the line \(a=0\), shows that
+generic finiteness alone would not suffice.)
+
+Pullback followed by multiplication by \(d_0(s)^m\) embeds the space
+of restrictions of degree at most \(m\) on \(W\) into the one of
+degree at most \(m\Delta\) on \(U\). Indeed, for a monomial
+\(s^aY^\beta\) with \(a+|\beta|\le m\),
+\[
+ d_0(s)^m s^a\Phi_s(Y)^\beta
+ =\big(sd_0(s)\big)^a\,d_0(s)^{m-a-|\beta|}
+  \prod_i\big(d_0(s)\Phi_{s,i}(Y)\big)^{\beta_i}
+\]
+has total degree at most \(m\Delta\). The map is well defined, since
+\(U\cap\{d_0(s)\ne0\}\) is dense in the irreducible set \(U\), which
+dominates the parameter line. If \(d_0(s)^mf(s,\Phi_s(Y))\)
+vanishes on \(U\), then \(f\) vanishes on \(v(U\cap\{d_0(s)\ne0\})\),
+which is dense in \(W\). Comparing leading terms in
+\(h_W(m)\le h_U(m\Delta)\) gives
+\(\deg W\le\Delta^{\dim U}\deg U\), with no separability condition
+on \(v\).
+
+For \(Q\in I(U)\), the product over rotations is invariant under
+multiplication of \(s\) by any \(q\)-th root of unity. Thus for some polynomial \(Q_0\),
+\[
+ \prod_{\omega^q=1} Q(\omega s,Y)=Q_0(s^q,Y).
+\]
+The factor at \(\omega=1\) vanishes on \(U\), so \(Q_0\in I(V)\)
+by dominance. At \(Y=y(s^q)\) every factor has the same order in
+\(s\), since the substitution \(s\mapsto\omega s\) leaves this arc
+unchanged. The product has order at least \(q\mu(V)\), so each
+factor has order at least \(\mu(V)\). Pull back an equation of \(W\) by \(v\)
+and clear a power of the unit \(d_0(s)\). The functional equation gives
+\(\mu(W)\ge\mu(V)\).
+
+It remains to choose the component. Suppose all the image closures
+were \(V\). Choose \(R\in I(V)\) attaining \(\mu(V)\). Then
+\(d_0(s)^{\deg R}R(s,\Phi_s(Y))\) vanishes on every component of
+\(u^{-1}V\). Reducedness puts this polynomial in the ideal generated
+by all \(F(s^q,Y)\) with \(F\in I(V)\). On substituting \(Y=y(s^q)\)
+the ideal has order at least \(q\mu(V)\), whereas this polynomial
+has order exactly \(\mu(V)\). The contradiction proves the claim.
+\end{proof}
+
+\subsection{Cutting with a prescribed order}\label{mult:cutsec}
+
+\begin{lemma}[Finite projection of a graph]\label{mult:projection}
+Let \(X\subseteq\mathbb A^n_C\) be irreducible of dimension \(d\)
+and degree \(H\) over an algebraically closed field \(C\).
+Let \(D=X\cap\{Q=0\}\) be nonempty and proper in \(X\), with
+\(\deg Q\le T\). There are \(d-1\) linear forms \(U\) giving a finite
+map on \(D\) such that, for a general linear form \(\lambda\),
+the map \((U,\lambda,Q)\colon X\to\mathbb A^{d+1}\) is finite onto
+an irreducible hypersurface of degree at most \(HT\).
+\end{lemma}
+
+\begin{proof}
+The cut has pure dimension \(d-1\). Choose \(U\) so
+that \(U=0\) misses the part of \(D\) at infinity and meets that of
+\(X\) in at most finitely many points. This is possible by cutting
+the two sets at infinity properly at each step, starting in dimensions
+at most \(d-2\) and \(d-1\), respectively. Choose \(\lambda\)
+nonzero at all remaining points. Thus \(U\) on \(D\) and
+\((U,\lambda)\) on \(X\) are finite. Indeed, in each homogeneous
+coordinate ring the quotient by the forms and the homogenizing
+variable is finite dimensional. Homogeneous lifts of a basis generate
+over the subalgebra of these linear coordinates by induction on degree.
+Now dehomogenize.
+
+Adjoining \(Q\) to the image ring preserves finiteness. Hence the
+image is closed of dimension \(d\), with an irreducible equation
+\(R(A,B,S)=0\), and every point over any algebraically closed
+extension lifts to \(X\). The graph \(S=Q\) on \(X\) has degree at
+most \(HT\) by B\'ezout on the cylinder \(X\times\mathbb A^1\).
+As in Lemma~\ref{mult:compare}, linear projection of the graph by
+\((U,\lambda,S)\) preserves dimension, so pullback of polynomial
+restrictions gives \(\deg R\le HT\).
+\end{proof}
+
+\begin{lemma}[Cutting with a prescribed order]\label{mult:cut}
+Let the arc \(\gamma=(x,y(x))\) be arbitrary over any algebraically
+closed field \(C\). Allow infinite minima, including
+\(\mu(\mathbb A^n)=+\infty\). Suppose \(X\subseteq\mathbb A^n\) is
+irreducible of degree \(H\), \(Q\notin I(X)\), \(\deg Q\le T\), and
+\(\mu(X),\nu(Q)\ge w>0\) for finite \(w\). Some component \(X'\) of
+\(X\cap\{Q=0\}\) satisfies
+\[
+ \dim X'=\dim X-1,\qquad \deg X'\le HT,\qquad
+ \mu(X')\ge\frac{w}{HT}.
+\]
+\end{lemma}
+
+\begin{proof}
+The cut \(D\) contains \(\gamma(0)\) and is proper, so B\'ezout
+gives the first two conclusions for every component. Fix \(U\)
+as in Lemma~\ref{mult:projection}. Extend \(v=\ord_x\) to an
+algebraic closure \(\Omega\) of \(C((x))\). The fibre
+\(\mathcal F=\{t\in D(\Omega):U(t)=U(\gamma)\}\) is finite, and its points have integral coordinates since these
+satisfy monic equations over \(C[U]\) evaluated at \(U(\gamma)\).
+Choose \(\lambda\) as in that lemma so that also
+\[
+ v(\lambda(\gamma-t))=\min_i v(\gamma_i-t_i)\qquad(t\in \mathcal F).
+\]
+Indeed, for each nonzero difference divide by a coordinate of least
+valuation. Its nonzero residue vector excludes just one hyperplane
+of forms, since the residue field is \(C\).
+
+With \(R\) as above, put \(P(B)=R(U(\gamma),B,0)\in C[[x]][B]\).
+It has a unit coefficient. Otherwise every point
+\((U(\gamma(0)),b,0)\), \(b\in C\), would lift to \(D\), contrary
+to finiteness of the fibre. Likewise every root of \(P\) in
+\(\Omega\) is \(\lambda(t)\) for some \(t\in\mathcal F\), hence integral.
+Thus the leading coefficient is a unit, by factorization.
+Since \(R(U,\lambda,Q)\in I(X)\), replacing \(Q(\gamma)\) by zero
+gives \(v(P(\lambda(\gamma)))\ge w\). Thus \(P\) cannot be constant. Factoring again, among the
+at most \(HT\) roots counted with multiplicity some \(\lambda(t)\)
+satisfies
+\[
+ \min_i v(\gamma_i-t_i)=v(\lambda(\gamma)-\lambda(t))\ge w/(HT).
+\]
+On a component \(X'\) containing \(t\), every \(f\in I(X')\)
+satisfies \(v(f(\gamma))=v(f(\gamma)-f(t))\ge w/(HT)\) by integrality.
+\end{proof}
+
+\subsection{Restrictions of polynomials}\label{mult:hilbertsec}
+
+\begin{lemma}[Bounds for the Hilbert function]\label{mult:hilbert}
+For an irreducible affine variety \(X\) of dimension \(d\) one has
+\[
+ h_X(m)\le \deg X\binom{m+d}{d}\qquad(m\ge0).
+\]
+Let \(X\) instead be a reduced union of distinct \(d\)-dimensional
+irreducible components of a zero set in \(\mathbb A^n\) given by
+equations of degrees at most \(b\ge1\). Other components may have any
+dimension. Then
+\[
+ h_X(m)\ge \deg X\binom{m-nb+d}{d}\qquad(m\ge nb).
+\]
+\end{lemma}
+
+\begin{proof}
+The upper estimate is due to Chardin \cite{mult:chardin}.
+The lower estimate follows from Chardin and Philippon
+\cite[Corollary~3]{mult:cp} with their erratum. Indeed, for
+\(r=n-d>0\), let \(I\) be generated by the homogenized equations.
+Each selected component remains isolated on taking projective closure,
+as one sees on the original affine chart. Thus the ideal of the
+closure of \(X\) contains \(I^{\langle r\rangle}\), the intersection
+of the isolated primary components of \(I\) of codimension \(r\).
+The sum of the \(r\) largest degrees is at most \(rb\), so \(m\ge nb\)
+suffices. The case \(r=0\) is immediate. We give independent proofs.
+
+\paragraph{Upper bound.}
+We show that degree \(m\) restrictions on the projective
+closure are determined by the sections by all \(d\)-subsets of \(m+d\)
+general hyperplanes.
+For \(d=0\) this is immediate. Each such section consists of \(\deg X\)
+distinct points. Indeed a general hyperplane cuts every component
+of positive dimension \(e\) properly and transversely on its smooth locus.
+The incidence of smooth points and hyperplanes containing their tangent
+spaces has dimension at most \(e+(n-e-1)=n-1\). Singular loci and pairwise
+intersections have smaller dimension and are cut properly as well.
+Thus each cut preserves degree on the reduced support by the degree
+calculation above. Iterate with independent generic hyperplanes.
+One can use an algebraically closed extension carrying their
+coefficients, since extending scalars preserves Hilbert functions.
+
+A degree \(m\) form vanishing at all these points vanishes on each
+first section by induction on its components with the remaining
+\(m+d-1\) hyperplanes. Distinct first sections share no component.
+A proper cut by the form would therefore contain components of total
+degree \((m+d)\deg X>m\deg X\), impossible. Counting evaluations
+proves the bound.
+
+\paragraph{Lower bound by separation on a generic fibre.}
+We will separate the \(\deg X\) points of a general projection
+using polynomials of degree at most \((n-d)(b-1)\) on its fibre.
+The main issue is that the equations of degree at most \(b\)
+may define a nonreduced scheme at those points.
+
+Choose \(d\) general linear forms \(\Lambda\) and complete them by
+\(r=n-d\) further linear forms \(Y\) to a linear coordinate system. The
+equations keep degree at most \(b\) in these coordinates.
+The centre \(X_0=\Lambda=0\) misses the projective closure, since the part
+at infinity has dimension at most \(d-1\). Thus the homogeneous
+coordinate ring is finite over \(C[X_0,\Lambda]\). Homogeneous lifts of
+a basis modulo \((X_0,\Lambda)\) generate by induction on degree.
+Its rank is \(\deg X\) by comparison of leading Hilbert coefficients
+using a graded free submodule of full rank and its torsion quotient.
+Dehomogenizing preserves rank since inverting \(X_0\) just adjoins
+a Laurent variable to the affine rings.
+
+The generic algebra is reduced by localization, hence a product of
+finite extensions of \(C(\Lambda)\), one per selected component. In each
+component field the ambient differentials span a space of dimension
+\(d\) over that field since \(C\) is perfect. Independence of the
+differentials of \(\Lambda\) there and avoidance of the centre are simultaneous
+nonempty open conditions on the coordinates over the infinite field
+\(C\). Thus each extension is separable, and the geometric generic
+fibre consists of \(\deg X\) distinct points.
+
+Over \(F=\overline{C(\Lambda)}\) each selected point is an isolated solution
+of the original equations in \(Y\). Indeed, intersections of the
+selected components with any other component have dimension less
+than \(d\) and miss the generic fibre. A larger component can
+survive on this fibre, but cannot meet a selected point there.
+This argument concerns the reduced support. The defining equations
+can still have multiplicities at the selected points. When \(r=0\) the lower bound
+is immediate. Otherwise choose \(r\) linear combinations
+\(P_1,\ldots,P_r\) of the equations over \(F\) keeping every selected
+point isolated in their common zero set. At each step every
+positive-dimensional component through a selected point admits an
+original equation nonzero on it. Avoiding the resulting finite union
+of proper coefficient subspaces cuts all these components properly.
+
+\paragraph{The local determinant.}
+Put \(P=(P_i)_i\) and form the matrix \(M\) by successive polynomial
+differences in the coordinates, so that
+\[
+ P(Z)-P(Y)=M(Z,Y)(Z-Y),\qquad \deg M_{ij}\le b-1.
+\]
+At a selected point \(a\), work in
+\(\mathcal R=F[Y]_{(Y-a)}\) and \(A=\mathcal R/(P)\). For another selected point
+\(a'\), the determinant \(\det M(a',Y)\) vanishes in \(A\), by the
+adjugate identity and the presence of a unit among the entries of
+\(a'-Y\). We claim that \(\det M(a,Y)\) is nonzero in \(A\).
+
+For this change of parameters write \(y=Y-a\), so \(P=M(a,Y)y\).
+Isolation gives \(\sqrt{(P)\mathcal R}=(y)\mathcal R\). Choose \(N\ge1\) and a matrix
+\(B\) over \(\mathcal R\) with \(BP=(y_1^N,\ldots,y_r^N)^{\mathsf T}\).
+Put \(I=(y_1^N,\ldots,y_r^N)\mathcal R\). The matrices \(BM(a,Y)\) and
+\(\diag(y_i^{N-1})\) have the same product with \(y\).
+Their determinants agree modulo \(I\), as we now show.
+
+Replace one row at a time. The difference annihilates \(y\), hence
+is a sum of multiples of \(y_j e_i-y_i e_j\) for coordinate rows \(e_i\).
+Indeed for \(r=1\) the difference is zero. Otherwise \(\mathcal R/(y_r)\) is the same local
+polynomial ring in one fewer variable. Apply induction there to
+the first \(r-1\) entries. Subtract lifted relations so that these
+entries become \(y_r c_i\). Cancelling \(y_r\) in the domain \(\mathcal R\)
+forces the last entry to be \(-\sum_{i<r}c_i y_i\).
+
+Move the changing row to the bottom. Write \(R\) for the other rows
+and \([u]\) for the determinant with last row \(u\). Stack \(R,e_i,e_j\)
+and append the product of this array with \(y\) as last column.
+The determinant is zero. Since \(Ry\) has entries in \(I\), expansion
+along that column gives
+\[
+ 0\equiv -y_i[e_j]+y_j[e_i]=[y_j e_i-y_i e_j]\pmod I .
+\]
+Thus \(\det B\det M(a,Y)\equiv\prod_i y_i^{N-1}\not\equiv0\pmod I\).
+Indeed the monomial is nonzero modulo the pure powers in \(F[y]\),
+and multiplying by any allowed denominator only scales its class by
+a nonzero constant. On the other hand
+\(\operatorname{adj}(B)BP=\det(B)P\) gives \(\det(B)(P)\mathcal R\subseteq I\).
+Hence \(\det M(a,Y)\notin(P)\mathcal R\), as claimed. For \(P(Y)=Y^3\) at zero in characteristic three the
+determinant class is \(Y^2\) modulo \(Y^3\), although the Jacobian vanishes.
+
+\paragraph{Counting independent restrictions.}
+Choose an \(F\)-linear functional on \(A\) nonzero on that class.
+Applying it coefficientwise to \(\det M(Z,Y)\) gives a polynomial in
+\(Z\) of degree at most \(r(b-1)\), independently of \(N\), separating \(a\) from all the
+other selected points. Consequently the evaluation matrix on the
+fibre has \(\deg X\) independent columns given by monomials in \(Y\)
+of degree at most \(r(b-1)\). Their products with all monomials in
+\(\Lambda\) of degree at most \(m-nb\) are independent on \(X\) over \(C\).
+Indeed a dependence would give a relation over \(C(\Lambda)\) between the
+chosen columns. Counting these products gives the lower bound. Since
+\(r(b-1)\le nb\), the same count with \(m-r(b-1)\) in place of
+\(m-nb\) gives the slightly stronger bound
+\(h_X(m)\ge\deg X\binom{m-r(b-1)+d}{d}\) for \(m\ge r(b-1)\), which we
+do not need.
+\end{proof}
+
+\subsection{Separating two varieties or increasing dimension}\label{mult:sepsec}
+
+\begin{lemma}[Separation at a bounded degree]\label{mult:separation}
+Let \(V,W\) be distinct irreducible varieties of codimension \(r\)
+in \(\mathbb A^n\), and let \(T\) be a positive multiple of \(c^{n+1}\).
+Either a polynomial of degree at most \(T\) vanishes identically on
+one and not on the other, or an irreducible \(\mathcal E\) of codimension
+\(s<r\) contains at least one of them and satisfies
+\[
+ \deg \mathcal E\le K_*\deg V\,T^{-(r-s)}.
+\]
+\end{lemma}
+
+\begin{proof}
+In the absence of a separator the two ideals have identical parts
+through each degree \(m\le T\). Write \(Z_m\) for the common zero set
+of this part. Consider the \(n+2\) integers \(T/c^{n+1},T/c^n,\ldots,T/c,T\).
+Among components of \(Z_m\) containing \(V\) or \(W\), the maximum
+dimension never increases. With at most \(n\) drops in \(n+1\) steps,
+it equals some \(d\) at consecutive scales \(b,m=cb\). A component \(\mathcal E\) realizing
+this dimension at \(m\) is also a component at \(b\). Indeed a
+component containing it at \(b\) still contains \(V\) or \(W\), and
+has dimension at most \(d\).
+
+\begin{samepage}
+For any union of \(d\)-dimensional components at \(b\), each of the
+\(d\) factors in the binomial ratio at \(m=cb\) is at least \(1-n/c\).
+Thus the binomial factor in the lower bound of Lemma~\ref{mult:hilbert}
+is at least
+\[
+ (1-n/c)^n\binom{m+d}{d}\ge\tfrac34\binom{m+d}{d}.
+\]
+\end{samepage}
+If \(d=n-r\), both \(V\) and \(W\) are components at \(b\).
+The three Hilbert functions of \(V,W,V\cup W\) agree at \(m\),
+since the ideal of the union is the intersection and the two
+truncated ideals agree through \(m\).
+The lower bound for their union contradicts the upper bound for
+the one of smaller degree. Hence \(s=n-d<r\).
+Since \(\mathcal E\subset Z_m\), every equation of \(V\) of degree at most
+\(m\) vanishes on \(\mathcal E\), giving \(h_{\mathcal E}(m)\le h_V(m)\).
+The same bounds now yield
+\[
+ \deg \mathcal E\le \frac43\deg V
+ \frac{\binom{m+n-r}{n-r}}{\binom{m+n-s}{n-s}}
+ \le 2n!\deg V\,m^{-(r-s)} .
+\]
+Use \(m\ge T/c^{n+1}\) and \(r-s\le n\) to conclude.
+\end{proof}
+
+\subsection{The descent}\label{mult:descentsec}
+
+\begin{proof}[Proof of the multiplicity estimate (Theorem~\ref{mult:estimate})]
+Suppose \(\nu(P)>0\). The ambient case of Lemma~\ref{mult:cut}
+gives a hypersurface of degree at most \(D\) and contact at least
+\(\nu(P)/D\).
+For the current irreducible variety \(V\) of codimension \(r\) and
+degree \(H\) track \(H/B_r\), initially at most one. We continue only
+while \(\mu(V)>1\). We show that the ratio never increases, so
+\(H\le B_r\) throughout, and that \(\mu(V)\ge\nu(P)/(DB_n^\kappa)\),
+where \(\kappa\) is the number of cuts after the first.
+
+If \(\mu(V)>1\), then \(1\le r<n\) by dominance over the parameter.
+Choose \(W\) by Lemma~\ref{mult:compare} and use
+Lemma~\ref{mult:separation} with \(T=T_r=C_0^{2r}\).
+This is a multiple of \(c^{n+1}\). If there is a separator, cut
+the variety on which it is nonzero. The separator has order at least \(\mu(V)\)
+because it vanishes on the other variety. Lemma~\ref{mult:cut}
+gives a new variety \(V'\) of codimension \(r+1\) with
+\[
+ \frac{\deg V'}{B_{r+1}}
+ \le\frac{LHT_r}{B_{r+1}}=\frac L{C_0}\frac H{B_r},
+ \qquad
+ \mu(V')\ge\frac{\mu(V)}{LHT_r}.
+\]
+In the other case take \(\mathcal E\) from Lemma~\ref{mult:separation} and put
+\(f=r-s>0\). Then
+\[
+ \frac{\deg \mathcal E}{B_s}
+ \le K_*\,\frac{B_r}{B_s T_r^f}\frac H{B_r}
+ = K_* C_0^{-f^2}\frac H{B_r}.
+\]
+Since \(\max\{L,K_*\}\le C_0^{1/2}\), both multipliers of \(H/B_r\)
+are at most \(C_0^{-1/2}\). In particular
+\(s=0\) is impossible, since the ambient space would have ratio one.
+We may therefore take \(V'=\mathcal E\), with \(\mu(V')\ge\mu(V)\) by inclusion.
+
+The ratio decreases even when dimension increases. After \(j\)
+changes it lies between \(1/B_n=C_0^{-n^2}\) and \(C_0^{-j/2}\), the
+lower bound because \(H\ge1\) and \(B_r\le B_n\).
+Consequently we must reach contact at most one within \(2n^2\)
+changes, independently of \(D\). Each cut loses at most a factor
+\(B_n\), since \(LHT_r\le C_0^{1/2}B_rC_0^{2r}\le B_{r+1}\le B_n\) by
+\(H\le B_r\). Including the initial factor \(D\), the final variety
+satisfies \(1\ge\mu(V)\ge\nu(P)/(DB_n^{2n^2})\). Thus the proof gives
+\(\nu(P)\le DB_n^{2n^2}\), which implies the weaker bound
+\eqref{mult:explicit}. Its logarithm is
+\(O(n^4\log C_0)\). Substituting the definitions of \(L\) and
+\(K_*\) gives the stated uniform estimate.
+\end{proof}

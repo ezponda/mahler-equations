@@ -1,0 +1,184 @@
+\section{Uniform contact and the proof of Theorem B}\label{valpart}
+
+The order estimate of Theorem~\ref{fixedorder} allows the constant
+to depend on the list. To count preimages of $\alpha$ we need a
+bound that remains useful as both the list and its periods grow.
+We prove \hyperref[valrank]{Theorem~B} and the following extension
+together.
+
+\begin{cor}[Pairwise coprime bases]\label{coprimebases}
+For a finite set of pairwise coprime integers $g>1$, all conclusions
+of \hyperref[valrank]{Theorem~B} hold with the exponents
+$\nu_g(n)=\max\{j:g^j\mid n\}$ in place of prime valuations.
+\end{cor}
+
+\subsection{Periods and free exponents}\label{valcontactsec}
+Throughout this section $S$ denotes a finite set of pairwise coprime
+integers $g>1$, and $M_S$ their multiplicative monoid.
+Use \eqref{valform} with $\nu(n)=(\nu_g(n))_{g\in S}$.
+For $j\in M_S$ we have $\nu_g(jn)=\nu_g(j)+\nu_g(n)$, since the
+other bases are units modulo $g$. We never require additivity for
+arbitrary multipliers. In particular every $j\in M_S$ has a unique
+exponent vector.
+
+Normalize the modulus of the index by replacing $M$ by
+\[
+  M_0\prod_{g\in S}g^{e_g},\qquad
+  e_g=\max_{p\mid g}\left\lceil\frac{\nu_p(M)}{\nu_p(g)}\right\rceil,
+\]
+where $p$ runs over primes and $M_0$ is the largest divisor of $M$
+coprime to every base. The new modulus is a multiple of the old one.
+This refines the residue classes without increasing $b$ or $D$ and
+costs $O_S(\log(2M))$ in logarithmic size. Denote the new modulus
+again by $M$, so that $e_g=\nu_g(M)$ and $M/g^{e_g}$ is coprime to $g$.
+Normalize any additional period in the same way.
+
+\begin{principle}[Periodicity test]\label{valperiod}
+With $M$ normalized as above, on $n\equiv c\bmod M$ the free exponents are those with
+$g^{\nu_g(M)}\mid c$. A weight is periodic precisely when on each
+such class it is constant in all the free exponents, including their
+residues. Its period then divides $M$.
+\end{principle}
+\begin{proof}
+The other exponents are forced. For each free exponent prescribe
+$n\equiv g^s\bmod g^{s+1}$ with $s\ge e_g$. These conditions are
+compatible with the original residue and independent across bases
+by the Chinese remainder theorem. Given an
+additional period, lift $c$ to the least common multiple of the
+periods, choosing zero modulo the enlarged power of each free base. All sufficiently
+large free exponents are still attainable there. Interpolation on
+each progression forces the same constant throughout the original
+class. The converse is immediate. More explicitly, on each residue
+take the first $b(D+1)$ levels of each free exponent. Subtract the
+value at the lower corner from every value on this grid. Vanishing
+of this linear test suffices by the same interpolation.
+\end{proof}
+
+\subsection{Uniform contact by residue extraction}
+\begin{principle}[Uniform contact for valuation weights]\label{valcontact}
+Let $\mathbf f$ consist of $t$ series \eqref{valform} independent
+modulo periodic coefficients, with common parameters $M,b,D$.
+If $0\ne U\in K[z,\mathbf Y]$ has degree at most $h$ in $z$ and
+total degree at most $d$ in $\mathbf Y$, then
+\[
+ 1+\operatorname{ord}_0 U(z,\mathbf f(z))
+ \le (h+1)\exp\big(\operatorname{poly}_S(t+d+b(D+1)+\log(2M))\big).
+\]
+Here the polynomial bound depends only on the fixed set of bases.
+\end{principle}
+\begin{proof}
+Put $B=b(D+1)$. First take $S=\{g\}$ and $d=\deg_{\mathbf Y} U>0$.
+Choose $s_0$ minimal with $s_0\ge\nu_g(M)$ and $g^{s_0}>h$.
+Put $Q=g^{s_0+B}$.
+Split the coefficients at multiples of $Q$ as follows.
+\[
+ \mathbf f(z)=\mathbf R(z)+\mathbf g(z^Q),\qquad
+ [z^n]\mathbf g=[z^{Qn}]\mathbf f\quad(n\ge1).
+\]
+Here $\mathbf g(0)=0$. Off the multiples of $Q$ the valuation is
+determined by the residue modulo $Q$, so $\mathbf R$ has period
+$QM$ on positive indices. The new list has the same parameters by translation of the
+exponent and is still independent, since a periodic combination
+would lift to a periodic combination of $\mathbf f$.
+
+Write $U_j$ for the part of degree $j$ in $\mathbf Y$. In
+$U(z,\mathbf Z+\mathbf R)$ the two highest parts are $U_d(z,\mathbf Z)$
+and $U_{d-1}(z,\mathbf Z)+\nabla U_d(z,\mathbf Z)\cdot\mathbf R$.
+Choose a monomial $z^i\mathbf Z^\gamma$ with nonzero vector
+coefficient in the gradient. By the periodicity test its combination
+of the original weights is nonconstant in $\nu_g$ on some residue $c$
+modulo $M$ divisible by $g^{\nu_g(M)}$. For $s_0\le s<s_0+B$ choose
+$u_s>0$ with $g\nmid u_s$ and $g^su_s\equiv c\bmod M$.
+Indeed, solve for $u_s$ modulo $M/g^{e_g}$ and take $u_s\equiv1\bmod g$.
+Put $n_s=i+g^su_s$ and $j_s=n_s\bmod Q$ in $[0,Q)$. The residue of
+$g^su_s$ lies between $g^s$ and $Q-g^s$, so $h<j_s<Q$.
+In the coefficient of $z^{n_s}\mathbf Z^\gamma$ every gradient shift
+$i'\ne i$ contributes a constant in $s$, since
+$\nu_g(n_s-i')=\nu_g(|i-i'|)$ and the residue modulo $M$ is fixed.
+Here $\nu_g(x+y)=\nu_g(x)$ whenever $\nu_g(x)<\nu_g(y)$, directly
+by divisibility. All these indices avoid multiples of $Q$. The $i$-term cannot be
+constant on these $B$ consecutive levels,
+since each residue modulo $b$ occurs $D+1$ times. As $n_s>h$,
+$U_{d-1}$ contributes nothing. Thus some such coefficient is nonzero.
+
+Take the whole section $j_s\bmod Q$ for this choice. Its top degree
+$d$ vanishes since $j_s>h$. Its degree $d-1$ remains nonzero after
+clearing by $(1-z^{QM})^d$, a unit in $K[[z^Q]]$. Replacing
+$z^{j_s+Qj}$ by $w^j$ gives a polynomial of degrees at most $dM,d-1$
+in $w,\mathbf Z$, since the cleared $z$-degree is at most $h+dQM$.
+Substitution of $\mathbf g(w)$ gives the same section of the cleared
+series. Thus one plus the old order is at most $Q$ times one plus
+the new order, also for infinite order. The first step has
+$Q\le g^B\max(M,gh)$. In each subsequent step the $z$-degree is
+at most $dM$, so $Q\le g^{B+1}dM$. The final polynomial in $z$
+has order at most $dM$, giving
+\[
+ 1+\ord_0 U(z,\mathbf f(z))
+ \le g^B\max(M,gh)(g^{B+1}dM)^{d-1}(dM+1).
+\]
+Degree zero in $\mathbf Y$ is immediate.
+
+The empty set of bases allows only the empty independent list.
+Now induct on $|S|$, fixing $g\in S$. In the span take a basis
+$\mathbf y$ of the weights which, on each residue modulo $M$, depend
+only on $\nu_g$. On each residue the admissible exponents form a
+product, so we may fix the others independently of $\nu_g$,
+preserving $b,D$. Complete the basis by $\mathbf x$ with $r$ entries
+and make the corresponding linear change of variables in $U$.
+If the polynomial uses only $\mathbf y$, the single-base bound applies.
+Otherwise let $k=2t$, $e=\nu_g(M)$, $l=\lceil\log_g k\rceil$,
+$M'=Mg^{B+l}$ and take $\zeta$ of order $g^{e+B+l}$.
+The differences $f(\zeta^jz)-f(z)$ use only $S\setminus\{g\}$ with
+period $M'$ in the index, since the multiplier vanishes at high
+$g$-valuation and elsewhere that valuation is forced. The new modulus is normalized for the remaining bases.
+For $\mathbf y$ the differences are periodic.
+
+The $(k-1)r$ differences of $\mathbf x$ for $1\le j<k$ are
+independent modulo periodic coefficients. Indeed write a putative
+periodic combination as $\sum_{j=0}^{k-1}\zeta^{jn}a_j(n)$ with
+$a_j$ in the span of the complementary weights and
+$a_0=-\sum_{j=1}^{k-1}a_j$. Fix a residue modulo
+$M$ and an attainable $g$-valuation $s$, testing just $e\le s<e+B$
+if it is free. Choose one such representative $n_0$. On each class
+\[
+             n\equiv n_0+Mg^B u\pmod{M'},\qquad 0\le u<k,
+\]
+the $g$-valuation stays at $s<e+B$ because $g^{e+B}\mid Mg^B$.
+The other free valuations still range independently, since the
+extra modulus is prime to each remaining base. Fix two tuples of
+these valuations, the same for every $u$, and denote the resulting
+differences of the $a_j$ by $\Delta a_j$. They are independent of
+$u$ because the original residue and $s$ are fixed.
+By Lemma~\ref{valperiod} applied at modulus $M'$ to the periodic
+combination with the remaining bases,
+\[
+   \sum_{j=0}^{k-1}\zeta^{j(n_0+Mg^B u)}\Delta a_j=0
+   \qquad(0\le u<k).
+\]
+The matrix $(\zeta^{j(n_0+Mg^B u)})_{u,j}$
+is invertible since $\zeta^{Mg^B}$ has order $g^l\ge k$ by
+$\gcd(M/g^e,g)=1$. Thus each $\Delta a_j$ vanishes on all tested
+levels. For a free $\nu_g$, this difference is a polynomial in $s$
+of degree at most $D$ on each residue modulo $b$, with $D+1$ tested
+zeros there. Hence each $a_j$ depends only on $\nu_g$ on each
+residue modulo $M$, and vanishes by the choice of complement.
+
+Apply Lemma~\ref{rotatedelim} with $\xi_i=\zeta^{i-1}$.
+The increments of $\mathbf y$ have period $M'$ on positive indices,
+so we may take $Q_i=1-z^{M'}$ and $b_0=M'$. Translation by these
+increments preserves positive degree in the $\mathbf x$ variables.
+The lemma bounds the order of $U(z,\mathbf f(z))$ by the sum of
+the orders of two factors. With $L=r(k-1)$ and $l_0=2kL^2d^3$,
+both have degrees bounded by
+\[
+ h'=kl_0(h+dM'),\qquad d'=kl_0d
+\]
+in $z$ and the tuples, respectively. The first factor uses only
+$\mathbf y$, so the single-base bound applies. The second uses the
+$L$ independent differences over $S\setminus\{g\}$, so induction
+applies with modulus $M'$. Put $T=t+d+B+\log(2M)$. We have
+$L\le2t^2$, $d'\le32t^6d^4$ and $\log(2M')=O_S(T)$, independently
+of $h$. Only $h'$ depends on $h$, with
+$h'+1\le(h+1)\exp(\operatorname{poly}_S(T))$. Adding the two orders
+therefore preserves the claimed bound, since the depth is at most $|S|$.
+\end{proof}

@@ -1,0 +1,637 @@
+\title{\bfseries\Large Mahler Equations in Several Bases:\\Algebraic Independence via Witt Vectors}
+\author{Alberto Ezpondaburu}
+\date{\small II-R11 \enspace$\cdot$\enspace Revised text}
+\maketitle
+\begin{abstract}
+Let $U(0)=0$ and $U(z)=z/(1-z)+(1-z)U(z^2)+U(z^6)$.
+For every nonzero algebraic $\alpha$ in the open unit disc, the
+values of $U$ and all its derivatives at $\alpha,\alpha^3,\alpha^5,\ldots$
+are jointly algebraically independent.
+
+We study Mahler equations with polynomial weights coupling
+$z\mapsto z^q$ and $z\mapsto z^{q\ell}$, where $q\ge2$ and $\ell$ is a
+prime not dividing $q$. We allow rational inputs, two parameters and
+further substitutions $z\mapsto z^{qd}$. Under explicit conditions on
+the reductions and parameters, a nonvanishing condition on the weights
+gives joint algebraic independence at the powers $\alpha^n$ with $n$
+prime to $q$, including mixed derivatives in the argument and parameters.
+
+Without the nonvanishing condition, iteration expresses each admissible
+finite list as an affine function of independent observations at higher
+powers. The matrix determines the transcendence degree and the ideal of
+relations. Its rank can drop by cancellation between two nonzero path
+weights. Even then, relations among scalar values lift to functional
+identities after dilation. For a class of constant weights we prove that adjoining
+values of the constant equations introduces no relations beyond those
+within the two families, even when distinct constant weights have the
+same reduction.
+
+Modulo $\ell$, Frobenius relates the two principal substitutions.
+Witt vectors separate the dilates and derivatives identified by
+reduction. A multiplicity estimate with explicit dependence on the
+dimension controls the resulting systems.
+\end{abstract}
+
+\begingroup\small
+\medskip\tableofcontents\endgroup
+\clearpage
+
+\section{Equations with polynomial weights and their values}\label{main:sec}
+Let $U(0)=0$ and $U(z)=z/(1-z)+(1-z)U(z^2)+U(z^6)$. For algebraic
+$\alpha$ with $0<|\alpha|<1$ this equation expresses $U(\alpha)$ in
+terms of $U(\alpha^2)$ and $U(\alpha^6)$. Yet no nontrivial algebraic relation holds among
+the values at odd powers alone. Which powers must one
+retain when the coefficients vary with the argument?
+
+Let $K=\K\subset\C$, $\theta=z\,d/dz$ and $\Theta_{0,1}(z)=z/(1-z)$. For an
+integer $d\ge1$ write $V_df(z)=f(z^d)$. Throughout, $q\ge2$ is an
+integer and $\ell$ a prime not dividing $q$.
+
+\paragraph{Two substitutions and a test on zeros.}\phantomsection\label{main:zerotest}
+\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
+\addcontentsline{toc}{subsection}{Two substitutions and a test on zeros}
+\addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
+Let $A,B\in\Z_{(\ell)}[z]$ with $\bar A=1-z$ and $\bar B(1)\ne0$,
+where bars denote reduction modulo $\ell$. Let $F$ be the solution of
+\[
+ F(z)=\frac{z}{1-z}+A(z)F(z^q)+B(z)F(z^{q\ell}),\qquad F(0)=0.
+\]
+The following assertions are equivalent.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,nosep]
+\item For every $\alpha\in K$ with $0<|\alpha|<1$, the indexed family
+$\big((\theta^jF)(\alpha^n)\big)_{j\ge0,\,n\ge1,\,(n,q)=1}$
+is algebraically independent over $K$.
+\item There is no pair $(\beta,k)\in\C\times\Z_{\ge0}$ with
+$0<|\beta|<1$ and $A(\beta)=B(\beta^{\ell^k})=0$.
+\end{enumerate}
+Independence is asserted separately at each point. The test is finite.
+For each candidate $\beta$ the moduli $|\beta|^{\ell^k}$ eventually
+fall below those of all nonzero roots of $B$.
+
+\begin{proof}
+In \eqref{ext:system} take one index, input $\Theta_{0,1}$, weights
+$A_c=A$, $B_c=B$, $D_c=1$, no extra substitutions and the node
+$(v,w)=(1,0)$, permitted for every embedding. The only root of $\bar A$
+is the simple fixed point $1$, free in the sense of
+Section~\ref{loc:easy}. Thus (H1) holds by Lemma~\ref{loc:finite}
+and (H2) holds at $1$. Proposition~\ref{loc:H} gives \ref{main:R1}
+and \ref{main:R2}.
+
+For \ref{main:R3} the expression
+$f(z)-\bar A(z)f(z^q)-\bar B(z)f(z^q)^\ell$ is regular at $1$ if $f$
+is. If $f$ has a pole of order $s>0$ there, so does $f(z^q)$ since
+$\ell\nmid q$. Since $\bar B(1)\ne0$, the last term has pole order
+$\ell s$, greater than the pole orders of both other terms.
+Thus the expression cannot be a nonzero multiple of $z/(1-z)$, which has a simple pole. At each $\alpha$, all sufficiently
+high powers $\alpha^{q^i}$ satisfy the pivot condition
+\eqref{main:pivot}, since the nonzero roots of $B$ are bounded away
+from zero. The \MainThm{} therefore gives independence at these levels
+for all orders. Corollary~\ref{profiles:test} with no extra letters
+now gives both implications. In particular a forbidden pair gives a
+failure at $\beta$ itself, which is algebraic as a root of $A$.
+\end{proof}
+
+For $q=2$, $\ell=3$, $A=(1-z)(1-3z)$ and $B=1-3^t z$ with integral
+$t\ge1$, the only candidate is $\beta=1/3$. Thus the test fails
+exactly when $t=3^k$ for some $k\ge0$. Section~\ref{profiles:losssec}
+compares this test with the pivot condition.
+
+\paragraph{Lifting after dilation.}
+Let $D$ be a finite set of integers $d\ge2$. We write $\mathcal F_D$ for
+the set of power series $f\in zK[[z]]$ satisfying an equation
+\begin{equation}\label{main:general}
+ f=R+\sum_{d\in D}a_d\,V_df,\qquad a_d\in K[z],\quad
+ R\in K(z),\quad R(0)=0,
+\end{equation}
+with $R$ regular on the open unit disc. Comparing coefficients shows
+that \eqref{main:general} has exactly one solution in $zK[[z]]$, and the
+estimate of Section~\ref{main:eqsec} shows that it is holomorphic on
+the disc. Replacing $z$ by $z^n$ changes $R$ and $a_d$ to
+$V_nR$ and $V_na_d$ and leaves $D$ unchanged. Thus $V_nf\in\mathcal F_D$
+for every $n\ge1$. When $D$ consists of powers of one integer, the
+theorems of Nishioka \cite{main:Nishioka} and of Adamczewski and
+Faverjon \cite{main:AF} compare the relations among values at a regular
+algebraic point with those among the functions
+(Section~\ref{main:scope}). We are concerned with sets $D$ containing
+multiplicatively independent integers.
+
+\begin{conjL}[Lifting after dilation]\phantomsection\label{conjL}
+Let $f_1,\ldots,f_t\in\mathcal F_D$ and let $\alpha\in K$ with
+$0<|\alpha|<1$. If $P\in K[Y_1,\ldots,Y_t]$ vanishes at
+$(f_1(\alpha),\ldots,f_t(\alpha))$, then there are dilates
+$g_j=V_{n_j}f_{i_j}$, $1\le j\le s$, and a polynomial
+$Q\in K(z)[Y_1,\ldots,Y_t,Z_1,\ldots,Z_s]$ whose coefficients have no
+pole at $\alpha$, such that
+\[
+ Q(z,f_1,\ldots,f_t,g_1,\ldots,g_s)=0,\qquad Q(\alpha,Y,Z)=P(Y).
+\]
+\end{conjL}
+
+For a single base, that is, when every $d\in D$ is a power of one
+integer $b$, the functions of $\mathcal F_D$ are $M_b$-functions and
+\ConjL\ holds: by \cite[Th\'eor\`eme~1\,(M$_q$)]{main:AF24}, at every
+algebraic $\alpha$ with $0<|\alpha|<1$, every homogeneous relation among
+$1,f_1(\alpha),\ldots,f_t(\alpha)$ that does not come from a relation
+over $K(z)$ is the specialization at $z=\alpha$ of a homogeneous
+relation among the $f_i$ and their dilates $V_{b^j}f_i$; setting the
+homogenizing variable equal to one gives the form of \ConjL. No bound on
+the depth of the dilates holds uniformly on the unit disc
+\cite[Exemple~35]{main:AF24}. \ConjL\ asks for the same statement when
+the substitutions $z\mapsto z^d$, $d\in D$, are not powers of a single
+one.
+
+The dilates cannot be omitted. In the example \eqref{main:worked} below
+the functions $F$, $V_4F$ and $V_{36}F$ are algebraically independent
+over $K(z)$, yet their values at $-1/2$ satisfy an affine relation; it
+is the specialization of the identity \eqref{main:two}, which also
+involves $V_{12}F$. The conjecture makes no regularity assumption on
+$\alpha$: where weights vanish along the orbit, the values may have
+lower rank than the functions (Section~\ref{profiles}), and the lifted
+relation accounts for the loss. When all weights are constant and the
+inputs are as in \cite{main:companion}, the relations over $K(z)$ among
+the solutions are generated by affine ones with constant linear part
+\cite[Theorem~\CompRank(a)]{main:companion}. In that case \ConjL\ is
+equivalent to Conjecture~C in the companion paper
+\cite[Proposition~\CompEquiv]{main:companion}: the transcendence degree
+of the values equals the functional rank.
+
+Under the residual hypotheses of the \MainThm{},
+Corollary~\ref{ext:lift} proves \ConjL\ for finite lists of scalar
+values $F_{c,g;v,w}(\alpha^{q^i n})$ from~\eqref{ext:system} with
+$i\ge0$, $n\ge1$ and $(n,q)=1$, at permitted nodes for one common
+embedding $\jmath$ (Section~\ref{main:eqsec}). The lifted relation
+has the same total degree in the observation variables. The independence
+assertion of the \MainThm{} assumes a pivot. Lifting also applies at
+points where the rank drops.
+
+\begin{corollary}[Two substitutions]\label{ex:universal}
+Let $\ell$ be prime, $q\ge2$ an integer prime to $\ell$, and
+$U\in z\Z[[z]]$ the unique solution of
+\[
+             U(z)=\Theta_{0,1}(z)+(1-z)U(z^q)+U(z^{q\ell}).
+\]
+For every $\alpha\in K$ with $0<|\alpha|<1$, the numbers
+$(\theta^j U)(\alpha^n)$, $j\ge0$, $n\ge1$, $(n,q)=1$, are
+algebraically independent over $K$.
+\end{corollary}
+
+To see the mechanism, reduce this example modulo $\ell$. Its
+coefficients lie in the prime field after reduction, so
+\[
+ \bar U(z)=\bar\Theta_{0,1}(z)+(1-z)\bar U(z^q)+\bar U(z^q)^\ell .
+\]
+This is a nonlinear equation with a single substitution, but it
+identifies labels that must be separated in characteristic zero. Witt
+vectors retain the successive congruences modulo powers of $\ell$
+before we estimate the order of vanishing of the auxiliary polynomial,
+and for general parameters the Frobenius of the coefficients must be
+tracked as well. The same phenomenon can hold across infinitely many
+equations. Write $\Sigma_c=1+z+\cdots+z^{c-1}$.
+\begin{corollary}[Different equations at one point]\label{ext:example}
+For $c,e\ge1$, $(c,6)=1$, let $G_{c,e}\in z\Z[[z]]$ be the solution of
+\[
+ G_{c,e}(z)=\frac{z}{(1-z)^e}+
+ (1+2z)\Sigma_c(z)^2G_{c,e}(z^2)+(1+z^c)G_{c,e}(z^6).
+\]
+At each $\alpha\in K$, $0<|\alpha|<1$, the numbers
+$(\theta^jG_{c,e})(\alpha^n)$ over all these $c,e$, all odd positive
+$n$ and all $j\ge0$ are algebraically independent over $K$.
+In particular the values $G_{c,e}(2/3)$ are algebraically independent.
+\end{corollary}
+Here $1+z^c$ has no zero in the open unit disc. Thus the long
+substitution supplies a nonzero coefficient at every step.
+Ordinary derivatives give the same conclusion in both corollaries,
+since the change to Euler derivatives at a nonzero algebraic point
+is triangular with nonzero algebraic diagonal.
+Independence of an indexed family means independence of every finite
+subfamily with distinct indices. Both corollaries follow from the
+\MainThm\ below; Section~\ref{main:verif} checks its hypotheses.
+
+\subsection{The equations}\label{main:eqsec}
+Fix one embedding $\jmath:K\to\overline{\Q}_\ell$, independently of the
+complex embedding. A parameter node $(v,w)\in K^2$ is \emph{permitted}
+if $|\jmath(v)|_\ell=1$ and $|\jmath(w)|_\ell<1$. Put
+$\mathcal M_*=\{m\ge1:(m,q\ell)=1\}$. For each index $c$ fix
+\begin{itemize}[nosep]
+\item polynomials $A_c,D_c,B_c$ over $\Z_{(\ell)}$,
+a finite set $I_c\subset\mathcal M_*\setminus\{1\}$ and polynomials
+$P_{c,d}$ over $\Z_{(\ell)}$ for $d\in I_c$,
+\item a nonempty family $\mathcal G_c$ of rational functions
+$g=p(z)/(1-z^a)^b$, with $p\in\Z_{(\ell)}[z]$, $p(0)=0$ and $a,b\ge1$.
+\end{itemize}
+Polynomial inputs are included: take $p$ divisible by $(1-z^a)^b$.
+For $g\in\mathcal G_c$ write $F=F_{c,g;v,w}$ for the solution of
+\begin{equation}\label{ext:system}
+\begin{aligned}
+ F(z)={}&g(z)+(A_c(z)+wD_c(z))F(z^q)+vB_c(z)F(z^{q\ell})\\
+        &+\ell\sum_{d\in I_c}P_{c,d}(z)F(z^{qd}),\qquad F(0)=0 .
+\end{aligned}
+\end{equation}
+This is an equation \eqref{main:general} with
+$D=\{q,q\ell\}\cup qI_c$. The indices $c$ and the families of inputs
+may be infinite. The base data reduce over $\F_\ell$. At $(v,w)=(1,0)$
+the long substitution therefore reduces to Frobenius applied after
+the short substitution. At other nodes Frobenius can change the
+coefficients. Section~\ref{norm:paramsec} treats the parameters in a
+finite algebra for the common embedding $\jmath$ before reducing.
+
+To see convergence, expand $F$ as a sum over words in
+the substitutions, multiplying successive weights and evaluating $g$
+at the endpoint. On $|z|\le r_0<1$ and on compact sets of parameters
+the terms of length $k$ have absolute sum at most $C_0^{k+1}r_0^{q^k}$,
+since $g(z)=O(z)$ there. Hence the solution is jointly holomorphic in
+$z$ and the parameters, and we may put
+\[
+ F_{c,g;v,w}^{[r,s]}=[u^r\eta^s] F_{c,g;v+u,w+\eta}.
+\]
+Derivatives are always taken before evaluating at a power of the point.
+
+\subsection{Conditions on the reduced equations}\label{main:tests}
+The conditions (R1)--(R3) test the chosen presentation
+\eqref{ext:system}. They imply the local assertions (K1)--(K3) used in
+the proof (Proposition~\ref{loc:criterion}). The cycle and pole tests
+(H1)--(H3) of Section~\ref{loc:easy} are sufficient for (R1)--(R3),
+respectively. Bars denote reduction to $C=\overline{\F}_{\ell}$. We require
+$\bar A_c\bar B_c\bar D_c\ne0$ for every $c$. At one index we write
+$A,B,D$ for these three reductions, and we set $\sigma f(X)=f(X^q)$.
+For $m\in\mathcal M_*$ let $P_m u(y)=u(y^m)$ on finitely supported
+rational-valued functions on $C^\times$, and define $P_q$ in the same
+way. Write $d_c(y)=\ord_y\bar A_c$, and $[u]$ for the class of $u$
+modulo the image of $P_q-1$ on this space.
+\begin{enumerate}[label=\textup{(R\arabic*)},leftmargin=*]
+\item\label{main:R1} \emph{Divisor separation.} The classes $[P_m d_c]$ are nonzero and no two for distinct
+pairs $(c,m)$ are positive rational multiples of one another.
+\item\label{main:R2} \emph{First derivatives.} (a) For every $c$ the following pair has no simultaneous solution
+$u,v_0\in C(X)$:
+\[
+ \sigma u-u=D/A,\qquad
+ \sigma v_0-A^{\ell-1}v_0=(B/A)\big(u-(\sigma u)^\ell\big).
+\]
+\noindent (b) For each $c$, $q\sigma f-f=XA'/A+n$ has no solution in $C(X)$ for
+any $n\in\F_\ell$.
+\item\label{main:R3} \emph{Independence of inputs.} For each $c$, choose any finite list of distinct $g_1,\ldots,g_s\in\mathcal G_c$,
+retaining the indices even if some reductions coincide. The equation
+\[
+ T(f):=f-A\sigma f-B(\sigma f)^\ell
+      =\sum_{i=1}^s\lambda_i\bar g_i,\qquad 0\ne\lambda\in C^s
+\]
+has no solution $f\in C(X)$ regular at zero with $f(0)=0$.
+\end{enumerate}
+For distinct pairs $(c,m)$, (R1) rules out a quotient of positive powers of the dilated short
+weights $\bar A_c(X^m)$ of the form $\sigma f/f$, so that the short
+weights are separated by their divisors
+(Proposition~\ref{loc:exact}). The nonvanishing clause of (R1) is
+implied by (R2)(b), by Proposition~\ref{loc:nonzero}. For a single
+index (R2)(b) implies all of (R1), and (R2)(a) implies
+$\bar D_c\ne0$; see the
+\hyperref[loc:redundant]{paragraph after Proposition~\ref*{loc:nonzero}}.
+We state the three conditions in full although they overlap. (R2) says that the reduced equation does
+not absorb the first derivative in the parameter $w$ (the pair) or the
+first derivative in the argument (the last equation). (R3) says that no
+nontrivial combination of reduced inputs is of the form $T(f)$ with
+$f\in C(X)$ regular at zero and $f(0)=0$. Each test can fail separately while the conclusion still holds
+(Section~\ref{sec:tests}).
+
+For finitely many indices and finite input lists, Section~\ref{loc:sec}
+gives finite tests for (R1)--(R3). Once nonvanishing has been checked
+at each index, (R1) requires at most one comparison per pair of distinct
+indices. For infinite families the conditions
+must hold on every finite subfamily. The same section gives sufficient
+conditions (H1)--(H3) in terms of cycles of roots of unity and pole orders
+(Corollary~\ref{loc:Hcor}). Example~\ref{loc:pair} shows what is gained
+by testing the two equations of (R2) together, and
+Example~\ref{loc:nonperiod} treats an infinite list of polynomial
+inputs whose short weight has no periodic root.
+Corollary~\ref{ext:longer-test} allows a longer system in (R2)(a).
+In Example~\ref{ext:third-test} the first two equations are
+solvable together and the third rules out every solution.
+
+\subsection{Transport and rank}\label{main:transport}
+At each node write $a_1=A_c+wD_c$, $a_\ell=v B_c$ and
+$a_d=\ell P_{c,d}$ for $d\in I_c$, now in characteristic zero, and
+discard the weights that vanish identically. The remaining $d$ are the
+\emph{letters} of the equation: $z^{qd}$ is the substitution with weight
+$a_d$. For a positive integer $d$ let $\nu(d)$ be its vector of prime
+exponents. A letter $d$ is a \emph{vertex} if $\nu(d)$ is a vertex of
+the convex hull of the vectors $\nu(d')$ of all letters; only finitely
+many prime coordinates are involved.
+\begin{mainthm}[Independence and rank at algebraic points]\phantomsection\label{ext:class}
+Assume \ref{main:R1}, \ref{main:R2} and \ref{main:R3}, together with the standing condition
+$\bar A_c\bar B_c\bar D_c\ne0$ of Section~\ref{main:tests}. Let $\alpha\in K$, $0<|\alpha|<1$,
+and fix any collection of permitted nodes for each $c$.
+
+\leavevmode\phantomsection\label{main:independence}%
+\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
+\addcontentsline{toc}{subsection}{Main Theorem. Independence with a pivot}
+\emph{Independence with a pivot.} Suppose that for each index and chosen node
+\begin{equation}\label{main:pivot}
+ \forall i\ge0\quad \exists\ \text{a vertex } d\quad
+ \forall n\ge1,\ (n,q)=1:\qquad a_d(\alpha^{q^i n})\ne0 .
+\end{equation}
+Then the numbers
+\[
+  (\theta^jF_{c,g;v,w}^{[r,s]})(\alpha^n),\qquad
+  (n,q)=1,\quad n\ge1,\quad j,r,s\ge0,
+\]
+are jointly algebraically independent over $K$, over all indices $c$,
+inputs $g\in\mathcal G_c$ and chosen nodes at the same $\jmath$.
+There is no restriction on $\jmath(\alpha)$.
+
+\leavevmode\phantomsection\label{main:rank}%
+\addcontentsline{toc}{subsection}{Main Theorem. Rank and relations without a pivot assumption}
+\addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
+\emph{Rank at every point.} Do not assume \eqref{main:pivot} at $\alpha$. Let
+$u=(u_1,\ldots,u_N)$ be finitely many of the numbers
+$(\theta^jF^{[r,s]}_{c,g;v,w})(\alpha^{q^in})$, $i\ge0$, $(n,q)=1$. There
+is $H\ge\max i$ such that \eqref{main:pivot} holds at $\alpha^{q^H}$ for
+the indices and nodes occurring in $u$. For any such $H$, applying
+\eqref{ext:system} and its derivatives $H-i$ times to each $u_k$ gives
+$u=b+M\xi$, where $\xi$ is a finite list of distinct numbers
+$(\theta^{j'}F^{[r',s']}_{c,g;v,w})(\alpha^{q^Hn'})$ with $(n',q)=1$, and
+$b$ and $M$ have entries in $K$. Then
+\[
+ \trdeg_K K(u)=\rank_K M,\qquad
+ I_K(u)=\big(\lambda(Y-b):\lambda M=0,\ \lambda\ \text{over }K\big),
+\]
+where $I_K(u)$ denotes the ideal of polynomials vanishing at $u$.
+\end{mainthm}
+We call \eqref{main:pivot} the \emph{pivot condition}. For prime $q$
+the second assertion covers every positive label; for $q=4$, say, the
+label $2$ is not covered, and Proposition~\ref{core:labels} extends the
+admissible labels. With a single input and no further substitutions,
+taking $j=r=s=0$ gives independence of the values at all labels prime
+to $q$ under \eqref{main:pivot}. The letters $1$ and $\ell$ are always
+vertices, since they minimize $\log d$ and maximize $\nu_\ell(d)$
+respectively. At a fixed node only finitely many levels $i$ need to be
+checked, because the nonzero roots of the weights have positive
+modulus. The vertex may change with the level and the node, but at a
+given level it must serve every label $n$: the next example shows that
+a nonzero weight chosen separately at each label does not suffice.
+
+\begin{example}[Two surviving paths with the same endpoint]\label{ex:paths}
+Let $q=2$, $\ell=3$, $g=\Theta_{0,1}$, $A=(1-z)(1-3z)$,
+$B=1-27z$, $D=1$, $(v,w)=(1,0)$, with no further substitutions.
+The residual data are those of Corollary~\ref{ex:universal}.
+Put $\alpha=1/3$. The short weight vanishes at $\alpha$ and the
+long weight at $\alpha^3$; they have no common zero on the orbit.
+Yet the two labels $1,3$ give
+\[
+  F(\alpha)=\Theta_{0,1}(\alpha)+B(\alpha)F(\alpha^6),\qquad
+  F(\alpha^3)=\Theta_{0,1}(\alpha^3)+A(\alpha^3)F(\alpha^6).
+\]
+Both multipliers are nonzero and the point $\alpha^6$ satisfies
+\eqref{main:pivot}, so the two values have transcendence degree
+exactly one.
+\end{example}
+
+The proof of the \MainThm\ occupies
+Sections~\ref{loc:sec}--\ref{core:spec}. Section~\ref{main:verif}
+verifies its hypotheses for Corollaries~\ref{ex:universal}
+and~\ref{ext:example}.
+
+\subsection{A rank drop by cancellation}\label{toc:proof}
+Specialize to $(q,\ell)=(2,3)$, set $w=t+1$ and take $A=1-z$, $D=z$,
+$B=1+z$, $g=\Theta_{0,1}$, with no further substitution. We abbreviate the
+solution to $F_{v,t}$ and use the same bracket notation for the two
+parameter orders. Thus
+\begin{equation}\label{main:coupled}
+ F_{v,t}(z)=\Theta_{0,1}(z)+(1+tz)F_{v,t}(z^2)+v(1+z)F_{v,t}(z^6),
+ \qquad F_{v,t}(0)=0.
+\end{equation}
+Fix an embedding $\jmath:K\to\overline{\mathbb Q}_3$, independently of
+the complex embedding. We call $(v,t)\in K^2$ permitted when
+$(v,t+1)$ is a permitted node for this same $\jmath$, that is, when
+\begin{equation}\label{main:local}
+       |\jmath(v)|_3=1,\qquad |\jmath(t+1)|_3<1 .
+\end{equation}
+The same $\jmath$ must serve the entire list; there is no condition on
+$\jmath(\alpha)$. For $r,s\ge0$ put
+$F_{v,t}^{[r,s]}(z)=[u^r\eta^s]F_{v+u,t+\eta}(z)$.
+By the verification in Section~\ref{main:verif} at $c=e=1$, the \MainThm\ applies. For
+instance $(1,\sqrt7)$ is permitted at the place where $\sqrt7$ reduces
+to $-1$, and $(1,-\sqrt7)$ at the other place; the theorem makes no
+joint assertion about this pair of nodes. The rational nodes in the
+following example are permitted at every place above three.
+
+\paragraph{Two paths to the same power.}
+Fix $v=1$ and write $F=F_{1,t}$, $a(z)=1+tz$, $b(z)=1+z$.
+Two substitutions give
+\begin{align}
+ F(z)&=r(z)+a(z)a(z^2)F(z^4)+c(z)F(z^{12})+b(z)b(z^6)F(z^{36}),
+        \label{main:two}\\
+ r(z)&=\Theta_{0,1}(z)+a(z)\Theta_{0,1}(z^2)+b(z)\Theta_{0,1}(z^6),\qquad
+ c(z)=a(z)b(z^2)+b(z)a(z^6).\notag
+\end{align}
+Suppose we observe $F(\alpha),F(\alpha^4),F(\alpha^{36})$.
+In the coordinates $F(\alpha^4),F(\alpha^{12}),F(\alpha^{36})$
+the linear part of this list is
+\[
+ M(\alpha)=\begin{pmatrix}
+ a(\alpha)a(\alpha^2)&c(\alpha)&b(\alpha)b(\alpha^6)\\
+ 1&0&0\\0&0&1
+ \end{pmatrix},
+ \qquad \det M(\alpha)=-c(\alpha).
+\]
+To make the determinant vanish at $-1/2$, solve
+\[
+ c(-1/2)=\frac74-\frac{79}{128}t=0,\qquad t=\frac{224}{79}.
+\]
+For this choice the two contributions to $c(-1/2)$ are $-165/316$ and
+$165/316$; at $2/3$ both are positive. The pair $(1,224/79)$ satisfies
+\eqref{main:local}. Since $4,12,36$ are $4$ times the odd integers
+$1,3,9$, the \MainThm\ at $\alpha^4$ gives independence of the three
+coordinates at both points. Hence
+\begin{equation}\label{main:worked}
+ \trdeg_K K\big(F(\alpha),F(\alpha^4),F(\alpha^{36})\big)=
+ \begin{cases}
+  3 &\text{if }\alpha=2/3,\\
+  2 &\text{if }\alpha=-1/2.
+ \end{cases}
+\end{equation}
+At $-1/2$ the full ideal of relations is generated by
+\[
+  Y_1+\frac{4455}{6241}Y_2-\frac{65}{128}Y_3+\frac{4625}{9954}.
+\]
+When $c(\alpha)\ne0$, solving \eqref{main:two} recovers
+$F(\alpha^{12})$. At $-1/2$ neither path has zero weight, yet their
+sum vanishes. Since $c$ has a simple zero there, differentiating the
+two-step identity recovers the missing value from the three
+observations and their first derivatives.
+The rank formula \eqref{profiles:smithformula} shows why one dimension is still lost at
+every finite derivative cutoff.
+
+\subsection{Scope and method}\label{main:scope}
+Mahler's method goes back to \cite{main:Mah29}. For
+background on several variables see Masser \cite{main:Mas82} and
+Loxton and van der Poorten \cite{main:lvdp}. For separate one-base equations the algebras of
+values at the same nonzero algebraic point of the disc are linearly
+disjoint over $K$ when the bases are pairwise multiplicatively
+independent \cite[Theorem~1.1(b)]{main:dis}. Here the substitutions
+are coupled in a single equation.
+Nishioka's theorem relates the transcendence degree of the values of a
+one-base system at a regular algebraic point to that of the functions
+\cite{main:Nishioka}; for Mahler's method in one variable see
+\cite{main:NLNM,main:Ad19}. The lifting and purity theorems of Adamczewski and
+Faverjon treat systems in several variables and separate relations
+across suitable families of transformations \cite{main:AF}. Lifting
+theorems at regular points are due to Philippon \cite{main:P} and to
+Adamczewski and Faverjon \cite{main:AF17}; Brechler \cite{main:Bre}
+treats multivariate systems, and \cite{main:AF24} removes the
+regularity assumption in one base. Distinct substitutions alone do not rule out a one-base
+equation for a particular solution. Corollary~\ref{core:orbit}
+rules one out under the hypotheses of the \MainThm. A second
+constraint comes from the rationality theorem of Adamczewski and Bell: a
+power series over $K$ satisfying one-base Mahler equations in two
+multiplicatively independent bases is rational \cite{main:AB}. See also \cite{main:ss}. In
+particular a power series in a finite-dimensional $K(z)$-subspace of
+$K((z))$ stable under both substitutions is rational, since the
+iterates of each substitution are linearly dependent over $K(z)$.
+
+Adamczewski, Dreyfus, Hardouin and Wibmer \cite{main:adhw} compare
+solutions of separate linear equations. Medvedev, Nguyen and Scanlon
+\cite{main:mns} treat a nonlinear setting of non-exceptional polynomial
+type. For differential independence in one base see
+\cite{main:dhr,main:adh}. Fernandes \cite{main:fer} studies lifting
+over fields of positive characteristic; here the residue field serves
+instead to bound an order of vanishing in characteristic zero.
+Kubota \cite{main:kubota} considered, among other examples, a sequence
+of powers chosen successively from two and three. In
+\eqref{main:coupled}, by contrast, each step produces several
+successors, and the number of arguments grows with the depth: at step
+$k$ the distinct powers are $2^k3^i$, $0\le i\le k$.
+For each permitted pair $(v,t)$, Corollary~\ref{core:orbit} rules
+out even a polynomial relation among distinct iterates of $F_{v,t}$
+in any single base.
+
+All substitutions in \eqref{ext:system} have the common factor $q$.
+After $k$ steps there is a single contracting argument
+$\alpha^{q^k}$, with polynomially many relative labels. In the
+coordinates of Section~\ref{norm:paramsec}, reduction modulo $\ell$
+turns the long substitution into Frobenius after the short one, and
+the further substitutions reappear at higher Witt levels.
+Section~\ref{loc:sec} supplies three local obstructions.
+Section~\ref{norm:sec} combines them with the multiplicity estimate of
+Appendix~\ref{mult:sec} to bound the order of contact, and
+Section~\ref{core:spec} compares the first nonzero coefficient of an
+auxiliary series with its tail at the prescribed point. For every nonzero
+test polynomial of degree at most $D\ge2$, Corollary~\ref{norm:return}
+bounds $\log(2+w_0)$ polynomially in $\log D$, the number of labels and
+their maximum logarithm, where $w_0$ is the order of contact.
+It therefore applies, in the same embedding, to the auxiliary polynomial of
+Lemma~\ref{arith:box}, whose degree grows with the depth.
+Section~\ref{profiles} uses independence at sufficiently deep levels
+to describe the exceptional values of a single equation and to bound
+the loss of rank. Without a common factor, that is for coprime steps,
+no contraction to $\alpha^{q^k}$ is available and this transport does
+not apply.
+
+For comparison, take one seed of \cite{main:companion} and a
+constant-coefficient equation $\Delta(V)f=\Theta_{0,1}$ with $\Delta(0)=1$.
+For a prime $p$ of the alphabet, a finite identity expressing $f$,
+modulo rational functions, as a $K$-linear combination of its own
+dilates with labels divisible by $p$ and composed of primes of the
+alphabet exists exactly when
+$\Delta|_{X_p=0}=1$. Indeed the class criterion of
+\cite[Section~\CompNormalForm]{main:companion} requires
+$\Delta\mid 1-X_pN$ for some polynomial $N$; reduction modulo $X_p$
+gives necessity, and $N=(1-\Delta)/X_p$ gives the converse. Thus
+$1-X_2-X_3$ fails this test for both primes, which rules out this
+particular finite transport; the two-prime specialization theorem
+\cite[Theorem~\CompFace]{main:companion} handles that example by a
+different argument.
+
+\subsection{Constant and variable weights}\label{main:twin}
+Both articles compute a transcendence degree by expressing the
+observations as affine functions of independent quantities. With
+constant weights and the inputs of~\cite{main:companion}, the matrix
+in this description can be chosen independently of the point in the
+cases proved there. With polynomial weights its rank can depend on the
+point, even through cancellation between two nonzero path weights,
+as in~\eqref{main:worked}. Here the independent quantities are values
+at a sufficiently large power of the point. The reduction modulo
+$\ell$ is used to prove their independence. Corollary~\ref{ext:lift}
+then lifts relations for the covered observations, and
+Remark~\ref{core:places} treats other contracting places.
+
+Neither article uses the other's main theorem. Tests (R1) and (R2)(b)
+fail when the reduced short weight $\bar A_c$ is constant, so they
+exclude equations whose weights are all constant. A constant long
+weight is allowed, as for $U$. Theorem~\ref{mixed:weights} treats both kinds of
+weights at the same point by adjoining a triangular system of
+constant equations. For these equations we take values only. Part (i)
+allows all positive exponents on the constant side and the exponents
+$q^i n$ with $i\ge0$, $(n,q)=1$ on the variable side, without a pivot
+assumption. For joint independence in part (ii) the constant weight
+operators must be distinct, though their reductions may coincide, and
+the variable equations must satisfy \eqref{main:pivot}. The constant
+labels satisfy $q\nmid n$ and the variable labels $(n,q)=1$.
+For $q=4$, the label $2$ is allowed only on the constant side in (ii).
+
+For example, take $q=2$, $\ell=3$ and
+\[
+ W_a(z)=\Theta_{0,1}(z)+aW_a(z^2)+W_a(z^6),\qquad
+ a=1,4,7,\ldots,\qquad W_a(0)=0 .
+\]
+The numbers $W_a(\alpha^n)$ for all these $a$ and all odd $n\ge1$
+are jointly algebraically independent with the values and derivatives
+of $U$ in Corollary~\ref{ex:universal} for this pair of bases.
+Indeed any finite sublist involves only finitely many distinct
+weight operators $a+V_3$, and Theorem~\ref{mixed:weights}(ii) applies.
+By parts (i) and (ii) of that theorem, in \eqref{main:worked} adjoining
+$W_1(\alpha)$ and $W_4(\alpha)$ raises the two ranks from $3$ and
+$2$ to $5$ and $4$, respectively. The cancellation at $-1/2$ persists.
+
+Our equations still require a common factor $q$ in the exponents of the substitutions.
+Even for constant weights the transcendence of $F_{2,3,5}(2/3)$, in the
+given complex embedding, remains open for the solution of
+$F_{2,3,5}(0)=0$ and
+$F_{2,3,5}-V_2F_{2,3,5}-V_3F_{2,3,5}-V_5F_{2,3,5}=z/(1-z)$.
+
+\paragraph{Use of AI and formal verification.}
+AI systems contributed to the mathematical arguments and to the text
+of this article, and a Lean formalization covers the \MainThm{} and
+Theorem~\ref{mixed:weights}. The
+\hyperref[verification]{note preceding the references} describes
+both, including the scope of the formalization.
+
+\subsection{Notation and terms}\label{main:notation}
+The following notation is used throughout.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+$K=\K\subset\C$ & the algebraic closure fixed in Section~\ref{main:sec}\\
+$E$ & a number field containing the data\\
+$V_d$ & $V_df(z)=f(z^d)$\\
+$\mathcal F_D$ & the family of normalized solutions of \eqref{main:general}
+(Section~\ref{main:sec}); not the family $\mathcal F$ of \cite{main:companion}\\
+$h(\cdot)$ & absolute logarithmic Weil height\\
+$H$ & a height or scale parameter\\
+\midrule
+$\theta$ & the Euler derivative $z\,d/dz$ (no subscript)\\
+$q$, $\ell$ & common factor of the substitutions, and a prime not dividing $q$\\
+$\Theta_{0,1}$ & $\Theta_{0,1}(z)=z/(1-z)$\\
+$C$, $\sigma$ & $C=\overline{\F}_\ell$, and $\sigma f(x)=f(x^q)$ in characteristic $\ell$\\
+$\jmath$ & a fixed embedding $K\to\overline{\Q}_\ell$\\
+\bottomrule
+\end{tabular}
+\end{center}
+We also use the following terms, defined where indicated.
+\begin{center}\small
+\begin{tabular}{@{}p{0.25\textwidth}p{0.70\textwidth}@{}}
+\toprule
+input & the rational term $g$ (or $R$) of an equation; in \cite{main:companion} the inputs are finite combinations of dilated seeds\\
+weight; short, long & a polynomial coefficient $a_d$; the weights of $z^q$ and $z^{q\ell}$\\
+letter, word & an integer $d$ such that $z^{qd}$ occurs with nonzero weight; a finite sequence of letters\\
+node & a parameter pair $(v,w)$; \emph{permitted} as in Section~\ref{main:eqsec}\\
+label & the exponent $n$ of an observation at $\alpha^n$, or at $x^n$\\
+vertex; pivot condition & a letter $d$ with $\nu(d)$ extremal; condition \eqref{main:pivot}\\
+orbit level & the iteration index $i$ at $\alpha^{q^i}$ in transport\\
+root depth & the least $j$ with $y^{q^j}=1$ when it exists (Section~\ref{loc:easy})\\
+Witt index & the coordinate number $s$, starting at zero\\
+tower, free root & the nonperiodic points above a cycle; a periodic root without zeros on its tower (Section~\ref{loc:easy})\\
+site & an integer $m$ prime to $q\ell$ at which reduced data are dilated by $x\mapsto x^m$ (Sections~\ref{loc:sec}--\ref{norm:sec})\\
+block, chain & a pair $(c,g)$ with its selected nodes; a block with a site and a basis index (Section~\ref{norm:sec})\\
+jet & the Taylor coefficients of $f(x\exp u)$ in $u$ up to a cutoff\\
+\bottomrule
+\end{tabular}
+\end{center}

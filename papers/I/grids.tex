@@ -1,0 +1,146 @@
+\paragraph{Finite regions of a lattice.}
+The denominator in \eqref{kernel} also determines which equations
+can survive after some translates have been omitted. Put
+$s(a)=\prod_{p\in S}p^{a_p}$, let $E_\Delta$ be the exponent support of
+$\Delta$, and write $\Delta=\sum_{e\in E_\Delta}\delta_e X^e$. Its constant
+term is nonzero. Put $R_\Delta=F_{\Delta B}\in K(z)$. A row at $a$
+is the affine equation
+\[
+  \sum_{e\in E_\Delta}\delta_e Y_{a+e}=R_\Delta(\alpha^{s(a)}),
+  \qquad Y_v=F_B(\alpha^{s(v)}).
+\]
+For a finite set $C\subset\N^S$ write
+$C\ominus E_\Delta=\{a\in\N^S:a+E_\Delta\subset C\}$.
+
+\begin{prop}[Convex regions and omitted columns]\label{grid:convex}
+Let $C$ contain every lattice point of its
+convex hull. Under \eqref{mark}, the rows at $C\ominus E_\Delta$ generate the entire relation
+ideal on $C$. The transcendence degree is $|C|-|C\ominus E_\Delta|$.
+For any $U\subset C$, let $H$ be the coefficient matrix of these rows
+restricted to columns in $C\setminus U$. Then
+\[
+  \tr_K K(Y_v:v\in U)=|U|-|C\ominus E_\Delta|+\operatorname{rank} H .
+\]
+The assertions hold also for functions. For values they hold at every
+contracting place of every nonzero algebraic $\alpha$ in each of
+the following cases: the support of $\Delta$ spans at most two
+dimensions, as when $F_B$ satisfies an equation as in Theorem~A(1);
+only the $\iota$-entry of $B$ is nonzero; $B$ satisfies the hypothesis
+of Theorem~\ref{thin}.
+\end{prop}
+\begin{proof}
+In the three cases for values the specialization theorems apply to
+the translates $X^vB$, $v\in C$. Their reduced denominators are those
+of $B$, so Corollary~\ref{twodirections} applies in the first case;
+by Proposition~\ref{diffspan} this case contains Theorem~A(1).
+In the second case the translates have polynomial right-hand sides,
+and Theorem~A(3) applies. In the third, finitely many translations do
+not change the limiting directions of the support, on which the
+hypothesis of Theorem~\ref{thin} depends.
+
+For germs take the scalar extension of the row space from $K$ to
+$K(z)$, using Theorem~\ref{main}(a). By \eqref{kernel} and the rank formula in the stated range, the coefficient polynomial
+of any affine relation is $Q\Delta$. If $Q\ne0$, its product with
+$\Delta$ has support with convex hull
+\[
+ \operatorname{conv}(\operatorname{supp} Q)+\operatorname{conv}(E_\Delta).
+\]
+Indeed a generic real linear functional has a unique largest term
+in each factor, so the coefficient at the sum of those two indices
+cannot cancel. The maxima add in every direction by continuity.
+If the product is supported in $C$, every translate $a+E_\Delta$ for
+$a\in\operatorname{supp} Q$ therefore lies in $C$. The converse
+is immediate. Multiplication by $\Delta$ is injective, so these rows
+are independent, and their constants are fixed by evaluation. To keep
+only $U$, the allowed row combinations are the left kernel of $H$.
+The affine ideal assertion of the rank theorem finishes the proof.
+\end{proof}
+
+For a box of positive side lengths $N_p$ this gives
+\[
+ \prod_p N_p-\prod_p\max(0,N_p-\deg_{X_p}\Delta).
+\]
+In particular a two by two box has rank three both for $1-X-Y$
+and for $(1-X)(1-Y)$, although only the second equation uses the
+opposite corner.
+
+\begin{cor}[The first $N$ powers]\label{firstpowers}
+Let $D=\max_{e\in E_\Delta}s(e)$ and $N\ge1$. In each case of
+Proposition~\ref{grid:convex}, the values $F_B(\alpha^n)$ with
+$1\le n\le N$ have transcendence degree
+\[
+                    N-\lfloor N/D\rfloor
+\]
+over $K$, and those with $D\nmid n$ form a transcendence basis. The
+equations
+\[
+ \sum_{e\in E_\Delta}\delta_eF_B\big(\alpha^{ns(e)}\big)=R_\Delta(\alpha^n),
+ \qquad 1\le n\le N/D,
+\]
+generate the ideal of relations among them. The same holds for the
+functions $F_B(z^n)$ over $\C(z)$. If $B$ has a single nonzero entry,
+at a seed $\Theta_{k,\chi}$, then adjoining the Euler or the ordinary
+derivatives through order $J$ at the same arguments multiplies the
+transcendence degree by $J+1$, and the entries with $D\nmid n$ still
+form a transcendence basis.
+\end{cor}
+\begin{proof}
+Enlarge $S$ by the primes up to $N$. This changes neither $B$ nor
+$\Delta$, and $n\mapsto\nu(n)$ identifies $\{1,\ldots,N\}$ with
+$C=\{a\in\N^S:s(a)\le N\}$, the set of lattice points of the region
+$\sum_pa_p\log p\le\log N$ in the nonnegative orthant. Since
+$s(a+e)=s(a)s(e)$, a point $a$ lies in $C\ominus E_\Delta$ exactly when
+$s(a)\le N/D$. Proposition~\ref{grid:convex} gives the transcendence
+degree and the ideal. Order the entries by their labels $n$. The row
+at $n\le N/D$ has its largest label at $Dn$, since $s$ is injective,
+and these labels are distinct. Solving the rows in increasing order of
+$n$ expresses each entry with $D\mid n$ affinely in entries with smaller
+labels, hence by induction in the entries with $D\nmid n$. There are
+$N-\lfloor N/D\rfloor$ of them, so they form a transcendence basis.
+For $\Delta=1$ we have $D=1$ and every value is algebraic.
+
+For derivatives, $\theta^jF_B$ has the symbol $B^{[j]}$ of
+Corollary~\ref{jetcor}. Its only entry lies at $\Theta_{k+j,\chi}$, and
+its reduced denominator $\tau^j\Delta$, where $\tau(X_p)=pX_p$, has the
+same support as $\Delta$. Apply Proposition~\ref{grid:convex} at each
+order. Distinct orders occupy distinct components of $\mathcal Q_S$,
+so the class ranks add. For the joint list, use Theorem~\ref{main}(a)
+for functions and, for values, Theorem~\ref{main}(b) under \eqref{mark},
+Corollary~\ref{twodirections} or Theorem~\ref{thin}, as appropriate.
+Indeed the least common multiple of the $\tau^j\Delta$ has support in
+the span of $E_\Delta$ by Lemma~\ref{width}, and the limiting support
+is unchanged by Euler differentiation and dilation. Hence the bases
+combine to give a transcendence basis. At each
+$n$ the change from ordinary to Euler derivatives through order $J$ is
+triangular with diagonal entries $\alpha^{nj}\ne0$ (or $z^{nj}$ for
+functions), so both lists generate the same field over any set of
+indices $n$.
+\end{proof}
+
+For example, let $F_{2,15}(0)=0$ and
+\[
+ F_{2,15}(z)=\frac z{1-z}+F_{2,15}(z^2)+F_{2,15}(z^{15}).
+\]
+Here $\Delta=1-X_2-X_3X_5$ and $D=15$. The exponent vectors $(1,0,0)$
+and $(0,1,1)$ span a plane, and Theorem~A(1) applies. Thus at every
+contracting place of every nonzero algebraic $\alpha$ the first
+hundred values $F_{2,15}(\alpha^n)$ have transcendence degree $94$, and with
+the derivatives through order $J$ the degree is $94(J+1)$. Taking
+finite initial segments, the values and all derivatives at the powers
+$\alpha^n$ with $15\nmid n$ are jointly algebraically independent.
+
+The bases $6$, $10$ and $15$ give the same count by a different
+criterion. Let $F_{6,10,15}(0)=0$ and
+\[
+ F_{6,10,15}(z)=\frac z{1-z}+F_{6,10,15}(z^6)+F_{6,10,15}(z^{10})+F_{6,10,15}(z^{15}).
+\]
+Now $\Delta=1-X_2X_3-X_2X_5-X_3X_5$, again $D=15$, and the first hundred
+values again have transcendence degree $94$ at every contracting place.
+The exponent vectors $(1,1,0)$, $(1,0,1)$ and $(0,1,1)$ span $\Q^3$, so
+neither Theorem~A(1) nor Corollary~\ref{twodirections} applies, and by
+Proposition~\ref{orbitcriterion} no monoid of multiplicative rank two
+makes the dilates of $F_{6,10,15}$ algebraically dependent. The supported
+dilations are $6^a10^b15^c=2^{a+b}3^{a+c}5^{b+c}$. Their limiting prime
+shares with vanishing share of $2$ reduce to the single direction of
+$15$, so the support has a finite trace at $2$, and the specialization
+comes from Corollary~\ref{steps}.

@@ -1,0 +1,106 @@
+\subsection{Simultaneous rotations and dilations}
+For prime valuations the rank in \hyperref[valrank]{Theorem~B} can be
+counted explicitly even when the orders of the rotations share
+prime factors with the dilations.
+
+\begin{cor}[Rotations and dilations]\label{valrotations}
+Let $L,M\ge1$ and let $S$ be a finite prime set containing the
+prime divisors of $L$. Let $\mathcal E\subset\N^S$ be finite, nonempty
+and closed under coordinatewise decrease. Put
+\[
+ \Phi_\beta(z)=\sum_{n\ge1}\prod_{p:\beta_p>0}\nu_p(n)^{\beta_p}z^n,
+ \qquad c_p=\nu_p(L),\quad e_p=\nu_p(M),
+\]
+\[
+ M_0=M/\prod_{p\in S}p^{e_p},\qquad
+ K_p=p^{e_p}+c_p\varphi(p^{e_p}),\qquad \varphi(1)=1.
+\]
+For $\alpha$ as in \hyperref[valrank]{Theorem~B},
+\[
+ \tr_K K\big(\Phi_\beta(\zeta\alpha^m):
+ 0\ne\beta\in\mathcal E,\ m\mid L,\ \zeta^M=1\big)
+ =M_0\sum_{0\ne\beta\in\mathcal E}\prod_{p\in S:\beta_p=0}K_p .
+\]
+\end{cor}
+\begin{proof}
+Include $\beta=0$, which adds only algebraic values. For fixed
+$\beta$ and $m$, Fourier inversion in $\zeta$ is an invertible linear
+change over $K$ from the values at the points $\zeta\alpha^m$ to the
+values of the series with weights
+\[
+ w_{\beta,m,r}(n)={\bf1}_{m\mid n,\ n/m\equiv r\bmod M}
+ \prod_{p:\beta_p>0}(\nu_p(n)-\nu_p(m))^{\beta_p},\qquad r\in\Z/M .
+\]
+Write $m=\prod_pp^{i_p}$ with $0\le i_p\le c_p$. Since $m/p^{i_p}$ is
+a unit modulo $p^{e_p}$, the condition on $n$ is the conjunction of
+the local conditions $p^{i_p}\mid n$, $n/p^{i_p}\equiv r_p\bmod
+p^{e_p}$ for $p\in S$ and of a congruence modulo $M_0$. As $r$ varies,
+the residues $r_p$ and the residue modulo $M_0$ vary independently.
+
+Fix $p$ and write $c=c_p$, $e=e_p$. The \emph{cells} at $p$ are the
+sets
+\[
+ \begin{aligned}
+ &\{n:\nu_p(n)=i,\ n/p^i\equiv u\bmod p^e\}
+   &&(0\le i<c,\ u\in(\Z/p^e)^\times),\\
+ &\{n:p^c\mid n,\ n/p^c\equiv\varrho\bmod p^e\}
+   &&(\varrho\in\Z/p^e).
+ \end{aligned}
+\]
+They partition the positive integers, and there are
+$c\varphi(p^e)+p^e=K_p$ of them. Call $i$ the level of a cell of the
+first kind and $c$ the level of a cell of the second kind. On every
+cell except the \emph{zero cell} $\varrho=0$ the exponent $\nu_p(n)$
+is constant. On the zero cell it takes every value at least $c+e$.
+A local condition is a union of cells. Indeed, on a cell of level $i$
+we have $p^{i_p}\nmid n$ if $i_p>i$, and otherwise
+$n/p^{i_p}=p^{i-i_p}(n/p^i)$ has a residue modulo $p^e$ fixed by the
+cell. Conversely every cell is a local condition, except that for
+$e=0$ the cell $\nu_p(n)=i<c$ is the difference of the conditions
+$p^i\mid n$ and $p^{i+1}\mid n$.
+
+A \emph{product cell} $\Gamma$ is the intersection of one cell at each $p\in S$
+with one residue class modulo $M_0$. There are $M_0\prod_pK_p$ product cells.
+Let $F(\Gamma)$ be the set of $p$ whose cell in $\Gamma$ is the zero
+cell, and put $y_p=\nu_p(n)-c_p$. By the preceding paragraph, on each
+product cell every weight $w_{\beta,m,r}$ is a polynomial in the $y_p$ with
+$p\in F(\Gamma)$. Its monomials $y^\gamma$ satisfy $\gamma\le\beta$,
+hence $\gamma\in\mathcal E$ by downward closure. Conversely, for
+$\gamma\in\mathcal E$ with $\operatorname{supp}\gamma\subseteq
+F(\Gamma)$, the function ${\bf1}_\Gamma y^\gamma$ is a combination of
+the weights $w_{\gamma,m,r}$. Take $i_p=c_p$ and $r_p=0$ on
+$\operatorname{supp}\gamma$, and realize the cell of $\Gamma$ at every
+other prime by one local condition or a difference of two. Thus the
+span of all the weights is the direct sum over the product cells of
+${\bf1}_\Gamma$ times the polynomials in $(y_p)_{p\in F(\Gamma)}$ whose
+exponents lie in $\mathcal E$.
+
+Each product cell is a union of residue classes modulo $LM$, and $\nu_p(LM)=c_p+e_p$.
+On each such class the free exponents of the
+\hyperref[valperiod]{periodicity test} are the $\nu_p$ with
+$p\in F(\Gamma)$, and they take all values at least $c_p+e_p$
+independently. Hence a combination is periodic exactly when its
+polynomial on each product cell is constant, and the rank modulo periodic
+weights is
+\[
+ \sum_\Gamma\#\{0\ne\gamma\in\mathcal E:
+   \operatorname{supp}\gamma\subseteq F(\Gamma)\}
+ =M_0\sum_{0\ne\gamma\in\mathcal E}\prod_{p\in S:\gamma_p=0}K_p .
+\]
+Indeed a product cell with $F(\Gamma)\supseteq\operatorname{supp}\gamma$ has
+the zero cell at each $p\in\operatorname{supp}\gamma$ and any of the
+$K_p$ cells at the other primes. Theorem~B gives the result.
+\end{proof}
+By Corollary~\ref{valfinite} the formula also holds for $\alpha\in K^\times$
+at any finite place with $|\alpha|_v<1$. Fourier inversion takes
+place over $K$ even when the residue characteristic divides $M$.
+
+For the box $0\le\beta_p\le D_p$ this is
+$M_0(\prod_p(K_p+D_p)-\prod_p K_p)$, with products over $S$.
+For rotations alone ($L=1$) it reduces to
+\[
+ M\left(\prod_{p\in S}(1+D_p/p^{\nu_p(M)})-1\right).
+\]
+For $S=\{2,3,5\}$, $D_p=1$ for every $p$, $L=30$ and $M=2$,
+there are $7\cdot8\cdot2=112$ entries. Since $(K_2,K_3,K_5)=(3,2,2)$,
+their rank is $4\cdot3\cdot3-3\cdot2\cdot2=24$.

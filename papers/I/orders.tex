@@ -1,0 +1,753 @@
+\section{Order of contact for a fixed list}\label{ordersec}
+
+The auxiliary polynomial in Section~\ref{pointsec} is chosen before
+we know which Taylor coefficient will be its first nonzero one.
+A bound linear in its degree in $z$ lets us protect an entire interval
+of possible indices. Rotating by a root of unity of order $p^n$
+removes the terms whose dilation is divisible by $p^n$. The increments
+that remain need not all be rational. We first separate the subspace
+where they are rational, then use independent rotated copies on the
+other part.
+
+Write $w=\operatorname{ord}_0 P(z,\mathbf f(z))$, with $w=\infty$ for
+the zero series. We fix the list and the degree $d$ in its entries
+before letting the degree in $z$ grow.
+
+\begin{thm}[Order of contact]
+Fix a list\label{fixedorder} $\mathbf f$ of functions $F_B$ whose classes in $\mathcal Q_S$
+are independent. For each $d\ge0$ there is $C_d$ such that
+\[
+  \operatorname{ord}_0 P(z,\mathbf f(z))\le C_d(H+1)
+\]
+for every $H\ge0$ and every nonzero $P\in K[z,\mathbf U]$ of $z$-degree
+at most $H$ and total $\mathbf U$-degree at most $d$. The constant $C_d$
+depends only on $S$, on the chosen representatives $B$ of the list,
+including their polynomial parts, and on $d$; it does not depend on $H$
+or on the coefficients of $P$.
+\end{thm}
+
+The empty list and $d=0$ give the elementary bound $H$.
+
+Since the estimate is uniform over the coefficients of $P$, it
+applies to the particular polynomial selected by divisibility
+in Section~\ref{pointsec}. The proof uses the description of rational functions in
+Section~\ref{normal}. We first treat the classes fixed by rotations
+of prime power order. Their increments are rational, which allows us
+to eliminate the variables of largest growth. For the other classes,
+differences of suitably chosen rotations reduce the number of primes
+in the denominator. The degree of a rational function below is the
+larger of its reduced numerator and denominator degrees.
+
+\paragraph{Structure of the proof.} The statements below are used in
+the following order; each line lists what its proof uses besides
+Section~\ref{normal}.
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Statement & Content & Uses\\
+\midrule
+Section~\ref{rotinv} & (F1)--(F3) on increments and on $I_p$ & Lemma~\ref{seed}\\
+Lemma~\ref{edgedetection} & a coefficient near the edge of the support & slopes of Section~\ref{detect}\\
+Lemma~\ref{polecheck} & poles of a rational increment & Lemma~\ref{seed}\\
+Lemma~\ref{incrementtests} & increments at positive slope & Lemmas~\ref{edgedetection}, \ref{polecheck}\\
+Lemma~\ref{onestepfixed} & one elimination step on $I_p$ & Lemma~\ref{incrementtests} if $\sigma>0$\\
+Proposition~\ref{fixedspace} & Theorem~\ref{fixedorder} on $I_p$ & Lemma~\ref{onestepfixed}\\
+Lemma~\ref{stab} & unions of subspaces stabilize & none\\
+Lemma~\ref{rotcopies} & independent rotated copies & Lemma~\ref{stab}\\
+Lemma~\ref{simelim} & simultaneous elimination & none\\
+Lemma~\ref{rotatedelim} & orders after rotation & Lemma~\ref{simelim}\\
+Theorem~\ref{fixedorder} & induction on $|T|$ & Proposition~\ref{fixedspace}, Lemmas~\ref{rotcopies}, \ref{rotatedelim}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Rotation invariants}\label{rotinv}
+
+Let $T\subset S$ be the set of variables allowed in reduced denominators.
+Numerators and seed conductors may still use all of $S$. Write $\mathcal Q_T$
+for this subspace of classes. Fix $p\in T$, put $T'=T\setminus\{p\}$,
+put $\Gamma_n=\mu_{p^n}$, and let $\Gamma=\bigcup_{n\ge1}\Gamma_n$ act by
+$g_\xi f(z)=f(\xi z)$. Write $\Delta_\xi=g_\xi-1$.
+By the rationality criterion of Section~\ref{normal}, the zero class
+consists precisely of rational functions in this family. The
+$X_p$-section of index $a$ of a symbol collects its terms of
+operator index $(a,\mathbf b)$, that is, of dilations $s$ with
+$\nu_p(s)=a$. Let $I_p\subset\mathcal Q_T$ be the subspace of classes
+fixed by $\Gamma$. We use three facts.
+\begin{enumerate}\renewcommand{\labelenumi}{(F\arabic{enumi})}
+\item $\Delta_\xi\mathcal Q_T\subset\mathcal Q_{T'}$ for $\xi\in\Gamma$,
+and $\mathcal Q_{T'}$ is stable under $\Gamma$. For $\xi^{p^n}=1$ only the
+sections of index $a<n$ contribute to the increment, and the reduced
+denominators of a filtered section divide products of twists
+$D_0(\lambda X)$, $\lambda$ a vector of roots of unity, of the
+restrictions $D_0=D|_{X_p=0}$ of the given reduced denominators $D$.
+\item $I_p$ consists precisely of the classes whose every $X_p$-section
+is polynomial in the remaining variables. Equivalently, each reduced
+denominator, normalized at the origin, restricts to $1$ at $X_p=0$.
+\item $I_p\cap\mathcal Q_{T'}=0$.
+\end{enumerate}
+
+\emph{Proof of~(F1).} For $\xi^{p^n}=1$ only sections of operator index
+$a=\nu_p(s)<n$ can change, since $\xi^s=1$ when $p^n\mid s$. Each such
+section is rational in the remaining variables, with denominators
+involving only $T'$. Indeed, write $N/D=\sum_a C_a X_p^a$ and
+$D=\sum_i D_i X_p^i$, so $D_0=D|_{X_p=0}$. The recurrence
+$D_0 C_a=N_a-\sum_{1\le i\le a}D_iC_{a-i}$ puts $D_0^{a+1}C_a$ in the
+polynomial ring. The residue of the remaining dilation modulo $p^n$ is
+periodic in each exponent. Split the other exponents into residue
+classes modulo the respective orders of the primes in
+$(\Z/p^n\Z)^\times$. On a residue box $b_j\equiv t_j\bmod e_j$ the
+projector on the remaining variables is
+\[
+ \prod_{j\ne p}\left(\frac1{e_j}\sum_{\omega^{e_j}=1}
+            \omega^{-t_j}[X_j\mapsto\omega X_j]\right),
+\]
+a finite linear combination of substitutions $X_j\mapsto\lambda_jX_j$
+by roots of unity in $K$. So no new denominator variable occurs, and
+only twists of $D_0$ occur in the denominator of a filtered section.
+On a given part the seed $\Theta(t)$ is replaced by
+$\Theta(\xi^s t)-\Theta(t)$ with a constant phase. For $\iota$ this is
+a scalar multiple of $\iota$. For a dense seed the positive
+coefficients are powers times periodic functions of period dividing
+the product of its conductor and $p^n$. The character expansion uses
+only primes of $S$, and each extra dilation multiplies the filtered
+section by a monomial. Fourier filtering and the seed expansion in
+Lemma~\ref{seed} therefore show that $\Delta_\xi\mathcal Q_T\subset
+\mathcal Q_{T'}$. For a class of $\mathcal Q_{T'}$ the restrictions
+$D_0$ are the denominators themselves, so its increments have
+denominators in $T'$, and $g_\xi=1+\Delta_\xi$ preserves
+$\mathcal Q_{T'}$.
+
+\emph{Proof of~(F2).} If every section is polynomial, the sections of
+index $a<n$ of the increment are finite sums of dilated seeds, so each
+increment is rational. Conversely let $\pi_n$ average over
+$\mu_{p^n}$. For $a<n$ it kills the $\iota$ term and moves a term of
+$\Theta_{k,\chi}$ to index $n$ with factor $(p^k\chi(p))^{n-a}$, by
+retaining only multiples of $p^n$ in the power series, so $1-\pi_n$
+preserves every operator section below $n$. The factor is zero if $p$
+divides the conductor. For an invariant class
+$(1-\pi_n)F=-p^{-n}\sum_{\xi\in\mu_{p^n}}\Delta_\xi F$ is rational and
+hence has only polynomial entries by the rationality criterion. Taking
+$n>a$ proves that the section of index $a$ is polynomial.
+
+For the second description, if the normalized reduced denominator $D$
+restricts to $1$ at $X_p=0$, then $D=1-X_pD'$ with $D'$ polynomial, and
+the geometric expansion of $1/D$ has polynomial $X_p$-sections.
+Conversely, polynomial $X_p$-sections give finite support below every
+bound for the weight $a\mapsto a_p$. The lowest-weight part of $D$ is
+$D_0$, and the \hyperref[minweight]{minimum-weight argument} makes it
+constant, hence equal to $1$.
+
+\emph{Proof of~(F3).} A vector with denominators in $T'$ has only
+finitely many $X_p$-sections. If its class is fixed, these sections are
+polynomial by~(F2), so the vector is polynomial and its class is zero.
+
+For example, for $G$ of \eqref{pas} and $p=2$, the $a$th section is
+$(1-X_3)^{-a-1}$, whereas for the symbol $1/((1-X_2)(1-X_3))$ all
+sections are $(1-X_3)^{-1}$. In both examples the variable $X_2$
+disappears from the denominator.
+
+\subsection{Detecting a section at the largest growth rate}\label{detect}
+
+We first prove the theorem for classes in the fixed space.
+\begin{prop}[The subspace fixed by rotations]\label{fixedspace}
+Let $p\in T$. The bound of Theorem~\ref{fixedorder} holds for every list
+whose classes are independent and lie in $I_p$, with $C_d$ depending only
+on $S$, the representatives of the list and $d$.
+\end{prop}
+The proof occupies the rest of this subsection and the next. Write an operator
+index as $(a,\mathbf b)$ with first variable $X_p$, and put
+$L(\mathbf b)=\sum_{j\ne p}b_j\log j$. For the denominators of the
+list take the largest slope
+\[
+ \sigma=\max L(\mathbf b)/a,\qquad \beta=p\exp(\sigma),
+\]
+over nonconstant denominator monomials. They all have $a>0$.
+A nonzero class has a nonconstant denominator in at least one entry.
+There are only finitely many reduced denominators up to normalization,
+since each divides a fixed common denominator. The largest slope of
+a product is the larger of the two slopes, by multiplication of the
+leading forms for $L(\mathbf b)-\sigma a$. Combinations of smaller
+slope therefore form a subspace, including zero: a sum uses a
+denominator dividing the product, and no factor of a smaller-slope
+product can have larger slope. Choose a basis $\mathbf y$ of
+it and complete with $\mathbf f_*$, so every nonzero combination of
+$\mathbf f_*$ has slope $\sigma$. Repeating
+on the smaller space terminates by dimension. A constant change of basis preserves
+the desired estimate.
+
+Two maximizing pairs $(a,\mathbf b),(a',\mathbf b')$ give
+$\prod_{j\ne p}j^{a'b_j}=\prod_{j\ne p}j^{ab'_j}$.
+Unique factorization gives $\mathbf b/a=\mathbf b'/a'$.
+Call this vector $\mathbf v$. On the support of any entry we have
+the \emph{support estimate}
+\begin{equation*}\tag{SE}\label{supportest}
+ \|\mathbf b-a\mathbf v\|\ll 1+\sigma a-L(\mathbf b)+C
+\end{equation*}
+with a fixed sufficiently large $C$. Indeed, write
+$\operatorname{dist}(a,\mathbf b)=\|\mathbf b-a\mathbf v\|$ and
+$\operatorname{def}(a,\mathbf b)=\sigma a-L(\mathbf b)$. The defect is
+linear and the distance is subadditive. On each nonconstant
+denominator monomial the defect is nonnegative, and it vanishes only
+on the maximizing monomials, where $\mathbf b=a\mathbf v$ and the
+distance vanishes too. As there are finitely many such monomials, some
+$\kappa$ satisfies $\operatorname{dist}\le\kappa\operatorname{def}$
+on all of them. The expansion $1/D=\sum_{k\ge0}(1-D)^k$ of a reduced
+denominator, normalized by $D(0)=1$, has its support in the sums of
+such monomials. Hence $\operatorname{dist}\le\kappa\operatorname{def}$
+on the support of $1/D$. A numerator translates the support by
+finitely many vectors, which changes distance and defect by bounded
+amounts, and this gives~\eqref{supportest}. At fixed $a$, the slice where
+$\lfloor C+\sigma a-L(\mathbf b)\rfloor=j$ has $O((1+j)^{|S|})$
+terms of dilation at most $e^{C+1}\beta^a e^{-j}$. Summing first on $j$
+and then on $a<n$ shows that the increments for $\xi\in\mu_{p^n}$
+have degrees $O(\beta^n)$, since each dilated rational seed costs $O(s)$.
+If $\mathbf y$ is nonempty, repeat this count for its own largest
+slope $\sigma_0<\sigma$ and its own maximizing direction. It gives
+degrees $O(\beta_0^n)$ for the slow increments, where
+$\beta_0=p\exp(\sigma_0)<\beta$. For an empty slow list take any $1<\beta_0<\beta$.
+The same estimates hold for the common denominator and all cleared
+numerators in either list, by taking a product of the finitely many
+reduced denominators. These denominators are units at zero. In
+particular every index $(a,\mathbf b)$ in the support with bounded
+$n-a$ and bounded defect $\sigma a-L(\mathbf b)$ lies within bounded
+distance of $(n,n\mathbf v)$.
+
+We first locate a nonzero coefficient in the operator variables.
+The passage to poles in the variable $z$ comes later.
+
+\begin{lem}[Detection near an extreme ray]\label{edgedetection}
+There are integers $J,n_0\ge1$, depending only on $p$ and on the list
+$\mathbf f_*$, such that for every $n\ge n_0$ every nonzero combination of
+$\mathbf f_*$ has an operator coefficient different from zero at some index
+$(a,\mathbf b)$ with
+\[
+ n-J\le a<n,\qquad \|\mathbf b-n\mathbf v\|\le J .
+\]
+\end{lem}
+\begin{proof}
+The entries of all combinations have reduced denominators dividing a
+fixed common denominator, hence finitely many up to normalization, and
+numerators of degree bounded in terms of the list. All bounds below
+depend only on these finitely many denominators and on that degree
+bound, not on the combination.
+Choose a reduced entry $N/D$ attaining the slope, put $x=X_p$ and
+denote the remaining variables by $Y$. By taking the resultant in
+$x$ we have
+\[
+ A N+C D=R(Y)\ne0
+\]
+with polynomial coefficients of uniformly bounded degrees, since
+$N,D$ are coprime over $K(Y)$ and the Sylvester matrix and its
+cofactors have bounded size and entry degrees. For $N$ independent
+of $x$ take $A=1,C=0,R=N$.
+
+Give $x^aY^{\mathbf b}$ weight $L(\mathbf b)-\sigma a$.
+The weight-zero part of $D$ has the form $D_e(x^{v_0}Y^{\mathbf u})$
+where $(v_0,\mathbf u)$ is the primitive integral generator of the
+maximum ray, $D_e(0)=1$ and $m=\deg D_e>0$. This includes $(1,\mathbf0)$
+at slope zero. The top part of $R$ is a single monomial
+$rY^{\mathbf e}$, by unique factorization of integers.
+In the identity
+\[
+ A(N/D)+C=R/D
+\]
+the part on the right of that same weight is exactly
+$rY^{\mathbf e}/D_e(x^{v_0}Y^{\mathbf u})$: the geometric expansion in
+$x$ is finite at each $x$-degree, and every use of a term of $D$
+off the ray strictly lowers the weight. For $\ell v_0>\deg_x C$ we get
+\[
+ [x^{\ell v_0}Y^{\mathbf e+\ell\mathbf u}]\big(A(N/D)\big)
+   =r[T^\ell](1/D_e(T)).
+\]
+No run of $m$ consecutive coefficients of $1/D_e$ can vanish,
+since its recurrence would then make it polynomial. The $mv_0$
+consecutive integers $n-mv_0,\ldots,n-1$ contain exactly $m$ multiples
+$\ell v_0$, for $m$ consecutive values of $\ell$; this holds whether or
+not $v_0$ divides $n$. For large $n$
+we can therefore choose $\ell$ with $1\le n-\ell v_0\le mv_0$ for which
+the displayed coefficient is nonzero. Subtract from
+$(\ell v_0,\mathbf e+\ell\mathbf u)$ the exponent of a contributing
+monomial of $A$ to obtain an occupied index of $N/D$. Its distance
+from $(n,n\mathbf v)$ is uniformly bounded, since
+$\mathbf u=v_0\mathbf v$, the denominator choices are finite and the
+degrees of $A,C,R$ are uniformly bounded. If $c$ bounds $\deg_xC$ for
+all combinations and $m,v_0$ are maximal over the finitely many
+denominators, then $n_0=c+(m+1)v_0+1$ is admissible.
+\end{proof}
+
+\begin{principle}[Reading a rational increment]\label{polecheck}
+Let $R(0)=0$ be rational with finite poles only at roots of unity.
+Take an alphabet containing the prime divisors of the orders of
+the poles and of all positive exponents of the polynomial part at
+infinity. In the unique finite seed expansion of Lemma~\ref{seed},
+each nonzero $\Theta_{k,\chi}$-term of dilation $s$
+requires a pole whose order as a root of unity is divisible by $s$.
+The $\iota$-terms are exactly the positive-degree monomials of the
+polynomial part at infinity.
+\end{principle}
+\begin{proof}
+Normalize each partial fraction by subtracting its value at zero.
+At a root $\omega$ of order $b$, a term in $(1-z/\omega)^{-k}$
+has coefficient at $n>0$ equal to
+$\binom{n+k-1}{k-1}\omega^{-n}$. On the stratum $(n,b)=d$ write
+$n=dy$. Expand in characters on the units modulo $b/d$, as in
+Lemma~\ref{seed}. For a primitive conductor $f\mid b/d$ the extra
+exclusions use squarefree $l\mid b/d$ prime to $f$, so the
+dilations are $dl\mid b$. No finite prefix was changed at positive
+indices, because $\Theta_{0,\chi}$ has numerator degree at most its period
+over one minus the corresponding power of $z$, and applying
+$z\,d/dz$ preserves boundedness at infinity. The remaining
+positive powers of $z$ give the stated $\iota$-terms. If two finite
+seed expansions of $R$ use alphabets $S_1$ and $S_2$ and finite sets of
+seeds, both are expansions over $S_1\cup S_2$ with the union of the seed
+sets. By the injectivity in Lemma~\ref{seed} over $S_1\cup S_2$ they
+coincide term by term, so the restrictions just proved hold for every
+finite seed expansion.
+\end{proof}
+
+The pole test applies to the poles remaining after addition.
+Even at a fixed $p$-level several dilations can cancel. For example,
+take $q\ne p$ prime and $s=(pq)^a$, and recall $\Theta_{0,1}(z)=z/(1-z)$. The terms of
+$p$-level $a$ in $(1-qV_q)(1-V_pV_q)^{-1}\Theta_{0,1}$ give
+$\Theta_{0,1}(z^s)-q\Theta_{0,1}(z^{qs})$. At every $\omega^s=1$ the two principal
+parts in $z/\omega-1$ have opposite coefficients $-1/s$ and $1/s$.
+For elimination we shall compare the full principal parts on a fibre.
+
+\begin{lem}[Increments at positive slope]\label{incrementtests}
+Suppose $\sigma>0$. There is a $\delta>0$ such that for all
+sufficiently large $n$ and every $\xi$ of order $p^n$, an identity
+\[
+  \sum_{i>0} A_i(z)\Delta_\xi f_{*,i}=A_0(z),
+  \qquad A_i\in K[z],\quad \deg A_i<\delta \beta^n\quad(i\ge0),
+\]
+forces all $A_i$ to vanish.
+\end{lem}
+\begin{proof}
+Truncate each $f_{*,i}$ to the operator indices $a<n$, keeping
+whole seeds at those indices. This is a finite sum by invariance
+and has the same increments under $\mu_{p^n}$ as $f_{*,i}$. Take
+integers $J\ge1$ as in Lemma~\ref{edgedetection} (using the maximum
+norm) and $c\ge0$ bounding all conductor valuations.
+
+Let $\mathcal I_n$ list the triples $(s,k,\chi)$ for which
+$\Theta_{k,\chi}(z^s)$ occurs in at least one truncation. For a root
+of unity $\omega$ write $o(\omega)$ for its order. After rotation
+by $\tau$, every term with a pole at $\omega$ has its triple in
+\[
+ \mathcal C_n(\omega,\tau)=
+ \{(s,k,\chi)\in\mathcal I_n:
+       o(\tau\omega)\mid s\,\operatorname{cond}(\chi)\}.
+\]
+Indeed the periodic formula for $\Theta_{0,\chi}$ gives this restriction,
+and applying $z\,d/dz$ introduces no new finite poles. For an
+increment we use both $\tau=1$ and $\tau=\xi$.
+
+Suppose such an identity holds with some $A_i\ne0$ for $i>0$.
+Write $P_+=\{j\ne p:v_j>0\}$, where $j$ ranges over $S$.
+Set
+\[
+ m_j=\lceil nv_j-J\rceil\quad(j\in P_+),\qquad
+ Q=\prod_{j\in P_+} j^{m_j}.
+\]
+Every index detected by Lemma~\ref{edgedetection} has dilation
+divisible by $Q$. We shall exclude such indices for each constant
+row $([z^k]A_i)_{i>0}$ separately.
+
+The choices below are uniform in the coefficients of the putative
+identity. First $J,c$ and the support bound determine $J'$ and $\rho$.
+The cutoff $\rho \beta^n/2$ then determines $J''$ and $\rho'$ in step 3.
+We may therefore take any fixed $0<\delta<\min(\rho/2,\rho')$ before
+testing an identity at large $n$. Step 2 uses the principal part of
+the sum, and step 3 compares its polynomial part at infinity.
+\emph{1. Location of the contributors.}
+Take $C_1\ge0$ such that $L(\mathbf b)\le \sigma a+C_1$ on the
+support, and put $C_2=(J+c)\sum_{j\in P_+}\log j$.
+If $Q\mid o(\omega)$, every triple in either candidate set has
+$b_j\ge m_j-c$ for every $j\in P_+$, since rotation preserves
+the prime-to-$p$ part of the order. The same inequalities hold
+for an $\iota$-term of exponent divisible by $Q$. Thus
+\[
+ n\sigma-C_2\le L(\mathbf b)\le \sigma a+C_1 .
+\]
+Choose an integer $J'\ge J$ with $\sigma J'\ge C_1+C_2$.
+Every such contributor has $a\ge n-J'$ and hence dilation
+divisible by
+\[
+ s_*=p^{n-J'}\prod_{j\in P_+} j^{m_j-c-1}
+ \ \ge\ \rho \beta^n,\qquad
+ \rho=p^{-J'}\prod_{j\in P_+}j^{-J-c-1}.
+\]
+For large $n$ all exponents in $s_*$ are nonnegative. We take
+$\delta<\rho/2$, with one further restriction in step~3.
+
+\emph{2. Principal parts on a fibre.}
+Let $\zeta$ have order divisible by $Q$ and put $w=\zeta^{s_*}$.
+The fibre over $w$ consists of $s_*$ distinct points $\zeta\eta$,
+$\eta^{s_*}=1$. The loss of one power at each $j\in P_+$ in $s_*$
+ensures that the $j$-part of the order of $\eta$ is strictly less
+than that of $\zeta$, so all orders on the fibre are divisible
+by $Q$. So are the orders of the rotated points $\tau\zeta\eta$,
+since $\tau$ has $p$-power order and $p\nmid Q$.
+The candidate sets are therefore the same throughout the fibre, for
+$\tau=1$ and for $\tau=\xi$. Indeed let $(s,k,\chi)\in\mathcal I_n$ and
+$e=s\operatorname{cond}(\chi)$. If $s_*\mid s$ then
+$(\tau\zeta\eta)^e=(\tau\zeta)^e$, so the triple belongs to
+$\mathcal C_n(\zeta\eta,\tau)$ exactly when it belongs to
+$\mathcal C_n(\zeta,\tau)$. If $s_*\nmid s$, step~1, applied at each
+point of the fibre, shows that the triple belongs to no candidate set
+there. All those summands are
+rational functions of $z^{s_*}$, with argument
+$\tau^s(z^{s_*})^{s/s_*}$. The other summands are regular throughout.
+
+Use $u=z^{s_*}-w$ as local parameter at each point of the fibre.
+The principal parts of the increments have the form
+$\sum_{\nu=1}^m c_{i,\nu}u^{-\nu}$ with the same coefficients at
+every point. Here $m$ is the maximum actual pole multiplicity after
+addition, and we may skip a regular fibre. Put
+$D_\nu(z)=\sum_{i>0} c_{i,\nu}A_i(z)$. The identity implies that
+$\sum_\nu D_\nu(z)u^{-\nu}$ is regular on the fibre. Multiplying
+by $u^m$ and evaluating gives $s_*$ distinct zeros of $D_m$.
+Since $\deg D_m<\delta \beta^n<s_*$, we have $D_m=0$ identically.
+This removes its entire term, including all lower polar
+coefficients arising from variation of $A_i$ on the local branch.
+Descending gives $D_\nu=0$ for every $\nu$. To recover the constant
+rows, put $F_k=\sum_{i>0}([z^k]A_i)f_{*,i}$ for each $k$. The
+coefficient of $u^{-\nu}$ in $\Delta_\xi F_k$ is
+$\sum_{i>0}([z^k]A_i)c_{i,\nu}=[z^k]D_\nu=0$. Thus every
+$\Delta_\xi F_k$ is regular at every root of unity whose order
+is divisible by $Q$.
+
+\emph{3. Exclusion of polynomial terms.}
+An $\iota$-term of exponent $s$ divisible by $Q$ has $s\ge s_*$.
+To control possible interference, consider all $\iota$-exponents
+$s'=p^a\prod_{j\ne p}j^{b_j}\ge s_*/2$ in the truncations.
+They satisfy
+\[
+ (n-a)\log \beta+\sigma a-L(\mathbf b)
+     =\log(\beta^n/s')\le\log(2/\rho).
+\]
+Since $a<n$ and $\sigma a-L(\mathbf b)\ge-C_1$, both $n-a$
+and the defect are bounded above. The support
+estimate~\eqref{supportest} therefore gives a fixed integer $J''$ such
+that $a\ge n-J''$ and $b_j\ge nv_j-J''$ for $j\in P_+$.
+All these exponents are multiples of
+\[
+ p^{n-J''}\prod_{j\in P_+}j^{\lceil nv_j-J''\rceil}
+ \ \ge\ \rho' \beta^n,\qquad \rho'=p^{-J''}\prod_{j\in P_+}j^{-J''}.
+\]
+Take also $\delta<\rho'$. The intervals $[s',s'+\delta \beta^n)$ for
+distinct such exponents are disjoint. Exponents below $s_*/2$
+cannot reach $s$ after multiplication by any $A_i$.
+Dense seeds are bounded at infinity, so their products with $A_i$
+have polynomial parts of degree $<\delta \beta^n$, as does $A_0$.
+Comparing the polynomial parts at infinity in the interval
+$[s,s+\delta \beta^n)$ now shows that each constant row gives an
+increment with zero coefficient at $s$ in its polynomial part.
+
+Fix a coefficient vector just obtained and denote the corresponding
+constant combination, truncated at $a<n$, by $F$. It has the same
+increment as the full combination, since the omitted terms are fixed.
+The preceding exclusions concern $\Delta_\xi F$. To transfer them
+to the sections of $F$, use the identity
+\[
+ (1-\pi_n)F=-\frac1{p^n}\sum_{h=1}^{p^n-1}
+       \sum_{k=0}^{h-1}g_\xi^k\Delta_\xi F .
+\]
+Rotating by a $p$-power root preserves the prime-to-$p$ part of
+every pole order. As $p\nmid Q$, a pole excluded by the divisibility
+test cannot appear in this sum. Rotation also only rescales each
+polynomial monomial. Lemma~\ref{polecheck} now excludes all
+dilations divisible by $Q$ from $(1-\pi_n)F$. But $\pi_n$ kills
+the $\iota$-terms below $n$ and moves any surviving dense terms there
+to section $n$. Thus the sections below $n$ agree for $F$ and $(1-\pi_n)F$.
+Every index detected in Lemma~\ref{edgedetection} has dilation
+divisible by $Q$. This is a contradiction for any nonzero vector.
+\end{proof}
+
+\subsection{Elimination on the fixed space}
+Call the variables attached to $\mathbf f_*$ \emph{fast}.
+Their total degree in a monomial is its fast degree. We eliminate
+their leading monomial first, allowing the degrees in the variables
+of smaller slope to increase. The number of eliminations must be
+bounded independently of $H$.
+
+\begin{principle}[One elimination step]\label{onestepfixed}
+Let $X$ denote the fast variables and $Y$ the slow ones. Suppose
+$P\in K[z,Y,X]$ has $z$-degree at most $h$, total degree at most $D$
+in $(Y,X)$ and positive degree in $X$. There is a nonzero polynomial
+$P'$ with strictly smaller leading $X$-monomial in graded lexicographic
+order, of $z$-degree at most $C_D(h+1)$ and tuple degree at most $2D$,
+such that
+\[
+ \operatorname{ord}_0 P'(z,\mathbf y,\mathbf f_*)
+ \ \ge\ \operatorname{ord}_0 P(z,\mathbf y,\mathbf f_*).
+\]
+Here $C_D$ depends only on the list and $D$.
+\end{principle}
+\begin{proof}
+Write $a=a(z,Y)$ for the leading coefficient in $X$. Set
+$n=\lceil\log_\beta(h+1)\rceil+c_D$, where $c_D$ is a sufficiently large
+integer depending only on the list and $D$. For $\xi\in\mu_{p^n}$
+let $g$ act by
+\[
+ gP=P(\xi z,Y+\Delta_\xi\mathbf y,X+\Delta_\xi\mathbf f_*),
+ \qquad R_\xi=a\,gP-(ga)P .
+\]
+This substitution is an automorphism of $K(z,Y)[X]$, with inverse
+given by the inverse rotation and its increments. It acts on the
+coefficient field by the substitution $g_0$ in $(z,Y)$ alone.
+Translation of an $X$-monomial produces only its divisors. Thus
+$gP$ has the same leading monomial as $P$, with coefficient $g_0a$.
+
+\emph{Cancellation of the leading monomial.}
+If $R_\xi\ne0$, its leading $X$-monomial is strictly smaller.
+Take a common denominator $E$ for all increments in $g$
+as in Section~\ref{detect}, using~\eqref{supportest}. Then $P'=E^D R_\xi$ is a polynomial
+of tuple degree at most $2D$ and $z$-degree at most
+$2h+O_D(\beta^n)=O_D(h+1)$. Under evaluation at $\mathbf y,\mathbf f_*$,
+$gP$ gives the original series at $\xi z$, of unchanged order.
+Both multipliers $a$ and $ga$ evaluate to germs regular at zero,
+and $E(0)\ne0$. This gives the required order inequality.
+
+\emph{Excluding invariance.}
+Suppose $R_\xi=0$ for every $\xi\in\mu_{p^n}$. Write
+$P/a=\Pi_m+\Pi_{m-1}+\cdots$ in homogeneous fast degrees, $m>0$.
+Invariance of $P/a$ gives in the two highest degrees
+\[
+ g_0\Pi_m=\Pi_m,\qquad
+ g_0\Pi_{m-1}+\sum_i g_0(\partial_{X_i}\Pi_m)\,\Delta_\xi f_{*,i}
+ = \Pi_{m-1}.
+\]
+Indeed $g$ acts on a form $\Pi$ of fast degree $k$ by applying $g_0$
+to its coefficients and substituting $X_i+\Delta_\xi f_{*,i}$ for
+$X_i$, where the increments lie in $K(z)$ by~(F2). Since $g_0$ acts on
+coefficients only, it commutes with each $\partial_{X_i}$, and
+Taylor's formula gives
+\[
+ g\Pi=g_0\Pi+\sum_i g_0(\partial_{X_i}\Pi)\,\Delta_\xi f_{*,i}
+   +(\text{terms of fast degree}<k-1).
+\]
+Applying this to each $\Pi_k$ and comparing the parts of fast degrees
+$m$ and $m-1$ of $g(P/a)=P/a$ gives the two identities. The first identity fixes
+the coefficients of all derivatives of $\Pi_m$. In characteristic
+zero some derivative is nonzero. Choose one monomial $X^{\mathbf k}$ of
+degree $m-1$ occurring in such a derivative and put
+\[
+ A_i=[X^{\mathbf k}]\partial_{X_i}\Pi_m,\qquad c=[X^{\mathbf k}]\Pi_{m-1}.
+\]
+This choice is independent of $\xi$. For every rotation under
+consideration,
+\[
+ \sum_i A_i\Delta_\xi f_{*,i}=c-g_0c,\qquad
+ g_0A_i=A_i,\qquad (A_i)_i\ne0 .
+\]
+Write $A_i=a_i/a$ and $c=b/a$, where $a_i,b\in K[z,Y]$ have
+$z$-degree at most $h$ and $Y$-degree at most $D$.
+
+For positive slope choose $\xi$ of exact order $p^n$.
+Let $E_0$ be a common denominator of the \emph{slow} increments only.
+Multiplication by $a(g_0a)E_0^D$ gives
+\[
+ \sum_i a_i(E_0^Dg_0a)\Delta_\xi f_{*,i}
+       =b(E_0^Dg_0a)-a(E_0^Dg_0b).
+\]
+All displayed polynomial coefficients have $z$-degree at most
+$2h+O_D(\beta_0^n)$. Extract the coefficient of a $Y$-monomial
+occurring in some nonzero $a_i(E_0^Dg_0a)$. This contradicts
+Lemma~\ref{incrementtests}, since
+$(h+1)\beta^{-n}\le \beta^{-c_D}$ and $(\beta_0/\beta)^n\le(\beta_0/\beta)^{c_D}$
+make every degree strictly below $\delta \beta^n$.
+
+At slope zero there are no slow variables and $\beta=p$. The rational
+functions $A_i,c$ have degree at most $h<p^n$. An invariant Laurent
+series has only exponents divisible by $p^n$, so no $A_i$ has a pole
+at zero. If $A_i-A_i(0)$ were nonzero, its order would exceed its
+degree. Thus the $A_i$ are constants. Since the same $c$ works
+for every $\xi$,
+\[
+ U=c+\sum_i A_i f_{*,i}
+\]
+is also invariant. A pole at zero would have order at most $h$, so
+$U$ is regular there. Independence of the classes and
+Lemma~\ref{ratcriterion} exclude a constant $U$.
+Hence $\operatorname{ord}_0(U-U(0))\ge p^n$.
+
+Fix a common denominator $D_*$ of the symbols of $\mathbf f_*$
+with $D_*(0)=1$. The operator $D_*(V)$ preserves the first
+term of $U-U(0)$ since every dilation other than the identity raises
+its order. The result is rational of degree at most $C(h+1)$
+with $C$ depending only on the list. Indeed the $D_*(V)f_{*,i}$
+are fixed rational functions and $D_*(V)c$ is a fixed sum of
+dilates $V_s c$ of degrees at most $sh$. This gives
+$p^{c_D}(h+1)\le p^n\le C(h+1)$, impossible for $p^{c_D}>C$.
+\end{proof}
+
+At entry to a slope with $r$ fast variables and tuple degree bound
+$d'$, take $N=\binom{r+d'}r$ and apply Lemma~\ref{onestepfixed} at the
+$k$th step with $D=2^{k-1}d'$. Replacing $C_D$ by $\max_{D'\le D}C_{D'}$
+we may assume $C_D$ nondecreasing, so every step uses $C_{2^Nd'}$; put
+$D=2^Nd'$. Graded lexicographic descent
+never increases the degree in $X$, even when the degree in $Y$
+increases. There are only $N$ possible leading $X$-monomials,
+including $1$, so there are at most $N$ drops.
+By Lemma~\ref{onestepfixed} the tuple degree is at most $D$ on exit,
+and the $z$-degree plus one has increased by a factor at most
+$(C_D+1)^N$. Iterating over the finite filtration fixes the final
+constant before the height and polynomial are chosen.
+The final polynomial in $z$ is nonzero and of degree $O_d(H+1)$.
+Its order at zero is at most its degree and, by the order inequality of
+Lemma~\ref{onestepfixed} at each step, at least the order of the original
+series. This proves Proposition~\ref{fixedspace}.
+
+\paragraph{An example.} Let $S=\{2,3\}$, $p=2$, and let $f(0)=0$ and
+$f-V_2f-V_2V_3f=z$. Its symbol is $(1-X_2-X_2X_3)^{-1}$ on $\iota$,
+with coefficient $\binom ab$ at $X_2^aX_3^b$, so
+$f=\sum_{0\le b\le a}\binom ab z^{2^a3^b}$. The denominator restricts to
+$1$ at $X_2=0$, so the class of $f$ lies in $I_2$ by~(F2). The
+monomials $X_2$ and $X_2X_3$ have slopes $0$ and $\log3$, so
+$\sigma=\log3$, $\beta=6$ and $\mathbf v=(1)$. On the support
+$\{0\le b\le a\}$ the distance is $a-b$ and the defect is $(a-b)\log3$,
+so the constant in the proof of~\eqref{supportest} is $\kappa=1/\log3$. In
+Lemma~\ref{edgedetection} the weight-zero part is $D_e(T)=1-T$ with
+$T=X_2X_3$, so $m=v_0=1$. For $\xi$ of order $2^n$,
+\[
+ \Delta_\xi f=\sum_{0\le b\le a<n}\binom ab\big(\xi^{2^a3^b}-1\big)z^{2^a3^b}
+\]
+is a polynomial of degree $6^{n-1}$ whose leading coefficient
+$\xi^{6^{n-1}}-1$ sits at the index $(n-1,n-1)$ near $(n,n\mathbf v)$, as
+in Lemma~\ref{edgedetection}. Since the seed is $\iota$, all increments
+are polynomials, and only step~3 of Lemma~\ref{incrementtests} is
+needed. Here it is immediate with $\delta=1/6$: if
+$A_1\Delta_\xi f=A_0$ and $\deg A_i<6^{n-1}$, then $A_1=0$, since
+otherwise the left side has degree at least $6^{n-1}$. For $P=X-c(z)$ with $\deg c\le h$, take the step of
+Lemma~\ref{onestepfixed} with $n$ least such that $6^{n-1}>h$. It gives
+$R_\xi=\Delta_\xi f-c(\xi z)+c(z)$, a nonzero polynomial of degree
+$6^{n-1}$, whose order at zero is at least that of $f-c$. Hence
+$\operatorname{ord}_0(f-c)\le6^{n-1}<6(h+1)$.
+
+
+\subsection{Independence under rotations and descent}
+
+The descent requires rotations fixed independently of the height
+parameter $H$. We make this choice before introducing the polynomial.
+
+\begin{lem}[Stabilization of unions of subspaces]\label{stab}
+In a fixed finite-dimensional vector space over an infinite
+field, a decreasing sequence of finite unions of linear subspaces
+stabilizes. Each union has a unique irredundant presentation by
+its maximal subspaces.
+\end{lem}
+\begin{proof}
+A subspace contained in a finite union of subspaces lies in one
+of them. Otherwise it would be covered by finitely many proper
+subspaces, each annihilated there by a nonzero linear form.
+The product of these forms cannot vanish everywhere over an
+infinite field. This proves the assertion about maximal subspaces.
+
+For stabilization, induct on the dimension of the ambient space.
+The assertion is immediate in dimension zero. If any union is
+proper, write it as a finite union of proper subspaces and intersect
+the subsequent terms of the sequence with each of them. These
+finitely many sequences stabilize by induction and recover the
+original sequence by taking their union.
+\end{proof}
+
+\begin{lem}[Independent rotations]\label{rotcopies}
+Let $V$ be a finite-dimensional subspace of $\mathcal Q_T/I_p$. For any
+$k\ge1$ there are $g_1=1,g_2,\ldots,g_k\in\Gamma$ for which the
+sum of the subspaces $g_i V$ is direct.
+\end{lem}
+\begin{proof}
+\emph{Finite-dimensional invariant subspaces.}
+In $\mathcal Q_T$ there is no eigenvector with nontrivial character
+$\lambda$ of $\Gamma$. Such a $\lambda$ has infinite image, because
+$\Gamma$ is divisible. For an eigenvector $v\ne0$, its
+dilates $V_m v$, $m\in\sm$, have characters $\lambda^m$, since
+$g_\xi V_m=V_m g_{\xi^m}$. These dilates are nonzero. A reduced
+denominator with nonzero constant term is coprime to the monomial
+representing $V_m$, so multiplication by it cannot remove that
+denominator. Also $\lambda^m=\lambda^{m'}$ for $m\ne m'$ would
+force the image into the roots of $t^{|m-m'|}=1$. Eigenvectors
+of distinct characters are linearly independent, since any
+finite list of distinct characters remains distinct on some
+$\mu_{p^n}$, where one may use a generator. Yet if
+$D=\sum_m d_m X^{a(m)}$ clears the entries of $v$, with
+$s(a(m))=m$ and $d_1\ne0$, then
+$\sum_m d_m V_m v=0$ in $\mathcal Q_T$, a contradiction.
+
+In $\mathcal Q_T/I_p$ a fixed vector would lift to a fixed class, since its
+displacement under a group element is fixed and the element has
+finite order. For an eigenvector with nontrivial character $\lambda$,
+take a lift $v$ and choose $g$ with $\lambda(g)\ne1$. Then
+$(g-1)v$ is nonzero and is an eigenvector upstairs, since $g-1$
+kills $I_p$ and commutes with every rotation. The quotient
+therefore has no eigenvectors at all. On a finite-dimensional invariant
+subspace the rotations would be commuting diagonalizable maps
+by their finite orders. Simultaneous diagonalization therefore
+excludes any such nonzero subspace.
+
+\emph{Restriction to a fixed dual space.}
+For finite-dimensional $V,W$ in the quotient put $U=V+W$,
+$U_n=\langle\Gamma_n U\rangle$.
+Choose a generator $g_n$ of $\Gamma_n$. For each eigenvalue $c$
+of $g_n$ on $U_n$ set
+\[
+ L_{n,c}=\{\ell|_U:\ell\in U_n^*,\ \ell\circ g_n=c\ell\},
+ \qquad \mathcal L_n=\bigcup_c L_{n,c}\subset U^* .
+\]
+An eigenform at level $n+1$ restricts to an eigenform or zero on
+$U_n$, because $g_n$ is a power of $g_{n+1}$, so the finite
+unions $\mathcal L_n$ decrease in the fixed space $U^*$. We can
+assume $V\ne0$. By Lemma~\ref{stab}, for some $n_0$ all
+$\mathcal L_n$ with $n\ge n_0$ have the same maximal subspaces
+$M_1,\ldots,M_h$. At each such level choose $c_j(n)$ with
+$M_j=L_{n,c_j(n)}$. Only the subspaces need to stabilize.
+
+Suppose $v\in V$ satisfies $g_nv\in W$ at such a level.
+For every $\ell\in L_{n,c}$ we have $\ell(g_nv)=c\ell(v)$,
+since both arguments lie in $U$. Call $c$ active if the projection
+of $v$ onto the corresponding eigenspace in $U_n$ is nonzero.
+Each active $c$ is detected by some $\ell\in L_{n,c}$ with
+$\ell(v)\ne0$, by extending a form on that eigenspace by zero
+on the others. Choose $M_j$ containing $L_{n,c}$. The restriction
+$\ell$ also extends to an eigenform for $c_j(n)$. Both extensions
+agree at $v$ and $g_nv$, giving $c=\ell(g_nv)/\ell(v)=c_j(n)$.
+Thus there are at most $h$ active eigenvalues.
+
+\emph{A common level for all vectors.}
+In $V$ consider the sets
+\[
+ Z_n=\{v\in V:\dim\langle \Gamma_n v\rangle\le h\}.
+\]
+The dimension is the number of active eigenvalues: each
+eigenprojection is a polynomial in $g_n$ by interpolation, and
+the translates lie in the span of the projected vectors. So
+$Z_n$ is the union, over all choices of at most $h$ eigenspaces
+in $U_n$, of $V$ intersected with their sum. The sets $Z_n$
+decrease by nesting of the groups and stabilize by
+Lemma~\ref{stab}, this time in $V$. Their intersection is zero. Otherwise
+the nested orbit spans of a nonzero vector would have union of
+dimension at most $h$, invariant under all of $\Gamma$.
+
+Choose $n_1\ge n_0$ after this second stabilization. For every
+$n\ge n_1$ we have $V\cap g_n^{-1}W\subset Z_n=\{0\}$, so
+$g_nV\cap W=0$ uniformly in the vector.
+Starting with the identity and taking $W$ to span the previously
+chosen copies gives the required direct sum.
+\end{proof}
+
+\input{elimination}
+
+\paragraph{The functional rank.}
+We can now prove Theorem~\ref{main}(a). A nonzero relation over
+$K(z)$ on a basis of classes would, after clearing denominators,
+contradict Theorem~\ref{fixedorder} at its own degree. The same is
+true over $\C(z)$. For fixed partial degrees the Taylor
+equations for the coefficients of a relation have entries in $K$
+and finitely many columns. Finitely many rows span the row space.
+A nonzero complex solution would therefore give one over $K$.
+For the original list the \hyperref[affine]{affine lemma} gives
+both the rank and the ideal of relations over either field.
+It remains to show that evaluation introduces no further relations
+in the cases under consideration.

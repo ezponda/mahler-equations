@@ -1,0 +1,308 @@
+\section{From a gap to a bound at one place}\label{pointsec}
+Lemma~\ref{transfer} bounds a value from below at one scale;
+Section~\ref{localpart} then controls how large that scale must be.
+The auxiliary is a polynomial in a truncated list, and its first
+nonzero Taylor coefficient is unknown when its monomials are chosen.
+Theorem~\ref{fixedorder} locates that coefficient in a known range,
+and the construction protects every index of the range by a gap.
+
+\subsection{A common set of shifts}\label{shiftsec}
+If the class rank is zero, every entry is rational. The values
+belong to $K$ and the coordinate equations generate the whole ideal.
+Fix a class basis from the list, of length $t>0$, and retain only
+its functions $\mathbf f$. For integers $M\to\infty$ put $G=M^2$,
+$s_0=|S|+2$. We use scales $H$ with $\log H\asymp M$.
+For a fixed $J>1$ write $B=H/M^{s_0}$ and let $\mathcal N$ consist of all positive
+integers up to $JH$ divisible by a supported dilation $s\ge B$.
+In particular one must keep all eligible multiples for the dense
+seeds. Write $\mathcal T_d$ for sums of at most $d$ members of
+$\mathcal N$, allowing repetitions and the empty sum.
+
+\smallskip\noindent\emph{Divisibility count.} For $t$ variables
+put $D_j=\binom{t+j}{t}$. A multiple of a fixed polynomial of degree
+$u$ has $D_{d-u}$ free coefficients in degree at most $d$. Thus the
+fraction of conditions left to impose is
+\begin{equation*}
+ \delta_{t,d,u}=1-\frac{D_{d-u}}{D_d}
+ =1-\prod_{j=1}^t\left(1-\frac{u}{d+j}\right)
+ \le\frac{tu}{d}\qquad(d\ge u\ge1).
+\end{equation*}
+
+\begin{principle}[Short multiples]\label{shortmultiple}
+Let $E$ be a number field of degree $e$ and let $R\in E[\mathbf Y]$
+have degree $u$, where $\mathbf Y$ has $t$ entries and $1\le u\le d$. Let $P$ range over polynomials with $N$ prescribed
+monomials and integer coefficients in $[0,\exp A]$. Let $V$ range
+over $E[\mathbf Y]$ of degree at most $d-u$, each coefficient having
+integer coordinates in $[0,\exp B']$ in a fixed basis of $E$ over
+$\Q$. Let $\Psi$ be a linear map on the coefficient vectors of $P$
+with values in $E[\mathbf Y]$ of degree at most $d$.
+Suppose $A,B'>0$ and $\eta\ge0$, and write $\#\{\Psi(P)-RV\}$ for the
+number of distinct values of $\Psi(P)-RV$ as $P$ and $V$ range as
+above. If
+\[
+ \log\#\{\Psi(P)-RV\}\le e(B'+\eta)D_d,\qquad
+ AN>eD_d(B'\delta_{t,d,u}+\eta),
+\]
+then some nonzero integer polynomial on the same monomials, with
+coefficients of absolute value at most $\exp A$, has image divisible
+by $R$.
+\end{principle}
+\begin{proof}
+The logarithm of the number of pairs is at least $AN+eB'D_{d-u}$.
+The two inequalities give a collision. Subtraction gives the desired
+polynomial, since multiplication by $R$ is injective.
+\end{proof}
+
+\subsection{The estimate at one scale}
+Fix a number field $E$ containing $\alpha\ne0$ and the data of the
+list, write $e=[E:\Q]$, and fix an embedding at a place $v$ with
+$\lambda=-\log|\alpha|_v>0$. Absolute values are normalized as in
+Section~\ref{engine-sec}. Write $\xi=\mathbf f(\alpha)$ in this
+embedding. For a polynomial $R$ over the ring of integers of $E$, put
+$\ell(R)=\log(2+\max_{\sigma,\nu}|\sigma R_\nu|)$, using its coefficients
+and all complex embeddings. Choose $0<e\rho<\lambda/2$.
+
+\begin{lem}[Specialization from separated shifts]\label{transfer}
+There is a constant $C$ depending only on the list, field and point,
+and in particular not on $\rho$, $d$, $J$ or $c_0$, with the following
+property. Fix integers $d\ge u\ge1$, a number
+$J>4(C_d+1)$ with $C_d$ from Theorem~\ref{fixedorder}, and $c_0>0$.
+Suppose there is a set $\mathcal E\subset[0,H]\cap\Z$ with
+\begin{equation}\label{shifts}
+ |\mathcal E|\ge c_0H/G,\qquad
+ |a-b|>G\quad(a\ne b,\quad a,b\in\mathcal E+\mathcal T_d),
+\end{equation}
+and suppose that
+\begin{equation}\label{margin}
+       m=\rho c_0-e(C+2)\delta_{t,d,u}>0 .
+\end{equation}
+There are $K_1,K_2>0$ such that at every sufficiently large such
+scale and for every nonzero $R\in\mathcal O_E[\mathbf Y]$ of degree
+at most $u$ with $H\ge K_1 \ell(R)$ one has
+\[
+                        |R(\xi)|_v\ge\exp(-K_2H).
+\]
+The threshold and the two constants may depend on $d,J,c_0$ and
+the fixed data, but are independent of $R$.
+\end{lem}
+\begin{proof}
+In \eqref{margin} the saving from the permitted shifts is compared
+with the proportion of conditions needed for divisibility; with $c_0$
+fixed, only the latter tends to zero as $d$ grows. For a constant
+polynomial Lemma~\ref{gaplemma}(2) with $\Sigma=\{v\}$ suffices. Otherwise
+write $r=\deg R$. We shall use cofactor degree $d-r$, so the fraction
+of conditions is $\delta_{t,d,r}\le\delta_{t,d,u}$.
+
+\smallskip\noindent\emph{Truncation and height bounds.}\phantomsection\label{transfertrunc}
+Delete all complete terms of dilation $s<B$, writing
+$\mathbf f^\circ=\mathbf f-\boldsymbol\tau(z)$.
+There are $O(M^{|S|})$ such dilations. A common denominator for this
+rational prefix is a unit at zero and is nonzero at $\alpha$.
+Its degree and the cleared numerator degrees are $O(H/M^2)$.
+The evaluated prefix has a common integral denominator and a bound on the cleared
+house, both with logarithms $O(H/M^2)$. Indeed one term at $s$ costs
+$O(s+\log(2+s))$ by clearing powers of a fixed denominator of $\alpha$
+and inverting each nonzero algebraic integer by its norm. The
+geometric expansion in Section~\ref{normal} applies in every embedding, clearing
+a fixed integer to power $O(1+\log s)$ for the operator coefficient.
+
+Let $a_\alpha$ be a positive integer with $a_\alpha\alpha$ integral, put
+$c_\alpha=\log a_\alpha+\max_\varsigma\log^+|\varsigma\alpha|$, the
+maximum over the complex embeddings $\varsigma$ of $E$.
+Choose a positive integer $Q_\tau$ clearing the evaluated prefix
+as above. Put $h=\lfloor H\rfloor$ and fix an integer $d'\ge1$.
+For integers $0\le j\le H$ and $|\nu|\le d'$, the positive integer
+$Q=a_\alpha^h Q_\tau^{d'}$ clears every coefficient of
+$\alpha^j(\mathbf Y-\boldsymbol\tau(\alpha))^\nu$.
+Indeed $a_\alpha^h\alpha^j=a_\alpha^{h-j}(a_\alpha\alpha)^j$ is
+an algebraic integer of house at most $\exp(c_\alpha h)\le\exp(c_\alpha H)$.
+Let $h_\tau\ge1$ bound the houses of the cleared entries
+$Q_\tau\tau_l(\alpha)$. For $\nu'\le\nu$ coordinatewise, the coefficient
+of $\mathbf Y^{\nu'}$ in $(\mathbf Y-\boldsymbol\tau(\alpha))^\nu$ is
+$\prod_l\binom{\nu_l}{\nu'_l}(-\tau_l(\alpha))^{\nu_l-\nu'_l}$.
+After multiplication by $Q_\tau^{d'}$ it is an algebraic integer
+of house at most $2^{d'}Q_\tau^{d'}h_\tau^{d'}$.
+By the bounds for the prefix just proved,
+$\log Q$ and the logarithms of all these cleared houses are at most
+$c_\alpha H+O(d'H/M^2)+O(d')$, hence at most $(c_\alpha+1)H$ for fixed
+$d'$ and large $H$. Thus $C=c_\alpha+1$ serves as the constant $C$
+below; it depends only on $\alpha$ and $E$. This proof uses $d'=d$,
+and Section~\ref{thinsec} uses $d'=2d$.
+
+For every nonzero $P(z,\mathbf Y)$ over $K$ of degrees $\le H,d$, substitute
+$\mathbf Y-\boldsymbol\tau(z)$ and clear to power $d$. This is an
+invertible translation over $K(z)$ followed by a multiplication by a
+unit at zero. The $z$-degree becomes at most $H+o_d(H)$. Consequently, by Theorem~\ref{fixedorder},
+\begin{equation}\label{actualorder}
+ w=\operatorname{ord}_0 P(z,\mathbf f^\circ(z))<(J-1)H.
+\end{equation}
+
+\smallskip\noindent\emph{Construction of the auxiliary polynomial.}\phantomsection\label{transferaux}
+Restrict $P$ to monomials $z^j\mathbf Y^\nu$ with $j\in\mathcal E$,
+$|\nu|\le d$. By the truncation step with $d'=d$, a single positive
+integer $Q$ clears all coefficients
+of $\alpha^j(\mathbf Y-\boldsymbol\tau(\alpha))^\nu$, and
+both $Q$ and their cleared houses are $\le\exp(CH)$ with $C=c_\alpha+1$,
+independent of $d$ and $J$, for large enough $H$ at fixed $d,J$.
+Apply the \hyperref[shortmultiple]{short multiples lemma} with
+\[
+ \Psi(P)=QP(\alpha,\mathbf Y-\boldsymbol\tau(\alpha)),\qquad
+ N=|\mathcal E|D_d,\quad A=\rho G,\quad B'=(C+2)H.
+\]
+Use an integral basis of $E$. In the difference $\Psi(P)-RV$ the
+first term has coefficient houses at most $N\exp(CH+\rho G)$.
+The second term has houses at most $\exp(B'+\ell(R)+O_d(1))$ by
+convolution. All these coefficients are integral. The inverse
+embedding matrix bounds their basis coordinates, giving the first
+count of the lemma with $\eta=\ell(R)+o_{d,J}(H)$, uniformly in $R$.
+For the second count divide by $HD_d$. The left side is at least
+$\rho c_0$, while the right side is at most
+\[
+ e(C+2)\delta_{t,d,u}+e \ell(R)/H+o_{d,J}(1).
+\]
+Take $K_1$ with $e/K_1<m/2$. Subtracting the colliding pairs gives
+a nonzero $P$, and a cofactor $V$ of log house $O_{d,J}(H)$, with
+\[
+ QP(\alpha,\mathbf Y-\boldsymbol\tau(\alpha))=R(\mathbf Y)V(\mathbf Y).
+\]
+Thus $U(z)=P(z,\mathbf f^\circ(z))$ satisfies
+$QU(\alpha)=R(\xi)V(\xi)$.
+
+\smallskip\noindent\emph{The first coefficient and the tail.}\phantomsection\label{transfertail}
+Write $U(z)=\sum_{n\ge w}u_nz^n$ with $u_w\ne0$.
+Through degree $JH$, the support after collection is contained in
+$\mathcal E+\mathcal T_d$. By \eqref{actualorder} and $G<H$,
+the next $G$ coefficients after $u_w$ vanish. The ordinary
+convolution of at most $d$ factors and the bounds of
+Section~\ref{normal} give a common integer denominator of size
+$H^{O_{d,J}(1)}$ through degree $JH$ and a cleared log house at
+most $\rho G+O_{d,J}(\log H)$. Moreover $|u_n|_v\le B_v(2+n)^{O_{d,J}(1)}$
+for all $n$, with $B_v=H^{O_{d,J}(1)}\exp(\rho G)$ at infinite $v$ and
+$B_v=H^{O_{d,J}(1)}$ at finite $v$, since the coefficients of $P$ are
+integers and each truncated seed sum satisfies the polynomial bounds of
+Section~\ref{normal}.
+
+Apply Lemma~\ref{gaplemma} with $\Sigma=\{v\}$, $Z=U$, $k=w$ and gap
+$G+1$, so that $\delta=u_w$. Outside $v$ the infinite places cost at
+most $\rho G+O_{d,J}(\log H)$ each and the finite places together at
+most the logarithm of the denominator. Since $n_v\ge1/e$, and
+$\sum_{w'\mid\infty,\,w'\ne v}n_{w'}=1-n_v$ when $v$ is infinite,
+\[
+ \log |u_w|_v\ge
+ \begin{cases}
+  -(e-1)\rho G-O_{d,J}(\log H),&v\mid\infty,\\
+  -e\rho G-O_{d,J}(\log H),&v\nmid\infty .
+ \end{cases}
+\]
+By the first assertion of the lemma, with $w<JH$,
+\[
+  \log|\alpha^{-w}U(\alpha)-u_w|_v\le
+  -\lambda G+\mathbf1_{v\mid\infty}\rho G+O_{d,J}(\log H).
+\]
+As $e\rho<\lambda/2$ and $\log H=o(G)$, the first coefficient
+dominates. Hence $|U(\alpha)|_v\ge\exp(-O_{d,J}(H))$. Finally
+$|Q|_v\ge Q^{-1}$ and $|V(\xi)|_v\le\exp(O_{d,J}(H))$, which proves
+the bound.
+\end{proof}
+
+\paragraph{How much density is sufficient.}
+For each fixed $u$ it suffices to find one pair $d,J$ satisfying
+the stated degree restrictions for which \eqref{shifts} holds at
+arbitrarily large scales with the margin \eqref{margin}. Indeed,
+we can then exceed $K_1\ell(R)$ for every fixed $R$. Any relation
+over $K$ would give an integer relation by multiplying the
+coefficient conjugates of its polynomial, keeping the variables
+fixed, and clearing denominators. Thus the values are algebraically
+independent. In particular it suffices that $d\,c_0(d,J)$ be
+unbounded among pairs admitting arbitrarily large scales, since
+$\delta_{t,d,u}\le tu/d$. Our two constructions give a positive
+constant independent of $d,J$.
+
+\subsection{A cover by divisibility conditions}
+We begin with a case where one can take $H=\exp M$ for every
+sufficiently large integer $M$. The cost of this construction is
+read directly from the limiting proportions of the primes in a
+dilation.
+
+\begin{thm}[Strict cover criterion]\label{paircones}
+For a supported dilation $s>1$ put
+$x(s)=(\nu_p(s)\log p/\log s)_{p\in S}$.
+Suppose every limit of $x(s)$ as $s\to\infty$ belongs to one of
+finitely many regions $x\ge b_i$ (coordinatewise) in the unit
+simplex, with $b_i\ge0$, $\|b_i\|_1\le1$ and
+\[
+                         \sum_{i=1}^k(1-\|b_i\|_1)<1 .
+\]
+Then \eqref{shifts} holds with $H=\exp M$ for every sufficiently
+large integer $M$ after $d,J$ have been fixed. At every algebraic
+$0<|\alpha|<1$ in the given complex embedding, the transcendence
+degree is the class rank and the relation ideal is generated by
+\eqref{ideal} evaluated at $\alpha$.
+\end{thm}
+The threshold in this construction is ineffective, through
+Lemma~\ref{ev}.
+\begin{proof}
+We may assume positive class rank, so the support is infinite and $k\ge1$.
+Shrink each $b_i$ by a factor $1-\kappa$ to $b_i'$ so that
+$\delta=1-\sum_i(1-\beta_i)>0$, where $\beta_i=\|b_i'\|_1$.
+Put
+\[
+ D_i=\prod_{p\in S}p^{\lfloor b'_{ip}\log H/\log p\rfloor}
+ \asymp H^{\beta_i},\quad
+ N_i=\lfloor dJH/D_i\rfloor,
+\]
+\[
+ A=\left\{\sum_i n_iD_i:0\le n_i\le N_i,\ n_i\in\Z\right\}.
+\]
+By compactness all sufficiently large supported $s$ satisfy
+$x(s)\ge(1-\kappa/2)b_i$ for some $i$. Thus for $s\ge B$
+some $D_i$ divides $s$, since $\log B/\log H\to1$.
+In particular $\mathcal T_d\subset A$.
+
+There is no $r\in A+A-A-A$ with $0<|r|\le G$. Otherwise extract a
+minimal relation $\sum_{i\in I}a_iD_i=r$ containing $r$, where
+$0<|a_i|\le2N_i$. Put $Y=\max |a_iD_i|=|a_{i_0}D_{i_0}|$. Then
+$H^{\min\beta_i}\ll Y\ll_{d,J} H$. Using the notation of
+Lemma~\ref{ev} gives
+\[
+ b(r)\prod_{i\in I}b(a_iD_i)
+ \le G\frac{Y}{D_{i_0}}\prod_{i\in I\setminus\{i_0\}}\frac{2dJH}{D_i}
+ \ll GY H^{-\delta}\le Y^{1-\delta/2}.
+\]
+Here $\beta_i\ge\delta>0$, so $H^\delta\ll Y\le 2dJH$.
+In particular $GY^{\delta/2}H^{-\delta}=o(1)$ and
+$G=o(Y^{\delta/4})$. But $\htq(a_{i_0}D_{i_0}/r)\ge Y/G>Y^{1-\delta/4}$, contradicting that
+lemma at scale $Y$ with length bound $k+1$,
+$\gamma=1-\delta/2$ and $\eps=\delta/4$.
+
+Now $A+\mathcal T_d-\mathcal T_d$ has size at most $3^k|A|$,
+since the coefficient intervals $[-N_i,2N_i]$ can each be covered
+by three translates of $[0,N_i]$. Give all integers used below
+independent uniform labels in $[0,1]$. Keep $j\in[0,H]\cap\Z$ when
+the maximum label on $j+A$ exceeds the maximum on
+\[
+              \bigcup_{1\le|h|\le G}
+                 (j+h+A+\mathcal T_d-\mathcal T_d).
+\]
+These two sets are disjoint by the separation just proved. The
+probability of retention is at least $(1+2G\,3^k)^{-1}$. If
+$j+\tau-j'-\tau'=h$ with $0<|h|\le G$ and $\tau,\tau'\in\mathcal T_d$, each
+of $j+A,j'+A$ is in the comparison set of the other, precluding
+retention of both. For the same retained $j$, two elements
+$j+\tau\ne j+\tau'$ differ by $\tau-\tau'\in A-A$, hence by more than $G$. Expectation gives \eqref{shifts} with
+$c_0=(1+2\cdot3^k)^{-1}$. The density just proved gives \eqref{margin} on choosing $d$
+large and then $J>4(C_d+1)$. Apply Lemma~\ref{transfer} and
+\hyperref[affine]{affine elimination}.
+\end{proof}
+
+For $b_i=\beta_i e_{p_i}$ the test allows a choice between two
+prime shares with $\beta_1+\beta_2>1$. A finite union of rays
+$s=ug^j$, with fixed integers $u\ge1$ and $g\ge2$, also qualifies.
+Each ray has just one limiting direction,
+$(\nu_p(g)\log p/\log g)_{p\in S}$, which can itself serve as an
+anchor of cost zero. Thus specialization on rays follows internally.
+
+A full two-prime face has no strict cover, since intersecting
+each region with that edge gives an interval of length at most
+$1-\|b_i\|_1$ in a single coordinate. Theorem~\ref{face} treats
+that case by a different argument.

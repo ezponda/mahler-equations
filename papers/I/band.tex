@@ -1,0 +1,164 @@
+\section{Descent in the degree of a relation}\label{bandsec}
+Part~\ref{partone} arranges gaps at one place for all candidate
+indices or, in Section~\ref{thinsec}, packets of indices at once.
+Here we make one gap at a time and require smallness at \emph{all}
+contracting places of the same point. This allows an arbitrary prime
+set. The prefix estimate below then
+forces a single algebraic number to vanish (Lemma~\ref{gaplemma}(2)
+with $\Sigma$ the set of contracting places). Sections~\ref{filters}
+and~\ref{window} construct a filter that lowers the degree of the
+resulting relation, and Section~\ref{proof} returns to the original
+embedding.
+
+\subsection{The coefficient condition}
+
+Use the integral bases of Section~\ref{normal}. A type is either $\iota$
+or a pair $(k,\psi)$ of order and basis function, the latter with
+its specified conductor $f$. Call the latter types regular. As in Section~\ref{operatorspace},
+include in $S$ all prime divisors of the conductors, extending the
+weights by zero if necessary. Fix
+a finite list
+\[
+ F_i(z)=\sum_{s\in\sm} c_i(s) \Theta_i(z^s),\qquad 1\le i\le t,
+\]
+with one seed $\Theta_i$ of a specified type per coordinate and with
+$c_i(s)\in\Q$. Assume that for $s\le X$ the absolute values and a
+common integer denominator of all weights are bounded by a fixed
+power of $2+X$. At each $v\in\V$ let $y_v$ denote the vector
+of values at $\alpha$ in that completion. The coefficient bounds
+ensure convergence there, since each coefficient uses only divisors
+of its index and the seed coefficients have polynomial growth.
+
+For each type with index set $I$, require that the rows
+\begin{equation}\label{bandcondition}
+ (c_i(s))_{i\in I},\qquad T\le \log s\le T^B
+\end{equation}
+span $\Q^I$ for every sufficiently large $T$, for a fixed $B>1$.
+We also consider the stronger condition with upper endpoint $T+C_0$
+for some fixed $C_0>0$.
+
+\begin{thm}[Degree descent under the band condition]\label{descent}
+Under \eqref{bandcondition} the entries of $y_v$ are algebraically
+independent over the embedded $K$ at some $v\in\V$. With upper
+endpoint $T+C_0$, for each fixed $D\ge1$ there is $C_D>0$ such that
+for every sufficiently large $h$ and every nonzero
+$P\in\Z[\mathbf Y]$ of degree at most $D$ and coefficient maximum
+at most $\exp h$,
+\begin{equation}\label{descentmeasure}
+       \max_{v\in\V}|P(y_v)|_v \ \ge\ \exp(-h^{C_D}).
+\end{equation}
+The place in this estimate can depend on $P$.
+\end{thm}
+
+With the parameters of \eqref{parameters} and $\eta=\kappa/(8|S|)$
+one may take
+\[
+ C_D=1+\frac{2(1+\rho)}{\eta}\left(\frac4\eta\right)^{D-1}.
+\]
+The threshold in $h$ is ineffective, since the argument uses
+Lemma~\ref{ev}.
+
+For a single sum of distinct types the band condition can be
+dispensed with (Theorem~\ref{scalarcells}). For lists it cannot be
+replaced by linear independence (Proposition~\ref{bandfailure}).
+
+\begin{lem}[Rational operators]\label{rationalband}
+For a fixed type, suppose the weights are coefficients of fractions
+over $\Q$ regular at the origin and independent modulo polynomials
+over $\Q$. Then the stronger condition holds.
+\end{lem}
+\begin{proof}
+Use a common denominator $D_0$ with constant term one and take $C_0$
+larger than $\log s(a)$ for every monomial $X^a$ occurring in $D_0$.
+Take $T$ above the corresponding bound for all numerators.
+If a linear combination vanishes throughout the band, consider its
+first nonzero coefficient strictly beyond the band. Its product
+with $D_0$ has the same coefficient there, since every contributing
+predecessor has log index at least $T$ and has coefficient zero.
+This contradicts the numerator bound. Hence the combination has
+finite support and the independence hypothesis applies.
+\end{proof}
+
+\subsection{How to lower the degree}
+For $P$ of degree $d>0$ and top homogeneous part $P_d$, we shall
+choose a scale $Q\in\sm$ and a positive multiple $x$ of $Q$.
+Split $F=F_-+F_+$ and a polynomial filter $\mathcal J=\mathcal J_-\mathcal J_+$ so that
+\[
+ T_xP(\mathbf Y)=\coef{x}\mathcal J_+(z)P(\mathbf Y+F_+(z))
+\]
+has degree $d-1$. In fact $\coef{x}\mathcal J_+=0$ and the new top part is
+\begin{equation}\label{gradient}
+ \sum_i(\partial_i P_d)(\mathbf Y)\,\coef{x}\mathcal J_+(z)F_{i,+}(z).
+\end{equation}
+Here the coefficient operator applies to the whole product following
+it. A window of coefficients will carry the smallness of $P(y_v)$
+to $T_xP(y_v)$ at each contracting place, while nonvanishing of
+\eqref{gradient} is a question about rational coefficients, settled
+before any evaluation.
+
+\subsection{One prefix for all contracting places}\label{prefixsection}
+
+A filter will leave a gap just before an index $x$ and reproduce
+a second series starting at $x$. The following consequence of
+Lemma~\ref{gaplemma} allows a small error, so that it can be iterated.
+
+\begin{principle}[Prefix estimate]\label{prefixlemma}
+Let $\V$ be as in Theorem~\ref{main}. For each $C\ge0$ there
+exist $\eps_0>0$ and $C_1>0$, depending only on $\alpha$ and $C$,
+with the following property. Let $x>w>0$ be integers and let
+$Z=\sum_{n\ge0}z_n z^n$ and $A=\sum_{h\ge0}a_h z^h$ be rational-coefficient
+series, allowed to vary. Assume
+\[
+  z_{x+h}=0\quad(-w\le h<0),\qquad
+  z_{x+h}=a_h\quad(0\le h\le w).
+\]
+Suppose $Mz_n\in\Z$ for $n<x-w$ with $M$ a positive integer,
+and $|z_n|_v+|a_n|_v\le B(1+n)^C$ for all $n\ge0$ at the
+infinite places and at $v\in\V$, with $B\ge1$. If
+$\Lambda=\max\{1,\log x,\log M,\log B\}\le\eps_0 w$, then
+\[
+  |Z(\alpha)|_v\le|\alpha|_v^{x+w}\quad(v\in\V)
+  \quad\Longrightarrow\quad
+  |A(\alpha)|_v\le \exp(C_1\Lambda)|\alpha|_v^w\quad(v\in\V).
+\]
+\end{principle}
+\begin{proof}
+Work in $E=\Q(\alpha)$ and put $k=x-w-1$. Then $z_n=0$ for
+$k<n<k+(w+1)$, and Lemma~\ref{gaplemma} applies with $\Sigma=\V$ and
+gap $w+1$ to
+\[
+ \delta=\sum_{0\le n<x-w}z_n\alpha^{n-k}.
+\]
+Below, $O(\cdot)$ depends only on $\alpha$ and $C$. Since
+$(2+k)(2+w)\le(2+x)^2$, the first assertion of the lemma gives
+$|\alpha^{-k}Z(\alpha)-\delta|_v\le\exp(O(\Lambda))|\alpha|_v^{w+1}$
+for $v\in\V$. The hypothesis gives
+$|\alpha^{-k}Z(\alpha)|_v\le|\alpha|_v^{2w+1}$. Hence
+$|\delta|_v\le\exp(O(\Lambda))|\alpha|_v^{w+1}$ on $\V$.
+
+Outside $\V$ we have $|\alpha|_v\ge1$, and $\delta$ involves only
+nonnegative powers of $\alpha^{-1}$. At finite places this gives
+$|\delta|_v\le|M|_v^{-1}$, and at infinite places
+$|\delta|_v\le xB(1+x)^C$. Hence
+$\sum_{v\notin\V}n_v\log^+|\delta|_v\le\log M+O(\Lambda)$. With
+$\lambda=\sum_{v\in\V}n_v\log|\alpha|_v^{-1}>0$, if $\delta\ne0$ then
+$\sum_{v\in\V}n_v\log|\delta|_v^{-1}\ge(w+1)\lambda-O(\Lambda)$. For
+$\eps_0$ small enough in terms of $\lambda$ and the implied constants,
+$\Lambda\le\eps_0w$ makes the second sum larger than the first, and
+Lemma~\ref{gaplemma}(2) gives $\delta=0$.
+
+Now $\alpha^{-x}Z(\alpha)=A(\alpha)+E_v$ with
+$E_v=\sum_{h>w}(z_{x+h}-a_h)\alpha^h$, since the prefix vanishes.
+The coefficients of this difference vanish for $h\le w$ and are
+bounded by $2B(1+x)^C(1+h)^C$, so the first assertion of
+Lemma~\ref{gaplemma}, with $k=0$ and gap $w+1$, gives
+$|E_v|_v\le\exp(O(\Lambda))|\alpha|_v^{w+1}$. Together with
+$|\alpha^{-x}Z(\alpha)|_v\le|\alpha|_v^w$ this proves the assertion,
+with a common $C_1$ for the finitely many places of $\V$.
+For $\alpha=1/b$, $b\in\Z$, $|b|\ge2$, the argument says that an
+integer of modulus less than one vanishes.
+\end{proof}
+
+If \eqref{mark} holds with $e=1$, the initial place is the whole
+of $\V$. Indeed $1/\alpha$ is integral, and a complex embedding and its
+conjugate define the same place.

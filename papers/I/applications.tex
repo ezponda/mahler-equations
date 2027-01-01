@@ -1,0 +1,529 @@
+\section{Iterates and valuation weights}\label{applications}
+We return to two operations from Section~\ref{opening}: translating a
+fixed series, which multiplies its operator by a monomial, and
+enlarging the prime set. The next subsections concern translates and
+arguments moved by automorphisms, then rotations by roots of unity, and
+finally weights in several primes.
+
+\subsection{Translates: convex regions, initial powers and rectangles}
+
+Let $\Delta$ be the least common multiple of the reduced denominators
+of one vector $B$, normalized by $\Delta(0)=1$ (so $\Delta=1$ for
+a polynomial vector). Then
+\begin{equation}\label{kernel}
+ \ker(A\longrightarrow\bigoplus_\Theta(\R/A),\ Q\longmapsto[QB])=(\Delta).
+\end{equation}
+This follows componentwise by unique factorization. Unless otherwise
+specified we work with germs or at points of \eqref{mark}.
+
+\input{grids}
+
+\begin{lem}[Coprime groups of denominators]\label{privfactors}
+Let $B_1,\ldots,B_t\in\R$. Partition the indices into groups such that
+no irreducible factor of a reduced denominator in one group divides a
+reduced denominator in another. Then the rank of the classes $[B_i]$ in
+$\R/A$ is the sum of the ranks of the groups. In particular fractions
+with nonconstant, pairwise coprime reduced denominators have
+independent classes.
+\end{lem}
+\begin{proof}
+Let $C_k$ be the part of a combination $\sum_i c_iB_i\in A$ with $c_i\in K$
+coming from the $k$th group. An irreducible factor $\varpi$ of a
+denominator in that group has $v_\varpi(C_{k'})\ge0$ for $k'\ne k$,
+hence $v_\varpi(C_k)\ge0$. Every irreducible factor of the reduced
+denominator of $C_k$ is of this kind, so $C_k\in A$ for every $k$.
+\end{proof}
+
+\begin{cor}[Boundary of a rectangle of iterates]\label{rectangle}
+Fix a nonempty finite set $T$ of primes and a seed $\Theta$. Let
+$F(0)=0$ and $F-\sum_{p\in T}V_p F=\Theta$. Take the translates
+$V_{s(a)}F$ with $0\le a_p<N_p$ for $p\in T$, where $N_p\ge1$.
+For functions, and for values at points satisfying \eqref{mark},
+the transcendence degree is
+\[
+           \prod_{p\in T} N_p-\prod_{p\in T}(N_p-1).
+\]
+The translates with at least one $a_p=N_p-1$ form a transcendence
+basis. The equations at all other indices generate the relation ideal.
+Adjoining derivatives through order $l$ multiplies the degree of
+transcendence by $l+1$. If $|T|\le2$ or $\Theta=\iota$, all these
+statements for values hold at every contracting place of every nonzero
+algebraic $\alpha$.
+\end{cor}
+\begin{proof}
+Here $\Delta=1-\sum_{p\in T}X_p$. If a seed needs additional primes,
+give the extra coordinates length one. Proposition~\ref{grid:convex}
+gives the rank and the local equations. Solving in decreasing order
+of $\sum a_p$ expresses all entries in terms of the indicated
+boundary, whose size equals the rank. For $|T|\le2$ all translates
+have the same left-hand operator and rational right-hand sides, so
+Theorem~A(1) applies at every contracting place. For $\Theta=\iota$ the
+translated right-hand sides are monomials, and Theorem~A(3) applies
+for every $T$.
+
+Since $\theta^k(V_sF)(\alpha)=s^k(\theta^kF)(\alpha^s)$,
+Euler differentiation of order $k$ gives the translate at $a$ the symbol
+$s(a)^kX^a/\Delta^{[k]}$ with $\Delta^{[k]}=1-\sum_{p\in T}p^kX_p$, so
+the boundary rank is unchanged. If $\Theta=\Theta_{j,\chi}$, distinct
+Euler orders $k$ lie in distinct components $\Theta_{j+k,\chi}$. If
+$\Theta=\iota$ they share the $\iota$-component; the denominators
+$\Delta^{[k]}$ are irreducible, have constant term one and are pairwise
+distinct, so Lemma~\ref{privfactors} separates the orders. For
+values use the identities in the proof of Corollary~\ref{jetcor}
+and, under \eqref{mark}, Theorem~\ref{main}(b). The derivative
+$\theta^kV_{s(a)}F$ satisfies the equation with operator $\Delta^{[k]}$
+and right-hand side $s(a)^kV_{s(a)}\theta^k\Theta$. When $|T|\le2$
+these operators have the exponent differences of $\Delta$, so
+Theorem~A(1) applies to the resulting lists. When $\Theta=\iota$ the
+right-hand sides are monomials and Theorem~A(3) applies. For functions
+apply Theorem~\ref{main}(a) to the lists $B^{[k]}$ (see the proof of
+Corollary~\ref{jetcor}). Ordinary derivatives through order $l$ form
+initial intervals.
+\end{proof}
+
+For $T=\{2,3\}$ the last row and column of an $m$ by $n$ rectangle
+thus give rank $m+n-1$. On the two seeds $\iota$ and $\Theta_{0,1}$ together
+the rank doubles, since they belong to distinct summands of the class
+space. The two sets of local affine equations generate the joint ideal.
+
+For $\Theta=\iota$, a cube of side ten for $\{2,3,5\}$ gives rank
+$10^3-9^3=271$ at every nonzero algebraic point in the disc.
+\paragraph{Dependence on the coefficients.}
+A single variable coefficient can already introduce an exceptional point. For
+$g=\sum_{j\ge0}z^{2^j}$ Theorem~\ref{main}(a) gives functional transcendence,
+yet $f=(1-2z)g$ vanishes at $1/2$ and satisfies
+\[
+ (1-2z^2)f(z)-(1-2z)f(z^2)=z(1-2z)(1-2z^2).
+\]
+
+\subsection{Orbits of one function}
+
+Let $\mathcal M$ be a multiplicative submonoid of $\sm$ containing $1$.
+Write $\nu(m)=(\nu_p(m))_{p\in S}$ and put
+\[
+ W=\operatorname{span}_{\Q}\{\nu(m):m\in\mathcal M\}.
+\]
+As above, $E_\Delta$ is the exponent support of the least common
+denominator of $B$. Independence of an infinite family means
+independence on every finite set of distinct indices.
+
+\begin{prop}[Orbit criterion]\label{orbitcriterion}
+Let $F=F_B$. If $E_\Delta\subseteq W$, there is a nontrivial finite
+relation $\sum_{m\in\mathcal M}c_m F(z^m)\in K(z)$ with $c_m\in K$.
+Otherwise the entire family
+\[
+ \big((\theta^k F)(z^m)\big)_{m\in\mathcal M,\ k\in\N}
+\]
+is algebraically independent over $\C(z)$. The same alternative
+holds with $F^{(k)}(z^m)$ in place of $(\theta^k F)(z^m)$.
+\end{prop}
+\begin{proof}
+Put $A_{\mathcal M}=K[X^{\nu(m)}:m\in\mathcal M]$. By
+Theorem~\ref{main}(a) and \eqref{kernel}, algebraic dependence of
+the translates alone is equivalent to
+$(\Delta)\cap A_{\mathcal M}\ne(0)$. Indeed the monomials indexed by
+$\mathcal M$ form a basis of this algebra, and each nonzero element
+of the intersection gives the stated relation.
+
+Suppose $E_\Delta\subseteq W$. For each $a\in E_\Delta$ some positive
+multiple of $a$ is an integral linear combination of the $\nu(m)$.
+Thus some power of $X^a$ is a quotient of two monomials in
+$A_{\mathcal M}$. The finitely many $X^a$ therefore generate a finite
+extension of its fraction field. Since $\Delta\ne0$, its minimal
+polynomial over that field has nonzero constant term. Clearing
+denominators gives
+\[
+ R_0+R_1\Delta+\cdots+R_t\Delta^t=0,\qquad
+ R_i\in A_{\mathcal M},\quad R_0\ne0 .
+\]
+Hence $\Delta\mid R_0$ in $A$. This also covers $\Delta=1$.
+
+Conversely, if $D(0)=1$ and $D$ divides a nonzero $P\in A_{\mathcal M}$
+in $A$, then $\operatorname{supp}D\subseteq L(P)\subseteq W$ by
+Lemma~\ref{width}, since the support of $P$ lies in $W$.
+
+Suppose now that $E_\Delta\not\subseteq W$. Put $\tau(X_p)=pX_p$.
+The least common denominator of $B^{[k]}$ is $\tau^k\Delta$ by the
+formula in Corollary~\ref{jetcor}. The shift of seed indices is
+injective for each $k$, and the automorphism $\tau$ preserves
+coprimality and multiplicities. Normalize irreducible factors to
+have constant term one. Some such factor $D$ of $\Delta$ satisfies
+$\operatorname{supp}D\not\subseteq W$, since $W$ is closed under
+addition. The images $\tau^jD$ are distinct, since $\tau$ scales
+each nonconstant monomial $X^a$ by $s(a)>1$. Replace $D$ by the
+last of these images dividing $\Delta$. It has the same support
+and now $\tau^jD\nmid\Delta$ for every $j>0$.
+
+Since $(\theta^k F)(z^m)$ has symbol $X^{\nu(m)}B^{[k]}$,
+Theorem~\ref{main}(a) would turn any algebraic dependence into
+\[
+ \sum_{k=0}^n P_k B^{[k]}\in\bigoplus_\Theta A,\qquad
+ P_k\in A_{\mathcal M},\quad P_n\ne0 .
+\]
+If $D$ has multiplicity $e$ in $\Delta$, some reduced denominator
+of $B^{[n]}$ contains $\tau^nD$ with multiplicity $e$. For $k<n$,
+$\tau^nD\mid\tau^k\Delta$ would imply $\tau^{n-k}D\mid\Delta$.
+Also $\tau^nD\nmid P_n$ by Lemma~\ref{width}, since $\tau^nD$ has
+the support of $D$. Hence the pole of
+order $e$ in that component cannot cancel.
+
+Finally, at each $m$ the change from ordinary to
+Euler derivatives through order $l$ is triangular with diagonal
+$z^{mk}$ for $0\le k\le l$. Complete each finite list to such
+intervals and then restrict back to the given orders.
+\end{proof}
+
+Consequently $\dim_{\Q}\langle E_\Delta\rangle$ is the least
+multiplicative rank $\dim_{\Q} W$ of a monoid giving dependence,
+even with derivatives. The monoid generated by the $s(a)$ for
+$a\in E_\Delta$ attains it.
+
+\begin{rem}[One base]\label{one}
+Let $b\ge2$ be an integer, enlarge $S$ to contain its primes and put
+$Z=X^{\nu(b)}$. For $\mathcal M=\{b^j:j\in\N\}$ we have
+$A_{\mathcal M}=K[Z]$. A linear $b$-Mahler equation over $\C(z)$
+for $F_B$, even inhomogeneous, implies $\Delta\mid D(Z)$ for some
+$0\ne D\in K[T]$ by Proposition~\ref{orbitcriterion} and its proof.
+Conversely such a $D$ makes $D(V_b)F_B$ rational. For instance,
+$b=4$ and $\Delta=(1-X_2)^2$ give the multiple $(1-X_2^2)^2$.
+For $G$ in \eqref{pas} the support of $1-X_2-X_3$ spans a plane,
+so $G$ satisfies no such equation in any base.
+\end{rem}
+
+The affine relation in Proposition~\ref{orbitcriterion} specializes
+at every contracting place, since its right-hand side is a finite
+sum of dilated seeds. Independence requires a specialization theorem.
+For example, let $L(0)=0$ and $L-V_2L-V_3L=z/(1-z)$. For each
+fixed integer $b\ge2$ and each nonzero algebraic $\alpha$, the numbers
+\[
+ G^{(k)}(\alpha^{b^j}),\qquad L^{(k)}(\alpha^{b^j})
+ \qquad (j,k\in\N)
+\]
+are jointly algebraically independent over $K$ at any prescribed
+contracting place. Indeed both symbols have denominator $1-X_2-X_3$.
+For Euler derivatives Proposition~\ref{orbitcriterion} gives
+independence in each family. Their classes are jointly independent
+since the first uses only $\iota$ and the second only $\Theta_{k,1}$.
+On each finite list the dilations $b^j2^a3^c$ have bounded cofactor
+outside $2,3$. Apply Theorem~\ref{localbound} under condition~(i)
+of Theorem~\ref{face}, then change derivatives on initial intervals
+as above, using $\alpha^{b^j}\ne0$.
+
+\subsection{Arguments moved by a local automorphism}\label{app:moved}
+Rotating the argument by a root of unity of order $p^e$ does not change
+the terms whose dilation is divisible by $p^e$. If a continuous
+automorphism of the completion moves an algebraic point by such a root
+of unity, the difference of the two values therefore comes from an
+equation with one prime fewer. We carry this out for the series $F_{2,3,5}$ of
+Section~\ref{opening}, whose operator involves three primes. Put
+$S=\{2,3,5\}$ and, for integers $a\ge1$, let $F_a(0)=0$ and
+\[
+ (1-V_2-V_3-V_5)^aF_a=\frac z{1-z}.
+\]
+Thus $F_1=F_{2,3,5}$. The symbol of $\theta^kF_a$ is
+$(1-2^kX_2-3^kX_3-5^kX_5)^{-a}$ on $\Theta_{k,1}$. With
+$\nu(n)=(\nu_p(n))_{p\in S}$ this gives
+\[
+ [z^n]\,\theta^kF_a=n^kW_a(\nu(n)),\qquad
+ W_a(x)=\sum_{0\le y\le x}\frac{(a)_{y_2+y_3+y_5}}{y_2!\,y_3!\,y_5!},
+\]
+where $y\le x$ is meant coordinatewise and $(a)_m=a(a+1)\cdots(a+m-1)$.
+These coefficients are integers.
+
+\begin{lem}[Rotated differences]\label{rotdiff}
+Let $p\in S$ and $\{q,r\}=S\setminus\{p\}$. For a root of unity $\eta$
+whose order is a power of $p$ put
+\[
+ D_{a,k,\eta}(z)=(\theta^kF_a)(\eta z)-(\theta^kF_a)(z).
+\]
+\begin{enumerate}
+\item Each $D_{a,k,\eta}$ lies in $\mathcal F$ and satisfies an
+equation whose operator is a polynomial in $V_q$ and $V_r$.
+\item For finitely many distinct pairs $(a,k)$ and finitely many
+distinct roots of unity $\eta\ne1$ of $p$-power order, the series
+$D_{a,k,\eta}$ are linearly independent modulo $K(z)$.
+\end{enumerate}
+\end{lem}
+\begin{proof}
+(1) Let $p^e$ be the order of $\eta$. The symbol of $\theta^kF_a$ is
+$\sum_{i\ge0}X_p^i\beta_i$ with
+\[
+ \beta_i=\binom{a+i-1}{i}\,p^{ki}\,(1-q^kX_q-r^kX_r)^{-a-i}.
+\]
+Rotation by $\eta$ replaces the seed at a dilation $s$ by
+$\Theta_{k,1}(\eta^sz)$, which is unchanged when $p^e\mid s$. Hence only
+the slices $i<e$ contribute to $D_{a,k,\eta}$. In the slice $i$ the root
+$\eta^s$ depends only on the exponents of $q$ and $r$ modulo
+$\varphi(p^e)$. Finite Fourier inversion in these two exponents writes
+$D_{a,k,\eta}$ as a finite $K$-linear combination of the series
+$\sum_y\big([X^y]X_p^i\beta_i(\omega X_q,\omega'X_r)\big)R(z^{s(y)})$, where
+$\omega^{\varphi(p^e)}=\omega'^{\varphi(p^e)}=1$ and
+$R(z)=\Theta_{k,1}(\eta'z)-\Theta_{k,1}(z)$ with $\eta'^{p^e}=1$. The
+coefficients of $R$ are $n^k(\eta'^n-1)$, so the existence part of the
+proof of Lemma~\ref{seed}, with modulus $p^e$, writes each such $R$ as
+a finite sum of seeds of conductor dividing $p^e$, dilated by powers
+of $p$. Thus $D_{a,k,\eta}=F_{B'}$,
+where every reduced denominator of $B'$ divides a power of
+\[
+ P=\prod_{\omega,\omega'}(1-\omega q^kX_q-\omega'r^kX_r).
+\]
+For a suitable $m$ the vector $P^mB'$ is polynomial, so
+$P(V)^mD_{a,k,\eta}$ is a finite sum of dilated seeds.
+
+(2) Let $p^e$ be a common multiple of the orders, and suppose that a
+combination $\sum c_{a,k,\eta}D_{a,k,\eta}$ is rational. By part~(1)
+and Lemma~\ref{ratcriterion} it is a finite sum of dilated seeds, so
+for large $n$ its coefficient of index $n$ is $\sum_jn^j\pi_j(n)$ with
+finitely many periodic $\pi_j$. It is also
+$\sum_{a,k}n^kW_a(\nu(n))h_{a,k}(n)$, where
+$h_{a,k}(n)=\sum_\eta c_{a,k,\eta}(\eta^n-1)$ depends only on $n$
+modulo $p^e$. Fix $n_0\ge1$ and put $n=n_0q^{uh}$, where $u$ is a
+common multiple of the orders of $q$ modulo $p^e$ and modulo the
+largest divisor of the periods prime to $q$. For large $h$ these $n$
+lie in one class modulo the periods, and $h_{a,k}(n)=h_{a,k}(n_0)$.
+Both expressions are then exponential polynomials in $h$ with bases
+$q^{uj}$. By uniqueness of such expansions, for each $k$ the
+polynomial $\sum_ah_{a,k}(n_0)W_a(\nu(n_0)+uh\,\epsilon_q)$ is constant
+in $h$, where $\epsilon_q$ is the unit vector at $q$. Summing first
+over the coordinate at $q$, by
+$\sum_{j\le x}\binom{c+j-1}{j}=\binom{c+x}{x}$, shows that
+$W_a(x+h\epsilon_q)$ is a polynomial in $h$ of degree
+$a+\sum_{\ell\ne q}x_\ell\ge1$ with positive leading coefficient. These
+degrees are distinct for distinct $a$, so $h_{a,k}(n_0)=0$. Thus every
+$h_{a,k}$ vanishes, and the independence of the characters
+$n\mapsto\eta^n$ modulo $p^e$, including the trivial one, gives
+$c_{a,k,\eta}=0$.
+\end{proof}
+
+For $\eta=-1$ the difference is explicit. The coefficients of
+$\theta^kF_a$ at odd indices do not depend on $\nu_2$, so
+\[
+ (\theta^kF_a)(-z)-(\theta^kF_a)(z)
+ =-2\big((\theta^kH_a)(z)-2^k(\theta^kH_a)(z^2)\big)
+ =-2\,\theta^k(H_a-V_2H_a),
+\]
+where $H_a(0)=0$ and $(1-V_3-V_5)^aH_a=z/(1-z)$. Here
+$(\theta^kH_a)(z^2)$ is the series $\theta^kH_a$ evaluated at $z^2$;
+the second form uses $\theta V_2=2V_2\theta$.
+
+\begin{cor}[Points moved by a local automorphism]\label{movedpoints}
+Let $f\ne0$ be a linear combination with rational coefficients of the
+series $\theta^kF_a$ with $a\ge1$ and $k\ge0$. For instance $f=F_a$, or
+$f=z^kF_a^{(k)}$, a combination of the $\theta^iF_a$ with $i\le k$ and
+Stirling coefficients.
+\begin{enumerate}
+\item Let $\beta\in K^\times$, let $v$ be a place of $\Q(\beta)$ with
+$|\beta|_v<1$, and let $\C_v$ be the completed algebraic closure in which
+$K$ is embedded at $v$ (Section~\ref{opening}). If a continuous
+automorphism $\sigma$ of $\C_v$ satisfies $\sigma(\beta)=\xi\beta$ for a
+root of unity $\xi\ne1$ whose order is a power of $2$, $3$ or $5$, then
+$f(\beta)$ is transcendental.
+\item Let $c\in\Q$ with $0<|c|_2<1$. In every $2$-adic realization,
+$f(c\zeta)$ is transcendental for every root of unity $\zeta\ne\pm1$
+whose order is divisible by $4$ or is of the form $2^A3^B5^C$.
+\item In the complex embedding, $f(\beta)$ is transcendental whenever
+$\beta\in K$, $0<|\beta|<1$ and $\overline\beta/\beta\ne1$ is a root of unity whose
+order is a power of $2$, $3$ or $5$, for instance when $\beta$ is
+purely imaginary.
+\item For every $\alpha\in K^\times$ and every place $v$ with
+$|\alpha|_v<1$, the numbers $f(\alpha)$ and $f(-\alpha)$ are not both
+algebraic.
+\end{enumerate}
+\end{cor}
+\begin{proof}
+Write $f=\sum_ic_i\theta^{k_i}F_{a_i}$ with distinct pairs $(a_i,k_i)$
+and rational $c_i$, not all zero. Let $\eta\ne1$ be a root of unity
+whose order is a power of some $p\in S$. By Lemma~\ref{rotdiff},
+Theorem~A(1) applies to the list of the $D_{a_i,k_i,\eta}$, and this
+list has full rank. Hence for every $\gamma\in K^\times$ and every place
+with $|\gamma|_v<1$ the values $D_{a_i,k_i,\eta}(\gamma)$ are
+algebraically independent, and
+\[
+ f(\eta\gamma)-f(\gamma)=\sum_ic_iD_{a_i,k_i,\eta}(\gamma)
+\]
+is transcendental. With $\eta=-1$ this proves (4).
+
+(1) Since $f$ has rational coefficients and $|\xi\beta|_v=|\beta|_v<1$,
+continuity gives $\sigma(f(\beta))=f(\xi\beta)$. As $\sigma$ fixes $\Q$,
+it maps $K$, the algebraic closure of $\Q$ in $\C_v$, onto itself. If
+$f(\beta)$ were algebraic, so would be $f(\xi\beta)-f(\beta)$, contrary
+to the first paragraph.
+
+(2) Put $\beta=c\zeta$, so that $|\beta|_2=|c|_2<1$, and write
+$\zeta=\zeta_2\zeta'$ with $\zeta_2$ of order $2^A$ and $\zeta'$ of odd
+order $n'$. The field $L=\Q_2(\mu_{n'})$ is unramified over $\Q_2$, and
+its Galois group is generated by the Frobenius automorphism, which acts
+on $\mu_{n'}$ by $\eta\mapsto\eta^2$ \cite[Ch.~II, Proposition~(7.12)]{Neukirch}. An
+automorphism of a finite extension of $\Q_2$ extends to
+$\overline{\Q}_2$, is isometric there, and therefore extends by
+continuity to $\C_2$. If $A\ge2$, then $-\zeta_2$ is also a primitive
+$2^A$th root of unity. Since $2$ is a uniformizer of $L$, the polynomial
+$\Phi_{2^A}(x+1)$ is Eisenstein over $L$, so $\zeta_2$ and $-\zeta_2$ are
+conjugate over $L$. This gives $\sigma$ with $\sigma(\beta)=-\beta$,
+whatever the odd part $n'$. If $A\le1$, then $\pm1\in\Q_2$ and
+$\zeta'\ne1$ has order $3^B5^C$. If $C\ge1$, put $t=2\cdot3^B$. Then
+$2^t\equiv1\bmod3^B$ by Euler's theorem, and $2^t\equiv4\bmod5$ since
+$t\equiv2\bmod4$. Hence the $t$th power of the Frobenius fixes the
+$3$-primary part of $\zeta'$ and multiplies $\beta$ by a root of unity
+of order exactly $5^C$. If $C=0$ and $B\ge1$, the Frobenius multiplies
+$\beta$ by $\zeta'$, of order $3^B$. In each case (1) applies.
+
+(3) Complex conjugation is a continuous automorphism of $\C$ and maps
+$\beta$ to $(\overline\beta/\beta)\beta$.
+\end{proof}
+
+Corollary~\ref{movedpoints} concerns one value at a time. Applying
+$\sigma$ to a relation among several values gives a relation among
+their images, not among the differences. A count of transcendence
+degrees still gives a joint bound.
+
+\begin{cor}[Joint transcendence at moved points]\label{movedjoint}
+Let $\beta$, $v$ and $\C_v$ be as in Corollary~\ref{movedpoints}(1).
+Suppose that continuous automorphisms $\sigma_1,\ldots,\sigma_m$ of
+$\C_v$ satisfy $\sigma_j(\beta)=\eta_j\beta$ for distinct roots of
+unity $\eta_1,\ldots,\eta_m\ne1$ whose orders are powers of the same
+$p\in S$. For $t$ distinct pairs $(a_i,k_i)$ with $a_i\ge1$ and
+$k_i\ge0$, the values $(\theta^{k_i}F_{a_i})(\beta)$ have transcendence
+degree at least $mt/(m+1)$ over $K$. In particular, in
+Corollary~\ref{movedpoints}(2), if $\zeta$ has order $2^An'$ with $n'$
+odd and $A\ge2$, these values at $c\zeta$ have
+transcendence degree at least $t(1-2^{1-A})$, and they are
+algebraically independent when $t<2^{A-1}$.
+\end{cor}
+\begin{proof}
+Let $\mathcal L$ be the field generated over $K$ by the $t$ values, of
+transcendence degree $d$. By Lemma~\ref{rotdiff} and Theorem~A(1) the
+$mt$ numbers $D_{a_i,k_i,\eta_j}(\beta)$ are algebraically independent.
+As in the proof of Corollary~\ref{movedpoints}(1),
+$D_{a_i,k_i,\eta_j}(\beta)=\sigma_j(y_i)-y_i$ with
+$y_i=(\theta^{k_i}F_{a_i})(\beta)$. These numbers therefore lie in the
+compositum of $\mathcal L$ and the fields $\sigma_j(\mathcal L)$, each
+of transcendence degree $d$ over $K=\sigma_j(K)$. Hence $(m+1)d\ge mt$.
+In part~(2) with $A\ge2$, write $\zeta=\zeta_2\zeta'$ as in the proof
+of Corollary~\ref{movedpoints}. The Galois group of $L(\zeta_2)$ over
+$L=\Q_2(\mu_{n'})$ acts on $\zeta_2$ by all odd exponents $u$, since
+$\Phi_{2^A}$ is irreducible over $L$. These automorphisms extend to
+$\C_2$ and multiply $\beta$ by $\zeta_2^{u-1}$, which runs through all
+roots of unity of order dividing $2^{A-1}$. Taking the
+$m=2^{A-1}-1$ nontrivial ones gives $d\ge t(1-2^{1-A})$, and $d=t$
+when $t2^{1-A}<1$.
+\end{proof}
+
+At a point fixed by every continuous automorphism, such as $2/3$ in the
+real or the $2$-adic realization, parts (1)--(3) of
+Corollary~\ref{movedpoints} give nothing. In each realization
+part~(4) shows only that $F_{2,3,5}(2/3)$ and $F_{2,3,5}(-2/3)$ are not both
+algebraic. Theorem~\ref{main}(c) gives the transcendence of
+$F_{2,3,5}(2/3)$ in at least one of the two; neither is decided separately here
+(Section~\ref{opencases}).
+
+\input{rotations}
+
+
+\subsection{Derivatives in the weights}\label{app:jets}
+Fix a nonempty finite set $S$ of primes and an algebraic $\alpha$ with
+$0<|\alpha|<1$. We can now vary the weight of each prime
+independently. For $\Theta(z)=z$ or $z/(1-z)$ put
+\[
+ E_\Theta(x)=\sum_{u\in\N^S}\Theta(\alpha^{s(u)})x^u .
+\]
+With $z$ in place of $\alpha$, the series converges locally uniformly
+for $|z|<1$ and $x\in\C^S$, since $s(u)\ge 2^{\sum_p u_p}$. Thus
+$E_\Theta$ is entire and we may differentiate term by term in $x$.
+The following application holds throughout the punctured disc
+of algebraic arguments $\alpha$, without \eqref{mark}.
+
+\begin{cor}[Parameter derivatives]\label{app:weightder}
+For $\Theta(z)=z$, the family
+\[
+   \big(\partial_x^j E_\Theta(\lambda)\big)_{
+        j\in\N^S,\ \lambda\in K^S\setminus\{0\}}
+\]
+is algebraically independent over $K$. For $\Theta(z)=z/(1-z)$,
+the same conclusion holds for the family in which each coordinate
+of $\lambda$ is zero or a root of unity, still excluding the zero
+vector.
+\end{cor}
+These are two separate assertions. At the zero vector every
+derivative is algebraic. For $S=\{p\}$ the first assertion is
+Nishioka's Theorem~7 \cite[p.~68]{N96} with $d=p$. In the second,
+the values at nonzero vectors of zeros and ones recover
+Corollary~\ref{smoothlambert} for subsets of $S$.
+
+\begin{proof}
+With $\alpha$ replaced by $z$, the derivative has symbol
+\[
+ B_{\lambda,j}(X)=\prod_{p\in S}
+ \frac{j_p!\,X_p^{j_p}}{(1-\lambda_pX_p)^{j_p+1}}
+\]
+in the $\Theta$ component. Group a linear relation by the pair
+$(\lambda_p,j_p)$, working over the field of rational functions
+in the other variables. For $\lambda_p\ne0$ the pole at
+$1/\lambda_p$ has exact order $j_p+1$. Descending in pole order
+at each such point leaves only the factors with $\lambda_p=0$,
+which are distinct monomials up to nonzero constants. Thus every
+group has zero coefficient. Repeating for the other primes proves
+independence of the products. Those at the zero vector span the
+polynomials, so the others are independent modulo polynomials.
+
+For $\Theta(z)=z$ we may now apply Theorem~\ref{sp:t}.
+For the Lambert seed, Theorem~\ref{main}(a) gives functional
+independence. To apply Theorem~B, the Taylor coefficient of index
+$n$ is the product over $p\in S$ of
+\[
+   \sum_{u=j_p}^{\nu_p(n)}
+     \frac{u!}{(u-j_p)!}\lambda_p^{\,u-j_p}.
+\]
+For $\lambda_p=0$ the factor is $j_p!$ times the indicator of
+$p^{j_p}\mid n$, taking $0^0=1$. For a root of unity it is
+polynomial in $\nu_p(n)$ on each residue class modulo the order
+of $\lambda_p$. Indeed, the falling factorial vanishes at the
+omitted nonnegative integers below $j_p$, and summing a polynomial
+on each progression gives the assertion from index zero onwards.
+Thus every finite subfamily has the form \eqref{valform}, as required.
+\end{proof}
+
+\begin{cor}[Two seeds together]\label{jointseeds}
+For $|S|\ge2$ fix distinct primes $p,q\in S$ and let $\Lambda$
+consist of the nonzero vectors $\lambda\in K^S$ such that
+\[
+ \operatorname{supp}\lambda\subseteq\{p,q\}
+ \quad\text{or}\quad |\operatorname{supp}\lambda|=1 .
+\]
+For $|S|=1$ put $\Lambda=K^S\setminus\{0\}$. For every nonzero
+algebraic $\alpha$ and every contracting place $v$, the family
+\[
+ \big(\partial_x^j E_\Theta(\lambda)\big)_{
+ \Theta\in\{\iota,\Theta_{0,1}\},\ j\in\N^S,\ \lambda\in\Lambda}
+\]
+is algebraically independent over $K$ in the fixed embedding at $v$.
+\end{cor}
+\begin{proof}
+For a single prime adjoin a second with parameter and derivative
+order both zero. At a finite place use the termwise differentiated
+series. On $|x_\ell|_v\le R$ for all $\ell$, with $R\ge1$, the term of index $u$
+has absolute value at most $R^{|u|_1}|\alpha|_v^{2^{|u|_1}}$ even
+after differentiation, since the falling factorials are integers.
+Thus the series converge and the same symbols $B_{\lambda,j}$ apply.
+
+Take a finite subfamily. The proof of Corollary~\ref{app:weightder}
+gives independence modulo polynomials for all nonzero parameter
+vectors in each seed separately. The two seeds occupy distinct
+summands of $\mathcal Q_S$. When $\lambda_\ell=0$ the factor at
+$\ell$ is $j_\ell!X_\ell^{j_\ell}$, so this prime contributes only
+the fixed multiplier $\ell^{j_\ell}$ to the dilations. Thus vectors
+supported on $\{p,q\}$ give bounded cofactors outside that pair.
+For support $\{r\}$ with $r\notin\{p,q\}$ the dilations are $w r^a$
+with $w$ fixed for each $(\lambda,j)$. Taking the largest cofactor
+on the finite list gives conditions~(i) or~(iii) of
+Theorem~\ref{face} for every dilation. Theorem~\ref{localbound}
+now gives joint independence.
+\end{proof}
+Unlike Corollary~\ref{app:weightder}, the coordinates of $\lambda$ need
+not be roots of unity; the restriction is on $\operatorname{supp}\lambda$.
+
+For $S=\{2,3,5\}$ we may take $(2,7,0)$ and $(0,0,3)$ together,
+with both seeds and all parameter derivatives, for example at
+$2/3$ in the real or the $2$-adic realization. The same pair
+$\{2,3\}$ works throughout. The vector $(1,1,1)$ is outside this
+assertion.

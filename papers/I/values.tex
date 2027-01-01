@@ -1,0 +1,258 @@
+\subsection{Specialization by counting preimages}\label{valvalues}
+
+\begin{proof}[Proof of Theorem~B and Corollary~\ref{coprimebases}]
+Expand the weights in monomials times indicators of the two residues.
+On these integral sequences the \hyperref[valperiod]{periodicity test}
+has rational entries. Choose a basis of their classes over $\Q$
+among these sequences. It remains independent over $\C$. Write
+$\mathbf F=(F_i)_{i=1}^t$ for the resulting series, which may
+outnumber the original ones. The latter are affine combinations of
+$\mathbf F$ with linear part over $K$ and translations of denominator
+$1-z^M$. By \hyperref[affine]{affine elimination} it suffices to prove
+independence for $\mathbf F$ (the empty case is immediate).
+For functions this follows from the
+\hyperref[valcontact]{uniform order estimate} over $K(z)$ and the
+finite row-space argument at the end of Section~\ref{ordersec} over
+$\C(z)$. If $|S|=1$, adjoin a prime coprime to both the base and $M$,
+ignoring its exponent in every weight. We may therefore assume $|S|\ge2$.
+Let $D$ bound the polynomial degrees.
+
+\smallskip\noindent\emph{Expressing the small dilations.}
+Because $M/g^{\nu_g(M)}$ is coprime to $g$, we may choose $\ell\ge1$ divisible by $b$ with $g^\ell\equiv1\pmod{M/g^{\nu_g(M)}}$
+for every $g\in S$. Put $c=\prod_{g\in S}g^{\ell(D+1)}$.
+Then $\prod_{g\in S}(1-V_{g^\ell})^{D+1}F_i$ has periodic coefficients.
+Indeed, for $\nu_g(n)\ge\nu_g(M)+\ell(D+1)$ the corresponding factor
+takes a difference of order $D+1$ in the $g$-exponent alone.
+Division by $g^{j\ell}$ for $0\le j\le D+1$ keeps the index
+zero modulo $g^{e_g}$ and unchanged modulo $M/g^{e_g}$. It also
+preserves the exponent residues modulo $b$. The other
+factors preserve this vanishing. Below all thresholds the valuations,
+divisibilities and residues needed in the expansion are read modulo $Mc$.
+
+For integers $N\to\infty$ put $x=\log N$,
+$\mathcal I=M_S\cap[1,N)$ and $\mathcal B=M_S\cap[N,cN)$.
+The first range contains the box $0\le \nu_g(j)<x/(|S|\log g)$, $g\in S$, in the monoid.
+Counting exponent vectors gives $J=|\mathcal I|\asymp x^{|S|}$ and
+$|\mathcal B|\ll x^{|S|-1}$, since fixing all but one exponent leaves
+boundedly many choices in the latter interval. Choose a class basis
+$\mathbf g$ among the $V_j F_i$ with $j\in\mathcal B$, of length
+$k\le K_0x^{|S|-1}$. Modulo periodic sequences the difference equation
+replaces each index below $N$ by larger ones below $cN$. Thus
+\[
+ \mathbf F(z^m)=A_m\mathbf g(z)+\mathbf b_m(z)/q(z)
+ \quad(m\in\mathcal I),\qquad q=1-z^{M_*},
+\]
+where $M_*=M\prod_{g\in S}g^{\lfloor\log_g(cN)\rfloor}\ll N^{|S|}$.
+Each $A_m$ has row rank $t$, since extracting coefficients at multiples
+of $m$ preserves periodicity.
+
+To check the denominator, $Mj\mid M_*$ for $j\in M_S$, $j<cN$.
+On $j\mid n$ we have $\nu(n/j)=\nu(n)-\nu(j)$ and $n/j\bmod M$
+is determined by $n\bmod M_*$. Thus $b,D$ stay fixed.
+The periodicity test gives period $M_*$ for each discarded difference.
+The grid in the test uses exponents $O(x)$, so the matrix on
+the dilations has integral entries $O((1+x)^D)$.
+Fix $k$ rows on which the basis columns have determinant of absolute
+value $a_0>0$. Cramer's rule on the same rows for every $m$ gives
+$a_0A_m$ integral. Hadamard's inequality bounds the log sizes of
+$a_0$ and the cleared entries by $O(k\log(2+x))$.
+Taking the first period as numerator gives integral $a_0\mathbf b_m$
+of degree at most $M_*$ and coefficient $\ell^1$-norm $\le\exp(O(x^{|S|}))$, since each
+original coefficient up to $M_*$ is $O((1+x)^D)$.
+
+\smallskip\noindent\emph{One multiple for all preimages.}
+Suppose $P(\mathbf F(\alpha))=0$ for a nonzero polynomial of degree
+$u\ge1$ over the integers of a number field $E$ containing $\alpha$.
+Put $e=[E:\Q]$, $\lambda=-\log|\alpha|$ and fix $0<\eta<\lambda$.
+Choose an integer $b_0\ge1$ with $b_0\alpha$ integral. With $K_0$
+fixed by the boundary count, choose first
+$C>\log(b_0\max(1,\house\alpha))$, then $C_0>2eCuK_0/\eta$,
+and finally take $N$ sufficiently large.
+The polynomials
+\[
+ W_m=(a_0q)^u P(A_m\mathbf Y+\mathbf b_m/q)
+ \in\mathcal O_E[z,\mathbf Y]
+\]
+have $z$-degree at most $uM_*$ and coefficient $\ell^1$-norm $\le\exp(O(x^{|S|}))$
+in every embedding, by the preceding bounds and fixed $u$.
+Multiplication by $W_m$ is injective modulo $z^m-\alpha$. Indeed,
+at each simple root $\rho$ we have $q(\rho)\ne0$ since $\alpha$ is
+not a root of unity. The top form of $P$ survives composition with
+$A_m$ by its row rank. This proves
+injectivity in each factor after extending scalars to $K$.
+For the count we work over $E$ throughout, representing remainders
+by polynomials of $z$-degree less than $m$.
+
+We use the count of Lemma~\ref{shortmultiple} simultaneously in
+the quotient rings, with one integer polynomial $U$ for all $m$
+and a separate cofactor $V_m^*$ for each $m$.
+Set $H=N^{|S|+4}$, $d=\lceil C_0x^{|S|-1}\rceil$, $D_i=\binom{k+i}{k}$.
+Count the joint remainders
+\[
+ b_0^{\lceil H/m\rceil}U-W_m V_m^*
+       \pmod{z^m-\alpha}\qquad(m\in\mathcal I).
+\]
+Use degrees in $(z,\mathbf Y)$ at most $(H,d)$ for $U$ and
+$(m-1,d-u)$ for $V_m^*$. Vary the coefficients of $U$ over integers in
+$[0,\exp(\eta J)]$ and the coordinates of the cofactor coefficients
+in an integral basis of $E$ over integers in $[0,\exp(CH/m)]$.
+
+Reduction replaces $z^{am+j}$ by $\alpha^az^j$ for $0\le j<m$.
+Thus the reduced first term is integral with log house at most
+\[
+ \lceil H/m\rceil\log(b_0\max(1,\house\alpha))+\eta J+\log(H+1)
+ \le CH/m .
+\]
+The product $W_mV_m^*$ has $z$-degree at most $uM_*+m-1$, so multiplying
+the remainder by $b_0^{1+\lceil uM_*/m\rceil}$ clears the second term
+as well. Before reduction, each product coefficient is bounded in
+every embedding by the $\ell^1$-norm of $W_m$ times the largest
+modulus of a cofactor coefficient. Reduction sums at most $uM_*+m$
+terms. The cleared outputs therefore have log house at most
+$CH/m+O(x^{|S|}+M_*/m)$. The error is uniformly $o(H/m)$ since
+$H/m\ge N^{|S|+3}$. The inverse embedding matrix gives at most
+$\exp(e(CH/m+o(H/m)))$ possibilities per coefficient.
+
+There are $mD_d$ output coefficients for each $m$. The loss of the
+top $u$ homogeneous degrees in a cofactor satisfies
+\[
+ D_d-D_{d-u}=\sum_{j=d-u+1}^d\binom{k+j-1}{k-1}
+ \le u\binom{k+d-1}{k-1}=\frac{uk}{k+d}D_d.
+\]
+The log count of inputs is at least $\eta J(H+1)D_d+eCHJD_{d-u}$.
+Subtracting the log
+count of outputs and dividing by $HJD_d$ leaves at least
+\[
+ \eta-eC(1-D_{d-u}/D_d)-o(1)\ge\eta-eCuk/d-o(1)>0
+\]
+by the choice of $C_0$. Subtract two inputs with identical
+outputs. If the two choices of $U$ agreed, injectivity and the
+cofactor $z$-degrees would force all cofactors to agree. Writing $U,V_m^*$
+for the differences, we have $0\ne U\in\Z[z,\mathbf Y]$ with
+coefficients of modulus at most $\exp(\eta J)$ and
+\[
+ b_0^{\lceil H/m\rceil}U\equiv W_mV_m^*\pmod{z^m-\alpha}
+ \qquad(m\in\mathcal I).
+\]
+Thus $G(z)=U(z,\mathbf g(z))$ vanishes at every $\rho^m=\alpha$ with
+$m\in\mathcal I$, since $W_m(\rho,\mathbf g(\rho))=0$.
+
+\smallskip\noindent\emph{The circular mean.}
+The \hyperref[valcontact]{order estimate} gives
+$w=\operatorname{ord}_0G\le\exp(x^A)$ for some fixed $A\ge1$, since
+$k+d+\log M_*+b(D+1)+\log(H+1)=O(x^{|S|-1})$. Choose
+$\delta\in[1,2]/(N+w+1)^2$ so that $G$ has no zero on
+$|z|=\exp(-\delta)$. Then $\log(1/\delta)=O(x^A)$. Write $\mathbb E$ for normalized angular mean.
+
+Write $n=hv$ with $h\in M_S$ and $v$ satisfying $g\nmid v$ for every $g\in S$. This condition is periodic modulo $\prod_{g\in S}g$.
+For fixed $h$ the weights depend only on $v\bmod M_1$, $M_1=M\prod_{g\in S}g$.
+Thus each $F_i$ is a sum of $z^{jh}/(1-z^{M_1h})$, $1\le j\le M_1$,
+with coefficients $O((1+\log h)^D)$. Uniformly for $0\le r<1$,
+$\mathbb E|1-re^{i\theta}|^{-1/2}\ll1$ by comparison with
+$|\theta|^{-1/2}$ on $[-\pi,\pi]$. Subadditivity and invariance under
+integer angle multiplication give, for every dilation in the basis,
+\[
+ \mathbb E|g_i|^{1/2}
+ \ll\sum_{h\in M_S}(1+\log h)^{D/2}\exp(-\delta h/2)
+ \ll(1+\log(1/\delta))^{|S|+D/2}.
+\]
+The last bound follows by counting up to $1/\delta$ and then on
+successive doubled intervals with exponentially decaying weights.
+By concavity $\mathbb E\log\max(1,\max_i|g_i|)$ is at most
+$2\log(1+\sum_i\mathbb E|g_i|^{1/2})=O(\log x)$. Hence
+\[
+ \mathbb E\log|G|\le\eta J+\log((H+1)D_d)+O(d\log x)=\eta J+o(J)
+\]
+since $\log D_d\le(k+d)\log2$ and $|S|\ge2$. The first nonzero
+coefficient of $G$ is an integer. The prescribed root sets have
+distinct radii and lie inside the circle since $(N+w)\delta=o(1)$.
+Jensen's formula now gives the contradiction
+\[
+ \mathbb E\log|G|\ge-w\delta+\sum_{m\in\mathcal I}(\lambda-m\delta)
+ =(\lambda-o(1))J .\qedhere
+\]
+\end{proof}
+
+\begin{cor}[Valuation weights at a finite place]\label{valfinite}
+Let $\alpha\in K^\times$ and let $v\mid p$ be a finite place of
+$\Q(\alpha)$ with $|\alpha|_v<1$. Identify $K$ with its image under
+a fixed embedding into $\C_p$ inducing $v$. For any list of weights
+as in \hyperref[valrank]{Theorem~B} or Corollary~\ref{coprimebases},
+\[
+ \tr_K K\big(f_{a_i}(\alpha):i\le t\big)
+ =\dim_K\langle[a_i]:i\le t\rangle .
+\]
+The affine relations of Theorem~B generate the ideal of relations
+among these values over this copy of $K$.
+\end{cor}
+\begin{proof}
+Normalize $|p|_v=p^{-1}$. The weights \eqref{valform} are bounded at
+$v$ since the arguments of the finitely many polynomials are integers.
+Thus the series converge, and periodic weights give values in $K$
+since $1-\alpha^M$ is a unit. As above it suffices to prove independence
+for the integral class basis $\mathbf F$.
+
+Choose a number field $E$ containing $\alpha$ and the coefficients
+of a putative relation. Clearing denominators gives
+$P(\mathbf F(\alpha))=0$ in $\C_p$ with $0\ne P\in\OF[\mathbf Y]$.
+Take $\lambda=-\log|\alpha|_v$ and $0<\eta<\lambda$. The count
+uses houses over all complex embeddings of $E$ and requires no
+complex contraction. Injectivity still holds since $\alpha$ is not
+a root of unity. We obtain the same congruences for a single $U$.
+At every $\rho^m=\alpha$ with $m\in\mathcal I$ we have $|q(\rho)|_v=1$,
+so the expansion of $\mathbf F(z^m)$ gives
+\[
+ W_m(\rho,\mathbf g(\rho))=(a_0q(\rho))^uP(\mathbf F(\alpha))=0 .
+\]
+The congruence gives $b_0^{\lceil H/m\rceil}G(\rho)=0$, hence
+$G(\rho)=0$ in $\C_p$, even if $p$ divides $a_0$ or $b_0$.
+
+By Lemma~\ref{valcontact}, $w=\ord_0 G\le\exp(x^A)$ as before.
+Both $\mathbf g$ and $U$ have rational integer coefficients, so
+$G\in\Z[[z]]$ and $c_w=[z^w]G\in\Z\setminus\{0\}$.
+For each $m\in\mathcal I$ the $m$ roots of $z^m=\alpha$ are simple
+in characteristic zero even when $p\mid m$. Their common radius
+$|\alpha|_v^{1/m}<1$ distinguishes different $m$. We can divide
+$G/z^w$ successively by all these factors $z-\rho$ while keeping
+the coefficients in the valuation ring.
+Indeed, if $\sum_{i\ge0}a_i z^i$ vanishes at $\rho$ and $|a_i|_v\le1$,
+the quotient has coefficients $\sum_{j\ge0}a_{i+1+j}\rho^j$,
+still of absolute value at most one. All other roots remain zeros.
+Evaluating the factorization at zero gives
+\[
+ |c_w|_v\le\prod_{m\in\mathcal I}\prod_{\rho^m=\alpha}|\rho|_v
+ =|\alpha|_v^J,\qquad |c_w|_\infty\ge |c_w|_v^{-1}.
+\]
+Here $J=|\mathcal I|$: each $m\in\mathcal I$ contributes $m$ roots
+$\rho$, each of absolute value $|\alpha|_v^{1/m}$. The last inequality
+uses $c_w\in\Z\setminus\{0\}$.
+
+On the complex circle chosen above, the upper bound for the mean
+uses only $U$ and $\mathbf g$. Jensen's formula for $G/z^w$, dropping
+all contributions from complex zeros, gives
+\[
+ \lambda J\le\log|c_w|_\infty
+ \le w\delta+\mathbb E\log|G|\le\eta J+o(J),
+\]
+a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{valuation}]
+With $M=b=1$ all exponents are free, so the periodicity test
+reduces to constancy. To identify the corresponding operators, sum
+over divisors:
+\[
+  \sum_{n\ge1}\prod_{p\in S}\binom{\nu_p(n)}{i_p} z^n
+    =\prod_{p\in S}\left(\frac{V_p}{1-V_p}\right)^{i_p}\frac z{1-z}.
+\]
+Indeed, for $i>0$ the sum of $\binom{j-1}{i-1}$ over $1\le j\le v$
+is $\binom vi$. These binomial products form a polynomial basis.
+\end{proof}
+
+\paragraph{A composite base.} The bases $6,5,7$ give the weight
+$\min(\nu_2,\nu_3)\nu_5\nu_7$. This is outside the prime version
+of \eqref{valform}. On the zero residue, fix the other exponents
+sufficiently high and restrict $\nu_2,\nu_3$ to fixed progressions
+modulo $b$. A polynomial agreeing with $CX$ for $X<Y$ on this grid
+agrees everywhere by interpolation, so cannot equal $CY$ for $X>Y$
+when $C\ne0$. Overlapping bases such as $2,3,6$ are excluded.

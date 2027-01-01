@@ -1,0 +1,112 @@
+\section{Detecting the leading term}\label{window}
+For the rest of the proof the centre $x$ will be $Q$ or $uQ$
+with $u$ selected below. In both cases $\coef{x}\mathcal J_+=0$.
+For $x=Q$ this follows from Lemma~\ref{carry} with $f=1$, even
+though the degree of the filter may exceed $Q$. For $u\ge U$
+it follows from $\deg \mathcal J\ll Q^{1+(|S|-1)\kappa}=o(UQ)$.
+Thus $T_xP$ has degree at most $d-1$, with part of that degree
+given by \eqref{gradient}. In particular the degree $d-1$ part
+of $P$ itself makes no contribution there.
+
+\begin{lem}[Nonvanishing of the leading term]\label{detectrow}
+Fix a polynomial $P\in\Q[\mathbf Y]$ of degree $1\le d\le D$.
+Call a type active if some derivative $\partial_i P_d$ in that
+type is nonzero. Among active regular types choose one of largest
+conductor, or choose $\iota$ if there is none. Write $I$ for the
+indices of this type. If $Q$ is sufficiently large and
+\begin{equation}\label{activerow}
+             \sum_{i\in I}c_i(Q)\partial_iP_d\ne0,
+\end{equation}
+then some allowed $x$ gives $\deg T_xP=d-1$. The threshold for
+$Q$ is uniform in $P$.
+\end{lem}
+\begin{proof}
+\emph{The polynomial seed.}
+If the chosen type is $\iota$, use $x=Q$. For $i\in I$ a contribution
+to $\coef{Q}\mathcal J_+ F_{i,+}$ requires $Q=A_*+s$, with $A_*$ a filter
+shift. Near boxes exceed $Q$. If any small box contributes, its
+term $e_{\mathfrak b} \mathfrak b$ is $O(Q^{1-3\kappa/4})$. But $Q-A_*-s=0$, with
+$A_*$ expanded, is minimal by positivity. All parts outside $S$
+are bounded. Taking $L=Q$, $\gamma=\eps=\kappa/4$ in Lemma~\ref{ev}
+gives $Q/(e_{\mathfrak b}\mathfrak b)\le Q^{\kappa/2}$, a contradiction for large $Q$.
+Only $s=Q$, $A_*=0$ remains, with weight $\mathcal J_+(0)c_i(Q)$.
+Equation \eqref{activerow} proves this case.
+
+\emph{The regular seeds.}
+Let $\mathcal D$ be the set of all displacements $A_*=\sum e_{\mathfrak b}\mathfrak b$
+in $\mathcal J_+$, including zero, before collecting terms of the same degree.
+It has bounded size. Let $f_*$ be the largest conductor in the list.
+Take $u\in[U,2U]$ prime to $S$ and discard it if, for some
+$A_*\in\mathcal D$, $s\in\sm$, $s\le Q^2$, either
+\begin{align*}
+ uQ&=A_*+s,\\
+ \text{or}\quad uQ&\equiv A_*\pmod{s},\qquad
+ s/\gcd(s,Q)> Q^\kappa/f_* .
+\end{align*}
+For each pair $(A_*,s)$ the first test removes at most one integer,
+the second at most one class modulo $s/\gcd(s,Q)$. In total at most
+\[
+ O\big((1+\log Q)^{|S|}(1+UQ^{-\kappa})\big)=o(U)
+\]
+integers are lost. Each fixed progression compatible with the
+coprimality condition retains a positive proportion of the interval.
+
+Put $x=uQ$. The first test kills the contributions of $\iota$ in
+\eqref{gradient}, since this seed uses only $t=1$.
+Each regular interior summand on the plus side,
+multiplied by $\mathcal J_+$, is a polynomial of degree at most $\deg \mathcal J_+$
+by the same cancellation as in Lemma~\ref{signedlemma}. It cannot
+contribute at $x$.
+
+For a regular column $i$ of type $(k_i,\psi_i)$ and conductor $f$,
+an exterior contribution requires $uQ=A_*+ts$ with $(t,f)=1$.
+The second test gives $fs/\gcd(fs,Q)\le Q^\kappa$. As $fs$ is
+exterior, \eqref{cover} gives $Q\mid fs$, hence $Q\mid fA_*$.
+By Lemma~\ref{carry}, only near boxes $\mathfrak b_p$ with $p\mid(Q,f)$
+can contribute. Let $R$ be the subset used and $b=\prod_{p\in R}p$.
+At $p\in R$ the unique minimum valuation of the shifts is
+$\nu_p(Q)-1$. At every other prime of $S$ each shift has valuation
+strictly above that of $Q$. Since $u$ is prime to $S$,
+\[
+       \nu_p(ts)=\nu_p(Q)-{\bf1}_{p\in R}\qquad(p\in S).
+\]
+At primes of $f$ the factor $t$ is a unit. At all remaining
+primes of $S$ the divisibility $Q\mid fs$ puts the full required
+power in $s$. Thus
+\[
+          s=Q/b,\qquad t=bu-bA_*/Q.
+\]
+Conversely, every such choice of $R$ and positive supported degrees
+$e_p$ on its boxes gives an integer $t$, positive for large $Q$
+since $A_*/Q=O(Q^{(|S|-1)\kappa})=o(U)$. Also $Q\mid fs$ makes
+$fs$ exterior because no box is divisible by $Q$. Terms with
+$(t,f)>1$ have zero seed coefficient. Writing $w_{p,e}$ for
+the coefficients of $W_{\mathfrak b_p}$, we have the exact signed sum
+\[
+ \frac{\coef{x}\mathcal J_+F_{i,+}}{\mathcal J_+(0)}
+ =\sum_{R,(e_p)}c_i(Q/b)t^{k_i}\psi_i(t)
+                     \prod_{p\in R}\frac{w_{p,e_p}}{w_{p,0}} .
+\]
+
+\emph{Removing the displaced terms.}
+Suppose \eqref{gradient} vanishes as a polynomial for all surviving
+$u$. Divide by $\mathcal J_+(0)$. On each unit class modulo the least common
+multiple of the conductors the right sides above are polynomials
+in $u$ of bounded degree, since $t=bu-bA_*/Q$ and $\psi_i(t)$ is
+fixed. Every such class can be lifted to a progression prime to
+$S$, and the sieve leaves enough points for interpolation. Hence
+every coefficient in $u$ of the resulting sum of derivatives
+vanishes on all unit classes.
+
+Take the coefficient of $u^k$ for the selected type $(k,\psi)$ of
+conductor $f_0$ and project to its $\psi$ coordinate in the direct
+sum of Section~\ref{normal}. For a nonempty $R$, choose $p\in R$.
+The function of the unit class factors through the units modulo
+$f/p$, since $p\mid b$. This also holds where $\psi_i$ vanishes.
+Every character in this term therefore has conductor dividing
+$f/p$, even after inflation to the common modulus.
+The conductor of an active regular column satisfies $f\le f_0$,
+so this term projects to zero. For $R=\varnothing$ the term is
+$c_i(Q)u^{k_i}\psi_i(u)$. The projected identity contradicts
+\eqref{activerow}. Thus some original choice of $u$ works.
+\end{proof}

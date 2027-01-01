@@ -1,0 +1,111 @@
+\subsection{A finite obstruction at higher order}
+\begin{corollary}[A longer test for the second parameter]\label{ext:longer-test}
+Both conclusions of the \MainThm{} hold if we replace \textup{(R2)(a)}
+by the following condition, keeping all other hypotheses.
+For each $c$ there is an integer $h\ge1$ for which the system
+\begin{equation}\label{ext:chain-test}
+\begin{aligned}
+ \sigma u_0-u_0&=D/A,\\
+ \sigma u_j-A^{\ell^j-1}u_j
+  &=\frac{B^{\ell^{j-1}}u_{j-1}-B(\sigma u_{j-1})^\ell}{A}
+       \qquad(1\le j\le h)
+\end{aligned}
+\end{equation}
+has no solution $u_0,\ldots,u_h\in C(X)$. The case $h=1$ is
+\textup{(R2)(a)}.
+\end{corollary}
+\begin{proof}
+The pair in (K2) is used only in Lemma~\ref{norm:scalargen}, when
+the last active position $l$ of a chain is positive. These positions
+come from powers of $W$ in the parameter algebra. In particular
+at $w=0$ the first $w$-derivative uses position $l=1$. At an active
+last position $l>0$ the equations following \eqref{norm:intertwine} give
+\[
+ \Sigma L_0+d_0=L_0\sigma\Sigma,\qquad
+ \Sigma=P^{-1}Q,\quad L_0=a+b\tau .
+\]
+Since $d_0\ne0$, the fraction is nonzero and its lowest order is at
+most zero. A negative order $-t$ with coefficient $v$ would give
+$\sigma(v^{\ell^t})/v^{\ell^t}=a^{1-\ell^t}$, contrary to (K1).
+Thus $\Sigma=\sum_{j\ge0}u_j\tau^j$ in the lower expansion.
+Comparing coefficients with $\tau c=c^\ell\tau$ gives
+\eqref{ext:chain-test} at $X=x^m$, with all $u_j\in\Omega$.
+
+We show that this same sequence lies in $C(X)$. As in the proof
+of Proposition~\ref{loc:criterion}, Lemma~\ref{loc:curve} and
+projection onto $C(X)$ give a rational solution of the first
+equation. It differs from $u_0$ by an element of $C$. Once
+$u_{j-1}\in C(X)$, the same projection gives a rational solution
+at step $j$. It must equal $u_j$, since a nonzero difference $v$
+would satisfy $\sigma v/v=a^{\ell^j-1}$, again contrary to (K1).
+This contradicts the test at $h$.
+
+Thus only components at $l=0$ survive, and the rest of the proof of
+Lemma~\ref{norm:scalargen} is unchanged. Lemma~\ref{norm:density}
+uses only the logarithmic part of (K2), supplied by (R2)(b).
+Use this modified scalar genericity lemma and
+Lemma~\ref{norm:translate} in the proofs of
+Proposition~\ref{norm:fiber} and Corollary~\ref{norm:return}.
+Once independence of the reduced coordinates is established, the
+contact estimate uses no further part of (K2). This gives the same
+bound under the replacement hypothesis, and the proof of the
+\MainThm{} now applies.
+\end{proof}
+
+For fixed $h$ the test is finite. Use the affine pole bounds of
+Section~\ref{loc:add} successively. At each step the preceding space
+has a common denominator and bounded numerator degrees, so we can
+bound the poles of the new right hand side for the whole space.
+Taking the possible pole sets stable under Frobenius gives bases
+over $\F_\ell$. After clearing denominators the simultaneous
+system in the basis coefficients is $M(\mathrm{Fr})\mathbf t=b_*$ with
+$M$ over $\F_\ell[Z]$, since only coefficients and their $\ell$-th
+powers occur. Apply Smith reduction as in Section~\ref{loc:add},
+also applying the row operations to $b_*$. Each nonzero diagonal
+entry acts by a nonconstant additive polynomial, surjective on $C$.
+Thus only a zero row with nonzero transformed right hand side
+obstructs a solution. This gives no bound on the first obstructing $h$.
+
+\begin{example}[An obstruction in the third equation]\label{ext:third-test}
+Take $\ell=2$, $q=3$, one index, no additional substitutions and
+$g=\Theta_{0,1}$. Put
+\[
+ A=B=1+X+X^3,\qquad U=X+X^2+X^3,\qquad D=A(\sigma U-U).
+\]
+The cubic is irreducible over $\F_2$, so its roots are simple of
+order seven. They are periodic and free, giving (R1) and (R2)(b)
+by Lemma~\ref{loc:finite} and the logarithmic argument of
+Proposition~\ref{loc:H}. At every cube root of unity $\zeta$ we
+have $A(\zeta)=B(\zeta)=\zeta$, and $B$ has no zero at any greater
+depth. Thus (H3) holds at depth zero, giving (R3).
+
+The pair has the solution $u_0=U$, $u_1=V=1+X^2+X^3+X^4+X^6$,
+since $\sigma V-AV=U-(\sigma U)^2$. For any solution write
+$u_0=U+c$, $c\in C$, and $u_1=V+Z$. Then
+\[
+ \sigma Z-AZ=c-c^2 .
+\]
+Here and in the next equation a nonzero finite pole of the unknown
+would propagate to all iterated preimages, and a pole at zero is
+excluded by comparing orders. Thus $Z$ is polynomial. For $Z\ne0$
+of degree $d$ the two degrees $3d$ and $3+d$ are distinct with
+positive maximum. Hence $Z=0$ and $c\in\F_2$.
+
+In both cases $u_2$ would have to satisfy
+\[
+ \sigma u_2-A^3u_2=AV-(\sigma V)^2 .
+\]
+The exponents on the right are $1,2,3,9,12,18,24,36$.
+Those of $A^3$ are $0,1,2,5,6,7,9$. Thus $u_2$ is polynomial
+of degree $12$, since $3d$ and $9+d$ never agree for integral $d$.
+Writing $u_{2,i}=[X^i]u_2$, degrees $36$ and $30$ give $u_{2,12}=1$
+and $u_{2,10}=0$, whereas degree $19$ gives $u_{2,12}+u_{2,10}=0$.
+This proves the test with $h=2$.
+
+Lift the displayed weights to $\Z$ by the same formulas. At
+$(v,w)=(1,0)$ and $\alpha=1/2$ the long weight is positive at
+every point in \eqref{main:pivot}. Hence we obtain joint independence
+at all labels prime to three for every $j,r,s\ge0$.
+The fixed second parameter argument in Section~\ref{core:proofsec}
+covers only $s=0$.
+\end{example}

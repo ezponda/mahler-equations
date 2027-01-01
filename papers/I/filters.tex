@@ -1,0 +1,167 @@
+\section{Isolating a Taylor coefficient}\label{filters}
+Fix the degree bound $D\ge1$. Enlarge $S$ if needed so that
+$|S|\ge2$, extending the weights by zero. For any large target
+$Q\in\sm$ put
+\begin{equation}\label{parameters}
+ 0<\rho<\frac{1}{100(|S|+1)(D+1)},\qquad
+ \kappa=\frac{\rho}{100(|S|+1)(D+1)},\quad
+ U=Q^\rho,\quad w=\lfloor Q^{\kappa/(8|S|)}\rfloor .
+\end{equation}
+Here $\rho$ limits the search for a suitable multiple of $Q$,
+$\kappa$ determines the mesh of the divisibility cover, and $w$
+must be smaller than its least positive shift. All parameters apart
+from $Q,U,w$ in this display are fixed. In this section $\mathfrak b$ denotes
+an integer in that cover and $\mathcal J$ a polynomial filter.
+The filter will work for $x=uQ$, where $u$ is an integer with $u=1$ or $U\le u\le 2U$.
+
+\subsection{Divisibility cover}
+Construct the following list of integers $\mathfrak b\in\sm$, called boxes.
+For each prime $p\mid Q$ include the near box
+\[
+ \mathfrak b_p=(Q/p)\prod_{p'\in S,\ p'\ne p} {p'}^{\lceil\kappa\log_{p'} Q\rceil}.
+\]
+It has size $\asymp Q^{1+(|S|-1)\kappa}$ and is missing one factor
+of $p$ compared with $Q$.
+
+For small boxes use coordinates $\nu_p(s)\log p/\log Q$ and mesh
+$\kappa/(4|S|)$ starting at zero. For each cell touching the nonnegative
+simplex of sum at most $1-\kappa$, round the exponents of its upper
+corner upwards. The resulting integer $\mathfrak b$ satisfies
+\[
+ Q^{\kappa/(4|S|)}\ll \mathfrak b\ll Q^{1-3\kappa/4},\qquad \mathfrak b/s\ll Q^{\kappa/4}
+\]
+for points $s$ in the cell. The list has bounded length, say at most
+$N$, with repetitions counted.
+
+Call $r\in\sm$ interior if it divides some box. Assign it once, to
+its small cell if $r\le Q^{1-\kappa}$ and otherwise to any covering
+box. Then $\mathfrak b/r\ll Q^{|S|\kappa}$. Every exterior $r$ satisfies
+\begin{equation}\label{cover}
+ r>Q^{1-\kappa},\qquad
+ Q\mid r\quad\text{or}\quad r/\gcd(r,Q)>Q^\kappa.
+\end{equation}
+For if $r$ lacks a power of $p$ in $Q$ and the quotient is small,
+then $\mathfrak b_p$ covers it. No box is a multiple of $Q$.
+
+\subsection{The filter and carries}
+Put $B_0=D\max(\{1\}\cup\{k+1\})$, using all regular types.
+For each box require every positive degree $e$ used in $W_{\mathfrak b}$ to satisfy
+\begin{equation}\label{crt}
+ e\mathfrak b/p^{\nu_p(\mathfrak b)}\equiv1\pmod {p^{N+1}}\quad(p\in S).
+\end{equation}
+Take the first $B_0$ positive solutions of these simultaneous congruences.
+Together with degree zero they support an integer polynomial $W_{\mathfrak b}$
+with $W_{\mathfrak b}(0)>0$ vanishing to order at least $B_0$ at $1$,
+because the $B_0$ moment equations of orders $0,\ldots,B_0-1$ have all
+maximal minors nonzero by Vandermonde. Use the primitive solution
+of the specified sign. There are finitely many choices by the Chinese
+remainder theorem. Hence
+\[
+ \mathcal J(z)=\prod_{\mathfrak b} W_{\mathfrak b}(z^{\mathfrak b})
+\]
+has uniformly bounded sum of absolute coefficients and $\mathcal J(0)\ge1$.
+
+\begin{lem}[Tied valuations]\label{carry}
+Fix $p\in S$. In a nonempty set of active boxes, choose one
+positive degree $e_{\mathfrak b}$ in the support of $W_{\mathfrak b}$ for each box. Put
+$A_*=\sum e_{\mathfrak b}\mathfrak b$, let $v_0$ be the minimum of $\nu_p(\mathfrak b)$ over
+these boxes and let $a$ be the
+number of active boxes. Then
+\[
+ 0\le \nu_p(A_*)-v_0\le (a-1)/(p-1).
+\]
+If $Q\mid fA_*$ for a fixed positive integer $f$, the only possible
+active boxes are $\mathfrak b_p$ with $p\mid f$. In particular no such sum is
+a multiple of $Q$.
+\end{lem}
+\begin{proof}
+After division by $p^{v_0}$ the sum is congruent modulo $p^{N+1}$
+to a sum of $a$ powers of $p$ with at least one $1$.
+If divisible by $p$, its units must occur in groups of $p$.
+Replace each group by $p$ and divide the whole list by $p$. At least
+one unit remains and the length decreases by at least $p-1$.
+Iteration proves the bound for the sum of powers. Since it is below
+$N+1$, it passes through the congruence. Now $Q\mid fA_*$ forces
+$Q/\gcd(Q,\mathfrak b)$ bounded for each active $\mathfrak b$. Size excludes small
+boxes. An active $\mathfrak b_p$ gives a unique minimum $\nu_p(Q)-1$ at $p$,
+so $p\mid f$ by \eqref{crt}.
+\end{proof}
+
+\subsection{Separation in the convolution}
+Give a box the sign $+$ if $\mathfrak b\ge Q^{1/2}$ and $-$ otherwise.
+Give a regular summand at $s$ the sign of the box assigned to
+$r=fs$, where $f$ is its conductor, and sign $+$ if $r$ is exterior.
+Give a summand of type $\iota$ sign $+$ if $s\ge Q^{1/2}$ and $-$ otherwise.
+Use these signs to split $\mathcal J=\mathcal J_+\mathcal J_-$ and $F_i=F_{i,+}+F_{i,-}$.
+Every positive filter shift exceeds $w$. All plus summands have
+initial order greater than $w$, since in an assigned box
+$\mathfrak b/(fs)\ll Q^{|S|\kappa}$ and exterior indices satisfy \eqref{cover}.
+Hence $F_-\equiv F$ and $\mathcal J_-\equiv \mathcal J_-(0)$ modulo $z^{w+1}$.
+
+\begin{lem}[Coefficient window]\label{signedlemma}
+For every polynomial $P$ of degree at most $D$, and every allowed $x$,
+\begin{equation}\label{identity}
+ \coef{x+h}\mathcal J(z)P(F(z))=
+ \begin{cases}
+ 0&-w\le h<0,\\
+ \mathcal J_-(0)\coef{h}(T_xP)(F(z))&0\le h\le w .
+ \end{cases}
+\end{equation}
+\end{lem}
+\begin{proof}
+Expand $P(F_++F_-)$. For each term, suppose $i+j=x+h$, $|h|\le w$,
+and both coefficients in
+\[
+    \big(\coef{i}\mathcal J_+F_+^\mu\big)
+    \big(\coef{j}\mathcal J_-F_-^\nu\big),\qquad |\mu|+|\nu|\le D,
+\]
+are nonzero. We show that $i=x$ and $j=h$.
+
+On each side choose operator indices for the copies of the seeds
+giving a nonzero contribution. For each box $\mathfrak b$ let $\mathcal I_{\mathfrak b}$
+index its assigned interior regular copies, with repetitions kept
+distinct. Writing $i_a,s_a$ for their columns and indices, group them as
+\[
+ G_{\mathfrak b}(z)=W_{\mathfrak b}(z^{\mathfrak b})\prod_{a\in\mathcal I_{\mathfrak b}}
+       c_{i_a}(s_a)\Theta_{i_a}(z^{s_a})\in\Q[z],
+ \qquad \deg G_{\mathfrak b}\le \mathfrak b\deg W_{\mathfrak b} .
+\]
+Each such copy has denominator dividing $(1-z^{\mathfrak b})^{k+1}$
+and is bounded at infinity: a full period divides $\mathfrak b/s$,
+and one applies $(s^{-1}z\,d/dz)^k$ to the series of order zero.
+The sum of these pole bounds is at most $B_0$. The prescribed zero
+of $W_{\mathfrak b}$ at one thus clears all denominators, and boundedness of
+the copies at infinity gives the displayed degree bound.
+This grouping takes place entirely within one sign.
+
+Choose subtotals with nonzero coefficients in these grouped
+polynomials, then choose one expansion term attaining each subtotal
+to test its support. This gives
+\[
+ x+h=\sum_{\mathfrak b} e_{\mathfrak b} \mathfrak b+\sum ts.
+\]
+There are at most $D$ seed terms $ts$. For interior copies,
+$t\le \mathfrak b\deg W_{\mathfrak b}/s\ll Q^{|S|\kappa}$. For exterior regular copies,
+$t\le (x+w)/s\ll Q^{\rho+\kappa}$, and for $\iota$ one has $t=1$.
+The product of the parts outside $S$ of the nonzero terms on both
+sides, including $x$ and any nonzero $h$, is at most
+$Q^{(2D+3)\rho}$ for large $Q$.
+
+Take a minimal vanishing subsum containing $x$. In Lemma~\ref{ev}
+take $L=Q$, $\gamma=\eps=(2D+3)\rho$. The bound on
+the product of the parts outside $S$ permits this choice even when
+$x>Q$. Comparing each term with $x$ shows that its
+modulus is at least $xQ^{-(4D+6)\rho}\gg Q^{1/2+\rho}$ by \eqref{parameters}.
+Here and in Section~\ref{window} the exponent
+$\gamma/(\gamma+\eps)$ in the proof of Lemma~\ref{ev} is just $1/2$.
+This excludes $h$ and every minus term, the latter bounded by
+$O(Q^{1/2})$. Thus some plus terms sum to $x$. The remaining
+nonnegative terms sum to $h$, which is impossible if $h<0$.
+Every remaining positive term is on the minus side because
+all positive plus degrees exceed $w$. This proves the claim.
+
+The actual convolution therefore retains just the pair of degrees
+$(x,h)$, with all cancellations within each coefficient retained.
+Summing gives $\coef{h}\mathcal J_-(z)(T_xP)(F_-(z))$ when $h\ge0$.
+The initial congruences give \eqref{identity}.
+\end{proof}

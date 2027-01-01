@@ -1,0 +1,766 @@
+\section{Separation for two coprime bases}\label{phasepart}
+We use a pair of coprime integers $p,q>1$ to separate shifts even
+when the strict cover of Theorem~\ref{paircones} fails. Each summand
+may spoil one test. A sum of at most $d$ summands still leaves enough
+tests to separate two shifted sums. For Theorem~\ref{face} the two
+integers are primes. The greater generality will give
+Corollary~\ref{twodirections}. Throughout this section $d$ and $J$
+are fixed before $M$ tends to infinity.
+
+Theorem~\ref{thin} contains the qualitative conclusions of
+Theorem~\ref{face} and of Corollary~\ref{twodirections}
+(Remark~\ref{thinscope}). This section is kept because it gives the
+bound of Theorem~\ref{localbound} without Lemma~\ref{ev}, and that
+bound is better than Theorem~\ref{thin}(c) on these supports.
+
+Lemma~\ref{score} reduces \eqref{shifts} to the construction of
+suitable phases. Lemma~\ref{anglestage} constructs them at one scale,
+using the packing estimate of Lemma~\ref{area}.
+Section~\ref{twoprimeproof} treats dilations with bounded cofactor,
+and Section~\ref{rayscale} adds the rays allowed in
+Theorem~\ref{face}(iii). The inequalities between the exponents are
+collected at the \hyperref[exponents]{end of the section}.
+
+\subsection{Phase separation with one exception per summand}\label{scoresec}
+For a real $x$ write $\|x\|$ for distance to the nearest integer.
+A single phase need not be nearly invariant under every shift in
+$\mathcal N$. We shall use several phases and allow one exception
+for each shift. The exceptional index may vary with the shift.
+
+\begin{lem}[Separation by phases]\label{score}
+Let $N=\lceil 10^{10}d^2\log G\rceil$. Suppose phases $\phi_i$,
+$1\le i\le N$, satisfy
+\[
+ \|h\phi_i\|>M^{-40}\ (1\le h\le M^3),\qquad
+ \|n\phi_i\|\le JM^{-52}\quad(n\in\mathcal N)
+\]
+where the second test may fail at one index $i$ for each $n$.
+Then \eqref{shifts} holds with $c_0=1/16$ for large $M$.
+\end{lem}
+\begin{proof}
+Averaging a multiplier up to $M^{44}$ against a frequency at
+distance greater than $M^{-40}$ from the integers gives an error
+$O(M^{-4})$, while the same multiplier enlarges the permitted drift
+$JM^{-52}$ to at most $JM^{-8}$. The factor $10^{10}$ in $N$ leaves
+room in the binomial tail comparison below.
+
+Choose independently $u_i$ uniform on $\{1,\ldots,M^{44}\}$ and
+$v_i$ uniform on $\mathbb R/\Z$. Score $j\in\Z$ by the sum of the
+signs of $\cos(2\pi(v_i+ju_i\phi_i))$. At a displacement
+$0<|h|\le G$ each pair of signs has correlation $O(M^{-1})$.
+Indeed, writing $g(x)=\operatorname{sgn}\cos(2\pi x)$, the average of
+their product over $v_i$ is
+$\sum_{k\ne0}|\widehat g(k)|^2\exp(2\pi i k h u_i\phi_i)$,
+where $|\widehat g(k)|\ll 1/|k|$. For $1\le |k|\le M$ we have
+$1\le |kh|\le M^3$, so the normalized geometric sum in $u_i$ is
+$O(M^{-4})$ by the first test. The remaining Fourier mass is
+$O(M^{-1})$. Both signs are fair. Each of the four probabilities is
+therefore $(1+O(1/M))/4$, uniformly in $j$ and in $0<|h|\le G$. The
+$N$ pairs of signs at $j$ and $j+h$ are independent, since the
+$(u_i,v_i)$ are. Hence the joint law of the two sign vectors has
+density $(1+O(1/M))^N=1+O(d^2\log M/M)$ with respect to the law of two
+independent vectors of fair signs, uniformly in $j$ and $h$. Every
+event on the two sign vectors therefore has at most $1+o(1)$ times its
+independent probability.
+
+For the sum of $N$ fair signs take the first threshold $z$ on its
+parity lattice with upper tail at most $1/(8G)$. Exponential Markov
+applied using $\cosh x\le\exp(x^2/2)$ gives
+$z\le\sqrt{2N\log(8G)}+2$. Between $z-2d-2$ and $z+500d$ successive
+masses have ratio $(N-k)/(N+k+2)\ge1-1/(1000d)$ for large $M$.
+Thus for $z-2d-2\le k\le z+2d$ the next $200d$ masses are each
+at least half the mass at $k$. The latter is at most $1/(100d)$
+of its own tail. At each step of size two the tail therefore retains
+a fraction at least $1-1/(100d)$. Starting at $z$ for the upper
+bound and at $z-2$ for the lower bound shows that the tails at
+$z\pm2d$ lie between $0.9/(8G)$ and $1.1/(8G)$.
+
+Require every angle at a centre and at its neighbours through $G$
+to have distance greater than $dJM^{-8}$ from either sign discontinuity.
+The probability of failure is $O(NGdJM^{-8})=o(1/G)$. Select a centre if it has this
+margin, score at least $z+2d$, and all its nonzero neighbours have
+score below $z-2d$. By the two-point estimate and the union bound
+the probability is at least
+\[
+ G^{-1}\left(\frac{0.9}{8}-2(1+o(1))\frac{1.1^2}{64}-o(1)\right)
+ >\frac1{16G}.
+\]
+Translation by any member of $\mathcal T_d$ can change at most $d$
+signs at each tested position. Outside the union of the exceptional
+indices the angular displacement is at most $dJM^{-8}$, so a
+translated centre scores at least $z$ and all its nonzero neighbours
+through $G$ score less. Any two distinct translated centres are more
+than $G$ apart, including translates of the same centre. Take
+expectations on $[0,H]\cap\Z$.
+\end{proof}
+
+\subsection{A quantitative triangle-packing estimate}\label{packsec}
+
+To make $\|n\vartheta\|$ small whenever $p^a$ or $q^v$ divides $n$,
+we shall take $\vartheta=A_1/p^a=A_2/q^v+1/(p^a q^v)$. The error is
+zero in the first case and at most $n/(p^a q^v)$ in the second.
+We keep $p^a q^v$ at a common scale while varying $a$.
+We need enough well-separated choices of $a$ for which the small
+multiples of $\vartheta$ stay away from integers.
+In the plane $(a\log p,v\log q)$ each failed test produces a
+rational number. We shall enclose all pairs producing the same
+rational in one triangle. Distinct rationals give disjoint triangles
+of the same orientation. We first bound the area left by their large
+members. Averaging over diagonal levels will then supply many
+choices at one scale.
+
+Put $\sigma=\log_2 3$, $\beta=\sigma-1$ and $\gamma=2-\sigma$.
+A positive triangle has $x\le a,y\le b,w=x+y\ge c$, with leg
+$\ell=a+b-c$. A negative triangle reverses these inequalities.
+An affine change of coordinates takes the two orientations to the
+equilateral triangles of the packing problem studied by Eggleston
+\cite{Egg}. For the dimension of the residual set see also
+\cite[\S8.4, Fig.~8.4]{Fal}.
+
+The midpoint dissection in Figure~\ref{fig:triangles} explains the
+exponent. A negative triangle of leg $R$ splits into a central
+positive triangle and three negative triangles of leg $R/2$, and
+$3(R/2)^\sigma=R^\sigma$. Split a square of side $R$ along its
+falling diagonal and iterate this dissection in the negative half.
+If only the positive triangles of leg at least $t=2^{-k}R$ are
+retained, the uncovered area is $R^2(3/4)^k/2=R^2(t/R)^\gamma/2$.
+Stack $\lceil K_0\rceil$ such squares with $R=W$ to cover the
+rectangle in Lemma~\ref{area}. All triangles lie in the prescribed
+vertical strip, and the uncovered area in the rectangle is at most
+$\lceil K_0\rceil W^2(t/W)^\gamma/2$. Thus $\gamma$ in the lower
+bound cannot be decreased.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,line join=round]
+\begin{scope}[shift={(0,0)}]
+\filldraw[draw=ink,fill=ink!9] (0,0)--(3.2,0)--(0,3.2)--cycle;
+\filldraw[draw=ink,fill=ink!33] (0,1.6)--(1.6,1.6)--(1.6,0)--cycle;
+\node at (.49,.51) {$-$};
+\node at (2.12,.51) {$-$};
+\node at (.49,2.1) {$-$};
+\node at (1.09,1.1) {$+$};
+\node[left] at (0,1.6) {$R/2$};
+\node[below] at (1.6,0) {$R/2$};
+\node[left] at (0,3.2) {$R$};
+\node[below] at (3.2,0) {$R$};
+\end{scope}
+\begin{scope}[shift={(8,1.6)}]
+\draw[ink,thin] (-2.45,0)--(2.45,0) node[right] {$w=c$};
+\draw[ink] (-2,0)--(0,1.46)--(2,0);
+\filldraw[fill=ink!12,draw=ink] (-2,0)--(-1.1,.657)--(1.1,.657)--(2,0)--cycle;
+\filldraw[fill=ink!25,draw=ink] (-2,0)--(-1.1,-.657)--(1.1,-.657)--(2,0)--cycle;
+\draw[densely dashed] (-1.1,-.657)--(0,-1.46)--(1.1,-.657);
+\draw[ink,thick] (-1.46,.394)--(1.46,.394) node[right=7mm] {$w=c+u$};
+\draw[ink,thick] (-1.46,-.394)--(1.46,-.394) node[right=7mm] {$w=c-u$};
+\draw[->,thick] (0,.34)--(0,-.34);
+\draw[densely dotted] (0,-1.6)--(0,1.6) node[above right] {$v=a-b$};
+\node[above left] at (0,1.46) {$w=c+\ell$};
+\node[below] at (0,-1.46) {$w=c-\ell$};
+\end{scope}
+\end{tikzpicture}
+\caption{Left, the midpoint dissection in $(x,y)$ coordinates.
+Right, a positive triangle in $(v,w)=(x-y,x+y)$ coordinates.
+For $0<u<\ell$ the upper strip $0<h<u$ reflects to the lower one.
+Each pair of horizontal slices has the same radius $\ell-h$.}
+\label{fig:triangles}
+\end{figure}
+
+\begin{lem}[Uncovered area for disjoint triangles]\label{area}
+There are absolute constants $K_0>1$ and $0<\lambda_0<1$ with the
+following property. Let $W>0$, $D_0=K_0W$ and $0<t\le W$. Let finitely
+many positive triangles with disjoint interiors lie in
+$-\lambda_0W\le x\le W$, and retain only those of leg at least $t$.
+Then the area $A(t)$ of $[0,W]\times[0,D_0]$ not covered by the
+retained triangles satisfies $A(t)\gg WD_0(t/W)^\gamma$, with an
+absolute implied constant.
+\end{lem}
+\begin{proof}
+Write $\mathcal R=[0,W]\times[0,D_0]$ and $A=A(t)$. Discard the
+retained triangles that meet $\mathcal R$ in area zero. Each remaining
+triangle $T_i$ has data $a_i,b_i,c_i$ and leg $\ell_i$, with
+$t\le\ell_i\le(1+\lambda_0)W<2W$ because its projection to the
+$x$-axis is $[a_i-\ell_i,a_i]$. In the coordinates $(v,w)=(x-y,x+y)$,
+where $\dd x\,\dd y=\dd v\,\dd w/2$, the slice of $T_i$ at
+$w=c_i+h$ is the interval of centre $a_i-b_i$ and radius $\ell_i-h$.
+
+Fix $u>0$. Reflect the slices of $T_i$ with
+$\max(0,u-\ell_i)<h<\min(u,\ell_i)$ from $w=c_i+h$ to $w=c_i-h$,
+keeping $v$; call the image $S_i$. Slice by slice this is the
+translation by $(-h,-h)$, so $S_i$ lies in the box
+$[a_i-\ell_i,a_i]\times[b_i-\ell_i,b_i]$ and in the band
+$c_i-u<w<c_i$. Its area is $\ell_iu-u^2/2$ if $u\le\ell_i$,
+$(2\ell_i-u)^2/2$ if $\ell_i<u<2\ell_i$, and zero otherwise.
+
+\smallskip\noindent\emph{Disjointness after reflection.}
+The sets $S_i$ have disjoint interiors. Suppose that a point $(v,w)$
+belongs to the interiors of both $S_i$ and $S_j$, with $i\ne j$.
+Write $w=c_i-h_i=c_j-h_j$ and take $c_i\le c_j$. Then $0\le c_j-c_i=h_j-h_i<u-(u-\ell_i)=\ell_i$,
+and the two reflected slices overlap. At $w=c_j$ the slices of $T_i$
+and $T_j$ have the same centres and radii $\ell_i-h_j+h_i$ and
+$\ell_j$, whose sum exceeds that of the reflected radii by $2h_i\ge0$.
+So they overlap in an open interval, and since $c_j<c_i+\ell_i$ the
+triangle $T_i$ extends above $w=c_j$, so the slices just above $w=c_j$
+overlap as well. This contradicts the disjointness of $T_i$ and $T_j$.
+
+\smallskip\noindent\emph{Intersection with an original triangle.}
+An interior point of a triangle $T_k$ lying in the interior of $S_i$
+is within $u$ of the top $w=a_k+b_k$ of $T_k$. Indeed, let it lie on
+$w=c_i-h$ with $0<h<u$, so that $c_k<c_i$. If $a_k+b_k>c_i$, then at
+$w=c_i$ the slice of $T_k$ is shorter by $h$ in radius, while the
+slice of $T_i$ is longer by $h$ than that of $S_i$. More explicitly,
+put $v_j=a_j-b_j$ and $w_j=a_j+b_j$. At the point in question
+\[
+ |v_i-v_k|<(\ell_i-h)+(w_k-w)=\ell_i+(w_k-c_i).
+\]
+The right side is the sum of the two radii at $c_i$, both positive
+under our supposition. The inequality persists just above $c_i$,
+so the interiors of $T_i$ and $T_k$ would meet. Thus
+$a_k+b_k\le c_i<w+u$, and the point lies in the tip of $T_k$ above
+$w=a_k+b_k-u$, of area at most $\min(u,\ell_k)^2/2$.
+
+Let $E(u)$ be the area of $\bigcup_iS_i$ outside $\mathcal R$.
+Inside $\mathcal R$ the union is contained, up to boundaries, in
+the uncovered set and the indicated tips. Each tip is counted once
+even if several reflected sets meet it. Disjointness therefore gives
+$\sum_i|S_i|\le A+E(u)+\sum_k\min(u,\ell_k)^2/2$, that is,
+\begin{equation}\label{areareflect}
+ \sum_i\ell_i^2\varphi(u/\ell_i)\le A+E(u),\qquad
+ \varphi(x)=
+ \begin{cases}
+ x-x^2 &0<x\le1,\\
+ ((2-x)^2-1)/2&1<x<2,\\
+ -1/2 & x\ge2 .
+ \end{cases}
+\end{equation}
+
+Next we bound $E(u)$. Since $S_i$ lies in $x\le a_i\le W$, it can
+leave $\mathcal R$ only across the lines $x=0$, $y=0$ or $y=D_0$, and
+then $T_i$ crosses the same line: it contains the vertices
+$(a_i-\ell_i,b_i)$ and $(a_i,b_i-\ell_i)$ and interior points of
+$\mathcal R$. For $r=2W,W,W/2,\dots$ the triangles with
+$r/2<\ell_i\le r$ crossing $x=0$ lie in $[-r,r]\times[-r,D_0+r]$ and
+have area greater than $r^2/8$. As $r\le2W\le2D_0$, there are
+$O(D_0/r)$ of them, and likewise $O(W/r)$ crossing $y=0$ or $y=D_0$.
+By the band condition every horizontal or vertical section of $S_i$
+has length at most $u$. The part of $S_i$ in $x<0$ projects to an
+interval of length at most $\min(r,\lambda_0W)$ on the $x$-axis, and
+the parts in $y<0$ or $y>D_0$ project to intervals of length at most
+$r$ on the $y$-axis. Since $S_i$ is empty for $u\ge2\ell_i$, only
+$r>u/2$ contribute, and
+\[
+ E(u)\ll u\sum_{r>u/2}\bigl(W+D_0\min(1,\lambda_0W/r)\bigr).
+\]
+With $\int_0^{2r}u^{-\gamma}\,\dd u=(2r)^\beta/\beta$, and summing
+the geometric series on both sides of $r=\lambda_0W$, we get
+\begin{equation}\label{areaescape}
+ \int_0^{4W}E(u)u^{-1-\gamma}\,\dd u+t^{-\gamma}E(t/2)
+ \ll W^{1+\beta}+D_0(\lambda_0W)^\beta .
+\end{equation}
+For the second term only $r>t/4$ contribute, and $t^\beta\le(4r)^\beta$.
+
+Finally, $\varphi'$ is continuous and $\varphi''$ equals $-2,1,0$ on
+$(0,1),(1,2),(2,\infty)$. Two integrations by parts give
+\[
+ \int_0^\infty \varphi(x)x^{-1-\gamma}\,\dd x
+ =\frac{3-2^{2-\gamma}}{\gamma(1-\gamma)(2-\gamma)}=0,
+\]
+because $2^{2-\gamma}=2^\sigma=3$. Since $\ell_i<2W$ we have $4W/\ell_i>2$, and $\varphi=-1/2$ on
+$[2,\infty)$. Hence
+\[
+ \int_0^{4W}\ell_i^2\varphi(u/\ell_i)u^{-1-\gamma}\,\dd u
+ =-\ell_i^{\sigma}\int_{4W/\ell_i}^\infty \varphi(x)x^{-1-\gamma}\,\dd x
+ =\frac{\ell_i^2}{2\gamma(4W)^{\gamma}} .
+\]
+On $[t/2,4W]$ integrate \eqref{areareflect} against $u^{-1-\gamma}$.
+On $(0,t/2)$ we have $u/\ell_i<1/2$, so the left side of
+\eqref{areareflect} is at most $u\sum_i\ell_i$, while at $u=t/2$ it is
+at least $(t/4)\sum_i\ell_i$, since $\varphi(x)\ge x/2$ for $x\le1/2$. Its
+integral over $(0,t/2)$ is therefore $\ll t^{-\gamma}(A+E(t/2))$. By
+\eqref{areaescape},
+\[
+ W^{-\gamma}\sum_i\ell_i^2\ll At^{-\gamma}+W^{1+\beta}+D_0(\lambda_0W)^\beta .
+\]
+If $A\ge WD_0/2$ the lemma holds since $t\le W$. Otherwise the
+retained triangles cover area at least $WD_0/2$ in $\mathcal R$, so
+$\sum_i\ell_i^2\ge WD_0$. Dividing by $D_0W^\beta$ gives
+\[
+ 1\le C\Bigl(\frac{A}{WD_0(t/W)^\gamma}+\frac1{K_0}+\lambda_0^\beta\Bigr)
+\]
+with an absolute constant $C$. Taking $K_0\ge4C$ and
+$\lambda_0^\beta\le1/(4C)$ we obtain $A\ge WD_0(t/W)^\gamma/(2C)$.
+\end{proof}
+
+\subsection{A common denominator scale}\label{angleconstruction}
+
+The following order keeps the density independent of the degree and
+allows us to fix the cost of the additional rays before choosing angles.
+\begin{center}\small
+\begin{tabular}{@{}lp{.79\linewidth}@{}}
+\toprule
+Stage & Choices made before passing to the next stage\\
+\midrule
+Transfer & Fix the list, field, $u,e,\lambda,\rho$ and $s_0=|S|+2$.
+Use $c_0=1/16$ from Lemma~\ref{score}. Choose $d$ for \eqref{margin},
+then $J>4(C_d+1)$.\\
+Geometry & $\sigma=\log_2 3$, $\beta=\sigma-1$, $\gamma=1-\beta$.
+Fix $K_0$ and $\lambda_0$ by Lemma~\ref{area}.\\
+Rays & $C_*=1$, $P_*=100$ without extra rays. Otherwise fix
+$f,D,A,n_*,\omega$, then the $F_j$, then $U,C_*,B_*,E_*,P_*$
+as in Section~\ref{rayscale}.\\
+Angles & Choose $\kappa>P_*+s_0+5$, then $\delta$ small enough for
+the band count, using $(f+1)d$ in place of $d$ for extra rays.\\
+Scales & For each large $M$ put $G=M^2$,
+$N=\lceil10^{10}d^2\log G\rceil$. Choose $m$, hence $H_0=q^m M^{-P_*}$,
+then $H$ and the cutoff $B=H/M^{s_0}$.\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first test in Lemma~\ref{score} controls small multiples of the
+angle. With additional rays, Section~\ref{rayscale} replaces each
+selected $\vartheta$ by $l\vartheta$ with $1\le l\le M^{E_*}$.
+We choose $C_*$ so that each angle has at least one scale free of
+the resonances considered there. The choice of $P_*$ leaves room for
+both the multiplier and the change of scale in the second test.
+Without extra rays we use $\vartheta$ itself. We keep the products
+$p^a q^v$ comparable while spacing the abscissae $a\log p$ far
+enough apart for each summand to have at most one exceptional angle.
+The inequalities that these choices satisfy are listed, with the
+places where they are used, at the \hyperref[exponents]{end of the
+section}.
+
+For the chosen $C_*\ge1$ and $P_*\ge100$, call $\vartheta$ admissible if
+\begin{equation}\label{initial}
+ \|h\vartheta\|>M^{-40C_*}\qquad(1\le h\le M^{3C_*}).
+\end{equation}
+\begin{principle}[Angles at a common scale]\label{anglestage}
+Fix coprime integers $p,q>1$ and constants $d,s_0,C_*,P_*$ as above.
+For every sufficiently large integer $M$ put $G=M^2$ and
+$N=\lceil10^{10}d^2\log G\rceil$. There is an integer $m$ with
+\[
+ 0\le m\log q-P_*\log M-M\ll(\log M)^{1+1/\beta}
+\]
+and $2N$ pairs of positive integers $(a,v)$ with
+$v=m-\lfloor a\log_q p\rfloor$ such that the inverse of $q^v$
+modulo $p^a$, divided by $p^a$, satisfies \eqref{initial}.
+The numbers $a\log p$ are $o(M)$ and mutually separated by at least
+$10(P_*+s_0+2)\log M$.
+\end{principle}
+\begin{proof}
+Put $Z=\log M$, $t=\kappa Z$ with $\kappa>P_*+s_0+5$.
+For positive integers $a,m$ in the ranges below put
+$v=m-\lfloor a\log_q p\rfloor$. By coprimality we can take
+$A_1,A_2\in\Z$ with
+\[
+ A_1q^v-A_2p^a=1,\quad 0\le A_1<p^a,\quad
+ \vartheta=\frac{A_1}{p^a}=\frac{A_2}{q^v}+\frac1{p^a q^v}.
+\]
+Write $X=a\log p$, $Y=v\log q$ and $H_0=q^m M^{-P_*}$. Set
+\[
+ \eps_1=\delta Z^{-1/\beta},\quad W=t/\eps_1,\quad
+ D_0=K_0W,\quad Y_0=M+P_* Z
+\]
+with $\delta>0$ sufficiently small after fixing $d$.
+Use $X\in[\lambda_0W,(1+\lambda_0)W]$ and
+$Y_0\le m\log q\le Y_0+D_0+(1+\lambda_0)W+\log q$.
+Then $m\log q\le X+Y<m\log q+\log q$. Since $W/Z\to\infty$ and
+$W=o(M)$, both $X,Y$ exceed $60C_*Z$ eventually.
+
+\smallskip\noindent\emph{One triangle for each rational.}
+For each pair in these ranges consider all integers
+$1\le h\le M^{3C_*}$ and $k\in\Z$ with
+$|h\vartheta-k|\le M^{-40C_*}$. For each such failure put
+\[
+ c=1-(hA_1-kp^a)q^v/h=p^a(kq^v-hA_2)/h .
+\]
+The two expressions show that $c=1$ would force $p^a\mid h$,
+and $c=0$ would force $q^v\mid h$. Both powers exceed $h$. We have
+\[
+ hc\in p^a\Z,\qquad h(c-1)\in q^v\Z,\qquad
+ |c|\le 1+M^{-40C_*}e^{X+Y}\le 2M^{-40C_*}e^{X+Y}.
+\]
+There are only finitely many choices of $a,m,h$, and at most one
+$k$ for each. Among all failures giving $c$, let $X_c=a_c\log p$
+and $Y_c=v_c\log q$ be the respective maxima of $X$ and $Y$.
+Keep a multiplier $h_x(c)$ attaining the first and a multiplier
+$h_y(c)$ attaining the second. They may come from different pairs.
+
+Put $P_1=10(1+\log p+\log q)$. The closed triangle
+\[
+ x\le X_c+P_1,\qquad y\le Y_c+P_1,\qquad
+ x+y\ge\log|c|+40C_*Z-\log2-2P_1
+\]
+contains the square of radius $P_1$ about every failed pair $(X,Y)$
+giving $c$. Since $h_y(c)(c-1)$ is a nonzero multiple of $q^{v_c}$,
+we have $|c-1|\ge e^{Y_c}M^{-3C_*}$, hence
+$|c|\ge e^{Y_c}M^{-3C_*}/2$ for large $M$. Subtracting the upper
+bound for $y$ from the lower bound for $x+y$ gives
+$x\ge 37C_*Z-\log4-3P_1>0$.
+
+Suppose two such triangles for $c\ne c'$ meet at $(x,y)$. Put
+$h_*=h_x(c)h_y(c)h_x(c')h_y(c')\le M^{12C_*}$.
+By the horizontal choices the nonzero integer $h_*(c-c')$ is divisible
+by $p^{\min(a_c,a_{c'})}$. Writing it as $h_*(c-1)-h_*(c'-1)$ and using
+the vertical choices gives divisibility by $q^{\min(v_c,v_{c'})}$.
+These powers are coprime, so their product divides the same integer.
+Only the coprimality of $p$ and $q$ is used, not their primality.
+At a shared point the two powers have product at least $e^{x+y-2P_1}$,
+whereas the diagonal inequalities bound both $|c|$ and $|c'|$ from
+above. Thus
+\[
+ e^{x+y-2P_1}M^{-12C_*}\le |c-c'|
+ \le 4e^{x+y+2P_1}M^{-40C_*}.
+\]
+This is impossible for large $M$.
+
+\smallskip\noindent\emph{From free area to lattice points.}
+Clip the triangles by the two upper sides of the rectangle
+with lower corner $(\lambda_0W,Y_0)$ and sides $W,D_0$.
+Each surviving piece is a positive triangle, up to degenerate sets.
+After translation its horizontal projection lies in $[-\lambda_0W,W]$
+since the full triangle lies in $x>0$. Test the leg against $t$ after
+the two upper cuts and before cutting along either lower edge.
+Lemma~\ref{area} gives free area $\gg WD_0\eps_1^\gamma$ upon retaining
+the clipped triangles of leg at least $t$.
+Discard strips of width $2t$ at both ends of the $y$-interval and
+any incomplete final band of width $t$ in $x$. Their cost
+$O((W+D_0)t)$ is negligible, since its ratio to the lower bound is
+$O(\eps_1^{1-\gamma})=o(1)$. Assign each remaining free point to its
+band and to the nearest multiple $m\log q$ to its coordinate sum.
+The discarded strips ensure that $m$ lies in the prescribed range
+and that the segment $x+y=m\log q$ across the full band stays in the
+rectangle, since the change in $y$ is at most $t+(\log q)/2<2t$.
+For each point of the segment choose $X=a\log p$ in the band
+within $\log p$ of its abscissa, rounding inward at the endpoints.
+Then $Y=v\log q$ differs from $m\log q-X$ by less than $\log q$.
+The resulting allowed pair is within $\log p+\log q$ of the
+segment point in maximum norm.
+If every candidate in this band at level $m$ failed, the squares
+about the failed pairs would cover the segment. Since the full
+triangles are disjoint, closed and finite in number, one of them
+would contain the whole connected segment. At the abscissa of the
+original free point the ordinate changes by at most $(\log q)/2$.
+Thus the square about the candidate chosen there contains the free
+point as well, since $P_1>\log p+3(\log q)/2$. The upper cuts preserve
+both the point and the segment, so the clipped triangle has leg at
+least $t$ by the horizontal span. This contradicts the choice of the
+free point. Each occupied band and level therefore supplies an
+admissible angle.
+
+For each band and each $m$ the assigned points belong to
+a strip of width $\log q$ in the sum coordinate. The change
+$(x,y)\mapsto(x,x+y)$ preserves area, so the pair accounts for at most
+$t\log q$. Consequently the number of occupied pairs is
+$\gg WD_0\eps_1^\gamma/(t\log q)$. There are $O_q(D_0)$ choices of
+$m$, so one works in $\gg_{p,q}\eps_1^{-\beta}$ bands, since
+$W/t=\eps_1^{-1}$ and $1-\gamma=\beta$. Retain the most frequent
+band index modulo 20 and take one good pair per band. The spacing
+is at least $19t>10(P_*+s_0+2)Z$. We obtain at least
+$c_{p,q}\delta^{-\beta}\log M$ angles with $c_{p,q}>0$ independent
+of $\delta$. Choose
+$c_{p,q}\delta^{-\beta}>4\cdot10^{10}d^2$ to obtain $2N$ angles
+at the same $m$. The interval for $m\log q$ now gives
+\[
+ 0\le \log H_0-M\le (K_0+1+\lambda_0)W+\log q,\qquad
+ W=\frac{\kappa}{\delta}(\log M)^{1+1/\beta}.
+\]
+\end{proof}
+The interval just proved controls the height dependence in
+Theorem~\ref{localbound}. The extra rays in Section~\ref{rayscale}
+increase $\log H_0$ by at most $F_{n_*}\log M$.
+
+\subsection{Bounded cofactors}\label{twoprimeproof}
+
+Suppose that every supported dilation has a representation
+\[
+ s=w p^r q^k,\qquad 1\le w\le C,\quad w\in\Z,\quad r,k\in\N,
+\]
+for fixed coprime integers $p,q>1$ and a fixed $C$. Take $C_*=1$,
+$P_*=100$ and $H=H_0=q^m M^{-P_*}$. Use any $N$ angles from
+Lemma~\ref{anglestage} as $\phi_i=\vartheta_i$. Their admissibility
+is the first test of Lemma~\ref{score}.
+
+For each $n\in\mathcal N$ fix a supported divisor $s\ge H/M^{s_0}$
+and one such representation for all the angles. No coprimality
+condition on $w$ is needed. If $r\ge a_i$ then $n\vartheta_i$ is
+integral. If $k\ge v_i$, then
+\[
+ \|n\vartheta_i\|\le JH/(p^{a_i}q^{v_i})\le JM^{-100},
+\]
+since $p^{a_i}q^{v_i}\ge q^m$. If $r<a_i$ and $k<v_i$, use
+$v_i\log q<m\log q-X_i+\log q$ with $X_i=a_i\log p$ and
+\[
+ m\log q-(P_*+s_0)\log M\le\log s\le\log C+r\log p+k\log q.
+\]
+It follows that
+\begin{equation}\label{onebad}
+ X_i-\log q<m\log q-k\log q
+ <X_i+(P_*+s_0)\log M+\log C.
+\end{equation}
+The middle term is fixed. The spacing of the $X_i$ exceeds the
+interval length $(P_*+s_0)\log M+\log C+\log q$, so at most one
+index is exceptional for $s$ and all its multiples through $JH$.
+Lemma~\ref{score} gives \eqref{shifts}
+with $c_0=1/16$ for every sufficiently large $M$ at the scale of
+Lemma~\ref{anglestage}.
+
+Now take the primes $p,q$ of Theorem~\ref{face}. Condition (i)
+gives the representation above with $r=\nu_p(s)$ and $k=\nu_q(s)$.
+For a retained $s\ge H/M^{s_0}$ satisfying (ii) we have
+$\nu_p(s)\log p\ge c\log s-C\gg M$ whereas every $X_i=o(M)$.
+Thus all its phases are exact. This proves \eqref{shifts} whenever
+each $s$ satisfies (i) or (ii).
+With $d,J$ chosen as in Section~\ref{angleconstruction},
+Lemma~\ref{transfer} gives independence for the chosen basis.
+Affine elimination gives the ideal for the list. This proves
+Theorem~\ref{face} when no additional rays are needed.
+
+\subsection{A common scale for the additional rays}\label{rayscale}
+
+Here $p,q$ are again the distinct primes of Theorem~\ref{face}.
+In (iii) a base with a prime factor outside $S$ can occur only
+to exponent zero, giving $s\le C$, already covered by (i).
+Merge proportional ray directions by taking a common primitive
+base. Bases divisible by $p$ satisfy (ii) and powers of $q$ satisfy
+(i), after adjusting $c,C$. If no bases remain,
+Section~\ref{twoprimeproof} applies. Otherwise let $b_1,\ldots,b_f$
+be the remaining bases.
+Put $D=2(s_0+100)$, $A=D+3$ and $n_*=f+1$. For each prime
+$\ell\in S$ set
+\[
+ w_{i\ell}=\nu_\ell(b_i)\log\ell/\log b_i,\qquad w_{0\ell}=0.
+\]
+At a fixed prime all positive entries are distinct, since equality
+would make the logarithms of two bases rationally proportional.
+Let $\omega$ be the smallest nonzero absolute difference within
+a coordinate, including comparisons with zero. Choose integers
+\[
+ F_1=0,\qquad \omega F_j>10(f+2)^3(F_{j-1}+A+2)
+ \quad(2\le j\le n_*).
+\]
+For a reference scale with $\log H_0\asymp M$ put
+\[
+ H_j=H_0M^{F_{n_*}-F_j},\qquad
+ R_{ij}=b_i^{\lfloor\log_{b_i}(H_j/M^{s_0+1})\rfloor},\qquad R_{0j}=1.
+\]
+Every supported ray dilation $ub_i^k\ge H_j/M^{s_0}$ is divisible
+by $R_{ij}$ for large $M$, since $u$ is bounded independently of $M$.
+
+\begin{lem}[Minors for the additional rays]\label{rayminors}
+For arbitrary integers $|c_{ji}|\le M^A$, form the integer matrix
+\[
+ C_{ji}=c_{ji}R_{ij}/R_{i n_*},\qquad
+ 1\le j\le n_*,\quad 0\le i\le f.
+\]
+Put $U=(f+2)^2(F_{n_*}+A+5)$. For all sufficiently large $M$,
+uniformly in the integers $c_{ji}$ above, every minor has absolute
+value at most $M^U$. A minor is nonzero whenever
+at least one product in its determinant expansion is nonzero.
+\end{lem}
+\begin{proof}
+The ratios $R_{ij}/R_{i n_*}$ are integers bounded by
+$O(M^{F_{n_*}-F_j})$ for $i>0$ and equal to one for $i=0$.
+The upper bound follows by expanding the determinant.
+Write $d_{ij}=R_{i1}/R_{ij}$. These are integers $\ll M^{F_j}$ with
+$\nu_\ell(d_{ij})\log\ell=F_j w_{i\ell}\log M+O(1)$. Divide column $i$
+by $d_{i n_*}$, so its entries become $c_{ji}/d_{ij}$.
+The column scaling preserves the zero pattern, and multiplies
+each minor by a nonzero scalar. Induct on the size of the minor,
+expanding along the row of largest index $j$ in that minor.
+Retain the nonzero entries whose cofactors admit a nonzero permutation
+product. Their cofactors are nonzero by induction. One term suffices,
+including in size one. Otherwise choose a prime $\ell$ of one of
+the retained nontrivial bases. Among the retained columns there is a
+unique maximum of $w_{i\ell}$ and it is positive. Each retained
+cofactor $L_i$ satisfies
+\[
+ |\nu_\ell(L_i)|\log\ell\le 2(f+2)^2(F_{j-1}+A+2)\log M .
+\]
+Indeed clear the product of at most $f^2$ earlier denominators.
+The absolute numerator is at most that product times $f!M^{fA}$.
+For each retained contribution we now have
+\[
+ \left|\nu_\ell(c_{ji}L_i/d_{ij})\log\ell+
+         F_j w_{i\ell}\log M\right|
+ \le 3(f+2)^2(F_{j-1}+A+2)\log M,
+\]
+using $0\le\nu_\ell(c_{ji})\log\ell\le A\log M$ and absorbing the
+bounded rounding error in $d_{ij}$. The gap $\omega F_j\log M$
+exceeds twice this error bound. The column of largest weight gives
+the unique term of minimum valuation, so the sum cannot vanish.
+\end{proof}
+
+\smallskip\noindent\emph{One good scale per angle.}
+Choose an integer $C_*>U+A+10$, set $B_*=40C_*+U+10$,
+$E_*=B_*+Df+40$ and $P_*=E_*+F_{n_*}+100$.
+Apply Lemma~\ref{anglestage} with $(f+1)d$ in place of $d$ solely
+to obtain at least $(f+1)N$ angles at one $m$. Keep the original
+$d,N$ for the transfer. For each such $\vartheta$ we claim that
+there is an index $j$ for which no integers $h,c_i$ satisfy
+\[
+ \left\|\vartheta\left(h+\sum_i c_iR_{ij}\right)\right\|\le M^{-B_*},
+ \quad 0<|h|\le M^A,\quad |c_i|\le M^A.
+\]
+If the claim fails, fix the angle and choose one witness per row
+of $C$, with $c_{j0}=h_j\ne0$. Take a nonzero
+minor of maximal rank in the ray columns, possibly empty. Adjoin
+column zero and a spare row.
+The enlarged minor has a nonzero permutation product, pairing the
+spare row with column zero. Its determinant is nonzero by
+Lemma~\ref{rayminors}. The signed cofactors of column zero, extended
+by zeros on unused rows, annihilate each selected ray column by
+expansion of a determinant with a repeated column. The selected
+columns span all ray columns by maximality of rank, and restoring
+the factors $R_{i n_*}$ preserves this annihilation. Combining the
+resonances with these integers gives, for the absolute determinant $g$,
+\[
+ 1\le g\le M^U<M^{3C_*},\qquad
+ \|g\vartheta\|\le (f+1)M^{U-B_*}<M^{-40C_*},
+\]
+contrary to \eqref{initial}. Assign each angle one such $j$.
+Since there are $f+1$ scales, one of them works for at least $N$
+angles.
+
+At this scale each retained $\vartheta$ admits an integer $1\le l\le M^{E_*}$
+such that
+\begin{equation}\label{multiplier}
+ \|l\vartheta R_{ij}\|\le M^{-D/2}\ (1\le i\le f),\qquad
+ \|hl\vartheta\|>M^{-40}\ (1\le h\le M^3).
+\end{equation}
+To see this use $K_n(x)=|n^{-1}\sum_{a=0}^{n-1}\exp(2\pi iax)|^2$.
+Its Fourier coefficients are nonnegative and sum to one, with constant
+term $1/n$, and $K_n(x)\le\min(1,(2n\|x\|)^{-2})$.
+Write $\overline W$ for the mean of
+$W_l=\prod_i K_{M^D}(l\vartheta R_{ij})^{f+2}$ over $1\le l\le n=M^{E_*}$.
+Since $K_m(x)\ge 1/4$ for $\|x\|\le1/(2m)$, the constant term of
+$K_{M^D}^{f+2}$ is at least $4^{-f-2}M^{-D}$. Expand the product
+and average each Fourier mode with the weights defining $K_n$.
+All contributions are nonnegative, even at homogeneous resonances.
+Keeping just the product of constant terms and using evenness gives
+\[
+ 4^{-f(f+2)}M^{-Df}
+ \le \frac1n\sum_{|l|<n}(1-|l|/n)W_l
+ \le \frac1n+2\overline W .
+\]
+Thus $\overline W\gg_f M^{-Df}$ since $E_*>Df$.
+
+Violation of the first test in \eqref{multiplier} contributes
+$O_f(M^{-D(f+2)})$ to the mean. For $1\le |h|\le M^{11}$ the mean of
+$W_l\exp(2\pi i h l\vartheta)$ is $O(M^{B_*-E_*})$ by the
+nonresonance just established, since $M^{11}\le M^A$ and the ray
+frequencies are at most $(f+2)M^D\le M^A$. The failure indicator
+of the second test for
+any given $h$ is bounded by $4K_{M^8}(hl\vartheta)$. Summing these
+weighted bounds over $1\le h\le M^3$ gives at most
+$4M^{-5}\overline W+O(M^{3+B_*-E_*})$, since the nonconstant
+modes have frequencies at most $M^{11}$. As $E_*=B_*+Df+40$,
+the fraction of weight lost to either test is
+$O_f(M^{-2D}+M^{-5}+M^{-37})$. This proves \eqref{multiplier}.
+
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{face}]
+At the common scale $H=H_j$ use \eqref{multiplier} for $N$ retained
+angles and put $\phi_i=l_i\vartheta_i$. The second inequality there
+gives the first test of Lemma~\ref{score}. For each $n\in\mathcal N$
+choose a supported divisor $s\ge H/M^{s_0}$. If $s$ lies on the
+additional ray of base $b_k$, then $R_{kj}\mid n$ and
+\[
+ \|n\phi_i\|\le (JH/R_{kj})M^{-D/2}
+ \le Jb_k M^{s_0+1-D/2}=Jb_k M^{-99}.
+\]
+For the remaining choices of $s$ repeat Section~\ref{twoprimeproof}.
+The exact phases remain exact. The error when $q^{v_i}\mid s$
+is now at most $JM^{E_*+F_{n_*}-F_j-P_*}\le JM^{-100}$.
+Since $H\ge H_0$, the same intervals \eqref{onebad} still contain
+all exceptions. Thus Lemmas~\ref{score} and~\ref{transfer} apply
+with the same constant $c_0$ and the same basis argument finishes
+the proof.
+\end{proof}
+
+\paragraph{Exponent inequalities.}\phantomsection\label{exponents}
+The proofs of this section use the following inequalities between
+the exponents, each at the place indicated. Here $Z=\log M$. The rows
+below the middle rule concern only the additional rays. In each row
+the conclusion holds for all sufficiently large $M$.
+\begingroup\small\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.31\linewidth}>{\raggedright\arraybackslash}p{.45\linewidth}>{\raggedright\arraybackslash}p{.16\linewidth}@{}}
+\toprule
+Inequality & Consequence & Used in\\
+\midrule
+\endfirsthead
+\toprule
+Inequality & Consequence & Used in\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+$44>40$, $MG=M^3$ &
+averaging over $u_i\le M^{44}$ costs $O(M^{-4})$ at the frequencies
+$kh\phi_i$, $1\le|k|\le M$, $0<|h|\le G$ &
+Lemma~\ref{score}, correlations\\
+$52-44=8>4$ &
+drift $M^{44}JM^{-52}=JM^{-8}$; with $G=M^2$ the margin fails with
+probability $O(NGdJM^{-8})=o(1/G)$ &
+Lemma~\ref{score}, margins\\
+$N\ge10^{10}d^2\log G$ &
+successive masses up to $z+500d$ have ratio at least $1-1/(1000d)$, so
+each step of two keeps at least a fraction $1-1/(100d)$ of the tail &
+Lemma~\ref{score}, tails\\
+$0.9/8-2\cdot1.1^2/64>1/16$ &
+density $c_0=1/16$ &
+Lemma~\ref{score}\\
+$X,Y>60C_*Z$ &
+$p^a,q^v>M^{3C_*}\ge h$, so $c\ne0,1$; and $|c|\le2M^{-40C_*}e^{X+Y}$ &
+Lemma~\ref{anglestage}\\
+$40C_*-3C_*=37C_*>0$ &
+every triangle lies in $x>0$ &
+Lemma~\ref{anglestage}\\
+$40C_*>12C_*$ &
+with $h_*\le M^{12C_*}$, triangles of distinct rationals are disjoint &
+Lemma~\ref{anglestage}\\
+$P_1>\log p+\frac32\log q$ &
+the square about the candidate chosen at a free point contains that
+point &
+Lemma~\ref{anglestage}\\
+$c_{p,q}\delta^{-\beta}>4\cdot10^{10}d^2$ &
+$2N$ angles at one $m$ &
+Lemma~\ref{anglestage}\\
+$\kappa>P_*+s_0+5$, so $19\kappa>10(P_*+s_0+2)$ &
+the spacing $19t$ exceeds the length $(P_*+s_0)Z+\log C+\log q$ of the
+intervals \eqref{onebad} &
+Lemma~\ref{anglestage}, Section~\ref{twoprimeproof}\\
+$C_*=1$, $P_*=100>52$ &
+\eqref{initial} is the first test, and $\|n\vartheta_i\|\le JM^{-100}$
+if $q^{v_i}\mid n$ &
+Section~\ref{twoprimeproof}\\
+\midrule
+$\omega F_j>10(f+2)^3(F_{j-1}+A+2)$ &
+the gap $\omega F_jZ$ exceeds twice the valuation error
+$3(f+2)^2(F_{j-1}+A+2)Z$ &
+Lemma~\ref{rayminors}\\
+$U=(f+2)^2(F_{n_*}+A+5)$, so $U>(f+1)(F_{n_*}+A)$ &
+every minor in Lemma~\ref{rayminors} is at most $M^U$ &
+Lemma~\ref{rayminors}\\
+$C_*>U+A+10$, $B_*=40C_*+U+10$ &
+$1\le g\le M^U<M^{3C_*}$ and $\|g\vartheta\|\le(f+1)M^{U-B_*}<M^{-40C_*}$ &
+Section~\ref{rayscale}\\
+$A=D+3$ &
+the ray frequencies $(f+2)M^D$ and all $|h|\le M^{11}$ are at most $M^A$ &
+Section~\ref{rayscale}\\
+$8+3=11$, $M^{-40}\le1/(2M^8)$ &
+$4K_{M^8}(hl\vartheta)$ bounds the failure of the second test in
+\eqref{multiplier}, with frequencies at most $M^{11}$ &
+Section~\ref{rayscale}\\
+$E_*=B_*+Df+40$ &
+$\overline W\gg M^{-Df}$, and the weight lost to either test in
+\eqref{multiplier} is $O(M^{-2D}+M^{-5}+M^{-37})\overline W$ &
+Section~\ref{rayscale}\\
+$D=2(s_0+100)$ &
+$\|n\phi_i\|\le Jb_kM^{s_0+1-D/2}=Jb_kM^{-99}$ on an additional ray &
+proof of Theorem~\ref{face}\\
+$P_*=E_*+F_{n_*}+100$ &
+$\|n\phi_i\|\le JM^{E_*+F_{n_*}-F_j-P_*}\le JM^{-100}$ if
+$q^{v_i}\mid n$ &
+proof of Theorem~\ref{face}\\
+\end{longtable}
+\endgroup

@@ -1,0 +1,269 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=30mm,top=27mm,bottom=29mm,headheight=14pt]{geometry}
+\input{glyphtounicode}
+\pdfgentounicode=1
+% Map the extensible delimiters in Latin Modern to Unicode.
+\newcommand{\sizedglyph}[2]{%
+  \pdfglyphtounicode{#1big}{#2}\pdfglyphtounicode{#1Big}{#2}%
+  \pdfglyphtounicode{#1bigg}{#2}\pdfglyphtounicode{#1Bigg}{#2}}
+\sizedglyph{parenleft}{0028}\sizedglyph{parenright}{0029}
+\sizedglyph{bracketleft}{005B}\sizedglyph{bracketright}{005D}
+\sizedglyph{braceleft}{007B}\sizedglyph{braceright}{007D}
+\sizedglyph{angbracketleft}{27E8}\sizedglyph{angbracketright}{27E9}
+\sizedglyph{floorleft}{230A}\sizedglyph{floorright}{230B}
+\sizedglyph{ceilingleft}{2308}\sizedglyph{ceilingright}{2309}
+\pdfglyphtounicode{parenlefttp}{239B}\pdfglyphtounicode{parenleftex}{239C}
+\pdfglyphtounicode{parenleftbt}{239D}\pdfglyphtounicode{parenrighttp}{239E}
+\pdfglyphtounicode{parenrightex}{239F}\pdfglyphtounicode{parenrightbt}{23A0}
+\pdfglyphtounicode{bracelefttp}{23A7}\pdfglyphtounicode{braceleftmid}{23A8}
+\pdfglyphtounicode{braceleftbt}{23A9}\pdfglyphtounicode{braceex}{23AA}
+\pdfglyphtounicode{bracerighttp}{23AB}\pdfglyphtounicode{bracerightmid}{23AC}
+\pdfglyphtounicode{bracerightbt}{23AD}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,mathtools}
+\usepackage{fancyhdr,xcolor,tikz,booktabs,array,longtable}
+\setcounter{tocdepth}{1}
+\definecolor{ink}{RGB}{27,66,100}
+\usepackage[colorlinks,allcolors=ink,pdftitle={Mahler Equations in Several Bases: Rank and Algebraic Relations among Values},pdfauthor={Alberto Ezpondaburu},pdfsubject={Specialization and the ideal of algebraic relations},pdfkeywords={Mahler's method, multiplicatively independent bases, algebraic independence, specialization, Lambert series, Pisot numbers, p-adic transcendence},pdfdisplaydoctitle=true,bookmarksnumbered=true,bookmarksdepth=2]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape Mahler equations in several bases and relations among values}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\raggedbottom
+\widowpenalty=9000
+\clubpenalty=9000
+\newtheorem*{introthm}{Theorem A}
+\newtheorem*{valtheorem}{Theorem B}
+\newtheorem*{thinintro}{Theorem~\ref*{thin}}
+\theoremstyle{plain}
+\newtheorem*{conjC}{Conjecture C}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{principle}[thm]{Lemma}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{orbitcor}[thm]{Corollary}
+\theoremstyle{remark}
+\newtheorem{rem}[thm]{Remark}
+\theoremstyle{plain}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N_0}
+\newcommand{\R}{\mathcal R}
+\newcommand{\U}{\mathcal U}
+\newcommand{\V}{\mathcal V}
+\newcommand{\htq}{\operatorname{ht}}
+\newcommand{\tr}{\operatorname{trdeg}}
+\newcommand{\coef}[1]{[z^{#1}]}
+\newcommand{\sm}{M_S}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\OF}{\mathcal O_E}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\house}[1]{\lVert #1\rVert}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{1.2em}
+\title{\vspace{-2.6em}\bfseries\Large Mahler Equations in Several Bases:\\Rank and Algebraic Relations among Values}
+\author{Alberto Ezpondaburu}
+\date{\small I-R9 \enspace$\cdot$\enspace Revised text}
+\begin{document}
+\maketitle\vspace{-2.3em}
+
+\begin{abstract}
+Let $G(0)=0$ and $G(z)=z+G(z^2)+G(z^3)$. For every nonzero algebraic
+$\alpha$ in the open unit disc, any two of $G(\alpha)$, $G(\alpha^2)$ and
+$G(\alpha^3)$ are algebraically independent. The equation generates all
+relations among the three values.
+
+More generally, we consider linear equations with constant coefficients
+in several substitutions $z\mapsto z^d$ and rational right-hand sides
+whose finite poles are roots of unity. For solutions over
+$\overline{\mathbb Q}$ vanishing at zero, the transcendence degree of
+any finite list over $\overline{\mathbb Q}(z)$ equals its linear rank
+modulo rational functions.
+
+For each nonzero algebraic $\alpha$ admitting a place with $|\alpha|_v<1$,
+one such place preserves this rank for all lists. We establish the
+rank formula at every such place for polynomial right-hand sides
+and, independently, for lists whose limiting prime proportions meet
+some coordinate face in only finitely many points. The latter case
+includes lists with at most two exponent directions in total,
+regardless of the number of primes. At reciprocals of Pisot or Salem
+numbers we obtain the formula in the given complex embedding for all lists.
+
+A separate argument for polynomial weights on prime valuations yields
+algebraic independence of the sums $\sum_d 1/(2^d-1)$ over integers
+$d\ge1$ with prime factors in $S$, as $S$ ranges over the nonempty
+finite sets of primes.
+\end{abstract}
+
+\smallskip
+\begingroup\small\setlength{\baselineskip}{11.6pt}\setlength{\parskip}{0pt}
+\pdfbookmark[1]{Contents}{contents}
+\newcommand{\lineentry}[1]{%
+\noindent\hyperref[#1]{\makebox[2.15em][l]{\ref*{#1}.}\nameref*{#1}}\nobreak\tocdots\makebox[1.6em][r]{\pageref{#1}}\par}
+\newcommand{\tocdots}{\nobreak\leaders\hbox{$\mkern4.5mu\hbox{.}\mkern4.5mu$}\hfill\nobreak}
+\noindent\textbf{Contents}\par\vspace{2pt}
+\lineentry{opening}
+\lineentry{operatorspace}
+\lineentry{normal}
+\lineentry{engine-sec}
+\vspace{2pt}\noindent\textbf{I.\ Specialization at a prescribed place}\par
+\lineentry{ordersec}
+\lineentry{pointsec}
+\lineentry{phasepart}
+\lineentry{localpart}
+\lineentry{thinsec}
+\vspace{2pt}\noindent\textbf{II.\ Degree descent over all contracting places}\par
+\lineentry{bandsec}
+\lineentry{filters}
+\lineentry{window}
+\lineentry{proof}
+\vspace{2pt}\noindent\textbf{III.\ Polynomial right-hand sides}\par
+\lineentry{sparsesec}
+\vspace{2pt}\noindent\textbf{IV.\ Polynomial weights on valuations}\par
+\lineentry{valpart}
+\vspace{2pt}\noindent\textbf{V.\ Applications and limits}\par
+\lineentry{applications}
+\lineentry{question}
+\vspace{2pt}\noindent\hyperref[verification]{Use of AI and formal verification}\tocdots\makebox[1.6em][r]{\pageref{verification}}\par
+\noindent\hyperref[references]{References}\tocdots\makebox[1.6em][r]{\pageref{references}}\par
+\endgroup
+
+\clearpage
+\input{opening}
+\input{operators}
+\input{normal}
+\input{engine}
+
+\part{Specialization at a prescribed place}\label{partone}
+\input{orders}
+\input{transfer}
+\input{cover}
+\input{phases}
+\input{local}
+\input{thin}
+
+\part{Degree descent over all contracting places}\label{parttwo}
+\input{band}
+\input{filters}
+\input{window}
+\input{product}
+
+\part{Polynomial right-hand sides}\label{partthree}
+\input{sparse}
+
+\part{Polynomial weights on valuations}\label{partfour}
+\input{contact}
+\input{values}
+
+\part{Applications and limits}
+\input{applications}
+\input{question}
+
+\par\bigskip
+\pdfbookmark[1]{Use of AI and formal verification}{notes}
+\section*{Use of AI and formal verification}\phantomsection\label{verification}
+\paragraph{Use of AI.}
+ChatGPT and Codex contributed to mathematical arguments, including
+the proof of Theorem~B and the common-prime estimate, and to
+computations, drafting and revision. Claude contributed to the
+review of proofs, extensions to other contracting places and the
+presentation of the applications, including
+Corollary~\ref{smoothlambert}. AI tools also assisted with the
+Lean formalization. ChatGPT and Codex also contributed to the
+extension to two directions. Claude contributed to the audit and
+revision of that extension, including the equivalent forms of the
+two-direction hypothesis in Section~\ref{diffsec}. The finite-trace
+theorem of Section~\ref{thinsec} grew out of earlier unpublished
+drafts produced with an AI model, which introduced the multiple tests,
+the compression of coefficient blocks with rotated copies, and a
+qualitative form of the statement in a more restricted setting. Codex
+reworked the proof and added the quantitative bounds. Claude audited and rewrote that draft. Codex subsequently revised
+the proof, including the choice of phases and the truncation bounds. The author reviewed
+version I-R8. The subsequent additions await the author's review.
+
+\paragraph{Formal verification.}
+A separate formalization in Lean~4.34.1 with Mathlib (revision
+\texttt{d13f23b7}) contains formal statements and proofs of the three cases of Theorem~A,
+including the extension to all contracting places in (1) and (3), of
+Theorem~B in the given complex embedding and, as
+Corollary~\ref{valfinite}, at every contracting place, of the first
+statement of the abstract and of Theorem~\ref{main}: parts~(a) and~(b)
+in the given complex embedding and part~(c) at a common contracting
+place, also when no complex image of $\alpha$ contracts (the first
+assertion of Corollary~\ref{singleorbit}). At a place the formal
+statements take the values to be the sums of the series, whose absolute
+convergence is part of the statement or is proved separately.
+Theorems~\ref{face}, \ref{paircones} and~\ref{localbound} are checked
+with the support conditions as printed, and so are the bound for one
+common prime in Section~\ref{localpart}, Theorems~\ref{descent}
+and~\ref{scalarcells}, and Theorem~\ref{sp:t} with
+Corollary~\ref{sp:finite}.
+
+Theorem~\ref{thin} is checked in all three parts, at every contracting
+place, with the limiting support and the trace defined as in
+Section~\ref{thinsec}. Part~(b) uses input~(a) below, through
+Lemma~\ref{ev}; parts~(a) and~(c) use neither input.
+
+Other statements without a complete formal counterpart include
+Proposition~\ref{thintest}(a) and~(c), and the implication
+(i)$\Rightarrow$(iii) in its part~(b);
+Proposition~\ref{bandfailure}; Corollary~\ref{markedbound};
+Proposition~\ref{grid:convex}, whose case of the seed $\iota$ at finite
+places and whose description of the ideal at places are missing;
+Corollary~\ref{firstpowers}, which is checked case by case; the
+independence assertion of
+Proposition~\ref{orbitcriterion}; Lemma~\ref{rotdiff}(2) for more than
+one root of unity, Corollary~\ref{movedpoints}(2) and
+Corollary~\ref{movedjoint}; Corollaries~\ref{valrotations},
+\ref{app:weightder} and~\ref{jointseeds}; and the second assertion of
+Corollary~\ref{singleorbit}. Several
+lemmas of Sections~\ref{ordersec} and~\ref{thinsec}, and
+Proposition~\ref{thinrank}, are proved in the
+form in which the formal proofs use them, which is not always the
+printed one. The correspondence table for the version described below
+records the scope of each comparison, including the partial cases.
+
+Only the standard Lean axioms occur. Two external formal developments
+enter some of the proofs: an adaptation of the formalization of
+Matveev's bound \cite{LeanMatveev}, used through its real rational case
+in the form of \cite{BMS}, and the effective subspace theorem of
+project~11 in \cite{AAC}. We have not reviewed the second, whose
+statement is much stronger than what is needed here: already for two
+variables over $\Q$ it implies an explicit weak form of the $abc$
+conjecture. The formal results that use one of the two developments
+can also be obtained without it, conditionally on the inputs of
+Section~\ref{normal}: a second version takes as explicit hypotheses
+Evertse's corollary~(a), the bound~(b) for linear forms in logarithms,
+or both. The exception is the bound for linear forms itself. A check of every
+constant on which these versions depend shows that they use neither
+development. The written proofs use the same two inputs.
+
+The formal proofs of A(2), of parts~(b) and~(c) of Theorem~\ref{main},
+of the first assertion of Corollary~\ref{singleorbit}, of
+Theorems~\ref{descent}, \ref{scalarcells} and~\ref{paircones}, of
+Theorem~\ref{localbound} under a strict cover and of
+Theorem~\ref{thin}(b) use input~(a). Those of A(3) and of
+the results of Section~\ref{sparsesec} use input~(b). Some corollaries
+use both. Those of A(1), of Theorem~B, of Theorem~\ref{main}(a), of
+Theorem~\ref{face}, of Theorem~\ref{localbound} under its face
+condition, of the bound for one common prime and of
+Theorem~\ref{thin}(a) and~(c) use neither.
+
+One file of the Lean project, \texttt{Principal.lean}, restates the
+principal results in the order of the text, with a glossary of the
+notation, for comparison with this article.
+The coverage records refer to the sources preceding this editorial
+revision. For that version, the formal statements were compared with
+the printed ones using Codex and Claude, and those added since I-R8
+using Claude only.
+Kernel checking establishes the formal statements. It does not certify
+their correspondence with the printed claims or the intended formulation
+of the two inputs. The written proofs do not rely on the
+formalization, and the Lean project is separate from the present
+manuscript.
+
+\input{references}
+\end{document}

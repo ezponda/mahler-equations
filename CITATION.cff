@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "For mathematical results, cite the relevant article and its version. For this formalization, include the Git revision."
+title: "Mahler equations in several bases — Lean formalization"
+type: software
+authors:
+  - family-names: "Ezpondaburu"
+    given-names: "Alberto"
+repository-code: "https://github.com/ezponda/mahler-equations"
+license: Apache-2.0

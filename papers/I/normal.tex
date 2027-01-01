@@ -1,0 +1,190 @@
+\section{Normal form and coefficient bounds}\label{normal}
+We first justify the passage from scalar equations to operator
+vectors. This description also identifies all rational combinations.
+
+\paragraph{Minimum weight.}\label{minweight}
+Let $N/Q$ be reduced and let $F$ be a formal power series with $QF=N$.
+Suppose that for a real linear weight on exponents the support of $F$
+is finite below every fixed bound. Then the lowest-weight part of $Q$
+is a nonzero constant. Indeed, if it involves $X_j$, B\'ezout in $X_j$
+over the fraction field of the other variables gives $AN+BQ=R\ne0$
+with polynomial coefficients after clearing denominators and with $R$
+independent of $X_j$. In $Q(AF+B)=R$ the second factor has the same
+finiteness property. The lowest parts multiply in the polynomial ring,
+so the lowest part of $R$ has positive degree in $X_j$, a contradiction.
+
+\begin{lem}[Uniqueness of the seed expansion]\label{seed}
+For a finite set of distinct seeds with conductors supported on $S$,
+the following map is injective:
+\[
+  \bigoplus_\Theta K[[X_p:p\in S]]\longrightarrow zK[[z]],\qquad
+  (B_\Theta)_\Theta\longmapsto\sum_{\Theta,a}([X^a]B_\Theta)\Theta(z^{s(a)}).
+\] Every $R$
+as in Corollary~\ref{scalar} has the asserted polynomial expression.
+The formal existence and uniqueness criterion of that corollary holds.
+\end{lem}
+\begin{proof}
+\emph{Existence.} Partial fractions give quasipolynomial coefficients up to a finite prefix,
+which is a sum of multiples of $V_n\iota$. For a period $M$ separate the
+indices $t$ by $d=(t,M)$. Writing $t=dy$, expand each coefficient of
+each power of $y$ on the units modulo $M/d$ in characters. Each character
+is induced from a unique primitive character, by the prime power
+decomposition of the unit group. For extra primes outside its conductor
+remove the unwanted multiples by inclusion and exclusion. Restricting
+$y^k\chi(y)$ to multiples of $b$ gives $b^k\chi(b)V_b\Theta_{k,\chi}$.
+The initial dilation by $d$ completes the expression.
+All substitutions use prime factors of finitely many integers.
+
+\emph{Freeness.}
+For $y$ prime to every prime of $S$, send a series $F$ without constant
+term to $\sum_a(\coef{s(a)y}F)X^a$. These rows together record every
+coefficient, and $V_p$ becomes multiplication by $X_p$. The seed rows are
+\[
+ {\bf1}_{y=1},\qquad y^k\chi(y)\prod_{p\in S}(1-p^k\chi(p)X_p)^{-1}.
+\]
+Suppose the image of $(B_\Theta)_\Theta$ vanishes. Every row then
+gives
+\[
+ c_\iota{\bf1}_{y=1}+\sum_{(k,\chi)}c_{k,\chi}\,y^k\chi(y)=0,\qquad
+ c_\iota=B_\iota,\quad
+ c_{k,\chi}=B_{\Theta_{k,\chi}}\prod_{p\in S}(1-p^k\chi(p)X_p)^{-1},
+\]
+an identity in $K[[X_p:p\in S]]$. Let $N$ be a common modulus divisible
+by all conductors and all primes in $S$. Fix a unit $u$ modulo $N$. For
+$y>1$ with $y\equiv u\bmod N$ the characters take the constant values
+$\chi(u)$. Choosing as many such $y$ as there are powers $k$, the
+generalized Vandermonde determinant in the powers $y^k$, which is
+nonzero for distinct positive $y$, gives
+$\sum_\chi c_{k,\chi}\chi(u)=0$ for every $k$.
+Distinct primitive characters of conductor dividing $N$ induce
+distinct characters modulo $N$, so orthogonality over $u$ gives
+$c_{k,\chi}=0$. The row $y=1$ then gives $c_\iota=0$. The products
+over $p\in S$ are formal units, hence every $B_\Theta=0$. Only finitely
+many rows were used, so finitely many rows suffice to invert the
+scalar matrix with entries ${\bf1}_{y=1}$ and $y^k\chi(y)$ on its
+columns.
+
+If a solution exists, multiplication by $P$ on each row is injective.
+Inverting the finite matrix shows that $A_\Theta/P$ is formal for every $\Theta$.
+Reduce the fraction in the polynomial ring. If $A_\Theta=GA'$
+and $P=GP'$, the corresponding formal solution $B_\Theta$ satisfies
+$GP'B_\Theta=GA'$. Cancelling the nonzero factor $G$ in the power
+series domain gives $P'B_\Theta=A'$. By the
+\hyperref[minweight]{minimum-weight argument} with total degree, the
+reduced denominator has nonzero constant term. Thus $A_\Theta\in P\R$.
+The converse follows by substitution. For example $P=X_2+X_3$ permits
+numerator $P$ but excludes $X_2$.
+\end{proof}
+
+\begin{principle}[Rationality criterion]\label{ratcriterion}
+For each operator vector $B$ we have $F_B\in K(z)$ if and only if
+$[B]=0$.
+\end{principle}
+\begin{proof}
+Only the forward implication needs proof. Clear the
+operator denominators by a polynomial $D$ with $D(0)\ne0$.
+Every finite pole of $D(V)F_B$ is a root of unity of order supported
+on $S$. If $F_B$ is rational, let $u$ be the sum of its principal
+parts at all other finite poles. It is regular at zero. Each $V_s u$
+for $s\in\sm$ is strictly proper, with poles only of this other kind, since
+a root of unity of order supported on $S$ keeps this property under
+taking $s$th powers and $s$th roots. Thus $D(V)u$ is strictly proper and has
+no finite pole, so it vanishes. If $u\ne0$, strict properness rules out
+a constant. Let $j\ge1$ be least with $[z^j]u\ne0$. All dilations
+with $s>1$ have zero coefficient at $j$, whence
+$[z^j]D(V)u=D(0)[z^j]u\ne0$, a contradiction.
+
+Lemma~\ref{seed} now represents $F_B$ by a polynomial vector, possibly
+in a larger alphabet. Freeness identifies this vector with $B$.
+Setting the extra variables to zero gives the assertion in the
+original alphabet.
+\end{proof}
+
+\paragraph{Rational coordinates and sizes.}
+For each conductor $f$ change from primitive characters to an integral
+basis of functions $\psi$ spanning the same space over $K$ (a basis
+with integer entries). On units this space is the orthogonal complement
+of the sum of spaces inflated from proper divisors. The equations
+expressing zero sums on fibres are rational, so a rational basis may be
+scaled to have integer entries. Extend by zero off the units. We use
+$\Theta_{k,\psi}$ for the corresponding seeds. In particular
+$\psi$ need not be multiplicative.
+Explicitly, put $U_m=(\Z/m\Z)^\times$ and let $P_f$ be the
+$K$-span of characters of exact conductor $f$ on $U_f$, with
+$P_1=K$. Then
+\[
+ K^{U_m}=\bigoplus_{f\mid m}\operatorname{Inf}_{f}^{m}P_f .
+\]
+Indeed the characters form a basis, and each has a unique primitive
+conductor. A function factoring through $U_{m/p}$ therefore has
+zero projection on $P_m$ for $p\mid m$. Any $K$-basis with integral
+entries will do.
+
+Every algebraic operator fraction is a $K$-linear combination of rational
+ones over $\Q$. Multiply by the other conjugates of its denominator in
+a finite normal field and expand the numerator in a field basis.
+For a rational fraction $N/D$ with $D(0)=1$, the coefficient at $a$
+uses at most $1+|a|_1$ powers of $1-D$ in the geometric expansion.
+The coefficient sum norm is submultiplicative. Thus the
+coefficient has absolute value at most $C^{1+|a|_1}$ and denominator
+dividing $C^{1+|a|_1}$ for a sufficiently divisible fixed integer $C$.
+Since $|a|_1\le\log_2 s(a)$, the coefficients through index $x$ of
+each rational series, and of any fixed polynomial in them over $\Q$,
+have polynomial size and a \emph{common} denominator of polynomial size
+in $2+x$. Indeed only divisors of the index occur in a single series,
+and a fixed product uses a fixed power of the common denominator.
+This proves convergence everywhere required, including at finite places.
+
+\paragraph{Two arithmetic inputs.}
+We use two results from Diophantine approximation. The first enters
+the strict-cover argument, the linear bound of Theorem~\ref{thin}(b)
+and the filters of Part~\ref{parttwo}. The proof of Theorem~\ref{face},
+including the additional rays, does not use it. The second is used
+only in Part~\ref{partthree}.
+\begin{enumerate}
+\item[(a)] \emph{Evertse} \cite[Corollary~1, (9)--(12), p.~227]{Ev}.
+For $n\ge1$, a finite set $S$ of primes and $\eps>0$, there are only
+finitely many tuples $(z_0,\dots,z_n)$ of nonzero integers with
+$\gcd(z_0,\dots,z_n)=1$, $z_0+\dots+z_n=0$, no vanishing nonempty
+proper subsum, and
+\[
+ \prod_i\left(|z_i|\prod_{p\in S}|z_i|_p\right)\le (\max_i|z_i|)^{1-\eps}.
+\]
+(It suffices to treat $0<\eps<1$. Take $c=1$ and $d=1-\eps$
+in that corollary.) The cited argument
+gives no effective enumeration of these tuples.
+\item[(b)] \emph{Linear forms in logarithms} \cite[Corollary~2.3,
+p.~1219]{mat}, applied over the number field $\Q$, of degree $1$, with
+the parameters $A_j=\log p_j$ of that corollary. For distinct
+primes $p_1,\dots,p_k$ there is $C=C(p_1,\dots,p_k)$ such that
+\[
+ \Big|\sum_i b_i\log p_i\Big|\ge B^{-C}
+\]
+whenever this sum is nonzero, $b_i\in\Z$, $|b_i|\le B$ and $B\ge2$.
+Indeed $\log p_j\ge\log 2>0.16$ and
+we may omit zero coefficients and put the largest remaining prime last.
+Then $A_j/A_k\le1$ and $b_k\ne0$, so $B$ bounds the parameter
+in the cited corollary. A single term is immediate. Taking a maximum
+over the finitely many subsets gives a common constant.
+\end{enumerate}
+
+For nonzero integers $y$ put $b(y)=|y|\prod_{p\in S}|y|_p$,
+where $|p|_p=p^{-1}$. Write $\htq(a/b)=\max(|a|,|b|)$ in lowest terms.
+
+\begin{lem}[Minimal sums]\label{ev}
+Fix $\gamma,\eps>0$ and a length bound. For sufficiently large $L$, if
+nonzero integers $y_i$ sum to zero with no nonempty proper zero subsum
+and $\prod_i b(y_i)\le L^\gamma$, then
+$\htq(y_i/y_j)\le L^{\gamma+\eps}$ for every pair.
+\end{lem}
+\begin{proof}
+Divide by the gcd of all the $y_i$, obtaining $z_i$, and set
+$Y=\max|z_i|$. Since $b$ is multiplicative,
+$\prod_ib(z_i)\le\prod_ib(y_i)\le L^\gamma$. A violating pair forces
+$Y>L^{\gamma+\eps}$, and then
+$\prod_i b(z_i)<Y^{\gamma/(\gamma+\eps)}$. By input (a) with exponent
+$1-\eps'=\gamma/(\gamma+\eps)$, only finitely many such primitive
+tuples exist for each length. This contradicts unbounded $Y$. For two
+summands $y_1/y_2=-1$. This use of input~(a) gives no effective
+threshold on $L$.
+\end{proof}

@@ -1,0 +1,325 @@
+\section{Iteration and the rank theorem}\label{proof}
+
+\subsection{Propagation of small values}
+Write $H(P)=\log\max(2,\|P\|_\infty)$ for the logarithmic size
+of an integer polynomial, using the coefficient maximum. All
+constants below may depend on the fixed list, point and degree
+bound. Put $\eta=\kappa/(8|S|)$, so $w=\lfloor Q^\eta\rfloor$.
+
+\begin{lem}[Lowering the degree of a relation]\label{onestep}
+Given $P\in\Z[\mathbf Y]$ with $1\le\deg P\le D$, choose $Q$
+satisfying \eqref{activerow} and $x$ giving the degree drop in
+Lemma~\ref{detectrow}. A positive integral multiple $P'$ of $T_xP$
+has integer coefficients and satisfies
+\[
+  \deg P'=\deg P-1,\qquad H(P')\le H(P)+O(\log Q).
+\]
+There are constants $\eps_1>0$ and $Q_0$, independent of $P$,
+such that whenever $Q\ge Q_0$ and $H(P)\le\eps_1w$,
+\[
+  |P(y_v)|_v\le |\alpha|_v^{2x}\quad(v\in\V)
+   \quad\Longrightarrow\quad
+  |P'(y_v)|_v\le |\alpha|_v^{w/2}\quad(v\in\V).
+\]
+\end{lem}
+\begin{proof}
+The coefficients through $x+w\le Q^2$ of the input series and of
+either sign have polynomial size and a common integer denominator
+of polynomial size in $Q$. This follows by summing over divisors
+of the index. Products of at most $D$ such series use at most
+the $D$-th power of that denominator, with polynomially many
+convolution terms. Filter coefficient sums are bounded. Hence
+$T_xP$ can be cleared by an integer $m\le Q^{O(1)}$, with
+$P'=mT_xP$ of the asserted size. Lemma~\ref{detectrow} gives the degree.
+
+Use Lemma~\ref{prefixlemma} with the window of Lemma~\ref{signedlemma},
+\[
+          Z=\mathcal JP(F),\qquad A=\mathcal J_-(0)(T_xP)(F).
+\]
+The same common denominator estimate clears the prefix of $Z$.
+For all $n$, at every required place the coefficients of both
+series are bounded by
+$\exp(H(P))Q^{O(1)}(2+n)^{O(1)}$.
+Indeed the analogous denominator estimate through $n$ bounds the
+finite absolute values, and the factor $Q^{O(1)}$ also covers the
+coefficients of $T_xP$. Thus the parameter of
+Lemma~\ref{prefixlemma} satisfies
+$\Lambda\le H(P)+C_3\log Q$ for a fixed $C_3$. Since $\mathcal J(\alpha)$
+is bounded at each contracting place and $w=o(x)$, the smallness
+assumption gives $|Z(\alpha)|_v\le|\alpha|_v^{x+w}$ for large $Q$.
+Choose $2\eps_1\le\eps_0$ and
+$4C_1\eps_1<\min_{v\in\V}(-\log|\alpha|_v)$, using the constants
+of that lemma. For large $Q$ we have $\Lambda\le2\eps_1w$.
+The lemma bounds $|A(\alpha)|_v$ by
+$\exp(2C_1\eps_1w)|\alpha|_v^w$. Multiplication by $m/\mathcal J_-(0)$
+costs at most $\exp(O(\log Q))$ at each place, since $\mathcal J_-(0)$
+ranges over finitely many positive integers. As $\log Q=o(w)$,
+the strict inequality in the choice of $\eps_1$ gives the claim.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{descent}]
+At each step choose an active type as in Lemma~\ref{detectrow}.
+For any sufficiently large $T$ some $Q$ in its prescribed band
+satisfies \eqref{activerow}. Otherwise the full column rank would
+annihilate all the derivatives of that type, coefficient by
+coefficient. The threshold is independent of the current polynomial.
+
+Let $T_D\to\infty$. Denote the upper log endpoint in
+\eqref{bandcondition} by $b(T)$, equal to $T^B$ or $T+C_0$.
+Choose $T_j=R b(T_{j+1})$ for $j=D-1,\ldots,1$, with $R=4/\eta$.
+At step $j$ choose $Q_j$ in the band beginning at $T_j$ and use
+the corresponding $x_j,w_j$. Uniformly in these choices,
+\[
+ w_j/2>2x_{j+1}\quad(j<D),\qquad
+ b(T_1)=o(\exp(\eta T_D)).
+\]
+Indeed $x_j\le 2\exp((1+\rho)b(T_j))$ and
+$w_j\ge\lfloor\exp(\eta T_j)\rfloor$, while $b(T_1)$ is at most
+a fixed power of $T_D$.
+
+Start with any nonzero integer polynomial of degree at most $D$
+and size $H(P)\le(\eps_1/2)\exp(\eta T_D)$. All subsequent sizes are
+bounded by $H(P)+O_D(b(T_1))$, hence by $\eps_1 w_j$ at each step
+once $T_D$ is sufficiently large, uniformly in $P$.
+If the initial values are at most $|\alpha|_v^{2x_1}$ for every
+$v\in\V$, the implication of Lemma~\ref{onestep} applies repeatedly.
+After $\deg P$ steps a nonzero integer has modulus less than one at
+the original complex place, an impossibility. For a constant
+polynomial the contradiction is immediate.
+
+In particular no fixed nonzero integer polynomial can vanish at
+all the tuples $y_v$. If every tuple were dependent over its
+embedded $K$, take one relation at each place. Pull its coefficients
+back to $K$, multiply the conjugate \emph{polynomials} with variables
+fixed and clear denominators. The product over the finite set $\V$
+would be such an integer polynomial.
+
+For the short bands take $T_D=2\eta^{-1}\log h$. Then
+$H(P)\le h=o(\exp(\eta T_D))$ and
+\[
+ b(T_1)=R^{D-1}T_D+O_D(1),\qquad
+ x_1\le 2\exp((1+\rho)b(T_1))\ll h^{C_D-1},
+\]
+with $C_D$ as given after Theorem~\ref{descent}. Since $\V$ is
+finite, $2x_1\max_{v\in\V}(-\log|\alpha|_v)<h^{C_D}$ for large
+$h$. Violation of \eqref{descentmeasure} would therefore start
+the same descent.
+\end{proof}
+
+\paragraph{What happens to a quadratic relation.}
+After the first step the new polynomial is a nonconstant affine form
+$R=c+\sum_i a_iY_i$. Its values may even vanish. Its coefficients
+have logarithmic size at most $H(P)+O(\log Q_1)\le\eps_1w_2$,
+and $w_1/2>2x_2$ supplies exactly the required smallness at all places.
+Now choose an active type for the vector $(a_i)$ and a second target.
+Writing $\mathcal J_{2,+},F_{i,2,+}$ for the new positive factors and series,
+we have
+\[
+ T_{x_2}R=\sum_i a_i\,\coef{x_2}\big(\mathcal J_{2,+}F_{i,2,+}\big)
+       \in\Q^\times
+\]
+by Lemma~\ref{detectrow}. Lemma~\ref{onestep} makes an integer
+multiple of this number nonzero and of modulus less than one.
+The argument needs no lower bound for $R(y_v)$.
+
+\subsection{Return to the original coordinates}
+Expand each operator vector over $\Q$ as in Section~\ref{normal},
+using the integral seed bases there. Separate the types and retain
+all components. Within each type choose a basis of the resulting
+fractions over $\Q$ modulo polynomials. This remains a basis of their
+span over $K$ modulo polynomials, by expanding a putative dependence
+in a number field basis. Distinct types are separate summands of the
+class space. The resulting auxiliary list satisfies the short band
+condition by Lemma~\ref{rationalband}, and the size condition by
+Section~\ref{normal}. Theorem~\ref{descent} gives independence at
+some contracting place. For the empty list any such place works.
+
+
+The auxiliary classes span a space containing the original classes.
+In this basis the original functions have a coefficient matrix of
+rank $r$, up to rational functions regular in the disc. At the selected
+place these rational functions contribute a translation over the
+embedded $K$. Thus \hyperref[affine]{affine elimination} gives the
+degree and \eqref{ideal}. If no place worked for all families, take one
+failing finite list per place and form the union, with a single enlarged
+prime set. Construct a fresh auxiliary family for the union. Success
+for it implies success for every sublist, a contradiction. This proves
+part~(c) with the quantifiers in the stated order.
+
+\begin{principle}[Rotation of classes]\label{rotclasses}
+On the union of the spaces of series over all finite prime sets,
+$g_\zeta F(z)=F(\zeta z)$ for a root of unity $\zeta$ induces a
+$K$-linear automorphism modulo rational functions. In passing to
+operators one may enlarge the finite prime set.
+\end{principle}
+\begin{proof}
+Write $e$ for the order of $\zeta$. Since
+$g_\zeta V_d=V_d g_{\zeta^d}$, at index $a$ the seed $\Theta$ is replaced
+by $\Theta(\zeta^{s(a)}z)$ before applying $V_{s(a)}$.
+Each $p^{a_p}\bmod e$ is eventually periodic. Split the coefficient
+array by products of one-coordinate residue conditions and finitely
+many exceptional slices. A periodic mask is a linear combination of
+$X_p\mapsto\omega X_p$ for roots of unity $\omega$ by finite Fourier
+inversion. A slice gives $X_p^j[X_p^j]B$, rational and regular by
+differentiation and evaluation at $X_p=0$. Both operations preserve
+polynomials. The finitely many rotated seeds reduce by
+Lemma~\ref{seed}. Rational functions remain rational, and the same
+construction with $\zeta^{-1}$ supplies the inverse.
+\end{proof}
+
+\paragraph{Returning to the given embedding.}
+Under \eqref{mark} the number $\beta=1/\alpha$ is integral by transitivity
+of integrality. Thus all contracting places for $\alpha$ are infinite.
+Every contracting image is $\zeta\alpha$ or $\zeta\overline\alpha$
+with $\zeta^e=1$. Fix the common place from part~(c). Its embedding of
+$K$ permutes the algebraic coefficients bijectively and preserves
+class rank. By Lemma~\ref{rotclasses} the rotated list also ranges over
+all lists. In the conjugate case apply complex conjugation to the
+convergent series and their coefficients. This gives part~(b) in the
+original embedding.
+
+This proves parts~(b) and~(c) of Theorem~\ref{main}. Part~(a) was
+proved in Section~\ref{ordersec}. Lemma~\ref{seed} and the one-element
+case now prove Corollary~\ref{scalar}.
+
+\paragraph{Independence of the two arguments.}
+Part~(b) also recovers the qualitative functional rank without the
+contact estimate. For a class basis, clear the denominators of a
+putative relation over $K(z)$ and specialize at $1/b$ for all large
+integers $b$. Independence forces each polynomial coefficient to
+vanish at infinitely many points. A relation over $\C(z)$ would
+already give one over $K(z)$ by taking a kernel of the Taylor
+coefficient matrix on its finite monomial support. This argument
+gives no uniform bound on the order of contact.
+
+\subsection{The bound in the original coordinates}
+The maximum in \eqref{descentmeasure} can be used after rotations,
+even though the place attaining it can vary. This gives a counterpart
+to Theorem~\ref{localbound} for arbitrary finite prime sets.
+
+\begin{cor}[Bound at a point satisfying \eqref{mark}]\label{markedbound}
+Assume \eqref{mark} and fix an operator list as in Theorem~\ref{main}
+with value tuple $y$ in the given complex embedding. Fix an integer $u\ge1$.
+For every $R\in\Z[\mathbf Y]$ of degree at most $u$ outside the
+specialized affine ideal, put $h=\log(2+\|R\|_\infty)$. For all
+sufficiently large $h$,
+\[
+                 |R(y)|\ge\exp(-h^{C})
+\]
+with $C$ depending on the point, list and $u$. The threshold in
+$h$ obtained by descent is ineffective.
+\end{cor}
+\begin{proof}
+Write $F$ for the original list. For each $v\in\V$, let $\sigma_v$
+be the fixed embedding of $K$ into $\C$. We have
+$\sigma_v\alpha=\zeta_v\alpha$ or $\zeta_v\overline\alpha$
+with $\zeta_v^e=1$. In the first case choose $G_v$ so that
+$\sigma_v G_v(z)=F(\zeta_v^{-1}z)$, applying $\sigma_v$ coefficientwise.
+In the second use the same formula with the coefficients of $F$
+conjugated. These lists exist by the rotation argument and the
+fact that $\sigma_v$ acts bijectively on the algebraic numbers.
+At its own place the list $G_v$ therefore gives $y$ or $\overline y$.
+
+Apply the rational coordinate construction to the union of all
+$G_v$. With a single auxiliary list $X$, write
+$G_v(z)=b_v(z)+A_vX(z)$ with algebraic matrices and rational
+functions over $K$ regular in the disc. Each polynomial
+$R(b_v(\alpha)+A_v\mathbf X)$ is nonzero, since at its own place
+its value has modulus $|R(y)|>0$ by Theorem~\ref{main}(b).
+Clear each by a fixed positive integer depending on the data
+and $u$. Multiply all the resulting polynomials and take the product
+of the conjugates of this formal product in a fixed normal number
+field containing its coefficients. The resulting integer polynomial
+$P$ is nonzero, of bounded degree and logarithmic size $O(h)$.
+
+Let $E$ be the normal field just used. At $X_v$ take the factor
+indexed by $v$ and by $\sigma_v|_E$. Its modulus is the fixed
+clearing multiplier times $|R(y)|$, since $R$ has integer coefficients.
+The automorphism acts only on polynomial coefficients. All other factors are
+bounded by $\exp(O(h))$ at the fixed local auxiliary tuple $X_v$.
+Consequently
+\[
+  \max_{v\in\V}|P(X_v)|_v \le \exp(O(h))\,|R(y)|.
+\]
+The degree of $P$ is at most $D=u\,|\V|\,[E:\Q]$.
+Apply \eqref{descentmeasure} to the auxiliary list with this $D$
+and height parameter a fixed multiple of $h$. One may take
+$C=C_D+1$, absorbing the constants and the factor $\exp(O(h))$.
+If the auxiliary list is empty, the product
+is a nonzero integer and the same conclusion is immediate.
+\end{proof}
+
+
+\subsection{Scalar sums without a recurrence}
+
+For one sum the descent preserves the polynomial ring in that sum.
+One can therefore choose targets on any unbounded subsequence of a
+single type, even if the other types never meet that subsequence.
+
+\begin{thm}[Descent for a single series]\label{scalarcells}
+Use the types and rational coefficient bounds of Section~\ref{bandsec}
+without imposing \eqref{bandcondition}. Take one column per distinct
+type and put
+\[
+ F(z)=\sum_{i=1}^t F_i(z),\qquad
+ F_i(z)=\sum_{s\in M_S}c_i(s)\Theta_i(z^s).
+\]
+Suppose at least one $c_i$ has infinite support.
+For every nonzero algebraic $\alpha$ in the complex open unit disc,
+$F(\alpha)$ is transcendental in at least one of the completions
+indexed by $\V$. If \eqref{mark} holds with $e=1$, the assertion holds
+in the prescribed complex embedding. In particular
+\[
+             \sum_{s\in M_S}\frac{\omega(s)}{b^s-1}
+       \quad\text{is transcendental for }b\in\Z,\quad |b|\ge2 ,
+\]
+for every integer weight $\omega$ of polynomial growth with infinite
+support on $M_S$.
+\end{thm}
+\begin{proof}
+Delete the finitely supported columns. Their evaluations are algebraic
+at every contracting place. Suppose each remaining sum
+$y_v=\sum_i F_i(\alpha)$ is algebraic. Take a nonzero $p\in\Z[Y]$ of
+least degree vanishing at all $y_v$, by multiplying the distinct
+monic minimal polynomials over $\Q$ and clearing denominators.
+Write $\Sigma=\sum_i Y_i$ and put
+$P(\mathbf Y)=p(\Sigma)$. Every type is active. Choose a regular type
+of largest conductor, or $\iota$ if none is regular. Its only column $i$
+has $c_i(Q)\ne0$ for arbitrarily large $Q$. This gives
+\eqref{activerow}, since $\partial_iP_d$ is a nonzero multiple of
+$\Sigma^{d-1}$, $d=\deg p$. Neither detection nor the single step
+requires a band once this row has been found.
+
+For the resulting $x$ the identity
+\[
+ T_xP(\mathbf Y)=\coef{x}\mathcal J_+(z)\,
+          p\Big(\Sigma+\sum_i F_{i,+}(z)\Big)
+\]
+shows that the integer multiple of Lemma~\ref{onestep} has the form
+$q_Q(\Sigma)$. Setting $Y_1=Y$ and the other variables to zero
+shows that $q_Q\in\Z[Y]$ has degree $d-1$ and logarithmic size
+$O(\log Q)$. Thus
+$|q_Q(y_v)|_v\le|\alpha|_v^{w/2}$ at every $v\in\V$.
+The threshold for $Q$ is ineffective through Lemma~\ref{ev}.
+
+By minimality one of these values is nonzero, and hence at least
+$Q^{-O(1)}$ in local absolute value by Lemma~\ref{gaplemma}(2) in the
+number field of the fixed algebraic value, after clearing a fixed
+denominator to power $d$. The constants can be chosen uniformly over
+the finitely many places. This contradicts
+$\log Q=o(w)$. Under \eqref{mark} with $e=1$ the initial place is
+the only one in $\V$, as observed in Section~\ref{prefixsection}.
+\end{proof}
+
+At $1/b$, $b\ge2$ an integer, the dimension over $\Q$ spanned by $1$ and a finite list
+of such sums is one plus the rank of their weight vectors over $\Q$
+modulo finitely supported vectors. Indeed, collect each type in a
+rational linear combination before testing its support. A finitely
+supported vector gives a rational value, and otherwise
+Theorem~\ref{scalarcells} applies. This is a linear rank assertion.
+
+For comparison, when the dilations are confined to finitely many
+rays with a common base, one can group terms by the level on the
+rays and compare with the one-base criterion of \cite[p.~306]{DN}.
+Proposition~\ref{bandfailure} in Section~\ref{question} shows that
+scalar descent alone does not give the assertion for lists.

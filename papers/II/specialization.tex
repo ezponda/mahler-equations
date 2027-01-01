@@ -1,0 +1,339 @@
+\section{Specialization over the algebraic numbers}\label{core:spec}
+
+The arithmetic argument takes as input a family of tuples of series
+at the arguments $\alpha^{q^k}$, which may grow with $k$; we state
+explicitly which bounds must hold on the same tuple. Throughout this
+section fix a number field $E$ containing
+$\alpha$ with $0<|\alpha|<1$ in the prescribed embedding, and put $e=[E:\mathbb Q]$.
+The house $\|\cdot\|$ is the maximum over embeddings of $E$ and,
+for polynomials, over coefficients.
+
+\subsection{An arithmetic criterion}\label{core:critsec}
+Put $G=q^k$, so the evaluation point for the tuple is $x=\alpha^G$. For each sufficiently large $k$ let $Z=Z_k$ be a
+tuple of $t$ formal power series over $E$.
+Assume $t$ is polynomially bounded in $k$.
+We impose the following two conditions with constants independent
+of $k$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For every two polynomials $p_1,p_2$ with nonnegative
+coefficients there is a polynomial $p_3$ such that for every sufficiently
+large $k$ and every nonzero polynomial $Q\in E[x,Z]$ in independent
+indeterminates, evaluated afterwards on the germs,
+\[
+  \deg_ZQ\le p_1(k),\quad\log(2+\deg_x Q)\le p_2(k)
+ \ \Longrightarrow\ %
+ \log(2+\ord_0 Q(x,Z(x)))\le p_3(k).
+\]
+\item There is a fixed $C(x)\in E[[x]]$ with $C(0)=1$, and there
+are constants $a\in\mathbb Z_{\ge1},c>0$ such that
+for $C$ and every $CZ_i$, the sum of absolute values through index
+$T$ at each embedding is at most $(T+2)^c$ and the same integer
+$a^{\lceil c\log(T+2)\rceil}$ clears all these coefficients.
+\end{enumerate}
+The products in (ii) are formed formally. The bounds imply convergence
+of $C$ and every $CZ_i$ on the open unit disc. Since $C$ is independent
+of $k$ and nonzero near zero, all $Z_i$ converge on a common smaller
+disc containing $\alpha^G$ for all sufficiently large $k$.
+
+\begin{proposition}[Specialization for a growing family]\label{core:criterion}
+Under these assumptions there cannot be, for every sufficiently
+large $k$, nonzero $W_k\in\mathcal O_E[Z]$ of fixed degree $u\ge1$
+with
+\[
+  W_k(Z(\alpha^G))=0,\qquad \log^+\|W_k\|\le\exp(C_1 k)
+\]
+for a fixed $C_1>0$.
+\end{proposition}
+
+Assume such a sequence $W_k$ has been given.
+Write $\kappa=-\log|\alpha|$ and fix
+$0<\rho<\kappa/(e+1)$. Take $H=G\lceil\exp((C_1+1)k)\rceil$.
+
+\subsection{Short multiples at the chosen point}\label{core:shortsec}
+Write $D_v=\binom{t+v}t$.
+Fix an integral basis of $\Lambda=\mathcal O_E$ and a positive integer
+$b$ with $b\alpha\in\Lambda$. Fix $C_2>1$ such that
+$\log^+\|b^H\alpha^{Gi}\|\le(C_2-1)H$ for $0\le i\le H/G$.
+Choose a fixed integer $A>2eC_2/\rho$ and put $d=Au(t+1)$, a tuple
+degree linear in the number of variables.
+Multiplication by $W_k$ embeds the space of degree at most $d-u$
+in that of degree at most $d$. For $t>0$ the last $u$ layers
+each contain at most $\binom{t+d-1}{t-1}$ monomials. Thus
+\[
+  \delta_{t,d,u}=1-D_{d-u}/D_d\le tu/(t+d)\le 1/A.
+\]
+For $t=0$ the loss is zero.
+
+\begin{lemma}[A short multiple at the chosen point]\label{arith:box}
+For every sufficiently large $k$ there is a nonzero polynomial
+\begin{equation}\label{arith:aux}
+ P_k(z,Z)=\sum_{\substack{0\le i\le H/G\\|\nu|\le d}}
+       a_{i,\nu} z^{Gi}Z^\nu,\qquad
+ a_{i,\nu}\in\mathbb Z,\qquad |a_{i,\nu}|\le\exp(\rho G),
+\end{equation}
+such that $W_k$ divides $P_k(\alpha,Z)$ in $E[Z]$.
+\end{lemma}
+
+\begin{proof}
+Use polynomials $P$ of the form \eqref{arith:aux} with coefficients
+from $0$ to $\lfloor\exp(\rho G)\rfloor$, and let $V$ range over
+polynomials of degree at most $d-u$ whose coefficients have
+coordinates in the chosen basis of $\Lambda$ from $0$ to
+$\lfloor\exp(C_2 H)\rfloor$.  Consider
+\[
+ (P,V)\longmapsto b^H P(\alpha,Z)-W_k V\ \in\Lambda[Z].
+\]
+The logarithm of the number of inputs is at least
+$\rho H D_{d}+e C_2 H D_{d-u}$.  In each embedding the first
+term of the image has coefficients bounded by
+$(1+H/G)\exp(\rho G+(C_2-1)H)$.  The second has coefficients
+bounded by $c D_u\|W_k\|\exp(C_2 H)$ by convolution in the fixed
+basis, where $c$ is fixed and $D_u$ is polynomially bounded in $k$.  By the assumed house estimate, $\exp(C_1 k)=o(H)$, and
+$\rho G+\log(1+H/G)=o(H)$.  Converting back to integral coordinates
+therefore bounds the logarithm of the number of images by
+$e(C_2+o(1))H D_{d}$. Dividing the difference of the
+two logarithms by $H D_{d}$ gives a lower bound
+\[
+ \rho-e C_2\delta_{t,d,u}-o(1)
+ \ \ge\ \rho-e C_2/A-o(1)>0
+\]
+for large $k$. Subtract two distinct
+inputs with equal image.  Their difference in $P$ is nonzero
+because multiplication by $W_k$ is injective.  This gives the stated bounds and divisibility.
+\end{proof}
+
+\subsection{Nonvanishing at the same point}\label{core:nonvansec}
+\begin{proof}[Proof of Proposition~\ref{core:criterion}]
+Write $P_k(z,Z)=Q_k(z^G,Z)$. We need only $Q_k\ne0$ as a
+polynomial, which follows from the collision. Its tuple degree
+is at most $d$, polynomially bounded in $k$, and $\deg_x Q_k\le H/G$.
+
+Consequently $\log(2+\deg_x Q_k)=O(k+1)$ and (i) applies. Using (ii),
+write
+\[
+ C(x)^d Q_k(x,Z(x))=\sum_{i\ge w} c_i x^i,\qquad c_w\ne0 .
+\]
+After $x=z^G$ the first possible exponent after $Gw$ is $G(w+1)$.
+This is the gap used in \cite[Section~\CompGaps]{main:companion}, here
+with just one term before the gap.
+The constant term of $C$ is one, so multiplication leaves both
+the order and the leading coefficient unchanged. The coefficient
+norm truncated at $T$ in any one embedding is submultiplicative.
+Each monomial uses $(CZ)^\nu C^{d-|\nu|}$, one copy of $C$ per
+occurrence of a row, including repetitions. Thus a common log denominator
+through $T$ is $O(d\log(T+2))$ and
+\[
+ \log^+\max_{w\le i\le T}\|c_i\|
+ \le \rho G+O\big(d\log(T+2)+\log((1+H/G)D_d)\big)
+ \qquad(T\ge w).
+\]
+The integer coefficient of a monomial enters only once.
+
+Take $B_k$ a sufficiently large fixed multiple of
+$1+d\log(w+2)+\log((1+H/G)D_d)$. By (i), $\log(w+2)$ is polynomially
+bounded in $k$, and $\log D_d\le (t+d)\log 2$. Thus $B_k=o(G)$.
+The last comparison works at any place \(v\) with
+\(\kappa=-\log|\alpha|_v>0\), using the above choice of \(\rho\)
+for that place. Here \(v\) is the given infinite place.
+Use absolute values extending those of \(\Q\) and local weights
+\(n_s=[E_s:\Q_{p(s)}]/e\), where \(p(s)\) is the place below \(s\)
+and \(\Q_\infty=\mathbb R\). For a positive integer \(a_w\)
+clearing \(c_w\) with \(\log a_w=O(d\log(w+2))\), the product
+formula gives
+\[
+ -n_v\log|c_w|_v
+ \le\sum_{s\ne v}n_s\log^+|c_w|_s
+ \le\log a_w+\log^+\|c_w\|
+ \le\rho G+B_k.
+\]
+Since \(n_v\ge1/e\), we have
+\(|c_w|_v\ge\exp(-e(\rho G+B_k))\).
+For \(i\ge1\) we also have
+\[
+ |c_{w+i}|_v\le
+ \exp\big(\rho G+B_k(1+\log(i+1))\big).
+\]
+This follows from the house at infinite places and the common
+denominator through \(w+i\) at finite places, using
+\(w+i+2\le(w+2)(i+1)\) and enlarging the fixed multiple in
+\(B_k\) if necessary. Since \(\log(i+1)\le i\), the tail after
+division by \(x^w\) at \(x=\alpha^G\) has absolute value at most
+\[
+ \sum_{i\ge1}\exp\big(\rho G+B_k+(B_k-\kappa G)i\big)
+ \le 2\exp\big((\rho-\kappa)G+2B_k\big)<|c_w|_v
+\]
+for large \(k\), as \((e+1)\rho<\kappa\) and \(B_k=o(G)\).
+But $Q_k(\alpha^G,Z)=P_k(\alpha,Z)$ is divisible by $W_k$,
+so this very series must vanish at $\alpha^G$, a contradiction.
+\end{proof}
+
+
+\subsection{The cost of transport}\label{core:transsec}
+\begin{lemma}[Heights under affine transport]\label{core:height}
+Fix a finite list of rational weights and inputs over $E$, and a fixed
+nonzero polynomial relation of degree $u$ over $E$. Suppose that at
+step $h$ an affine substitution uses $O((h+1)^b)$ arguments
+$\alpha^i$, $1\le i=O(L^h)$, for fixed $b\ge0$, $L\ge2$.
+Assume its entries are sums of polynomially many evaluations of these
+rational functions, regular at the indicated powers, and its dimensions
+are polynomially bounded in $h+1$. Then after $k$ substitutions the
+resulting polynomial can be cleared to integral coefficients with
+log house at most
+\[
+             O\left(1+u\sum_{h<k}(h+1)^bL^h\right).
+\]
+The bound also applies to fixed orders of derivatives with fixed
+chain rule factors per step.
+\end{lemma}
+\begin{proof}
+
+Clearing the evaluation of a fixed
+rational coefficient at such a power costs $O(1+L^h)$ in log
+denominator and log house, including its nonzero inverse denominator
+by the field norm. For example clear the powers first by an integer
+making $\alpha$ integral and the fixed coefficient denominators.
+The resulting denominator is an algebraic integer of log house
+$O(1+L^h)$, whose norm clears its inverse at the same cost.
+Use a single product per step on the entire affine matrix. Fixed
+jet orders cost only a constant factor. For instance, on clearing a step by $\delta_h$,
+replace the current relation $U$ by $\delta_h^u U$ evaluated on the
+step. Each term then involves at most $u$ cleared entries, counting
+spare factors of $\delta_h$. Using coefficient one-norms controls
+the sums before converting to the maximum norm. At each step the log cost is therefore at most
+$O(u((h+1)^b L^h+\log(h+2)))$. Summation proves the assertion.
+\end{proof}
+
+\begin{lemma}[Affine elimination {\cite[Lemma~\CompAffine]{main:companion}}]\label{main:affine}
+Let $k\subseteq k'$ be fields. Suppose that the entries of $\xi$ are
+algebraically independent over $k'$, and that $u=b+M\xi$ with $M$ over
+$k$ and $b$ over $k'$. Then $\trdeg_{k'}k'(u)=\rank_k M$, and the ideal
+of $u$ over $k'$ is generated by all $\lambda(U-b)$ with $\lambda$ over
+$k$ and $\lambda M=0$, including when $M$ has rank zero.
+\end{lemma}
+\begin{proof}
+Invertible row and column operations over $k$ put $M$ in the form
+$\diag(I_r,0)$, allowing rectangular zero blocks. After translating
+by $b$, the first $r$ transformed coordinates are independent over
+$k'$ and all remaining coordinates are zero. Undo the operations.
+\end{proof}
+In the proof of the \MainThm\ the
+lemma is used with $k=k'=K$; the coefficients of $b$ and $M$ then lie in
+the number field $E$.
+\subsection{Proof of the Main Theorem}\label{core:proofsec}
+Take a hypothetical nonzero polynomial relation of degree $u\ge1$
+over $K$ among distinct coordinates with labels prime to $q$. Fix a
+number field $E$ containing its coefficients, $\alpha$, all data and
+the finitely many parameter nodes used. Complete each derivative
+rectangle, keeping the data fixed. At depth $h$ use the argument
+$x_h=\alpha^{q^h}$. The relative labels from $n$ are among
+\[
+      n\ell^i\prod_{d\in I_c} d^{i_d},
+       \qquad i+\sum_d i_d\le h,\quad i,i_d\ge0 .
+\]
+They remain prime to $q$. At each step merge repeated labels
+within the same block and node.
+
+The affine substitution at each step has full row rank. Fix a
+block and node, and choose a vertex $d$ as in \eqref{main:pivot}
+at level $h$. A linear functional strictly exposing $\nu(d)$
+gives an additive weight $\lambda(n)=L_0(\nu(n))$ with
+$\lambda(d)>\lambda(e)$ for all other letters $e$. Extend the
+functional by zero on unused primes. In a proposed dependence choose
+an active label $n'$ maximizing $\lambda$. Its child $n'd$ is reached from no other active label:
+$n''e=n'd$ with $e\ne d$ would force $\lambda(n'')>\lambda(n')$,
+and $e=d$ forces $n''=n'$. The block on this child, ordered by
+increasing $j+r+s$, is lower triangular with diagonal
+\[
+             (qd)^j a_d(x_h^{n'}) .
+\]
+A derivative on the weight lowers the remaining order.
+The diagonal never vanishes, which rules out the dependence even if
+the maximizing label is not unique. Rows of different data or nodes use
+separate columns. The substitution therefore has an affine right
+inverse, and the polynomial remains nonzero of degree exactly $u$.
+
+Take $L$ to be the maximum substitution exponent used and
+$b=1+\max_c |I_c|$ over the finite list.
+Lemma~\ref{core:height} supplies integral relations $W_k$ with
+$\log^+\|W_k\|\le\exp(C_1 k)$ for all sufficiently large $k$.
+The number of terminal labels grows polynomially in $k$ and their
+logarithms are $O(k+1)$, so Corollary~\ref{norm:return}
+gives condition (i). The Witt coordinates enter only in this contact
+estimate, and $E$ does not grow with $k$.
+
+For (ii) take $C=1$. The fixed inputs have coefficients of polynomial
+size at each embedding and bounded common denominator by binomial
+expansion. In a completed derivative rectangle the weights are fixed
+polynomials. Every nonconstant coefficient recurses down indices
+decreasing at least by a factor $q$, with bounded branching and
+zero constant terms. Through $T$ every path has length
+$O(\log(T+2))$, so there are polynomially many terms, each bounded
+by a power of $T+2$. A fixed integer to a power $O(\log(T+2))$
+clears all paths simultaneously, and dilation cannot increase the
+truncated coefficient norm. Proposition~\ref{core:criterion}
+now excludes the relation.
+
+For the remaining labels $q^i n$, advance each row to the common
+level in the statement. Each of the finitely many $B_c$ is a
+nonzero polynomial by the reduction assumption. Choose $H\ge\max i$ with
+$|\alpha|^{q^H}$ smaller than the modulus of every nonzero root of
+these polynomials, a finite test on algebraic numbers.
+All terminal labels relative to $\alpha^{q^H}$ are prime to $q$.
+Every transport step is regular, including at a zero of a weight,
+since no coefficient is inverted. If a smaller $H$ already meets
+\eqref{main:pivot} at the terminal point, it works as well.
+Applying the first assertion there and
+Lemma~\ref{main:affine} proves the rank and ideal formulas.
+\hfill$\square$
+
+\paragraph{A fixed second parameter.}
+For any index $c$ at which all selected nodes have the same $w=w_0$
+with $\jmath(w_0)\in\ell\mathbb Z_\ell$ and only $s=0$ is observed,
+both conclusions still hold if we omit $\bar D_c\ne0$ and the
+simultaneous equations test in (R2) at that index. Retain the
+logarithmic test, (R1) across all indices and (R3). Then (K1), (K3) and
+the logarithmic part of (K2) still hold, since their proofs do not use
+$\bar D_c\ne0$ or the pair.
+Indeed, take the bound $R_w=0$ in these blocks alone. In
+Lemma~\ref{norm:place} we can take $Q(W)=W-w_0$, so $d_w=1$.
+The short matrix becomes $(A_c+w_0D_c)I$ and reduces to
+$\bar A_c I$. Thus all comparisons in (K1) are unchanged, including
+those with blocks where $w$ varies. The polynomial $P(V)$ still
+handles all selected $v$ and their derivatives. In
+Lemma~\ref{norm:scalargen} we use $d_0\ne0$ and the pair in (K2)
+only at positions $l>0$, which are absent from these chains.
+Thus the proofs of Proposition~\ref{norm:fiber} and
+Corollary~\ref{norm:return} go through with only the logarithmic
+part of (K2) at the indicated indices.
+All subsequent transport stays at $s=0$ in the same blocks.
+
+\begin{remark}[Other contracting places]\label{core:places}
+Let $v$ be a place of $E$ with $0<|\alpha|_v<1$, finite or infinite and
+with no restriction on the other absolute values of $\alpha$. Fix an
+embedding of $K$ into the completion $\C_v$ of an algebraic closure of
+$E_v$ that extends $E\subset E_v$. Then the \MainThm\ holds for the
+$v$-adic values, with $|\alpha|_v^{q^H}$ in place of $|\alpha|^{q^H}$ in
+the choice of $H$, and so does Corollary~\ref{ext:lift}, whose proof uses
+only the \MainThm.
+\end{remark}
+\begin{proof}
+For each proposed relation first enlarge $E$ to contain the
+coefficients of the relation and the selected data. Use the place
+induced by the fixed embedding and the local and global degrees of
+this enlarged field. In the application to the \MainThm{} we have
+$C=1$. By (ii) the coefficients through index $T$ of the series have common
+denominators dividing $a^{\lceil c\log(T+2)\rceil}$, so at a finite place
+their $v$-adic size is at most $a(T+2)^{c\log a}$ and the series converge
+for $|x|_v<1$. The transport in the proof of the \MainThm\ consists of
+identities between convergent power series evaluated at the points $x_h$
+and of algebraic computations, so it holds $v$-adically. Lemmas
+\ref{core:height} and~\ref{arith:box}, condition (i) and the pivot
+condition do not involve the place. A zero of a weight at
+$\alpha^{q^Hn}$ is a nonzero root of absolute value at most
+$|\alpha|_v^{q^H}$ at $v$, which gives the choice of $H$.
+
+Take \(\kappa=-\log|\alpha|_v\) and \(0<\rho<\kappa/(e+1)\) for
+the enlarged field. The comparison of the first coefficient
+with the tail in the proof of Proposition~\ref{core:criterion}
+then applies at \(v\) and gives the same contradiction.
+\end{proof}

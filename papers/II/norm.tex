@@ -1,0 +1,927 @@
+\section{Witt coordinates and the order of contact}\label{norm:sec}
+
+We prove the contact bound of Corollary~\ref{norm:return} for
+\eqref{ext:system}. Throughout the geometric argument we assume the hypotheses on the short
+and long weights and the inputs given by (K1)--(K3) of
+Proposition~\ref{loc:criterion}, with $a,b$ nonzero, and $d_0$ nonzero
+whenever the parameter polynomial of Lemma~\ref{norm:place} has degree
+$d_w>1$.
+A further substitution whose coefficient is divisible by $\ell$
+disappears at Witt level zero but affects the higher levels, and we
+keep all these levels in a single finite map.
+
+Throughout this section a \emph{block} is a pair $(c,g)$ together with
+all its selected nodes. We fix
+\[
+  \begin{gathered}
+  q\ge2,\quad \ell\text{ prime},\quad \gcd(q,\ell)=1,\qquad
+  \text{finitely many blocks }(c,g),\\
+  \text{finitely many permitted nodes }(v,w)\text{ in each block
+  at one common place }\jmath,\\
+  0\le j\le J,\quad 0\le r\le R_v,\quad 0\le s\le R_w .
+  \end{gathered}
+\]
+Here $j$ is an argument order and $(r,s)$ are parameter orders.
+The finite lists of positive labels $n$ prime to $q$ may vary.
+Omit any block with an empty list. We first construct the coordinates
+by integral operations; Lemma~\ref{norm:size} controls the size of the
+resulting map, and Proposition~\ref{norm:fiber} proves algebraic
+independence over $\Omega$ for each fixed list. For another use of
+Frobenius congruences to prove functional independence, see
+Adamczewski, Bell and Delaygue \cite{norm:abd}.
+
+\paragraph{Map of the proof of Proposition~\ref{norm:fiber}.}
+The reduced Witt coordinates form a tuple $X$ with $X=\Phi(\sigma X)$
+for a finite map $\Phi=u+_WL$ (Section~\ref{norm:mapsec}). We must show
+that $X$ is generic on the ambient group $G$ over $\Omega$. The proof
+has five steps.
+\begin{enumerate}[label=\textup{\arabic*.},leftmargin=*,nosep]
+\item \emph{Scalars at Witt level zero}
+(Lemma~\ref{norm:scalargen}). A first algebraic dependence among the
+scalar coordinates has a locus that is a coset of a closed subgroup
+stable under $L\circ\sigma$ (Lemma~\ref{norm:index} and the dimension
+argument in the proof of Lemma~\ref{norm:scalargen}). When the last
+variable has level zero, the subgroup is cut out by an additive
+polynomial, and (K1)--(K3) exclude it through Lemma~\ref{norm:rigid}.
+\item \emph{Higher scalar levels.} When the last variable has level
+$s>0$, the stabilizer has dense level-zero projection and is the whole
+group by Lemma~\ref{norm:wittsub}, which rests on multiplication by
+powers of $\ell$ in \eqref{norm:three}. Steps 1 and 2 prove that the
+scalar projection $\pi X$ is generic.
+\item \emph{Derivatives} (Lemma~\ref{norm:density}). The union of
+the kernels $K_r$ of the iterates of $L$ is Zariski dense in $G$. At
+argument orders $j\ge1$ this uses (K1) and the logarithmic equation of
+(K2), through \eqref{norm:sub}.
+\item \emph{Translation of the locus} (Lemma~\ref{norm:translate}).
+Using the genericity of $\pi X$ and the fibre bijection
+\eqref{norm:bijection}, the locus of $X$ over $\Omega$ is invariant
+under translation by every $K_r$.
+\item \emph{Density.} By steps 3 and 4, the locus is invariant under
+translation by a dense subgroup of $G$, hence equals $G$.
+\end{enumerate}
+
+\subsection{Parameter algebras and argument orders}\label{norm:paramsec}
+
+Let $R_\jmath=\{u\in K:\jmath(u)\in\mathbb Z_\ell\}$, using the integers of
+$\mathbb Q_\ell$ itself. Thus $R_\jmath/\ell R_\jmath=\mathbb F_\ell$, since
+reduction contains the prime field and has kernel $\ell R_\jmath$.
+In particular $f(x)\mapsto f(x^\ell)$ on $R_\jmath[[x]]$ reduces to
+Frobenius. This fails for a coefficient ring with a larger residue
+field, where substitution leaves the coefficients fixed and raising
+to the $\ell$-th power can change them.
+
+\begin{lemma}[Polynomials for the parameter nodes]\label{norm:place}
+For each block there are monic polynomials $P,Q\in R_\jmath[T]$ with
+$P(0)\in R_\jmath^\times$ and $\bar Q=T^{\deg Q}$ such that each selected
+$v$ is a root of $P$ of multiplicity greater than $R_v$, and each
+selected $w$ a root of $Q$ of multiplicity greater than $R_w$.
+\end{lemma}
+\begin{proof}
+Take the distinct minimal polynomials over $\mathbb Q_\ell$ of
+the $\jmath(v)$ and of the $\jmath(w)$ separately. Each divides a
+polynomial over $\mathbb Q$ with all its roots in $\jmath(K)$,
+so its coefficients can be pulled back to $K$. All roots of each
+local factor have the same absolute value. They are units for $v$
+and have absolute value strictly below one for $w$. The coefficient
+claims follow by elementary symmetric functions and the fact that
+the coefficients belong to $\mathbb Q_\ell$. Take the products of
+the two lists to powers $R_v+1$ and $R_w+1$, respectively.
+\end{proof}
+
+Within a block put $d_v=\deg P$, $d_w=\deg Q$, $d_f=d_vd_w$.
+As an $R_\jmath$-module the parameter algebra is
+\[
+  R_\jmath[V,W]/(P(V),Q(W))
+      =\bigoplus_{0\le i<d_v,\ 0\le l<d_w} R_\jmath V^iW^l .
+\]
+Freeness follows by monic division. Let $M_V,M_W$ represent
+multiplication by $V,W$ on columns and let $e$ represent the unit. In particular $M_V$
+is invertible, and $\bar M_W$ shifts the $W$-positions with last
+column zero. Before taking the quotient, the coefficients of the
+solution with $v=V,w=W$ belong to $R_\jmath[V,W]$ by recursion from
+constant term zero. Denote the column after taking the quotient by
+$\mathbf H$. Define the matrices
+\[
+     A_q^*=A_c I+D_c M_W,\qquad A_{q\ell}^*=B_c M_V,\qquad
+     A_{qd}^*=P_{c,d} I\quad(d\in I_c).
+\]
+The column equation is
+\begin{equation}\label{norm:column}
+ \mathbf H(z)=g(z)e+A_q^*(z)\mathbf H(z^q)
+   +A_{q\ell}^*(z)\mathbf H(z^{q\ell})
+   +\ell\sum_{d\in I_c}A_{qd}^*(z)\mathbf H(z^{qd}).
+\end{equation}
+
+Over $K$, Chinese remaindering in both variables gives an isomorphism
+onto the product of truncated Taylor spaces at all pairs of roots.
+This includes local conjugates and cross pairs of roots of $P$ and
+$Q$. They are all permitted by the absolute values in the proof of
+Lemma~\ref{norm:place}.
+The row for the parameter coefficient of order $(r,s)$ at $(v,w)$
+has entries $\binom ir\binom ls v^{i-r}w^{l-s}$, interpreted as
+zero for insufficient indices. The selected rows belong to an
+invertible matrix even if some nodes coincide after reduction.
+We use this matrix only in characteristic zero.
+
+For $0\le j\le J$ use the multiplicative Hasse operator
+\[
+ \partial_j f(z)=[u^j]f(z(1+u))=\binom{\theta}{j}f(z).
+\]
+It multiplies coefficient $n$ by $\binom nj$, an integer even
+when $j\ge\ell$. The triangular change from Euler orders has
+diagonal $1/j!$ over $K$. We apply the operator before dilating
+the argument. For a branch with substitution exponent $h$, the
+coefficient of $(\partial_i\mathbf H)(z^h)$ in row $j$, apart
+from the outside factor $\ell$ for $h=qd$, is
+\begin{equation}\label{norm:chain}
+ A^*_{h,ji}(z)=[u^j]A_h^*(z(1+u))\big((1+u)^h-1\big)^i .
+\end{equation}
+This follows by expansion at the inner argument $z^h$.
+The coefficient vanishes for $i>j$ and equals $h^jA_h^*(z)$
+for $i=j$.
+
+\subsection{Sites, lengths and integral ghosts}\label{norm:sitesec}
+
+In each block write each label as $n=m_0\ell^i$ with
+$m_0\in\mathcal M_*$, so $\gcd(m_0,q\ell)=1$. Denote the set of these $m_0$ by $\mathcal M_0$
+and put $N=1+\max i$ within this block. For a positive integer $m$ let
+\[
+  \rho(m)=\min\left\{\sum_{d\in I_c} u_d:
+  m=m_0\prod_{d\in I_c}d^{u_d},\
+  m_0\in\mathcal M_0,\quad u_d\in\mathbb Z_{\ge0}\right\},
+  \qquad \min\varnothing=\infty .
+\]
+Keep the sites $\mathcal M=\{m:\rho(m)<N\}$ with lengths
+$N_m=N-\rho(m)$. They are all prime to $q\ell$. Every child $dm$
+needed when $N_m>1$ has length at least $N_m-1$, since appending
+$d$ costs one step. If several paths reach one site, we use only
+one column, of the greatest length required. With $u_c=|I_c|$,
+counting exponent vectors gives
+\begin{equation}\label{norm:sites}
+ |\mathcal M|\le|\mathcal M_0|\binom{N-1+u_c}{u_c},\qquad
+ \max\mathcal M\le\max\mathcal M_0\cdot
+                 \big(\max(\{1\}\cup I_c)\big)^{N-1}.
+\end{equation}
+
+Use the fields $C,k,\Omega,\mathcal L$ and the substitution
+$\sigma$ of Proposition~\ref{loc:criterion}. Write $\varphi$ for
+field Frobenius, which commutes with $\sigma$. On maps and varieties
+automorphisms act on coefficients. We use $\ell$-typical Witt vectors
+$\mathbb W_N$ (cf.~\cite{norm:haz,norm:witt}). For $f\in R_\jmath[[x]]$ prescribe the ghosts
+of $\mathcal W(f)$ by
+\begin{equation}\label{norm:ghost}
+ g_s(Z)=\sum_{i=0}^s\ell^i Z_i^{\ell^{s-i}},\qquad
+ g_s(\mathcal W(f))=f(x^{\ell^s})\quad(0\le s<N).
+\end{equation}
+Write $+_W,-_W$ for the group laws, $[a]=(a,0,\ldots,0)$ and
+$\overline{\mathcal W}$ for coordinatewise reduction.
+
+\begin{lemma}[Ghost components and reduction]\label{norm:wittlaws}
+The prescription \eqref{norm:ghost} gives a ring map
+$R_\jmath[[x]]\to \mathbb W_N(R_\jmath[[x]])$ compatible with truncation.
+After reduction let $B$ be a fixed Witt matrix, and let $Z_s$ and
+$B_s$ denote the arrays at level $s$. With parenthesized exponents
+denoting entrywise powers, we have
+\[
+ (U+_W Z)_s=U_s+Z_s+P_s(U_{<s},Z_{<s}),\qquad
+ (BZ)_s=B_0^{(\ell^s)}Z_s+Q_s(Z_{<s})
+\]
+with polynomial remainders for every $s<N$. Moreover,
+\begin{equation}\label{norm:three}
+ \overline{\mathcal W}(f(x^\ell))=\varphi\overline{\mathcal W}(f),
+ \qquad
+ \ell\cdot Z=(0,Z_0^\ell,\ldots,Z_{N-2}^\ell)
+\end{equation}
+in characteristic $\ell$, where $\ell\cdot Z$ means repeated addition
+and the last vector is zero for $N=1$.
+\end{lemma}
+\begin{proof}
+In an $\ell$-torsion-free ring with an endomorphism $\psi$ lifting
+Frobenius, a ghost list $b_s$ comes from integral coordinates if
+$b_s\equiv\psi b_{s-1}\pmod{\ell^s}$ for $s>0$. This is the
+$\ell$-typical case of Dwork's lemma (see \cite[Lemma~1, p.~1]{norm:witt} and, for
+big Witt vectors, \cite[Lemma~9.93]{norm:haz}). We recall the proof
+of the direction we use. Indeed,
+$\psi Z_i\equiv Z_i^\ell\bmod\ell$, and each raising to the
+$\ell$-th power improves the congruence by at least one power of
+$\ell$ by the binomial theorem. Hence
+\[
+   (\psi Z_i)^{\ell^{s-1-i}}\equiv Z_i^{\ell^{s-i}}\pmod{\ell^{s-i}}
+   \qquad(i<s).
+\]
+Subtracting the previous ghost after applying $\psi$ justifies
+division by $\ell^s$. Here $\psi f=f(x^\ell)$. This also works in
+the localization of $R_\jmath[x]$ at polynomials of constant term one, so
+rational inputs in this ring give rational coordinates regular at zero.
+
+On a polynomial ring over $\mathbb Z$ take $\psi$ to raise the
+indeterminates to the $\ell$-th power. The ghost polynomials satisfy
+the congruence, hence so do their sums, negatives and products.
+This gives integral Witt laws. Ghost injectivity before specialization
+gives the ring identities and the ring map assertion. At level $s$,
+the only top inputs in a ghost sum are $\ell^s(U_s+Z_s)$. In a
+product by a fixed vector $b$, the term involving $Z_s$ is
+$\ell^s g_s(b)Z_s$. Subtraction of the lower outputs changes neither
+coefficient. Division by $\ell^s$ and reduction give the stated
+formulas, since $g_s(b)$ reduces to $b_0^{\ell^s}$. This works
+entry by entry for matrices. Over a field of characteristic $\ell$,
+a vector with nonzero first entry is a unit by triangular solution
+of the product equations.
+
+The shifted ghosts $g_{s+1}(Z)$ give an integral map
+$\mathbb W_{N+1}\to \mathbb W_N$ by the same congruence. Its coordinates equal
+$Z_s^\ell$ modulo $\ell$. Indeed
+$g_{s+1}(Z)-g_s((Z_i^\ell)_i)=\ell^{s+1}Z_{s+1}$, and congruence
+of earlier coordinates modulo $\ell$ gives congruence of their
+contributions modulo $\ell^{s+1}$. This proves the first formula
+in \eqref{norm:three}. For $\mathcal V Z=(0,Z_0,\ldots,Z_{N-1})$
+the identity $g_{s+1}(\mathcal V Z)=\ell g_s(Z)$ holds before
+reduction. Applying the shift to $\mathcal V Z$ gives the additive
+multiple $\ell\cdot Z$ by ghost injectivity, yielding the second
+formula after reduction.
+\end{proof}
+
+\subsection{The finite map and its size}\label{norm:mapsec}
+
+For each block and site set
+\[
+ X_{m,j}=\overline{\mathcal W}((\partial_j\mathbf H)(x^m))
+ \quad\text{at length }N_m,\qquad
+ G=\prod_{(c,g)}\prod_{m\in\mathcal M} \mathbb W_{N_m}^{d_f(J+1)} .
+\]
+Thus $G$ denotes one group for the entire list, and in row
+formulas we suppress the index of the block. Put
+$T_{h,ji,m}=\overline{\mathcal W}(A_{h,ji}^*(x^m))$.
+Equations \eqref{norm:column}--\eqref{norm:chain} and
+Lemma~\ref{norm:wittlaws} give
+\begin{equation}\label{norm:map}
+ \begin{aligned}
+ X&=\Phi(\sigma X),\qquad \Phi(Y)=u+_W L(Y),\\
+ u_{m,j}&=\overline{\mathcal W}((\partial_j g)(x^m))e,\\
+ L(Y)_{m,j}
+ &=\sum_{i=0}^j{}^W
+       \big(T_{q,ji,m}Y_{m,i}+_W T_{q\ell,ji,m}\varphi Y_{m,i}\big)\\
+ &\quad +_W\sum_{d\in I_c}{}^W\sum_{i=0}^j{}^W
+       \ell\cdot\big(T_{qd,ji,m}Y_{dm,i}\big).
+ \end{aligned}
+\end{equation}
+All operations are Witt operations. Substitution by $x^q$ commutes
+with the integral recursion, and the long branch uses the shifted
+ghosts. For the last sum we may first work with untruncated series.
+Each summand vanishes at level zero. Its entry at level $s>0$ is
+the $\ell$-th power of level $s-1$ of the indicated product. Thus
+it requires at most $N_m-1$ levels of the child, available by the
+choice of sites. A longer child is truncated to those levels. For $N_m=1$ the entire last sum is zero. This also
+proves that the expression is well defined for arbitrary input
+columns of the given lengths, by padding missing entries arbitrarily.
+The map $L$ is a group endomorphism over $k$, since each summand
+is additive and its coefficients belong to $k$.
+
+\begin{lemma}[Degree bounds for the Witt map]\label{norm:size}
+Let $N_{\max},M_{\max}$ be the largest of the block lengths $N$ and the
+largest of the site labels $m$, respectively. The map in
+\eqref{norm:map} has
+\[
+  t=\sum_{(c,g)} d_f(J+1)\sum_{m\in\mathcal M} N_m
+\]
+variables. The coordinates of $(x,\Phi(Y))$ have a common denominator
+of constant term one, with total degrees of the denominator and
+all cleared coordinates at most $\Delta\ge2$ satisfying
+$\log\Delta=O(N_{\max}+\log(2+M_{\max}))$. The constant depends only on
+the fixed data.
+\end{lemma}
+\begin{proof}
+Work before the Moore change of coordinates below. Fix a site
+and lift one row to characteristic zero. Use the
+integral ghost shift in place of $\varphi$, with an extra formal
+level for the shift. Pad child columns as above. Write $T_s$ for
+one output coordinate at level $s$ and $b_s=g_s(T)$. Let $Q_g$
+be a common denominator of $\partial_j g$ for $0\le j\le J$,
+with constant term one. Put
+\[
+ q_s=Q_g(x^{m\ell^s}),\qquad
+ D_s=\prod_{i=0}^s q_i^{\,\ell^{s-i}},\qquad
+ \deg D_s=(s+1)m\ell^s\deg Q_g .
+\]
+Then $q_sb_s$ is a polynomial over $R_\jmath$ of total degree at most
+$\deg q_s+C_1(1+m)\ell^s$. Indeed the fixed numerators and the
+matrices in \eqref{norm:chain} are evaluated at $x^{m\ell^s}$,
+and the formal input ghosts have degrees at most $\ell^s$, or
+$\ell^{s+1}$ for the shift. These bounds are unchanged when a
+single child column occurs in several equations.
+
+We claim that $D_sT_s$ is a polynomial over $R_\jmath$ of degree at most
+$\deg D_s+C_1(1+m)\ell^s$. In the recursion
+\[
+ \ell^s D_s T_s=D_sb_s-\sum_{i<s}\ell^i
+ \frac{D_s}{D_i^{\,\ell^{s-i}}}(D_iT_i)^{\ell^{s-i}}
+\]
+every quotient is polynomial. The degree bound follows by induction
+since $\ell^{s-i}\cdot C_1(1+m)\ell^i=C_1(1+m)\ell^s$.
+Coefficientwise divisibility by $\ell^s$ follows from integrality
+of $T_s$ as a power series in $x$ with polynomial coefficients in
+the inputs, proved by the Witt laws.
+
+After reduction the unused formal inputs disappear.
+$D_{N_m-1}$ clears all rows at the site. Taking the product over
+sites in all blocks gives degree $O(N_{\max}\ell^{N_{\max}}M_{\max}^2)$, since each
+block has at most $M_{\max}$ sites. The cleared coordinates including
+$x$ cost at most $1+C_1(1+M_{\max})\ell^{N_{\max}}$ further degrees. This
+proves the bound.
+\end{proof}
+
+\subsection{Diagonal equations and scalar projection}\label{norm:diagsec}
+
+For the geometric argument we change coordinates over $C$.
+Within each block write $\bar P(T)=\sum_{i=0}^{d_v}p_iT^i$.
+The additive polynomial $\sum_i p_iT^{\ell^i}$ has derivative
+$p_0\ne0$, so its roots form an $\mathbb F_\ell$-space of dimension
+$d_v$. Choose a basis $(\eta_\nu)_\nu$ and form the Moore matrix
+$M_{\nu i}=\eta_\nu^{\ell^i}$ for $0\le i<d_v$. A nonzero right
+kernel vector would give a nonzero additive polynomial of degree at
+most $\ell^{d_v-1}$ vanishing on all $\ell^{d_v}$ roots. Thus $M$
+is invertible. Multiplication by $V$ shifts the monomial basis,
+with its last column determined by $P$, so on the $V$-factor
+\[
+       M\bar M_V=M^{(\ell)},\qquad Me_0=(\eta_\nu)_\nu .
+\]
+The argument allows repeated roots of $\bar P$.
+
+Lift the entries of $M$ by $[\,\cdot\,]$ and act on the $V$-factor
+of each reduced Witt column. The determinant is a unit. The resulting
+polynomial group automorphism commutes with $\sigma$, so we keep the
+same notation for the transformed maps and tuple. We call the
+coordinates of argument order $j=0$ \emph{scalar}, with all parameter
+positions and Witt levels. A \emph{chain} is a quadruple $(c,g,m,\nu)$
+formed by a block, a site and an index of the Moore basis. In a chain
+write
+$\xi=x^m$, $a=\bar A_c(\xi)$, $b=\bar B_c(\xi)$ and
+$d_0=\bar D_c(\xi)$. At level zero the scalar entries of $X$ obey
+\begin{equation}\label{norm:scalar}
+ X_{\nu,l}=\mathbf1_{l=0}\eta_\nu\bar g(\xi)
+   +a\sigma X_{\nu,l}+b(\sigma X_{\nu,l})^\ell
+   +d_0\sigma X_{\nu,l-1},\qquad X_{\nu,-1}=0 .
+\end{equation}
+Here $0\le l<d_w$. The predecessor term comes from $\bar M_W$.
+For the long input $M\bar M_V(M^{-1})^{(\ell)}=I$.
+
+\begin{lemma}[Triangular form of a Witt level]\label{norm:diag}
+Order the variables by Witt level $s$, then by $j$, then by
+chain $(c,g,m,\nu)$ and increasing position $l$. Modulo polynomials
+in lower levels, a scalar row of $L$ is
+\[
+   a^{\ell^s}Y_{\nu,l,s}+b^{\ell^s}Y_{\nu,l,s}^\ell+
+             d_0^{\ell^s}Y_{\nu,l-1,s}.
+\]
+At $j>0$ the current variable occurs only linearly, with coefficient
+$(q^j a)^{\ell^s}$. All other inputs precede it. Scalar rows involve
+only scalar inputs. The maps $L$ and $\Phi$ are finite and
+surjective on the entire affine space over $k$. For any fixed
+scalar input the map on positive orders is a polynomial isomorphism
+onto the fibre over the resulting scalar output.
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{norm:wittlaws}, the principal matrices of the change
+and its inverse at level $s$ are $M^{(\ell^s)}$ and
+$(M^{-1})^{(\ell^s)}$. On the long branch the inverse is followed by
+Frobenius, giving
+\[
+ M^{(\ell^s)}\bar M_V^{(\ell^s)}(M^{-1})^{(\ell^{s+1})}
+      =\big(M\bar M_V(M^{-1})^{(\ell)}\big)^{(\ell^s)}=I .
+\]
+On the short branch the two changes cancel since $M_W$ acts on
+the other factor. All extra branches enter at lower levels.
+At $j>0$, \eqref{norm:chain} gives diagonal factors $q^j$ and
+$(q\ell)^j$, and the second vanishes in $C$. The shift uses position
+$l-1$, and all off-diagonal orders have $i<j$. At $j=0$ even the carry
+polynomials $P_s,Q_s$ of Lemma~\ref{norm:wittlaws} involve only scalar
+inputs. Translation by $u$ preserves
+the triangular form.
+
+For either map, start with independent output coordinates and form
+the graph algebra by adjoining the inputs in the indicated order.
+The leading coefficients are nonzero elements of $k$. After division,
+each equation is monic of degree $\ell$ in a scalar variable and of
+degree one otherwise. Thus the graph algebra is free over the output
+algebra of rank $\ell^{t_0}$, where $t_0$ is the number of scalar
+entries. Eliminating the outputs gives the input polynomial ring.
+The scalar derivatives $a^{\ell^s}$ and all linear pivots are
+units in $k$. Every geometric fibre has exactly $\ell^{t_0}$
+distinct points. For fixed scalar input the positive orders are
+recovered successively by the linear pivots.
+\end{proof}
+
+Write $\pi:G\to G_0$ for scalar projection and subscript zero for
+the induced maps. Set
+\[
+ L^{[r]}=L\circ\sigma L\circ\cdots\circ\sigma^{r-1} L,\qquad
+ D_r=\ker L^{[r]}(\Omega),\qquad K_r=\sigma^{-r}D_r
+\]
+for $r\ge1$, with $K_0=\{0\}$. Use the same iterate convention for
+$\Phi$ and induced maps. The groups $K_r$ are nested, since the
+next untwisted composition adds a factor on the left. Also
+$L(\sigma K_r)\subset K_{r-1}$. The fibre isomorphism of
+Lemma~\ref{norm:diag} holds for each iterate. Compute intermediate
+scalar tuples forward from the scalar input and invert the derivative
+maps in reverse order. Thus
+\begin{equation}\label{norm:bijection}
+    \pi:D_r\xrightarrow{\sim}\ker L_0^{[r]}(\Omega).
+\end{equation}
+
+For a fixed site $m$, direct reduction identifies the dilates with
+labels $m,m\ell,\ldots,m\ell^{N_m-1}$ through Frobenius. Indeed
+$\bar f(x^{m\ell^s})=\bar f(x^m)^{\ell^s}$ for $f\in R_\jmath[[x]]$.
+The corresponding ghost $g_s$ in \eqref{norm:ghost} contains a new
+term $\ell^s Z_s$. We retain it in characteristic zero and substitute
+all ghosts in the test polynomial before removing its content and
+reducing (Corollary~\ref{norm:return}). The independence needed after
+reduction is that of the Witt coordinates $Z_s$ for each finite list
+and its chosen lengths. No fixed truncation has to serve the whole
+orbit.
+
+\begin{proposition}[Independence of the Witt coordinates]\label{norm:fiber}
+For the fixed blocks, nodes and derivative bounds above, for every
+finite choice of labels and lengths constructed in \eqref{norm:sites},
+under (K1)--(K3) the tuple $X$ is generic on $G$ over $\Omega$.
+Equivalently, all the reduced Witt coordinates are algebraically
+independent over $\Omega$.
+\end{proposition}
+
+The change by $M$ preserves this assertion, commutes with projection
+and respects twisting. The direct reductions of Euler derivatives
+need not be independent, since orders one and $\ell$ already agree
+coefficientwise modulo $\ell$ on integral series; this is why we use
+the Hasse operators. All closed sets below are reduced and defined over
+$\Omega$. The proof combines Lemmas~\ref{norm:scalargen},
+\ref{norm:density} and~\ref{norm:translate}; it is given after the
+last of them. The following table lists where each hypothesis enters.
+\begin{center}\small
+\begin{tabular}{@{}p{.34\linewidth}p{.6\linewidth}@{}}
+\toprule
+Hypothesis & Where it is used\\
+\midrule
+$\gcd(q,\ell)=1$ & the diagonal factors $q^j$ are units in $C$ and the
+factors $(q\ell)^j$ vanish (Lemmas~\ref{norm:diag}
+and~\ref{norm:density})\\
+residue field $\F_\ell$ of $R_\jmath$ & $f(x^\ell)$ reduces to
+Frobenius, first formula of \eqref{norm:three}\\
+$a\ne0$, $b\ne0$ & finiteness and the fibre bijection
+(Lemma~\ref{norm:diag}); rigidity (Lemma~\ref{norm:rigid})\\
+$d_0\ne0$ on chains of length $>1$ & exclusion of positions $l>0$
+(Lemma~\ref{norm:scalargen})\\
+(K1) & Lemma~\ref{norm:rigid}; equal pairs $(c,m)$ of surviving
+components (Lemma~\ref{norm:scalargen}); $M=1$
+(Lemma~\ref{norm:density})\\
+(K2), first two equations & exclusion of positions $l>0$
+(Lemma~\ref{norm:scalargen})\\
+(K2), logarithmic equation & the coefficient of $Y_{j-1}$
+(Lemma~\ref{norm:density})\\
+(K3) & the combination $U$ (Lemma~\ref{norm:scalargen})\\
+$\Omega$ algebraically closed of characteristic $\ell$ &
+Lemmas~\ref{norm:rigid}, \ref{norm:index} and~\ref{norm:wittsub}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Genericity of the scalar tuple}\label{norm:scalarsec}
+
+Several coordinates may carry the same weights, and the following
+rigidity property handles them. Use additive polynomials with composition
+written as multiplication, so $\tau c=c^\ell\tau$ with
+$\tau(Y)=Y^\ell$ and $c\in\Omega$. The action of $\sigma$ is on
+coefficients and fixes $\tau$.
+
+\begin{lemma}[Rigidity of the scalar operator]\label{norm:rigid}
+At a site satisfying (K1) put $L_0=a+b\tau$, $ab\ne0$.
+Every nonzero fraction $\Sigma$ of additive polynomials over $\Omega$
+with $\Sigma L_0=L_0\sigma \Sigma$ belongs to $\F_\ell^\times$.
+\end{lemma}
+\begin{proof}
+We use two expansions of left fractions, as twisted Laurent series
+bounded below and as such series bounded above. In either case an
+inverse is obtained by extracting the extreme monomial and using a
+geometric series, since Frobenius on $\Omega$ is bijective. Nonzero
+polynomials $P,Q$ have a common left multiple $UP=VQ$. Take
+$\deg U\le\deg Q$, $\deg V\le\deg P$ in $\tau$ and solve the
+homogeneous linear system with one more unknown than equations;
+both multipliers are nonzero for a nontrivial solution. So left
+fractions are closed under sums and products, and clearing common
+left denominators identifies the two realizations. Lowest order
+and highest degree are each additive under multiplication.
+
+If $u\tau^h$ is the lowest term, $u a^{\ell^h}=a\sigma u$.
+For $h\ne0$ this contradicts (K1), raising to the power $\ell^{-h}$
+first if $h<0$; so $h=0$ and $u\in C^\times$. Choose $n>0$
+with $u^n=1$. Since products and differences preserve the equation,
+$\Sigma^n-1$, if nonzero, would be a solution of strictly positive lowest
+order. It follows that $\Sigma^n=1$ and that the highest degree is also zero.
+Its leading coefficient $v$ in the upper expansion satisfies
+$vb=b(\sigma v)^\ell$. Comparing orders at zero, residues and then
+the order after subtracting the residue gives $v\in\F_\ell^\times$.
+As $v$ itself solves the equation, so does $\Sigma-v$. If nonzero,
+it would have negative highest degree by cancellation. But the
+finite-order argument just given applies to every nonzero solution
+and forces its highest degree to be zero. Thus $\Sigma=v$.
+\end{proof}
+
+
+\begin{lemma}[Bounded index under projection]\label{norm:index}
+Let $G$ be an irreducible algebraic group over an algebraically
+closed field and $A_r$ an increasing sequence of finite subgroups
+of its group of points with Zariski dense union. If $B_r\subseteq A_r$
+are increasing subgroups and $[A_r:B_r]\le d$ for every $r$, then
+$\bigcup_r B_r$ is Zariski dense in $G$.
+\end{lemma}
+\begin{proof}
+Put $A=\bigcup_r A_r$ and $B=\bigcup_r B_r$. Representatives of
+$d+1$ distinct left cosets modulo $B$ would lie in one $A_r$
+and remain distinct modulo $B_r$. Thus at most $d$ translates of
+$B$ cover $A$. Their closures cover $G$ by density and finiteness.
+Irreducibility forces one of these translates of $\overline B$ to
+equal $G$, which proves the assertion.
+\end{proof}
+
+\begin{lemma}[Witt subgroups with dense level-zero projection]\label{norm:wittsub}
+Let $G=\prod_{i=1}^r\mathbb W_{N_i}$ be a product of truncated Witt groups over an
+algebraically closed field of characteristic $\ell$, and let $H\subseteq
+G$ be a closed subgroup whose projection to the level-zero coordinates
+$\mathbb G_a^r$ is dense. Then $H=G$.
+\end{lemma}
+\begin{proof}
+Work on geometric points. The image of $H$ is a closed subgroup of
+$\mathbb G_a^r$, hence is all of $\mathbb G_a^r$ by density.
+By \eqref{norm:three} and surjectivity of Frobenius, the kernel of
+the level-zero projection is $\ell G$. Thus $G=H+_W\ell G$.
+Since $\ell H\subseteq H$, iteration gives $G=H+_W\ell^n G$
+for every $n\ge1$. At $n=\max_i N_i$ the last summand vanishes
+by \eqref{norm:three}. Equality on points suffices since the groups
+are reduced.
+\end{proof}
+
+\begin{lemma}[Scalar genericity]\label{norm:scalargen}
+Assume \textup{(K1)--(K3)}, with $a,b$ nonzero and $d_0$ nonzero on
+chains of length greater than one. Then the scalar projection $\pi X$ is
+generic on $G_0$ over $\Omega$.
+\end{lemma}
+\begin{proof}
+
+Consider an initial segment in the scalar ordering of
+Lemma~\ref{norm:diag}. It is a product of truncated Witt groups,
+possibly of unequal lengths. A row at level $s$ uses only its own
+variable, its predecessor at position $l-1$ if present, and variables
+at levels below $s$. These include the required lower levels at
+the child sites $dm$ by $N_{dm}\ge N_m-1$ whenever $N_m>1$.
+Thus the equations descend to every such segment.
+
+Write $K_r$ temporarily for the kernel on a segment.
+On a segment of size \(p\) it has \(\ell^{rp}\) points, projects onto
+the corresponding preceding kernel and has \(\ell^r\) pure last
+translations, because each row admits exactly $\ell$ solutions for its
+last variable once the predecessors are fixed. To lift a preceding
+kernel point, prescribe its intermediate images and solve the last
+row backwards through the iterate. The union is dense
+by induction on \(p\). Its closure is a subgroup containing the
+entire last line and projecting densely to the earlier group, hence
+contains full fibres over a dense set.
+
+Suppose the first dependence occurs on a segment of size \(p\).
+Its locus \(\mathcal X\) is an irreducible hypersurface, with equation \(P_0\)
+of degree \(d>0\) in the last variable by independence of the preceding
+ones. In particular the projection to those coordinates is dominant.
+Over their function field $P_0$ still has degree $d$, so the geometric
+generic fibre is nonempty and has at most $d$ distinct points,
+even for an inseparable equation.
+
+We use \(\Phi,L\) here on this segment. The point of the
+segment is generic on its own locus and $\Phi^{[r]}$ carries
+its $\sigma^r$-transform back to that point. Finiteness makes the
+image closed, hence $\Phi^{[r]}(\sigma^r \mathcal X)=\mathcal X$. All translates of \(\sigma^r \mathcal X\)
+by \(D_r\) lie in the zero set of \(P_0\circ\Phi^{[r]}\).
+Each has degree \(d\) in the last variable, since a Witt translation adds only a
+polynomial in the preceding variables to the last variable and acts
+invertibly on the preceding ones. The pullback has degree
+\(\ell^r d\) in that variable by triangularity and dominance on preceding coordinates.
+Distinct translated hypersurfaces give distinct irreducible factors,
+so there are at most \(\ell^r\) translates.
+
+Let \(\Gamma\) be the stabilizer of \(\mathcal X\) under translations. It is closed
+by imposing containment in both directions on every point of \(\mathcal X\).
+Untwisting the orbit count gives
+\[
+ [K_r:K_r\cap \Gamma]\le \ell^r .
+\]
+Pure last translations preserving \(\mathcal X\) act freely on the
+geometric generic fibre just described, so there are at most \(d\)
+of them. If \(J_r\) is the pure last kernel and \(\rho\) forgets
+the last coordinate, the exact index formula is
+\[
+ [\rho K_r:\rho(K_r\cap \Gamma)]
+ = [K_r:K_r\cap \Gamma]\,\frac{|J_r\cap \Gamma|}{|J_r|}
+ \le \ell^r d/\ell^r=d .
+\]
+Apply Lemma~\ref{norm:index} to the
+preceding Witt product, an affine space as a variety, with
+$A_r=\rho K_r$ and $B_r=\rho(K_r\cap \Gamma)$. Both chains are increasing
+because $K_r$ is nested and $\Gamma$ is fixed. The preceding segment
+calculation gives density of the first union. Thus $\rho \Gamma$ is dense,
+so $\dim \Gamma\ge p-1$.
+For \(y\in \mathcal X(\Omega)\), the closed set \(y+_W \Gamma\) lies in
+\(\mathcal X\) and has dimension at least \(\dim \mathcal X\). Hence it equals
+\(\mathcal X\) by irreducibility of \(\mathcal X\).
+
+If the last level is $s>0$, all level-zero coordinates of the segment
+precede the last variable. Since $\rho\Gamma$ is dense, the projection of
+$\Gamma$ to level zero is dense. By
+Lemma~\ref{norm:wittsub}, $\Gamma$ is the whole segment group, and then
+$\mathcal X=y+_W\Gamma$ is not a hypersurface. We are left with level
+zero, where the ambient group is additive affine space.
+
+\paragraph{Minimal additive equations.} A polynomial of minimum
+degree among nonzero polynomials vanishing on a proper closed additive
+subgroup is additive. To see this, translate by a point of the
+subgroup and subtract: the result is a polynomial of smaller degree in
+the ideal, hence zero. The coefficients in \(Y\) of
+\(P(Y+Z)-P(Y)-P(Z)\) now vanish on the subgroup in \(Z\) and have
+degree less than \(\deg P\) in \(Z\), so they vanish identically.
+Splitting into individual variables and expanding powers in base $\ell$
+shows that only powers of $\ell$ occur. In fact for a positive exponent
+\(n\) other than a power of $\ell$, the expansion of
+\((1+T)^n=\prod_i(1+T^{\ell^i})^{n_i}\) in terms of its digits \(n_i\)
+has a nonzero intermediate term.
+
+Apply this to the irreducible equation \(P_*\) of \(\Gamma\), writing
+\(P_*(Y)=\sum_i P_i(Y_i)\) with additive \(P_i\). There is a linear
+term, since otherwise \(P_*\) is an $\ell$-th power over \(\Omega\).
+As \(L(\sigma \Gamma)\subset \Gamma\) by taking differences in
+\(\Phi(\sigma \mathcal X)=\mathcal X\), we have
+\begin{equation}\label{norm:intertwine}
+ P_*(LY)=\lambda(\sigma P_*)(Y)+\mu(\sigma P_*)(Y)^\ell,
+ \qquad \lambda\ne0 .
+\end{equation}
+To prove this, note first that \(\sigma P_*\) divides the left side. Choose a variable of
+maximal degree \(D\) in \(P_*\). As an additive polynomial in that
+variable, the left side has degree at most $\ell D$. Write $R_*$ for
+the difference after cancelling the terms of degrees $\ell D$ and $D$
+in that order, using $(\sigma P_*)^\ell$ and $\sigma P_*$.
+Both cancellations use coefficients in $\Omega$ by additivity,
+and no power of $\ell$ lies strictly between $D$ and $\ell D$. For
+the chosen variable $Y_i$ we obtain
+\[
+  \sigma P_*\mid R_*,\qquad \deg_{Y_i}R_*<D=\deg_{Y_i}\sigma P_*
+        \quad\Longrightarrow\quad R_*=0 .
+\]
+The linear part of $L$ is invertible,
+giving $\lambda\ne0$.
+
+In a chain take the last active position $l$, with component $P$,
+and if $l>0$ denote the preceding component by $Q$. Put
+$J_0=\lambda+\mu\tau$. Reading \eqref{norm:scalar} in
+\eqref{norm:intertwine} gives
+\[
+ P L_0=J_0\sigma P,\qquad
+ Q L_0+P d_0=J_0\sigma Q\quad(l>0).
+\]
+In the second case $d_0\ne0$ so $Q\ne0$.
+For $\Sigma=P^{-1}Q$ we obtain $\Sigma L_0+d_0=L_0\sigma \Sigma$.
+A negative lowest order is excluded exactly as in
+Lemma~\ref{norm:rigid}. A positive one cannot cancel $d_0$.
+Writing $\Sigma=u+v_0\tau+\cdots$ and comparing orders zero and one
+gives
+\[
+ \sigma u-u=d_0/a,\qquad
+ \sigma v_0-a^{\ell-1}v_0=(b/a)\big(u-(\sigma u)^\ell\big).
+\]
+This violates (K2), so only positions zero occur.
+
+For any two surviving components the least terms give
+\[
+ u a^e=\lambda\sigma u,\qquad
+ u'(a')^{e'}=\lambda\sigma u',\qquad
+ \frac{\sigma(u/u')}{u/u'}=\frac{a^e}{(a')^{e'}}.
+\]
+By (K1) their pairs $(c,m)$ agree and the minimum is common.
+It equals one because $P_*$ has a linear term. They may come from
+different inputs $g$ or basis indices $\nu$, but have the same $a,b$.
+For a reference component $P_{\rm ref}$ and any nonzero component
+$Q$, the fraction $P_{\rm ref}^{-1}Q$ satisfies the homogeneous
+equation of Lemma~\ref{norm:rigid}. Thus every component is a
+prime-field multiple of $P_{\rm ref}$.
+
+Consequently the coset equation puts $P_{\rm ref}(U)$ in $\Omega$,
+where
+\[
+ U=\sum_{g,\nu}\gamma_{g,\nu}X_{g,\nu,0},\qquad
+ \gamma_{g,\nu}\in\mathbb F_\ell
+\]
+uses the scalar entries at position and level zero for that pair
+$(c,m)$. Since $P_{\rm ref}$ is nonconstant, $U\in\Omega$.
+By \eqref{norm:scalar} and the prime-field coefficients,
+\[
+ U=G_*(\xi)+a\sigma U+b(\sigma U)^\ell,\qquad
+ G_*(z)=\sum_g\left(\sum_\nu\gamma_{g,\nu}\eta_{g,\nu}\right)\bar g(z).
+\]
+In each active block the inner coefficient is nonzero by independence
+of its Moore basis over $\mathbb F_\ell$. The reference component
+ensures at least one active block. All entries vanish at zero, so
+$U$ has positive order or is zero. This contradicts (K3), proving
+genericity of $\pi X$.
+\end{proof}
+
+\subsection{Density with derivatives}\label{norm:densitysec}
+
+\begin{lemma}[Density of the kernels]\label{norm:density}
+Assume the logarithmic part of \textup{(K2)} and $a,b\ne0$.
+Assume \textup{(K1)} only for each pair $(c,m)$ compared with itself,
+with $e=1$ and $e'=M$ a power of $\ell$.
+Then the Zariski closure of $\bigcup_{r\ge1}K_r$ is $G$.
+\end{lemma}
+\begin{proof}
+First work at Witt length one on a single chain position with all
+predecessors zero, retaining orders $0,\ldots,J$. Write $Y_j$
+for the variables there. In this block the linear diagonal of
+$L$ is $q^j a$. At $j\ge1$ the linear coefficient of $Y_{j-1}$
+is
+\begin{equation}\label{norm:sub}
+ \begin{aligned}
+ &[u^j]\bar A_c(\xi(1+u))\big((1+u)^q-1\big)^{j-1}\\
+ &\hspace{12mm}=q^{j-1}\left(\xi\bar A_c'(\xi)
+                 +(j-1)q^{-1}\binom q2 a\right).
+ \end{aligned}
+\end{equation}
+Only the linear and quadratic terms of $(1+u)^q-1$ can contribute.
+Here $\binom q2$ is computed in the integers and then reduced,
+so the formula also holds when $\ell=2$ and $q$ is odd.
+The long inputs contribute only $\ell$-th powers of variables.
+The scalar projection of the kernel union is dense since it contains
+$\ell^r$ distinct elements at step $r$, all liftable by triangularity.
+
+Suppose $j\ge1$ is the first order where density fails. Write $\Gamma$
+for the closure of the union through this order. It is an additive
+subgroup with dense projection to earlier orders, and
+$L(\sigma \Gamma)\subset \Gamma$ by the kernel identity.
+
+First minimize total degree among nonzero polynomials vanishing on
+$\Gamma$. Since $\Gamma$ is a proper closed additive subgroup, the
+translation argument in Lemma~\ref{norm:scalargen} makes such a
+polynomial additive. Now minimize only among nonzero additive
+polynomials vanishing on $\Gamma$, choosing $P_*$ of least degree $M$ in
+$Y_j$, necessarily of the form $\ell^v$ for $v\ge0$, and make it
+monic in that variable. Here $M>0$ by density in the earlier orders.
+We claim that
+\[
+ P_*(LY)=(q^j a)^M(\sigma P_*)(Y).
+\]
+Both sides are additive and vanish on $\sigma\Gamma$. The only
+occurrence of $Y_j$ in $LY$ is the linear term $q^j aY_j$ in the
+last row. Hence the terms of degree $M$ in $Y_j$ cancel. Applying
+$\sigma^{-1}$ to the coefficients of the difference gives an additive
+polynomial vanishing on $\Gamma$. A positive degree in $Y_j$ would
+contradict minimality of $M$, while a polynomial in the earlier
+variables alone must vanish identically by density.
+
+There must be a linear term in $P_*$, since taking an $\ell$-th root
+otherwise decreases $M$. Take the largest index $i$ with linear
+coefficient $u\ne0$. Comparing linear terms in $Y_i$ gives
+$\sigma u/u=q^{i-jM}a^{1-M}$. By (K1), $M=1$.
+If $v'$ is the linear coefficient of $Y_{j-1}$, comparison at that
+index using \eqref{norm:sub} gives
+\[
+ q\sigma v'-v'=\frac{\xi\bar A_c'(\xi)}{a}+
+                 (j-1)q^{-1}\binom q2 .
+\]
+The first term is $\delta_{c,m}$ and the second lies in
+$\mathbb F_\ell$. This contradicts the logarithmic equation exclusion in (K2),
+including when $j=1$, and proves density on the diagonal block.
+
+Extend a chain one position at a time, keeping all orders there.
+The iterated kernel contains the diagonal kernel on the last block
+alone and projects onto the preceding kernel, since the last output
+can be cancelled by solving the surjective iterated diagonal map.
+By induction, the closure of the union contains the full last block and has
+dense projection. At length one the chains are independent
+factors of the map. A finite list of kernel points in different
+chains occurs at a common stage by nestedness. Their product
+therefore ranges over a dense set.
+
+The kernels project onto the joint level-zero kernels. Prescribe
+all intermediate level-zero coordinates of the iterate and lift backwards
+from zero output, solving the higher levels in order. At every
+step all contributions from lower levels, including the extra
+children, are already determined.
+The closure of $\bigcup_rK_r$ is a closed subgroup of $G$, since the
+$K_r$ are nested subgroups, and its level-zero projection is dense. By
+Lemma~\ref{norm:wittsub} it is $G$.
+\end{proof}
+
+\subsection{Translation of the actual locus}\label{norm:transsec}
+
+\begin{lemma}[Translation of the locus]\label{norm:translate}
+If $\pi X$ is generic on $G_0$ over $\Omega$, then for every $r\ge1$ the
+locus of $X$ over $\Omega$ is invariant under translation by $K_r$.
+\end{lemma}
+\begin{proof}
+Put \(F=\Omega(\pi X)\), \(E=\Omega(X)\) and
+\(F_r=\Omega(\sigma^r\pi X)\). The relation \(\pi X=\Phi_0^{[r]}(\sigma^r\pi X)\)
+and finiteness give a finite extension \(F_r/F\).
+By scalar genericity the coordinates of \(\sigma^r\pi X\)
+are independent over \(\Omega\). By \eqref{norm:bijection}, translation by a point of
+\(\pi D_r\) induces an automorphism of this rational
+function field fixing \(F\), since it fixes the scalar output.
+The polynomial inverse on the derivative fibre gives
+\[
+ \Omega(\sigma^r X)=E F_r ,
+\]
+since the scalar input and the full output recover the derivative
+input. Choose a transcendence basis \(T\) of \(E/F\) minimizing
+\(c=[E:F(T)]\). The isomorphism of pairs induced by \(\sigma^r\)
+shows that the same minimum holds for \(EF_r/F_r\). As \(T\) remains
+a transcendence basis over \(F_r\), we get
+\[
+ c\le [EF_r:F_r(T)]\le [E:F(T)]=c.
+\]
+Since \(T\) is algebraically independent over \(F_r\), we have
+\([F_r(T):F(T)]=[F_r:F]\). The tower law gives \([EF_r:E]=[F_r:F]\). The natural surjection \(E\otimes_F F_r\to EF_r\)
+is thus an isomorphism by equality of dimensions over \(E\), and each
+scalar translation
+extends fixing \(E\). For \(d\in D_r\), translation of \(\sigma^r X\)
+by \(d\) has the prescribed translated scalar input and the same
+full output \(X\), by additivity of \(L^{[r]}\). Uniqueness on the
+derivative fibre identifies it with the image under that extension. These translations preserve
+the locus of $\sigma^rX$ over $\Omega$. Untwisting gives invariance
+of the locus of $X$ under $K_r=\sigma^{-r}D_r$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{norm:fiber}]
+By Lemma~\ref{norm:scalargen}, $\pi X$ is generic on $G_0$. By
+Lemma~\ref{norm:translate}, the locus $\mathcal Y$ of $X$ over $\Omega$
+is invariant under every $K_r$. The translations preserving $\mathcal Y$
+form a closed subgroup of $G$, which by Lemma~\ref{norm:density} is all
+of $G$. Hence $\mathcal Y=G$, that is, $X$ is generic on $G$ over
+$\Omega$.
+\end{proof}
+
+\subsection{Return to the characteristic-zero test}\label{norm:returnsec}
+
+\begin{corollary}[Contact in characteristic zero]\label{norm:return}
+Keep the blocks, permitted nodes and derivative bounds fixed as above.
+Assume (K1)--(K3) at all sites, with $a,b\ne0$, and $d_0\ne0$
+whenever the parameter chain has length greater than one,
+as at the start of Section~\ref{norm:sec}.
+Let $\mathcal U$ consist of any finite list of distinct coordinates
+\[
+  (\theta^j F_{c,g;v,w}^{[r,s]})(x^n),\qquad \gcd(n,q)=1.
+\]
+For every nonzero polynomial in $x$ and these formal coordinates
+over $K$ of total degree at most $D\ge2$, its order $w_0$ on the
+given germs is finite. The quantity $\log(2+w_0)$ is bounded by
+a polynomial in the number of labels, the maximum logarithm of a
+label and $\log D$, with constants depending on the fixed data.
+\end{corollary}
+\begin{proof}
+An empty list reduces to a univariate polynomial in $x$.
+Otherwise at each label extend to the full parameter algebra and argument
+rectangle. Chinese remaindering and the Hasse change have full
+row rank over $K$, so the polynomial remains nonzero. Within
+each block complete the sites in $\mathcal M_0$ to length $N$.
+At each such site substitute the $N$ ghosts of \eqref{norm:ghost}
+for the corresponding $N$ dilates. The other sites merely enlarge
+the polynomial ring. The ghost map is triangular with diagonal
+entries $\ell^i$, still nonzero at this step. This gives a nonzero
+polynomial of degree at most $\ell^{N_{\max}-1}D$. Its evaluation on
+the integral Witt series equals the original series.
+
+Content is removed only after this substitution: for example, the
+polynomial $\ell^{\ell-1}(G_2-G_0^{\ell^2})-(G_1-G_0^\ell)^\ell$
+in formal ghosts is primitive, but its substitution $G_i=g_i(Z)$
+equals $\ell^{\ell+1}Z_2$. The test coefficients may lie outside
+$R_\jmath$. At the place induced by $\jmath$ on a number field containing
+them, divide the transformed polynomial by one coefficient of minimum
+valuation. This preserves the order in $x$ and, since the Witt series
+are integral, gives an integral polynomial with nonzero reduction over $C$.
+Reduction preserves every initial zero coefficient, and by
+Proposition~\ref{norm:fiber} the reduced evaluation is nonzero, so its
+order bounds $w_0$ from above.
+
+Apply the multiplicity estimate (Theorem~\ref{mult:estimate}) over $C$ in the original reduced
+Witt coordinates, before the Moore changes. Here $\sigma X=X(x^q)$
+and $\Phi$ is finite on the full affine space over $C(x)$ by
+Lemma~\ref{norm:diag}. By \eqref{norm:sites}, $N_{\max}$ and $\log(2+M_{\max})$
+grow at most linearly in one plus the maximum logarithm of a label.
+The dimension in Lemma~\ref{norm:size} is at most
+\[
+  \sum_{(c,g)}d_f(J+1)N\,|\mathcal M_0|
+                         \binom{N-1+u_c}{u_c},
+\]
+a polynomial bound since the $u_c$ are fixed. The same lemma controls
+$\log\Delta$ and the transformed test has log degree
+$O(N_{\max}+\log D)$. For this step it suffices to have
+\[
+ \log(2+\ord_x P(x,y(x)))\le
+ \mathcal P\big(t,\log(2+D),\log(2+\Delta),\log(2+q)\big)
+\]
+for a single polynomial $\mathcal P$ uniform over these reduced
+systems, with $t,D,\Delta$ as in the multiplicity estimate.
+Taking logarithms in \eqref{mult:explicit} gives such a bound. The
+uniformity of the multiplicity estimate in the dimension $t$ is
+essential here, since $t$ grows with the number of labels.
+\end{proof}

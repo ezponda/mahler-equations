@@ -1,0 +1,113 @@
+\section{Gaps and the product formula}\label{engine-sec}
+Every value estimate in Parts~\ref{partone}--\ref{partthree} ends in
+the same way. An auxiliary series has a gap in its Taylor coefficients,
+the algebraic number formed by the coefficients before the gap is
+small at the places where the series is evaluated, and the product
+formula compares this smallness with the size of the same number at the
+other places.
+
+Let $E$ be a number field. For a place $v$ of $E$ lying over the place
+$p(v)$ of $\Q$ (with $\Q_\infty=\mathbb R$), let $|\cdot|_v$ extend the
+standard absolute value of $\Q_{p(v)}$ and put
+$n_v=[E_v:\Q_{p(v)}]/[E:\Q]$. Then $\sum_{v\mid p}n_v=1$ for every
+place $p$ of $\Q$, and
+\begin{equation}\label{productformula}
+ \sum_v n_v\log|x|_v=0\qquad(x\in E^\times).
+\end{equation}
+For $\alpha\in E^\times$ the contracting places are those with
+$|\alpha|_v<1$.
+
+
+\subsection{A gap over a set of places}
+
+\begin{lem}[A Taylor gap at several places]\label{gaplemma}
+Let $\alpha\in E^\times$ and let $\Sigma$ be a nonempty set of places
+of $E$ with $\lambda_v=\log|\alpha|_v^{-1}>0$ for $v\in\Sigma$. Let
+$Z(z)=\sum_{n\ge0}z_nz^n$ with $z_n\in E$, and let $k\ge0$ and $G\ge1$
+be integers with $z_n=0$ for $k<n<k+G$. Put
+\[
+ \delta=\sum_{n=0}^{k}z_n\alpha^{n-k}\in E .
+\]
+\begin{enumerate}
+\item Suppose that $C\ge0$ and, for $v\in\Sigma$, $B_v\ge1$ satisfy
+$|z_n|_v\le B_v(2+n)^C$ for all $n\ge k+G$. Then $Z$ converges at
+$\alpha$ in $E_v$ for $v\in\Sigma$, and
+\[
+ \bigl|\alpha^{-k}Z(\alpha)-\delta\bigr|_v
+ \le c_vB_v\bigl((2+k)(1+G)\bigr)^Ce^{-\lambda_vG},
+\]
+where $c_v=\sup_{j\ge0}(1+j)^Ce^{-\lambda_vj}$ at finite $v$ and
+$c_v=\sum_{j\ge0}(1+j)^Ce^{-\lambda_vj}$ at infinite $v$.
+\item If $\delta\ne0$, then
+\[
+ \sum_{v\in\Sigma}n_v\log|\delta|_v^{-1}
+ \le\sum_{v\notin\Sigma}n_v\log^+|\delta|_v .
+\]
+\end{enumerate}
+\end{lem}
+\begin{proof}
+For $v\in\Sigma$ we have
+$\alpha^{-k}Z(\alpha)-\delta=\sum_{j\ge0}z_{k+G+j}\alpha^{G+j}$.
+Since $2+k+G+j\le(2+k)(1+G)(1+j)$, the term of index $j$ has modulus
+at most $B_v((2+k)(1+G))^C(1+j)^Ce^{-\lambda_v(G+j)}$. Sum these bounds
+at an infinite place and take their maximum at a finite place. This
+proves the first assertion. The second is \eqref{productformula} for
+$\delta$, with $\log|\delta|_v\le\log^+|\delta|_v$ outside $\Sigma$.
+\end{proof}
+
+At finite $v$ the maximum of $(1+x)^Ce^{-\lambda_vx}$ on $x\ge0$ gives
+$\log c_v\le C\log^+(C/\lambda_v)$, with $c_v=1$ when $C\le\lambda_v$. At
+infinite $v$, comparison of $(1+j)^Ce^{-\lambda_vj/2}$ with its maximum
+gives
+$\log c_v\le C\log^+(2C/\lambda_v)+\lambda_v/2-\log(1-e^{-\lambda_v/2})$.
+In Sections~\ref{pointsec} and~\ref{bandsec} the exponent $C$ is fixed
+before the scale, so $\log c_v=O(1)$; in Section~\ref{sparsesec} it is
+$O(d)$ with $d=m^{o(1)}$, so $\log c_v=m^{o(1)}$.
+
+\paragraph{Two special cases.}
+\begin{itemize}
+\item \emph{One place, lower bound.} If $\Sigma=\{v\}$, $z_k\ne0$
+and $z_n=0$ for $n<k$, then $\delta=z_k$, and the second assertion gives
+$\log|z_k|_v\ge-n_v^{-1}\sum_{w\ne v}n_w\log^+|z_k|_w$. When the
+bound in the first assertion is at most $|z_k|_v/2$, it follows that
+$|Z(\alpha)|_v\ge|\alpha|_v^k|z_k|_v/2$.
+\item \emph{All contracting places, vanishing.} If $|Z(\alpha)|_v$ is
+small at every $v\in\Sigma$, then so is $|\delta|_v$. When
+$\sum_{v\in\Sigma}n_v\log|\delta|_v^{-1}$ exceeds
+$\sum_{v\notin\Sigma}n_v\log^+|\delta|_v$, the second assertion forces
+$\delta=0$.
+\end{itemize}
+
+\subsection{The four arguments compared}
+In Lemma~\ref{transfer} and Part~III an order estimate locates the
+leading coefficient. In Section~\ref{thinsec} it helps establish the
+rank of the weighted packet sums. Let $\mathcal C_*$ be the first
+packet with nonzero sum and $k_*=\max\mathcal C_*$. Earlier packets
+can have zero sum even when some of their coefficients are nonzero.
+In Part~II the partial sum may vanish, and its vanishing lowers the
+degree of the proposed relation. In Part~IV the corresponding
+nonvanishing question concerns a single auxiliary function at many
+preimages.
+\begin{center}\small
+\begin{tabular}{@{}p{.05\linewidth}>{\raggedright\arraybackslash}p{.22\linewidth}p{.15\linewidth}p{.48\linewidth}@{}}
+\toprule
+Part & $\delta$ & $\Sigma$ & The gap, and the bound outside $\Sigma$\\ \midrule
+I & first nonzero coefficient & one place $v$ &
+Lemma~\ref{transfer} uses shifts separated by a strict cover, a
+common prime or phases. The auxiliary polynomial has coefficients of absolute
+value at most $\exp(\rho G)$.\\
+I & $\displaystyle\sum_{n\in\mathcal C_*}z_n\alpha^{n-k_*}$ &
+one place $v$ &
+Lemma~\ref{thintransfer} uses separated packets and
+Proposition~\ref{thinrank}. The packet diameter and the same bound on
+auxiliary coefficients control the height of the normalized sum.\\
+II & prefix before a window & all contracting
+places & Lemma~\ref{prefixlemma}: the filter of Section~\ref{filters} makes the gap; only
+nonnegative powers of $\alpha^{-1}$ occur, so the bound outside $\Sigma$ is logarithmic\\
+III & first nonzero coefficient & one place $v$ &
+Theorem~\ref{sp:t}: all exponents lie in $m\Z$; coefficients of size $\exp(\eps m)$ by
+counting\\
+IV & --- & --- & Theorem~B is not an instance: Jensen's formula averages
+over many prescribed zeros instead of using one gap\\ \bottomrule
+\end{tabular}
+\end{center}

@@ -1,0 +1,837 @@
+\section{Lifting and independence along orbits}\label{sec:orbits}
+\subsection{Lifting relations without increasing the degree}\label{core:liftsec}
+\begin{corollary}[Lifting within the observed system]\label{ext:lift}
+Take a finite list $u(z)$ from the \MainThm{} at the
+powers $q^i n$, $(n,q)=1$, covered by its second assertion. If
+$P\in K[Y]$ vanishes at $u(\alpha)$, it lifts
+to a functional relation regular at $\alpha$ of the same total
+degree in the observation variables. The additional coordinates
+are descendants of the selected rows, allowing lower derivatives
+in their completed rectangles. With scalar values alone no derivative
+coordinates are needed.
+\end{corollary}
+\begin{proof}
+Choose $H>\max i$ over the initial labels so that the pivot condition
+holds at $\alpha^{q^H}$, as in the proof of the \MainThm.
+No terminal label is then initial. Write the functional presentation at
+the common level as $u(z)=b(z)+M(z)\xi(z)$, retaining only the terminal
+rows that occur. By independence at $\alpha^{q^H}$,
+$P(b(\alpha)+M(\alpha)Z)=0$ as a polynomial in free variables. Hence
+\[
+      P(Y)-P\big(b(z)+M(z)Z\big)
+\]
+has the required properties: it has degree at most $\deg P$ in
+$(Y,Z)$ and specializes to $P(Y)$, so the degree is exactly $\deg P$
+for nonzero $P$.
+\end{proof}
+
+For scalar values the descendant coordinates are dilates $V_nF$ of the
+observed functions, so Corollary~\ref{ext:lift} proves \ConjL\ for the
+lists it covers. The descendants are needed in general: in
+\eqref{main:worked} the three chosen functions are independent over
+$K(z)$ by the nonzero determinant and Corollary~\ref{norm:return}
+(applied to labels $1,3,9$ in $x=z^4$, then extending scalars
+from $K(z^4)$ to the algebraic extension $K(z)$), yet
+at $-1/2$ there is an affine relation among the three values.
+
+\begin{corollary}[Differential independence]\label{core:hyper}
+Under the residual hypotheses of the \MainThm{}, that is, the standing
+condition and (R1)--(R3), choose any permitted
+nodes for one common embedding $\jmath$. All the functions indexed
+in its first assertion, with $z$ in place of
+$\alpha$, are algebraically independent over $\C(z)$. In particular
+each solution is hypertranscendental.
+\end{corollary}
+\begin{proof}
+Corollary~\ref{norm:return} gives the assertion over $K(z)$.
+After clearing denominators a dependence of bounded degrees is a
+linear system over $K$ in finitely many unknown coefficients, obtained
+by taking all Taylor coefficients. A finite set of rows spans its row
+space, so extension to $\C$ preserves the rank. The change between
+Euler and ordinary derivatives is triangular over $K(z)$ with
+nonzero diagonal.
+\end{proof}
+
+
+\subsection{Labels sharing prime factors with the base}\label{core:composite}
+Write $a_p=\nu_p(q)$ for $p\mid q$, let $g_*=\gcd_{p\mid q}a_p$
+and put $Q=q^{1/g_*}$. For a label $n$ put
+$u(n)=\prod_{p\mid q}p^{\nu_p(n)}$.
+
+\begin{proposition}[Labels for a composite base]\label{core:labels}
+Retain the hypotheses of the \MainThm{}, with
+the following convention. For independence of values in (i) require
+\eqref{main:pivot} over all positive $n$, and in (ii) over all
+$n$ with $q\nmid n$, using one vertex per node and level in either
+case. No pivot is needed for germs.
+The independence assertion of the \MainThm{} and the functional conclusion of
+Corollary~\ref{core:hyper} extend to the following lists of labels.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For one fixed index $c$, take any set of labels for which
+$u(n)/u(n')\in Q^{\Z}$ implies $u(n)=u(n')$.
+In particular one can take all $n$ with $Q\nmid n$.
+\item For several indices, suppose that each $\bar A_c$ has a
+periodic root in $C^\times$ and either has a free root at $1$ or has
+only periodic nonzero roots. One can then take
+all $n$ with $q\nmid n$.
+\end{enumerate}
+In (ii), and in (i) when $g_*=1$, the rank and ideal assertion
+therefore holds at all positive powers.
+\end{proposition}
+\begin{proof}
+A site now has the form $m=um_0$, where $u=u(m)$ and
+$(m_0,q\ell)=1$. For \textup{(K2)} and \textup{(K3)} use $X=x^u$
+as the variable. The algebraic closure of $C(X)$ in $\mathcal L$
+is still $\Omega$ and $\sigma X=X^q$. All coefficients have the
+required form at $m_0$, since $\delta$ uses the derivative before
+dilation. The one-site proof of Proposition~\ref{loc:criterion}
+therefore applies.
+
+For (i) we use a Fourier description of the same divisor class.
+Identify $C^\times$ multiplicatively with the complex roots of unity of
+order prime to $\ell$, writing $\widetilde y$ for the image. Put
+$\widehat d(n)=\sum_y d(y)\widetilde y^n$. For $n>0$ with $q\nmid n$,
+\[
+ \Psi_d(n)=\frac{\widehat{R_q(d)}(n)}n
+       =\sum_{j\ge0}\frac{\widehat d(q^j n)}{q^j n}.
+\]
+Indeed $\widehat{Vd}(n)=\widehat d(qn)/q$ and
+$\widehat{P_m d}(n)=m\mathbf1_{m\mid n}\widehat d(n/m)$ for $\ell\nmid m$
+(with the right side zero if $m\nmid n$). Expand the inverse in
+Proposition~\ref{loc:exact} by a geometric series.
+Since $V R_q(d)=0$, the numerator vanishes at multiples of $q$.
+Fourier inversion on a finite cyclic group therefore detects every
+nonzero class. For $d=d_c$ the class is nonzero by (R1), so the set
+of maximizers of
+$|\Psi_d|$ is nonempty and finite, since the numerator is bounded.
+
+Write $[a]_q$ for $a$ divided by its largest power of $q$. The map
+$n\mapsto[mn]_q$ on these indices is injective. For $\ell\nmid m$
+the series gives $\Psi_{P_m d}([mn]_q)=\Psi_d(n)$, with zero off the image.
+At index $r$ start at the least $j\ge0$ with $m\mid q^j r$, if any.
+Then $n=q^j r/m$ is indivisible by $q$. In particular no dilated class
+vanishes. This also follows from Proposition~\ref{loc:nonzero}, which
+covers every site prime to $\ell$, including the sites $um_0$. A proportionality for one datum at $m,m'$ forces $m/m'$
+to permute the finite set of maximizing indices in
+$\Q_{>0}/q^\Z$. Thus a positive power of $m/m'$ belongs to
+$q^\Z$, so $m/m'\in Q^\Z$ by taking prime valuations. The condition
+in (i) gives $u(m)=u(m')$ and then $m=m'$. This proves (K1) in (i).
+
+In (ii) use cycle counts. A collision at $um_0,vm'_0$ gives, by the norm
+argument with field degree $D$,
+\[
+ \frac{R(x^q)}{R(x)}=\gamma
+     \frac{A(x^u)^{De}}{A'(x^v)^{De'}},\quad
+ A(x)=\bar A_c(x^{m_0}),\quad A'(x)=\bar A_{c'}(x^{m'_0}),
+\]
+where $R\in C(x)^\times$, $\gamma\in C^\times$, and the prime
+on $A'$ denotes the second datum. Let $\mathcal P$ be the set of
+periodic points. For a nonzero rational function $f$ put
+\[
+ \Sigma_0(f)=\sum_{\zeta\in\mathcal P}\ord_\zeta f,\qquad
+ \Sigma_{p,k}(f)=\frac{1}{\varphi(p^k)}\sum_{\zeta\in\mathcal P}
+ \sum_{\operatorname{ord}(\rho)=p^k}\ord_{\zeta\rho}f
+ \quad(k\ge1)
+\]
+where the inner index is multiplicative order. Put $\Sigma_{p,0}=\Sigma_0$.
+These sums are finite and vanish for large $k$, by uniqueness of the
+two factors. For $w$ supported on the primes of $q$ we have
+\[
+ \Sigma_{p,k}(f(x^w))=\Sigma_{p,\max(0,k-\nu_p(w))}(f).
+\]
+Indeed the periodic factors are permuted, the map on the other
+factors has equal fibres onto the indicated set, and $\ell\nmid w$.
+The identity also holds if we use just $\mathcal P=\{1\}$.
+With the full set, the norm identity gives
+$e\Sigma_0(A)=e'\Sigma_0(A')$, so either both exponents vanish or both are
+positive. Proposition~\ref{loc:nonzero} gives the same conclusion, since
+the classes $[P_{um_0}d_c]$ and $[P_{vm'_0}d_{c'}]$ are both nonzero. Assume the latter.
+
+If exactly one polynomial vanishes at $1$, the order there
+is already contradictory. If both vanish at $1$, use $\mathcal P=\{1\}$,
+where the two roots are free. If neither does, use the full set.
+In either case $e\Sigma_0(A)=e'\Sigma_0(A')>0$ and all $\Sigma_{p,k}(A),\Sigma_{p,k}(A')$
+vanish for $k\ge1$. Summing now over $k=r+ja_p$, $j\ge0$, separately
+for $1\le r\le a_p$, gives
+\[
+ \frac{\Sigma_0(R)}{De \Sigma_0(A)}
+     =N_r(\nu_p(u))-N_r(\nu_p(v)),\qquad
+ N_r(h)=\#\{j\ge0:r+ja_p\le h\}.
+\]
+The left side is thus an integer $s$ independent of $p,r$.
+Summing over $r$ gives $u/v=q^s$, forcing $u=v$ because neither
+site is divisible by $q$. Apply \textup{(K1)} of
+Proposition~\ref{loc:criterion} over $C(x^u)$ to finish, also when the
+divisor test was used.
+
+We check the completion and transport for these larger sets of labels.
+Write $n=m\ell^i$ with $\ell\nmid m$. Removing the $\ell$-part
+and adjoining any child $dm$ preserve $u(n)$, since $d\in I_c$
+is prime to $q$. Thus every site in the completion satisfies the
+conditions just used to prove (K1)--(K3). Appending one letter to
+a shortest path still gives $N_{dm}\ge N_m-1$ for $N_m>1$, and
+the count and size bounds in \eqref{norm:sites} are unchanged.
+
+In the ghost equations $\sigma(x^m)=x^{mq}$ for every $m$.
+The factors in \eqref{norm:chain} come from differentiating before
+dilation, so the short diagonal is still $q^j a$ at level zero.
+No inverse of $m$ is needed. The degree estimate of
+Lemma~\ref{norm:size} uses $m$ only to bound degrees after
+substitution. This proves the same contact bound for the new lists.
+
+Each relative multiplier in Section~\ref{core:proofsec} is prime to
+$q$. Thus the transported labels still satisfy the stipulated pivot
+condition. The linear functional that exposes the vertex again gives a
+column $n'd$ to which exactly one active row contributes, through an
+invertible diagonal block. The number of
+labels and their logarithms obey the same bounds, so the arithmetic
+criterion applies. For the rank assertion divide each initial label
+by its largest power of $q$. The resulting labels are allowed in
+(ii), and also in (i) when $Q=q$. Transport to a common depth
+and apply Lemma~\ref{main:affine}.
+\end{proof}
+
+
+\begin{example}[Failure of the separation test]\label{core:failed-separation}
+Take $q=4$, $\ell=11$, $A=(z-3)(z^2-3)$, $B=D=1$ and $g=\Theta_{0,1}$.
+Modulo eleven the cycle of $3$ is $\{3,4\}$, and the other roots
+$5,6$ both map to $9$, outside that cycle. Thus $3$ is free.
+The tests at coprime labels hold, but for the two labels $1,2$ one has
+\[
+  \frac{\bar A(x^2)}{\bar A(x)}
+     =\frac{x^4-3}{x-3}=\frac{\sigma(x-3)}{x-3}.
+\]
+Thus \textup{(K1)} can fail on extending to all labels indivisible
+by $q$.
+\end{example}
+
+\begin{corollary}[Orbits of a single base]\label{core:orbit}
+For any fixed solution $F$ under the residual and parameter
+hypotheses of the \MainThm{} and any integer $b\ge2$,
+the functions $F(z^{b^i})$, $i\ge0$, are algebraically independent
+over $\C(z)$. In particular $F$ satisfies no one-base Mahler equation.
+\end{corollary}
+\begin{proof}
+It suffices to find an infinite independent subsequence. Indeed a
+first dependent prefix would make its last term algebraic over the
+previous terms. Substituting $z^b$ successively preserves the nonzero
+leading coefficient as a germ. All later terms would then lie in a
+field of finite transcendence degree.
+
+If the ratios $\nu_p(b)/a_p$ are not all equal, the labels $b^i$
+themselves satisfy Proposition~\ref{core:labels}(i). Otherwise
+$b^{g_*}=q^j c_0$ with $j\ge0$ integral and $(c_0,q)=1$, since
+the vector $(a_p/g_*)_p$ is primitive. Take the subsequence
+$i=g_*i'$. For a finite selection transport to $z^{q^H}$ with
+$H\ge\max ji'$. Terminal coordinates are independent over $\C(z)$
+by Corollary~\ref{core:hyper} and algebraicity of $z$ over
+$\C(z^{q^H})$. Consider a nonzero combination of the transported rows and take
+the least active $i'$. If $c_0>1$, the smallest terminal label of
+this row is $c_0^{i'}$. Only the path of short steps reaches it, and
+every later row has a larger minimum. If $c_0=1$, then $j>0$. Let
+$d_*$ be the largest letter with nonzero polynomial weight at the
+chosen node, so $d_*\ge\ell>1$. The largest terminal label
+$d_*^{H-ji'}$ occurs only along the path repeating $d_*$, and every
+later row has a smaller maximum. In both cases the coefficient is a
+product of nonzero polynomials, since $A_c+wD_c$ is nonzero by
+reduction. Thus the rows are independent, and affine elimination
+proves the claim.
+\end{proof}
+
+\subsection{Constant and variable weights at one point}\label{core:mixed}
+
+A constant weight $\bar A_c\in C^\times$ has zero divisor on $C^\times$,
+and $f=0$ solves the logarithmic equation of (R2)(b) with $n=0$. Thus
+(R1) and (R2)(b) both exclude a constant reduced short weight. We now
+adjoin equations with constant weights to \eqref{ext:system}.
+
+Write $V_nf(z)=f(z^n)$. Since $V_nV_{n'}=V_{nn'}$, the finite
+combinations $\sum_n\lambda_nV_n$ with $\lambda_n\in K$ form the monoid
+algebra of the positive integers under multiplication. By unique
+factorization it is the polynomial ring $K[V_p:p\text{ prime}]$; for
+instance $V_{25}=V_5^2$. It acts faithfully on $zK[[z]]$, since
+$\sum_n\lambda_nV_n$ sends $z$ to $\sum_n\lambda_nz^n$. For the same
+$q\ge2$ and prime $\ell\nmid q$ take, for $1\le i\le r$,
+\[
+ S_i=a_i+b_iV_\ell+\ell\sum_{d\in I_i}c_{id}V_d,\qquad
+ W_i=\Theta_{0,1}+V_qS_iW_i,\qquad W_i(0)=0 .
+\]
+Here $I_i$ is a finite set of integers $d>1$ prime to $q\ell$, the
+coefficients are in $\Z_{(\ell)}$ and $a_i,b_i$ are units. We call
+$S_i$ the \emph{weight operator} of $W_i$. As $V_q$ raises the order at
+zero, $W_i=(1-V_qS_i)^{-1}\Theta_{0,1}$ by a geometric series, and
+$W_i\in z\Z_{(\ell)}[[z]]$. The series converge on the open unit disc at
+every place, by the coefficient bounds in the proof of
+Lemma~\ref{mixed:transport}. Equal operators give equal solutions.
+Distinct operators are distinct elements of the polynomial ring, and
+their reductions modulo $\ell$ may coincide.
+
+\begin{theorem}[Mixed weights]\label{mixed:weights}
+For the variable equations \eqref{ext:system} assume
+$\bar A_c\bar B_c\bar D_c\ne0$ and \textup{(R1)--(R3)}, and take
+permitted nodes for one common embedding $\jmath$. Let $\alpha\in K$,
+let $E$ be a number field containing $\alpha$,
+and let $v$ be a place of $E$, finite or infinite, with
+$0<|\alpha|_v<1$. Take all values in an embedding of $K$ into $\C_v$
+extending $E\subset E_v$, as in Remark~\ref{core:places}.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item Let $u$ be any finite list of numbers $W_i(\alpha^n)$, $n\ge1$,
+and $u'$ any finite list from the rank assertion of the \MainThm{} at
+the same point and place. With variables $Y,Y'$ for the two lists,
+\[
+ \begin{aligned}
+ I_K(u,u')&=I_K(u)K[Y,Y']+I_K(u')K[Y,Y'],\\
+ \trdeg_K K(u,u')&=\trdeg_K K(u)+\trdeg_K K(u').
+ \end{aligned}
+\]
+\item Suppose that the $S_i$ are distinct. Then the numbers
+\[
+                  W_i(\alpha^n),\qquad 1\le i\le r,\quad n\ge1,\quad q\nmid n,
+\]
+are algebraically independent over $K$. If \eqref{main:pivot} holds for
+the variable equations, they remain algebraically independent together
+with all observations in the independence assertion of the \MainThm{}.
+\end{enumerate}
+\end{theorem}
+
+\begin{remark}[Scope of the theorem]\label{mixed:scope}
+In (i) every positive exponent is allowed on the constant side.
+In (ii) the constant labels need only be indivisible by $q$, whereas
+the variable labels must be prime to $q$. For $q=4$ the label $2$
+is allowed on the constant side of (ii). Only values are taken on
+that side. For a constant weight the coefficient \eqref{norm:sub} at $j=1$
+vanishes, so the row of Hasse order one reduces to $q\bar a_iY_1$ and
+the kernels used in Lemma~\ref{norm:density} are zero on that
+coordinate. This is the failure of the logarithmic test noted at the
+beginning of this subsection. We
+make no assertion about derivatives of the $W_i$.
+
+For a constant list $u$ alone, $\trdeg_KK(u)$ and $I_K(u)$ are given
+by the companion article. Fix a prime $p\mid q$ and let $L_{\max}$ be the
+largest substitution exponent. A word of length $k$ in the substitutions
+gives a dilation divisible by $p^k$ and at most $L_{\max}^k$. Even after
+multiplication by finitely many initial labels, condition (ii) of
+\cite[Theorem~\CompFace]{main:companion} therefore holds. It gives the
+rank and ideal in the complex disc, and
+\cite[Section~\CompLocal]{main:companion} gives them at every place with
+$|\alpha|_v<1$, together with a lower bound at fixed degree. The joint
+formulas in (i) and the joint independence in (ii) do not follow from
+the main theorem of either article. The proof below does not use the
+companion article.
+\end{remark}
+
+The proof occupies the rest of this subsection.
+Lemma~\ref{mixed:diff} replaces the $W_i$ by divided differences, which
+satisfy a triangular system. Lemma~\ref{mixed:diffgen} proves that the
+reduced Witt coordinates of this system are generic, and
+Lemma~\ref{mixed:gluing} proves joint genericity with the tuple of
+Section~\ref{norm:sec}. The comparison of the last active components
+in the two systems rules out a mixed scalar dependence through the
+nonvanishing of $[P_md_c]$. Lemma~\ref{mixed:transport} transports a relation and
+applies Proposition~\ref{core:criterion}.
+
+\begin{lemma}[Divided differences]\label{mixed:diff}
+Let $S_1,\ldots,S_r$ be weight operators as above, not necessarily
+distinct. Put $\Delta_j=1-V_qS_j$ and
+\[
+ W_{[j]}=V_q^{j-1}(\Delta_1\cdots\Delta_j)^{-1}\Theta_{0,1}
+ \qquad(1\le j\le r).
+\]
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=*]
+\item The series $W_{[j]}$ lie in $z\Z_{(\ell)}[[z]]$ and satisfy
+\begin{equation}\label{mixed:chain}
+ W_{[1]}=\Theta_{0,1}+V_qS_1W_{[1]},\qquad
+ W_{[j]}=V_qW_{[j-1]}+V_qS_jW_{[j]}\quad(j>1).
+\end{equation}
+\item For $1\le i\le r$,
+\begin{equation}\label{mixed:back}
+ W_i=\sum_{j=1}^i\Big(\prod_{h<j}(S_i-S_h)\Big)W_{[j]} .
+\end{equation}
+\item Suppose that the $S_i$ are distinct. Expand each $W_i(z^n)$ with
+$q\nmid n$ by \eqref{mixed:back} as a finite combination of series
+$W_{[j]}(z^{n'})$. Every label $n'$ that occurs is indivisible by $q$,
+and for every finite set of pairs $(i,n)$ the matrix of coefficients
+has full row rank over $K$.
+\end{enumerate}
+\end{lemma}
+Thus $W_{[j]}$ is the divided difference of $s\mapsto(1-V_qs)^{-1}\Theta_{0,1}$
+at $S_1,\ldots,S_j$, and \eqref{mixed:back} is Newton's interpolation
+formula. For example, with $q=2$, $\ell=3$, $S_1=1+V_3$ and $S_2=4+V_3$
+we get $W_2-W_1=3W_{[2]}$, although $S_1\equiv S_2$ modulo $3$.
+\begin{proof}
+(a) The operators commute. Each $\Delta_j$ is the identity plus an
+operator that raises the order at zero, so its inverse is a geometric
+series preserving $z\Z_{(\ell)}[[z]]$. Applying $\Delta_j$ to $W_{[j]}$
+gives $\Theta_{0,1}$ for $j=1$ and $V_qW_{[j-1]}$ for $j>1$.
+
+(b) Fix $i$. For $0\le k\le i$ put
+$\Pi_k=\prod_{h\le k}(S_i-S_h)$ and
+$R_k=V_q^k\Pi_k(\Delta_i\Delta_1\cdots\Delta_k)^{-1}\Theta_{0,1}$, so
+that $R_0=W_i$. The identity
+$\Delta_i^{-1}=\Delta_{k+1}^{-1}+V_q(S_i-S_{k+1})\Delta_i^{-1}\Delta_{k+1}^{-1}$
+gives $R_k=\Pi_kW_{[k+1]}+R_{k+1}$. As $\Pi_i$ contains the factor
+$S_i-S_i$, we have $R_i=0$, and summing gives \eqref{mixed:back}. No
+difference of operators is inverted.
+
+(c) Each $S_i-S_h$ is a combination of dilations prime to $q$, so every
+$n'$ is $n$ times an integer prime to $q$ and is indivisible by $q$.
+In a nonzero combination $\sum\lambda_{in}W_i(z^n)$ take the largest
+$i$ with some $\lambda_{in}\ne0$. Smaller indices do not involve
+$W_{[i]}$, so by \eqref{mixed:back} the coefficient of the dilates of
+$W_{[i]}$ is the operator
+\[
+       \Big(\sum_n\lambda_{in}V_n\Big)\prod_{h<i}(S_i-S_h).
+\]
+It is nonzero, since the polynomial ring is a domain. Distinct
+monomials $V_{n'}$ correspond to distinct series $W_{[i]}(z^{n'})$, so
+the combination of rows is nonzero.
+\end{proof}
+
+\paragraph{The joint Witt map.}
+Use the fields and the substitution $\sigma$ of Section~\ref{loc:sec},
+and the construction of Section~\ref{norm:sec} for the variable blocks.
+Without constant observations one can apply the main theorem directly.
+Start with a nonempty finite list of constant labels $n$ with $q\nmid n$.
+Put $I=\bigcup_iI_i$ and write each such label as $n=m\ell^s$ with $\ell\nmid m$. Starting from all these $m$,
+take $N=1+\max s$ and complete the sites as for \eqref{norm:sites},
+with alphabet $I$ and lengths $N_m=N-\rho(m)>0$. All $r$ positions at a
+site get the same length. These \emph{constant sites} satisfy
+$\ell\nmid m$ and $q\nmid m$, since removing the $\ell$-part preserves
+$q\nmid n$ and every $d\in I$ is prime to $q\ell$.
+Only the variable sites need $(m,q\ell)=1$.
+
+In column form the short matrix of \eqref{mixed:chain} is
+$\mathbf A=\diag(a_j)+(\mathbf 1_{j=i+1})_{j,i}$, the long matrix is
+$\mathbf B=\diag(b_j)$ and the extra matrices are
+$\mathbf C_d=\diag(c_{jd})$, with $c_{jd}=0$ for $d\notin I_j$. Apply
+\eqref{norm:ghost} to the full series before truncating, keeping the
+factors $\ell$ in the extra branches. Put
+$\widehat f=\overline{\mathcal W}(f)$ entrywise and let $X_m$ be the
+column of the $\widehat{W_{[j]}(x^m)}$. By Lemma~\ref{norm:wittlaws}, on
+$\prod_m\mathbb W_{N_m}^r$ we obtain $X=\Phi_{\rm c}(\sigma X)$ with
+\[
+ \Phi_{\rm c}(Y)_m=
+ e_1\widehat{\Theta_{0,1}(x^m)}
+ +_W\widehat{\mathbf A}Y_m+_W\widehat{\mathbf B}\varphi Y_m
+ +_W\sum_{d\in I}{}^W\ell\cdot(\widehat{\mathbf C_d}Y_{dm}),
+\]
+where $e_1$ is the first unit column. After reduction the extra term
+vanishes at level zero and, at level $s>0$, uses level $s-1$ of the
+product. It is defined since $N_{dm}\ge N_m-1$ when $N_m>1$, and the sum
+is omitted for $N_m=1$.
+
+Take the product of the map \eqref{norm:map} of the variable blocks and
+$\Phi_{\rm c}$, written again $\Phi=u_*+_WL$, with joint tuple $X$ and
+scalar projection $\pi$. All coordinates of the constant system are
+scalar. Modulo lower levels the rows of $L$ at the constant sites are
+\[
+   \bar a_jY_{m,j}+\bar b_jY_{m,j}^{\ell}+Y_{m,j-1},
+   \qquad Y_{m,0}=0 ,
+\]
+since the residues $\bar a_j,\bar b_j$ are in $\F_\ell^\times$. Order
+the scalar coordinates by level, keeping the variable order of
+Lemma~\ref{norm:diag} within each level and then taking the constant
+sites with increasing $j$ at each site. We use three properties of this
+order.
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=*]
+\item Every initial segment is a product of truncated Witt groups on
+which the scalar equations close. Indeed a row uses only its own
+variable, its predecessor and lower levels, including the required
+lower levels at the children $dm$.
+\item Each added constant row has degree $\ell$ in its last variable and
+derivative $\bar a_j\ne0$ there. For variable scalar rows the
+corresponding derivative is $a^{\ell^s}\ne0$ by Lemma~\ref{norm:diag}.
+Thus $L$ and $\Phi$ are finite and surjective by
+the triangular argument of Lemma~\ref{norm:diag}. For fixed scalar
+input the isomorphism on the positive argument orders is unchanged,
+also for the iterates, so \eqref{norm:bijection} holds for the product.
+\item Write $D_h=\ker L^{[h]}(\Omega)$ and $K_h=\sigma^{-h}D_h$ as in
+Section~\ref{norm:diagsec}, also for initial segments. On a segment of
+size $p$, $K_h$ has $\ell^{hp}$ points and maps onto the kernel of the
+preceding segment with $\ell^h$ points in each fibre. Indeed, prescribe
+the intermediate images of the preceding entries and solve backwards
+for the last, with $\ell$ choices at each step. The $K_h$ are nested,
+and their union is dense in the segment by induction on $p$, since its
+closure is a subgroup containing the whole last axis and projecting
+densely onto the preceding segment.
+\end{enumerate}
+
+\begin{lemma}[A first scalar dependence]\label{mixed:reduction}
+Suppose that the scalar coordinates of $X$ are algebraically dependent
+over $\Omega$. Then there are an additive polynomial $P\ne0$ over
+$\Omega$ in the scalar variables of level zero, with a nonzero linear
+term, and $\lambda\in\Omega^\times$, $\mu\in\Omega$ such that
+$P(X)\in\Omega$ and
+\begin{equation}\label{mixed:add}
+ P(LY)=\lambda(\sigma P)(Y)+\mu(\sigma P)(Y)^\ell .
+\end{equation}
+The same holds for the constant system alone.
+\end{lemma}
+\begin{proof}
+We follow the proof of Lemma~\ref{norm:scalargen} up to
+\eqref{norm:intertwine}. That part uses only properties (a)--(c) of
+the order, Lemma~\ref{norm:index} and Lemma~\ref{norm:wittsub}, and none
+of (K1)--(K3). It uses $a,b\ne0$ at the variable sites, which the
+standing condition gives, only through (b).
+Take the shortest initial segment on which a dependence occurs, of size
+$p$. As in the proof of Lemma~\ref{norm:scalargen}, its locus
+$\mathcal X$ is an irreducible hypersurface of degree $d>0$ in the last
+variable. Finiteness and genericity on its own locus give
+$\Phi^{[h]}(\sigma^h\mathcal X)=\mathcal X$. The translates of
+$\sigma^h\mathcal X$ by $D_h$ lie in the pullback of $\mathcal X$, of
+last degree $\ell^hd$ by (b). Each translate still has last degree $d$,
+so there are at most $\ell^h$ distinct translates. Untwisting gives
+$[K_h:K_h\cap\Gamma]\le\ell^h$ for the stabilizer $\Gamma$ of
+$\mathcal X$. At most $d$ pure last translations stabilize $\mathcal X$,
+since they act freely on its geometric generic fibre over the preceding
+variables, which has at most $d$ points. Thus, forgetting the last
+variable by $\rho$ and using the $\ell^h$ pure last translations in
+$K_h$ from (c),
+\[
+ [\rho K_h:\rho(K_h\cap\Gamma)]\le\ell^h d/\ell^h=d.
+\]
+Lemma~\ref{norm:index} gives density of $\rho\Gamma$. Hence
+$\mathcal X$ is a coset of $\Gamma$, since it contains such a coset of
+dimension at least $p-1$. A last variable of positive level would leave
+all level-zero coordinates in the projection, forcing $\Gamma$ to be the
+whole group by Lemma~\ref{norm:wittsub}.
+
+So the last variable has level zero. The irreducible equation $P$ of
+$\Gamma$ is additive and has a linear term by the minimal degree
+argument in Lemma~\ref{norm:scalargen}, and $P(X)\in\Omega$ because
+$\mathcal X$ is a coset of $\Gamma$. From
+$\Phi(\sigma\mathcal X)=\mathcal X$ we get $L(\sigma\Gamma)\subseteq\Gamma$,
+so $\sigma P$ divides $P(LY)$. For a variable of maximal degree $D$ in
+$P$, cancel the degrees $\ell D$ and $D$ in that variable successively
+on the left. By additivity what remains is a multiple of $\sigma P$ of
+degree less than $D$ in that variable, hence zero. This gives
+\eqref{mixed:add}. The linear part of $L$ is invertible, so
+$\lambda\ne0$. Nothing changes for the constant system alone.
+\end{proof}
+
+\begin{lemma}[Genericity of the constant system]\label{mixed:diffgen}
+For any weight operators $S_1,\ldots,S_r$, the reduced Witt coordinates
+of the series $W_{[j]}(x^m)$ at the constant sites are algebraically
+independent over $\Omega$.
+\end{lemma}
+\begin{proof}
+All these coordinates are scalar. Suppose they are dependent and take
+$P,\lambda,\mu$ from Lemma~\ref{mixed:reduction} for the constant
+system alone. Write $P=\sum_{m,j}P_{mj}(Y_{m,j})$ with additive
+polynomials $P_{mj}$ in one variable, its \emph{components}. With
+$\tau(Y)=Y^\ell$ and composition written as multiplication,
+\eqref{mixed:add} reads
+\begin{equation}\label{mixed:components}
+ P_{mj}(\bar a_j+\bar b_j\tau)+P_{m,j+1}
+       =(\lambda+\mu\tau)\sigma P_{mj},\qquad P_{m,r+1}=0 .
+\end{equation}
+Call a site active if some component there is nonzero. At one active
+site take the largest $j$ with $Q=P_{mj}\ne0$, and scale $P$ so that
+$Q$ is monic, renaming $\lambda,\mu$. By \eqref{mixed:components} the
+finite root set of $Q$ is stable under
+\[
+              t\longmapsto \bar a_j\sigma t+\bar b_j(\sigma t)^\ell .
+\]
+A negative $x$-order would be multiplied by $q\ell$ at each step. For
+integral $t$ different from its residue in $C$, the positive order of
+the difference from the residue is multiplied by $q$, since $\sigma$
+fixes $C$ and $\bar a_j\ne0$. Both contradict finiteness. All roots lie
+in $C$, so $Q$ has coefficients in $C$ even with multiple roots. Its
+lowest and highest terms in \eqref{mixed:components} now give
+$\lambda=\bar a_j$ and $\mu=\bar b_j$, both in $C^\times$.
+
+At every site descend in $j$ from $j=r$, reading each component in
+increasing powers of $Y$. For each new coefficient $c$, the preceding
+coefficients and $P_{m,j+1}$ are already constant, so
+$\bar a_jc-\lambda\sigma c\in C$. Negative order is impossible.
+Subtracting the residue gives $\bar a_jt=\lambda\sigma t$ with $t$ of
+positive order or zero, hence $t=0$. Thus $P$ is over $C$. Moreover
+$P_{m1}=0$ would force all components at $m$ to vanish by
+\eqref{mixed:components}.
+
+Consequently $Z=P(X)\in\Omega\cap C[[x]]$ satisfies
+\[
+ Z=R+\lambda\sigma Z+\mu(\sigma Z)^\ell,\qquad
+ R=\sum_m P_{m1}\big(\bar\Theta_{0,1}(x^m)\big).
+\]
+Since $Z\in C(x)(\sigma Z)$, Lemma~\ref{loc:curve} with base variable
+$x$ gives $Z\in C(x)$. Take the largest active site $m$. At a primitive
+$m$-th root of unity the input $\bar\Theta_{0,1}(x^m)$ has a simple pole,
+because $\ell\nmid m$. This gives a pole of order $\deg P_{m1}$ of $R$,
+shared by no smaller site. Without any pole of $Z$ in $C^\times$ this
+pole of $R$ is impossible. Every pole of $R$ in $C^\times$ lies at a
+point whose multiplicative order divides some site, and so no point of
+order divisible by $q$ is a pole of $R$.
+
+Let $Z$ have a pole at a point $y$ of order $h$ in $C^\times$. Then $y$
+has a $q$-th root of order exactly $qh$. Indeed, write $y=(\rho^q)^a$
+for a primitive $qh$-th root $\rho$ and $a$ prime to $h$, and replace
+$a$ by an integer prime to $qh$ in the same class modulo $h$, by the
+Chinese remainder theorem. At this root $R$ is regular, $\mu\ne0$ and
+the pole of $\mu(\sigma Z)^\ell$ dominates that of $\lambda\sigma Z$.
+Thus $Z$ has a pole there as well. Iteration gives infinitely many
+poles, a contradiction. The argument applies also for composite $q$.
+\end{proof}
+
+\begin{lemma}[Joint genericity]\label{mixed:gluing}
+Assume \textup{(K1)--(K3)} for the variable blocks, with $a,b$ nonzero
+and $d_0$ nonzero on chains of length greater than one. Then the joint
+tuple $X$ is generic over $\Omega$ on the product of the two groups.
+Equivalently, all reduced Witt coordinates of the variable blocks and of
+the constant sites are algebraically independent over $\Omega$.
+\end{lemma}
+\begin{proof}
+\emph{Excluding a mixed scalar dependence.}
+Suppose the scalar coordinates are dependent. Take $P,\lambda,\mu$
+as in Lemma~\ref{mixed:reduction}. If $P$ involved only variable
+coordinates, $P(X)\in\Omega$ would contradict
+Lemma~\ref{norm:scalargen}. If it involved only constant coordinates,
+it would contradict Lemma~\ref{mixed:diffgen}.
+
+Thus both types occur. Choose a variable chain $(c,g,m,\nu)$ and
+a constant site $m'$ with nonzero components. Take the last active
+position $l$ on that chain and the last active index $j$ at that
+site. Write $Q=P_{\nu,l}$ and $Q'=P_{m'j}$. In $P(LY)$ each selected
+variable can enter only through its own row or as a predecessor in
+the next row. By the choice of $l$ and $j$ both next components
+vanish. Comparing these two variables in \eqref{mixed:add} gives
+\[
+ \begin{aligned}
+ Q\circ(a+b\tau)&=(\lambda+\mu\tau)\circ\sigma Q,\\
+ Q'\circ(\bar a_j+\bar b_j\tau)&=(\lambda+\mu\tau)\circ\sigma Q',
+ \end{aligned}
+ \qquad a=a_{c,m},\quad b=b_{c,m}.
+\]
+Write $tY^e,t'Y^{e'}$ for the lowest terms of $Q,Q'$ respectively,
+where $e,e'$ are powers of $\ell$. Terms involving $\tau$ on either
+side have higher degree. Since $\bar a_j^{e'}=\bar a_j\in\F_\ell^\times$,
+\[
+       ta^e=\lambda\sigma t,\qquad t'\bar a_j=\lambda\sigma t'.
+\]
+The same nonzero $\lambda$ occurs in both equations. Dividing and
+putting $f=t/t'\in\Omega^\times$ gives
+\[
+ \frac{\sigma f}{f}=\bar a_j^{-1}a_{c,m}^e,\qquad e\ge1 .
+\]
+This contradicts \textup{(K1)} of Proposition~\ref{loc:criterion} for
+the pair $(c,m)$ with exponents $e$ and $0$, that is, the nonvanishing
+of $[P_md_c]$, which (R1) requires and (R2)(b) implies by
+Proposition~\ref{loc:nonzero}. Hence the scalar coordinates are
+independent, that is, $\pi X$ is generic.
+
+\emph{From scalar to joint Witt coordinates.}
+The kernels of the product map are $K_h=K_h^{\rm v}\times K_h^{\rm c}$,
+the factors being those of the variable blocks and of the constant sites
+at the same iterate. The unions of the factors are dense by
+Lemma~\ref{norm:density} and by (c). By nestedness any two points of
+these unions lie in a common $K_h$, so $\bigcup_hK_h$ is the product of
+the two unions and is dense in the product group. The proof of
+Lemma~\ref{norm:translate} uses only the genericity of $\pi X$, the
+finiteness of $\Phi_0$, \eqref{norm:bijection} and the isomorphism on
+the derivative fibre. These hold for the product map by (b), since the
+constant system adds only scalar coordinates. So the locus of $X$ over
+$\Omega$ is invariant under every $K_h$, hence under the closed subgroup
+that their union generates, which is the whole group. Thus $X$ is
+generic, as in the proof of Proposition~\ref{norm:fiber}.
+\end{proof}
+
+\begin{lemma}[Independence of the divided differences]\label{mixed:transport}
+Let $S_1,\ldots,S_r$ be any weight operators, possibly repeated.
+Fix $E,\alpha,v$ and the embedding as in Theorem~\ref{mixed:weights}. The numbers $W_{[j]}(\alpha^n)$,
+$1\le j\le r$, $n\ge1$, $q\nmid n$, are algebraically independent over
+$K$. Under the hypotheses of Theorem~\ref{mixed:weights} on the variable
+equations and nodes, if \eqref{main:pivot} holds, they remain so
+together with all observations in the independence assertion of the
+\MainThm{}.
+\end{lemma}
+\begin{proof}
+Take a nonzero relation over $K$ of degree $u_0\ge1$ among finitely many
+observations of the indicated kinds with distinct indices. If only
+variable observations occur, the \MainThm{} and Remark~\ref{core:places}
+exclude the relation.
+If only constant observations occur, omit the variable blocks below.
+For this finite list enlarge $E$ once to contain all the selected
+data, the chosen nodes and the coefficients of the relation. Use the
+place induced by the fixed embedding, as in the proof of
+Remark~\ref{core:places}. Complete the variable rectangles
+as in Section~\ref{core:proofsec} and take all $r$ divided differences
+at each constant label. At each step merge repeated coordinates within
+each family.
+
+\emph{Joint transport without loss of rank.} At step $h$ substitute at the common argument
+$x_h=\alpha^{q^h}$, by \eqref{mixed:chain} on the constant side and by
+\eqref{ext:system} and its derivatives on the variable side. The
+combined affine substitution has full row rank. On the constant side
+take the least active label $n$ in a proposed row dependence. A row at
+label $n'$ contributes only to the labels $n'$, $\ell n'$ and $dn'$,
+$d\in I$, of the next step. So only the rows at $n$ contribute to the
+coordinates with label $n$, through the invertible matrix $\mathbf A$.
+On each variable block and node, a functional exposing the vertex of
+\eqref{main:pivot} at level $h$ isolates the child of a maximizing
+active label $n'$ as in Section~\ref{core:proofsec}, with nonzero
+diagonal $(qd)^ja_d(\alpha^{q^hn'})$. The two families use disjoint
+columns. Thus the substitution has an affine right inverse and
+preserves the exact degree $u_0$ of the relation. The labels remain
+indivisible by $q$ on the constant side and prime to $q$ on the
+variable side.
+
+\emph{Heights.} Let $I_*$ be the union of all extra alphabets in these
+fixed lists, $b=1+|I_*|$ and $L_*$ the largest substitution exponent.
+At depth $k$ relative labels are of the form
+\[
+ n\ell^s\prod_{d\in I_*}d^{s_d},\qquad s+\sum_d s_d\le k .
+\]
+Their number is $O((k+1)^b)$ and their logarithms are $O(k+1)$. The
+arguments at step $h$ are powers of $\alpha$ with exponents
+$O(L_*^h)$. Lemma~\ref{core:height} on the entire substitution gives
+integral relations of log house
+$O(1+u_0\sum_{h<k}(h+1)^b L_*^h)$.
+
+\emph{Contact.} For condition (i) of Proposition~\ref{core:criterion},
+apply the proof of Corollary~\ref{norm:return} to a single nonzero
+polynomial of total degree at most $D\ge2$ in $x$ and the joint
+terminal coordinates. The parameter and Hasse changes on the variable
+blocks have full row rank in characteristic zero. In both families the
+integral ghost substitution is triangular with diagonal entries
+$\ell^s$, so the polynomial remains nonzero. Only then divide by a
+coefficient of minimum valuation at $\jmath$. The reduction is nonzero,
+every initial zero of the evaluation persists, and the reduced
+evaluation is nonzero by Lemma~\ref{mixed:gluing}, or by
+Lemma~\ref{mixed:diffgen} for the first assertion.
+
+Apply Theorem~\ref{mult:estimate} over $C$ to the product map before the
+Moore changes. It is finite over $C(x)$, and the reduced series in
+$C[[x]]$ satisfy $X(x)=\Phi_x(X(x^q))$. The constant sites add
+$r\sum_mN_m$ to the dimension. By \eqref{norm:sites}, $N_{\max}$ and
+$\log(2+M_{\max})$ are $O(k+1)$ and the total dimension is
+$O((k+1)^{2b})$. The proof of Lemma~\ref{norm:size} applies with the
+fixed matrices $\mathbf A,\mathbf B,\mathbf C_d$ and input denominator
+$1-z$ on the constant side. Multiplying the two denominators of constant
+term one thus gives $\log\Delta=O(k+1)$ for the joint map including
+$x$. The test after ghost substitution has degree at most
+$\ell^{N_{\max}-1}D$. For the order $w_0$ before that substitution,
+Theorem~\ref{mult:estimate} thus bounds $\log(2+w_0)$ by a polynomial in
+$k+1$ and $\log D$, giving (i).
+
+\emph{Coefficients.} For (ii) take $C(x)=1$. In \eqref{mixed:chain}
+every positive Taylor index decreases by at least a factor $q$ at each
+recursive step. With fixed weights, bounded branching and input
+coefficients bounded by one, the paths through index $T$ have length
+$O(\log(T+2))$. Their number and the sums of absolute values are
+polynomially bounded in $T+2$ at every embedding, and one fixed integer
+to a power $O(\log(T+2))$ clears all denominators. Dilation preserves
+the bounds, so these estimates combine with those of
+Section~\ref{core:proofsec} for the variable rectangles. They also give
+convergence on the open unit disc at $v$.
+Proposition~\ref{core:criterion}, with the comparison at $v$ of
+Remark~\ref{core:places} for the field $E$, excludes the transported
+relation.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{mixed:weights}]
+(ii) Form the divided differences of the distinct $S_1,\ldots,S_r$. By
+Lemma~\ref{mixed:diff}(c), any finite list of $W_i(\alpha^n)$ indexed
+by distinct pairs $(i,n)$ with $q\nmid n$ has the form $M\xi$, where $\xi$ is a list
+of $W_{[j]}(\alpha^{n'})$ with distinct indices $(j,n')$, $q\nmid n'$,
+and $M$ has full row rank over $K$. Lemma~\ref{mixed:transport} gives the independence of
+$\xi$, jointly with the observations of the \MainThm{} under
+\eqref{main:pivot}, and Lemma~\ref{main:affine} gives (ii).
+
+(i) If either list is empty both formulas are immediate. Otherwise
+equal operators give equal solutions, so we may assume the $S_i$
+distinct. Expand every entry of $u$ by \eqref{mixed:back} and write
+every resulting label as $q^hn$ with $q\nmid n$. Choose one $H$ at
+least as large as all $h$ on both sides such that \eqref{main:pivot}
+holds at $\alpha^{q^H}$ for the finitely many variable nodes. This is
+possible by taking $|\alpha|_v^{q^H}$ below the $v$-adic absolute values
+of all nonzero roots of the relevant $B_c$, so that the letter $\ell$
+serves as vertex thereafter. Transport each row $H-h$ steps, by
+\eqref{mixed:chain} on the constant side and as in the rank assertion
+of the \MainThm{} on the variable side, without inverting any weight.
+We obtain
+\[
+ u=b_1+M_1\xi_1,\qquad u'=b_2+M_2\xi_2
+\]
+over $K$, where $\xi_1$ consists of $W_{[j]}(\alpha^{q^Hn})$ with
+distinct indices $(j,n)$, $q\nmid n$, and $\xi_2$ of observations
+with distinct indices at $\alpha^{q^H}$ from the independence assertion of the
+\MainThm{}. By Lemma~\ref{mixed:transport} at the point $\alpha^{q^H}$
+the entries of $\xi_1$ and $\xi_2$ are jointly independent. The rank of
+$\diag(M_1,M_2)$ is the sum of the ranks, and its left kernel is the
+direct sum of the left kernels. Applying Lemma~\ref{main:affine} to the
+combined matrix and to each block proves both formulas.
+\end{proof}
+
+\subsection{Independence when a residual test fails}\label{sec:tests}
+We give three families for which exactly one residual test fails.
+In each case both conclusions of the \MainThm{} still hold. In
+particular, changing the presentation of a family can affect the tests.
+
+Take $q=2$, $\ell=3$ and write $H_g$ for the normalized solution of
+\[
+ H_g(z)=g(z)+(1-z+w)H_g(z^2)+vH_g(z^6),\qquad H_i=H_{z^i}.
+\]
+Start with the four inputs $z,z^2,z^4,z^6$ at a single index.
+The free simple root $1$ gives (R1) and (R2) by
+Lemma~\ref{loc:finite} and Proposition~\ref{loc:H}. For (R3), by
+the pole and degree argument of Proposition~\ref{loc:poly}, any
+normalized rational solution with polynomial output of degree at most
+six has the form $f=cX$. But
+\[
+ T(cX)=cX-cX^2+cX^3-c^3X^6.
+\]
+The term in $X^3$ forces $c=0$ and the four monomials are independent.
+The long weight is a nonzero constant at each permitted node. Thus
+all the mixed derivatives in the \MainThm{} for these four inputs
+at odd labels are jointly independent, with any permitted nodes
+for a common embedding.
+
+\paragraph{Failure of (R1).}
+Use two indices, with solutions $H_1(z)$ and $z^{-1}H_2(z)$. Both
+inputs are $z$. The second triple $(A,D,B)$ is
+$(z(1-z),z,z^5)$. The divisors of the two short weights on the torus
+agree at site $1$, so (R1) fails. The free simple root still gives
+(R2), and the second reduced operator satisfies
+$T_2(f)=X^{-1}T(Xf)$, which gives (R3) from the test for $X^2$.
+At every nonzero point multiplication by $z^{-1}$ acts on each
+initial segment of argument derivatives by an invertible triangular
+matrix. Parameter derivatives commute with this operation. This proves
+independence, completing finite lists to initial segments if needed.
+
+\paragraph{Failure of (R2).}
+Use just $H_1(z^3)$. Its input is $z^3$ and its short weight at $w=0$
+is $1-z^3$. The periodic root $1$ gives (R1), but the logarithmic
+equation of (R2) has the solution $f=0$ for $n=0$ in characteristic
+three. Proposition~\ref{loc:poly} gives (R3), since $3<2(3-1)$
+and the long polynomial is $1$. Argument derivatives of order $j$
+read the original derivatives at labels $3n$, multiplied by $3^j$.
+These labels are still odd and distinct, proving independence.
+
+\paragraph{Failure of (R3).}
+Keep the original weights and take the single input
+$g=z-z^2+z^3+3z^4-z^6$. Its reduction is $T(X)$, although its
+linear coefficient is $1$. Tests (R1) and (R2) are unchanged.
+Applying the defining operator to both sides gives the identity
+\[
+ H_g=z+3H_4+wH_2+(v-1)H_6.
+\]
+For every finite list of distinct observations at odd labels,
+including mixed derivatives, the corresponding columns for $H_4$
+give the submatrix $3I$. Terms from differentiating $wH_2$ and
+$(v-1)H_6$ involve only the other inputs. Affine elimination proves
+independence.
+
+All three examples have a long weight that is nonzero throughout
+the punctured disc. For a finite list involving several levels,
+transport to a common depth and apply the independence just proved
+there. Lemma~\ref{main:affine} then gives the rank and the ideal.
+These examples leave open how to recognize independence without
+choosing a presentation that passes all three tests.
+
+There is a distinction between changing coordinates in a list and
+enlarging it by dilations. For instance, take $q=2$, $\ell=3$ and
+$U$ as in Corollary~\ref{ex:universal}. For algebraic $0<|\alpha|<1$,
+the values of $U$ at odd powers of $\alpha$ are algebraically
+independent, as are those of $V_2U$ at the same powers, by applying
+the corollary at $\alpha^2$. Their union contains $U(\alpha)$,
+$U(\alpha^2)$ and $U(\alpha^6)$, related by the equation for $U$.

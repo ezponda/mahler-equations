@@ -1,0 +1,346 @@
+\section{Exceptional values and loss of rank}\label{profiles}
+
+Throughout this section we work over the algebraic numbers with a
+fixed complex embedding, and consider
+\[
+ F=g+\sum_{d\in\mathcal A}a_d(z)F(z^{qd}),\quad F(0)=0,\quad\theta=z\,d/dz.
+\]
+Here $q\ge2$, the finite set $\mathcal A$ of letters consists of positive
+integers prime to $q$, $m=\min\mathcal A<M=\max\mathcal A$, the weights $a_d$ are polynomials with
+$a_ma_M\ne0$, and the rational input $g$ is regular in the disc and
+vanishes at zero. In this section a \emph{point} is a nonzero
+algebraic point of the open unit disc. We assume \emph{deep independence}: for each point $x$
+and each sufficiently large $i$, the family
+\[
+ \big((\theta^jF)(x^{q^i n})\big)_{n\ge1,\ (n,q)=1,\ j\ge0}
+\]
+is algebraically independent over $K$. For assertions about values
+alone we assume this only for $j=0$. We call the two hypotheses
+deep independence for all orders and for values, respectively.
+For the equations of the \MainThm{} under (R1)--(R3), deep independence
+holds: for $i$ large every nonzero weight is nonzero at all the points
+$x^{q^in}$, so \eqref{main:pivot} holds at $x^{q^i}$.
+
+\subsection{Uniform transport}\label{profiles:transsec}
+
+Use finitely supported rows with labels prime to $q$. One step at $y$
+sends $e_n$ to $\sum_d a_d(y^n)e_{nd}$. Multiplying the steps at
+$x,x^q,\ldots$ in order gives the \emph{transport matrix} $T_h(x)$ of
+length $h$. For jets, expand the entire identity at $z=x\exp u$
+through degree $J$ (the \emph{jet cutoff}), using the same $u$
+throughout. At level $i$ the jet coordinates are scaled by
+$(q^i n)^j/j!$, and the weight blocks are triangular, and invertible at
+points where the weight does not vanish.
+
+We use a finite comparison. For two points $y,y'$ one can list the
+reduced ratios $a/b$ for which $y=t^a$, $y'=t^b$ with positive integers
+$a,b$ and a common point $t$. After moving the gcd into $t$, B\'ezout's
+identity puts $t$ in $\mathbb Q(y,y')$. Choose a positive integer $c$
+with $cy$ integral; then $ct$ is integral, since its $a$-th power is,
+and its conjugates have modulus at most $c\max(1,\max_\sigma|\sigma y|)$.
+Enumerate the possible monic minimal polynomials of $ct$ over $\mathbb Q$,
+of degree at most $[\mathbb Q(y,y'):\mathbb Q]$ and with integral
+coefficients within the elementary symmetric bounds. For each
+candidate $t$ in the punctured disc iterate powers until they fall
+below both moduli. There are finitely many candidate roots $ct$,
+and for each $t$ in the punctured disc its powers have strictly
+decreasing moduli. Thus the list of reduced ratios is finite and
+the procedure also decides whether it is empty.
+
+\begin{theorem}[Uniform depth]\label{profiles:depth}
+For $d\in\{m,M\}$ let $Z_d$ be the set of zeros of $a_d$ in
+$0<|z|<1$. If $Z_m$ or $Z_M$ is empty put $H=1$. Otherwise put
+$L=\min_{y\in Z_m}(-\log|y|)$, $U=\max_{y\in Z_M}(-\log|y|)$, fix an
+integer $C_0\ge\max(1,U/L)$, fix a prime $p\mid q$, and let $s$ be the
+least integer with $s\,\nu_p(q)\ge|\nu_p(a/b)|$ for every reduced ratio
+$a/b$ such that $y=t^a$, $y'=t^b$ for some $y,y'\in Z_M$ and some $t$
+in the punctured disc. Put
+\[
+ H=1+s+\max\{k\ge0:(M/m)^k\le C_0(qm)^s\}.
+\]
+Then for every point $x$ and every jet cutoff the left kernel of the
+transport matrix $T_h(x)$ is the same for all $h\ge H$.
+\end{theorem}
+The quantities $L$, $U$, $C_0$ and $s$ are computable: $C_0$ by comparing
+algebraic powers, and $s$ by the finite comparison above. The depth $H$
+depends only on $q$, $m$, $M$ and the zero sets $Z_m,Z_M$, through the
+choices of $C_0$ and $p$. The theorem concerns the transport matrices
+alone and does not use deep independence.
+\begin{proof}
+A zero row stays zero under further transport, so the left kernels
+increase with $h$, and it suffices to show that a row whose image
+first vanishes after step $h+1$ has $h+1\le H$. If $Z_m$ or $Z_M$ is
+empty, the corresponding outermost block of a nonzero finitely
+supported row survives every step, so no nonzero row ever vanishes.
+
+Otherwise take a nonzero row, allowing arbitrary combinations of jet
+orders at each label, and suppose its image first vanishes after step
+$h+1$. At each level $i\le h$ let $l_i,r_i$ be the least and the
+largest value of $-q^i n\log|x|$ over the labels $n$ of its nonzero
+blocks. The extreme outgoing columns $n_{\min}m$ and $n_{\max}M$ each
+have a single source, so at level $h$ both $a_m$ and $a_M$ vanish at
+the corresponding points; thus $l_h\ge L$ and $r_h\le U$. Going
+backwards, a surviving extreme is multiplied by $qm$ or $qM$, while a
+vanishing extreme already satisfies its bound. Hence
+$l_i\ge L/(qm)^{h-i}$ and $r_i\le U$ for all $i\le h$.
+
+Let $j\le h$ be the least level at which $a_M$ vanishes at the point
+$x^{q^jn}$ of the largest active label $n$; it exists because this
+happens at level $h$. The points at levels $j$ and $h$ both lie in
+$Z_M$, and are powers of $x$ with exponents $q^jn$ and $q^hn'$, where
+$n,n'$ are prime to $p$. The $p$-adic valuation of the reduced ratio of
+these exponents is $(j-h)\nu_p(q)$, so $h-j\le s$. Before level $j$ the
+largest label is multiplied by $M$ at each step, so
+$r_0=r_j/(qM)^j$. Therefore
+\[
+ \frac{L}{(qm)^{j+s}}\le l_0\le r_0=\frac{r_j}{(qM)^j}\le\frac{U}{(qM)^j},
+\]
+so $(M/m)^j\le C_0(qm)^s$, and $h+1\le 1+s+j\le H$.
+\end{proof}
+
+After $H$ steps the rank is therefore the transcendence degree, even if
+the terminal coordinates there are dependent: one can advance further,
+to independent coordinates, without changing the left kernel. The
+affine offsets are algebraic, and elimination in the independent
+coordinates gives exactly the affine relations and their polynomial
+consequences.
+
+\paragraph{The rank at successive derivative orders.}
+\phantomsection\label{profiles:smith}
+Fix a point $x$ and a finite set $S$ of labels prime to $q$. For
+$J\ge0$ let $R_J$ be the transcendence degree over $K$ of the numbers
+$(\theta^jF)(x^n)$ with $n\in S$ and $0\le j\le J$, and put $R_{-1}=0$.
+By deep independence for all orders there is a depth $h$ at which the terminal
+coordinates are independent for every jet cutoff; fix one. Let $M(u)$
+be the transport matrix $T_h$ of values at the point $x\exp u$,
+restricted to the rows in $S$ and to the terminal labels reached from
+$S$. Its entries are series in $K[[u]]$. Let $u^{e_1},\ldots,u^{e_r}$
+be the nonzero invariant factors of $M(u)$ over this discrete valuation
+ring, up to units. Then for every $J\ge0$
+\begin{equation}\label{profiles:smithformula}
+ R_J=\sum_{i=1}^r\max(0,J+1-e_i),\qquad
+ R_J-R_{J-1}=\#\{i:e_i\le J\}.
+\end{equation}
+In particular the exponents $e_i$ do not depend on $h$.
+Indeed, reduce a Smith decomposition modulo $u^{J+1}$. Its two
+changes of basis remain invertible, and multiplication by $u^e$ on
+the truncated ring has $K$-rank $\max(0,J+1-e)$. This is precisely
+the linear part of the transport of the jets, up to transposition
+and invertible rescaling. Affine elimination gives the formula.
+The formula requires all orders from $0$ to $J$ at each label of $S$.
+For a list missing intermediate orders the changes of basis need
+not preserve the selected rows.
+
+The calculation applies to values from different levels if each
+is completed through the same order and the terminal jets are
+independent. Apply \eqref{profiles:smithformula} to the rows of
+\eqref{main:two} after transport to a common depth. The last two rows
+of $M$ give a unit minor of size two. The determinant is $-c$,
+and $c'(-1/2)=749/158$. Since $x\ne0$, substitution of $x\exp u$
+preserves the order of this zero. At $-1/2$ the exponents are
+$(0,0,1)$, whereas at $2/3$ they are $(0,0,0)$. Thus
+\[
+\begin{array}{c|rrrr|c}
+ J&0&1&2&3& R_J\\ \hline
+ x=-1/2&2&5&8&11&3J+2\\
+ x= 2/3&3&6&9&12&3J+3
+\end{array}
+\]
+At the first point each differentiation recovers the missing
+coordinate of the previous order and leaves one coordinate missing
+at the new highest order.
+
+\subsection{When a single value is algebraic}\label{profiles:onerow}
+
+In one base, Adamczewski and Faverjon describe the linear relations
+among values at algebraic points and give effective procedures for
+them \cite{main:AF17,main:AF18}. Here we treat one equation with several
+bases and a common factor $q$.
+
+Let $H$ be as in Theorem~\ref{profiles:depth}, and let $P_b(z)$ be the
+sum, over the words $d_0\cdots d_{H-1}$ of length $H$ with product of
+letters $b$, of
+\[
+ \prod_{i=0}^{H-1}a_{d_i}(z^{q^i d_0\cdots d_{i-1}}).
+\]
+The word with all letters equal to $m$ is the only one with product
+$m^H$, so $P_{m^H}\ne0$ and $g_H=\gcd_b P_b$ is nonzero.
+\begin{theorem}[A criterion for algebraic values]\label{profiles:direct}
+At a point $x$ the value $F(x)$ is algebraic exactly when $g_H(x)=0$, and
+then it equals the finite transported input. More precisely,
+put $e=e(x)=\operatorname{ord}_x g_H$. The numbers
+$(\theta^j F)(x)$ for $0\le j<e$ are algebraic, and the family
+$\big((\theta^j F)(x)\big)_{j\ge e}$ is algebraically independent over $K$.
+\end{theorem}
+\begin{proof}
+Use as terminal coordinate the coefficient of $u^i$ in
+$F((x\exp u)^{q^H b})$. In a row of order $j$ its multiplier is
+$[u^{j-i}]P_b(x\exp u)$, taken as zero for $i>j$; this change
+preserves order since $x\ne0$. Thus the first $e$ rows vanish, and a
+column series of order $e$ provides a triangular minor of rank $J+1-e$
+for $J\ge e$. By Theorem~\ref{profiles:depth} the left kernel, and
+hence $e$, does not change under further transport.
+\end{proof}
+
+\paragraph{A recursive bound.} Let $P^{+}_b$ be defined as $P_b$, with
+words of length $H+1$. Prefixing each word by its first letter gives
+\[
+ P^{+}_b(z)=\sum_{d\in\mathcal A,\ d\mid b}a_d(z)\,P_{b/d}(z^{qd}),
+\]
+with $P_{b/d}=0$ when no word of length $H$ has product $b/d$. The
+substitution $z\mapsto z^{qd}$ preserves local orders at nonzero
+points, and $\min_b\ord_xP^{+}_b=e(x)$ by the last step of the proof.
+Hence, with order infinity for the zero polynomial,
+\[
+ e(x)\ge\min_{d\in\mathcal A}\{\operatorname{ord}_x a_d+e(x^{qd})\}.
+\]
+
+\subsection{The loss across all labels}\label{profiles:losssec}
+
+\begin{corollary}[Total loss of rank]\label{profiles:loss}
+Let $\mathcal V$ be the vertex letters of the nonzero weights.
+At a fixed point $x$, any finite list $u$ of distinct labelled
+observations $(\theta^jF)(x^n)$, $j\ge0$, $(n,q)=1$, satisfies
+\[
+ |u|-\trdeg_K K(u)\le
+ L(x):=\sum_{i\ge0}\min_{d\in\mathcal V}
+         \sum_{\substack{n\ge1\\(n,q)=1}}\ord_{x^{q^i n}} a_d
+ \le\min_{d\in\mathcal V}\deg a_d .
+\]
+Deleting at most $L(x)$ observations makes the entire countable
+family independent. In particular a vertex weight without zeros
+in the punctured disc gives independence at every point.
+\end{corollary}
+\begin{proof}
+Complete all orders through a common cutoff $J$ at the selected
+labels. This cannot decrease the defect. At step $i$ merge equal
+labels, choose a minimizing vertex $d$ and retain all jet columns
+with labels $nd$ for reached rows $n$. Order rows and corresponding
+columns by decreasing $\lambda(n)$ as in the proof of the \MainThm{}
+(Section~\ref{core:proofsec}).
+An off-diagonal entry in column $nd$ comes from a strictly earlier
+row. The diagonal block, up to transpose, is multiplication modulo
+$u^{J+1}$ by $a_d((x\exp u)^{q^i n})$, with $u$ a local variable.
+Its defect is $\min(J+1,\ord_{x^{q^i n}}a_d)$ since the substitution
+is unramified. Choosing a maximal nonsingular minor in each diagonal
+block bounds the loss by the sum of these defects. Restoring columns
+only increases rank.
+
+Kernel dimensions add as upper bounds under composition, if each
+step is restricted to the labels reached by the preceding ones. Transport
+to a level of independence and apply affine elimination. For a fixed
+vertex the exponents $q^i n$ never repeat, and neither do the powers
+of $x$, giving the degree bound. Finally enumerate the family and keep
+each observation transcendental over the field generated by its
+retained predecessors over $K$. Each finite prefix rejects at most
+$L(x)$ observations.
+\end{proof}
+
+\begin{corollary}[A test on two zero sets]\label{profiles:test}
+In the setting of this section suppose $\mathcal A=\{1,\ell\}\cup I$, where
+$\ell$ is a prime not dividing $q$ and each $d\in I$ is greater than
+one and prime to $q\ell$. Write $A=a_1$, $B=a_\ell$ with $AB\ne0$.
+The complete family of labelled argument derivatives is independent
+at every point if there is no pair
+\[
+ A(\beta)=B(\beta^{\ell^k})=0,\qquad
+ 0<|\beta|<1,\quad k\ge0 .
+\]
+When $I$ is empty this condition is also necessary.
+The test is finite. For each candidate $\beta$ iterate until the
+modulus falls below that of every nonzero root of $B$ in the disc.
+If $A$ or $B$ has no zero in $0<|z|<1$, the condition holds.
+\end{corollary}
+\begin{proof}
+At any level with point $y$, suppose a nonzero combination of
+one-step value rows vanishes. Write the active labels as $u\ell^i$
+with $\ell\nmid u$. Take the smallest active $u$. No extra letter
+can contribute to a column with this part, since it increases the
+part prime to $\ell$. If $i_0,i_1$ are the extreme active indices
+on the selected chain, the two outside columns force the forbidden
+pair with $\beta=y^{u\ell^{i_0}}$ and $k=i_1-i_0$. Full row rank
+passes to every complete jet block by triangularity in the order.
+Compose to a depth of independence. Conversely, for two branches,
+a forbidden pair at $\beta$ leaves the $k+1$ rows with labels
+$1,\ell,\ldots,\ell^k$ supported on at most $k$ columns. Their
+offsets are algebraic, giving a dependence even for $k=0$.
+\end{proof}
+
+For instance take $q=2$, $\ell=3$, $g=\Theta_{0,1}$, $A=(1-z)(1-3z)$,
+$B=1-3^t z$ with integral $t\ge1$ and no extra branches.
+The residual tests are those of Corollary~\ref{ex:universal}
+with $D_c=1$, $v=1$ and $w=0$, so the \MainThm{} supplies deep
+independence. At $1/3$ the short weight vanishes at label $1$.
+Since $B(3^{-n})=1-3^{t-n}$ and the initial labels are odd,
+the long weight is a pivot at level zero exactly when $t$ is even.
+For independence at every point the preceding test gives a different
+condition. The only candidate is $\beta=1/3$, so independence holds
+everywhere exactly when $t$ is not a power of three, counting $1$.
+For $t=3$ adding
+$3F(z^{10})$ restores independence at every point by
+the \MainThm{}, since the letter $5$ has constant nonzero weight.
+The same is true with the further term $3(1-3z)F(z^{14})$.
+At $1/3$ the least and greatest letters vanish at label $1$ and
+the long letter at label $3$. The vertex $5$ exposed by $\nu_5$
+still works at every level, including for the parameter jets.
+
+\subsection{The exceptional points for the whole family}
+
+The zeros of $g_H$ describe the points where one value is algebraic.
+The exceptional set for all labels can be infinite. It too has a
+finite description.
+
+\begin{proposition}[Exceptional points for all labels]\label{profiles:centres}
+There is a computable finite
+set $\mathcal E$ of points such that the family
+$\{F(x^n):n\ge1,\ (n,q)=1\}$, indexed by $n$, is algebraically
+dependent over $K$ exactly when
+\[
+             x^h\in\mathcal E\quad\text{for some } h\ge1,\ (h,q)=1 .
+\]
+The same set works for the family of all labelled argument derivatives
+$(\theta^jF)(x^n)$, $j\ge0$, $n\ge1$, $(n,q)=1$. For the first
+assertion, deep independence for values suffices.
+\end{proposition}
+\begin{proof}
+By Theorem~\ref{profiles:depth} it suffices to find a dependence of
+finitely many rows of $T_H(x)$. For jets the constant coefficient
+matrix occurs on each diagonal block, so full row rank for values
+implies full row rank at every complete jet cutoff.
+
+Write $b_-=m^H$, $b_+=M^H$ and retain the indices $b$ with $P_b\ne0$.
+Row $n$ has coefficient $P_b(x^n)$ in column $nb$.
+In a nonzero row relation let $n_0,n_1$ be the smallest and largest
+active labels. The extreme columns give
+$P_{b_-}(x^{n_0})=P_{b_+}(x^{n_1})=0$. Hence $n_1/n_0$ is bounded by a
+computable constant $C_0$ by the finite comparison in
+Section~\ref{profiles:transsec} applied to the two finite root sets.
+If no ratio is possible, take $\mathcal E$ empty.
+
+For an active $n$ either $P_{b_-}(x^n)=0$ or column $nb_-$ must receive
+another contribution from a smaller active label $nb_-/b$, $b>b_-$.
+Iterate this descent. Each step decreases the label by a factor at
+least $(b_-+1)/b_-$, so there are at most
+$\lfloor\log C_0/\log(1+1/b_-)\rfloor$ steps. The terminal label $n'$
+has $P_{b_-}(x^{n'})=0$. Apply the same finite comparison to the two
+roots $x^{n'}$ and $x^{n_0}$. Multiplying the resulting ratios by
+the possible products of $b/b_-$ gives a finite list containing
+every $n/n_0$.
+
+Let $D_0$ be the least common multiple of the denominators of these
+ratios and $h$ the gcd of the active labels. Then $n_0$ divides
+every $D_0n$, whence $n_0/h\le D_0$. Divide the labels and columns
+by $h$ and put $y=x^h$. This gives the same relation at $y$, with
+labels at most $C_0D_0$. Conversely multiplication of the labels by
+any $h$ prime to $q$ transports such a relation back to $x$.
+
+It thus suffices to enumerate points $y$ with $P_{b_-}(y^a)=0$ for some
+$1\le a\le D_0$ and keep those for which the rows of $T_H(y)$ with
+labels at most $C_0D_0$ prime to $q$ are dependent.
+\end{proof}
+
+The resulting set of exceptional points is locally finite in the
+disc, since $|x|\le r<1$ and $x^h=y$ imply $|y|\le r^h$.
+Conversely, dependence of a list need not give an algebraic
+coordinate. In Example~\ref{ex:paths} both values are
+transcendental and are affine functions of the same value at $\alpha^6$.

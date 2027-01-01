@@ -1,0 +1,722 @@
+\section{Introduction}\label{opening}
+Each ordering of $a$ squarings and $c$ cubings gives the same
+exponent $2^a3^c$. Counting these orderings gives the series
+\begin{equation}\label{pas}
+ G(z)=\sum_{a,c\ge0}\binom{a+c}{a}z^{2^a3^c},
+ \qquad G(z)-G(z^2)-G(z^3)=z.
+\end{equation}
+At an algebraic point $\alpha$ with $0<|\alpha|<1$, this is one
+relation among three values. Does every algebraic relation among
+them follow from this one?
+
+For linear equations in a single substitution $z\mapsto z^q$, the
+lifting theorems of Philippon \cite{P} and of Adamczewski and Faverjon
+\cite{AF17} show that every algebraic relation among values at a
+regular algebraic point is the specialization of a relation among the
+functions; see \cite{Mahler,NLNM,Ad19} for Mahler's method. In \eqref{pas} two
+multiplicatively independent substitutions occur in the same
+equation, and $G$ satisfies no linear Mahler equation in any single
+base (Remark~\ref{one}). The answer is yes by Theorem~A(1).
+
+Let $K=\overline{\Q}\subset\C$ and put $V_d f(z)=f(z^d)$.
+Given a finite set $S$ of primes, consider the equation
+\[
+ P((V_p)_{p\in S})f=R(z),\qquad
+ 0\ne P\in K[X_p:p\in S],\qquad R\in K(z).
+\]
+We assume that $R(0)=0$ and that every finite pole of $R$ is a root
+of unity. We consider normalized solutions $f\in zK[[z]]$, so
+$f(0)=0$. Every such series converges in the open unit disc.
+Let $\mathcal F$ be the family of these solutions as $S$, $P$ and $R$ vary. Write $[f]$
+for the class of $f$ in the $K$-vector space $K((z))/K(z)$.
+
+\paragraph{Functional rank.}
+For every finite list in $\mathcal F$ we prove, without further
+hypotheses (Theorem~\ref{main}(a)), that
+\[
+ \tr_{K(z)}K(z)(f_1,\ldots,f_t)
+ =\dim_K\operatorname{span}_K\{[f_1],\ldots,[f_t]\}.
+\]
+We call the right-hand side the \emph{rank} of the list.
+Section~\ref{operatorspace} computes it by linear algebra.
+The calculation uses a representation of each solution as a sum of
+dilates of rational functions, indexed by integers with prime factors
+in a fixed finite set.
+
+For example, write $X,Y$ for the squaring and cubing operators.
+For the three functions in \eqref{pas} the calculation amounts to
+reducing the numerators
+\[
+  1,\ X,\ Y\qquad\text{modulo } 1-X-Y.
+\]
+Substitution of $Y=1-X$ leaves $1,X,1-X$. Their span has dimension
+two, and any two of them form a basis.
+The question about the three values is therefore a special case
+of the following conjecture.
+
+\begin{conjC}[Rank preservation]\phantomsection\label{conjC}
+Let $f_1,\ldots,f_t\in\mathcal F$ and let $\alpha\in K$ with
+$0<|\alpha|<1$. Then, in the given complex embedding,
+\[
+ \tr_K K\big(f_1(\alpha),\ldots,f_t(\alpha)\big)
+ =\dim_K\operatorname{span}_K\{[f_1],\ldots,[f_t]\}.
+\]
+\end{conjC}
+The inequality $\le$ always holds. Indeed, a linear
+dependence of classes gives an identity $\sum c_i f_i=r(z)$ for a
+rational function $r$ regular at $\alpha$. It remains to show that the
+values of a basis of classes are algebraically independent. This also
+determines the entire ideal of relations, by Lemma~\ref{affine}.
+
+A place $v$ of $\Q(\alpha)$ is \emph{contracting} if $|\alpha|_v<1$.
+At each such place fix an embedding of $K$ extending the chosen
+embedding of $\Q(\alpha)$ into a completed algebraic closure.
+
+\paragraph{Choosing a place and prescribing one.}
+For each nonzero algebraic $\alpha$ admitting a contracting place, we
+can choose one such place where the rank formula holds for \emph{every}
+finite list, even as the prime set varies (Theorem~\ref{main}(c)
+and Corollary~\ref{singleorbit}). The choice precedes the list.
+Can we prescribe the place? Conjecture~C asks this for the given
+complex embedding. It is equivalent to lifting relations after
+adjoining dilates (Proposition~\ref{equivCL}). The next theorem gives
+three sufficient conditions, on the operators, the point and the
+right-hand sides, respectively.
+
+To state the first condition, write $X^a=\prod_pX_p^{a_p}$ for $a\in\N^S$.
+This monomial acts as $V_{s(a)}$ with $s(a)=\prod_pp^{a_p}$, so $a$ is
+the vector of prime exponents of the substitution $z\mapsto z^{s(a)}$.
+For $0\ne P\in K[X_p:p\in S]$ let $\operatorname{supp}P\subset\N^S$ be
+the set of exponents of its monomials, and let
+\[
+ L(P)=\operatorname{span}_\Q\{a-b:\ a,b\in\operatorname{supp}P\}
+ \subset\Q^S
+\]
+be the space of its exponent differences.
+
+\pdfbookmark[2]{Theorem A. Rank preservation at algebraic points}{resultA}
+\phantomsection\label{toc:rank}\begin{introthm}[Rank preservation at algebraic points]
+Let $f_1,\ldots,f_t\in\mathcal F$ satisfy $P_i((V_p)_{p\in S_i})f_i=R_i$
+as above and let $\alpha\in K$ with $0<|\alpha|<1$ in the given complex
+embedding. Suppose that at least one of the following conditions holds.
+\begin{enumerate}
+\renewcommand{\labelenumi}{\textup{(\arabic{enumi})}}
+\item \emph{Two exponent directions.} In $\Q^S$ with
+$S=S_1\cup\cdots\cup S_t$,
+\[
+ \dim_\Q\big(L(P_1)+\cdots+L(P_t)\big)\le2 .
+\]
+\item \emph{Pisot--Salem condition.} For some integer $e\ge1$, $\alpha^{-e}$ is an algebraic integer
+and each of its conjugates other than $\alpha^{-e}$ and
+$\overline{\alpha}^{-e}$ has modulus at most one.
+\item \emph{Polynomial right-hand sides.} Every right-hand side $R_i$ is a polynomial.
+\end{enumerate}
+Then, in the given complex embedding,
+\[
+ \begin{aligned}
+ \tr_K K\big(f_1(\alpha),\ldots,f_t(\alpha)\big)
+ &=\tr_{K(z)}K(z)(f_1,\ldots,f_t)\\
+ &=\dim_K\operatorname{span}_K\{[f_1],\ldots,[f_t]\}.
+ \end{aligned}
+\]
+The ideal of relations over $K$ among these values is generated by
+the specializations of $\sum_i c_i f_i=r(z)$ with $c_i\in K$ and
+$r\in K(z)$.
+Under \textup{(1)} or \textup{(3)} the same conclusions hold, more
+generally, with $\alpha$ replaced by any nonzero $\beta\in K$ and the
+complex embedding by any contracting place $v$ of $\Q(\beta)$, the
+values being taken in the embedding of $K$ fixed at $v$. No condition on
+$\beta$ in the complex embedding is needed.
+\end{introthm}
+The last assertion follows from Proposition~\ref{diffspan} with
+Corollary~\ref{twodirections}, and from Corollary~\ref{sp:finite}.
+Condition~(2), denoted by \eqref{mark}, includes $1/b$ for integers
+$b\ge2$, $1/\sqrt2$ and reciprocals of Pisot and Salem numbers.
+Theorem~\ref{thin} below contains the qualitative conclusions of
+case~(1) and extends them to supports in any number of directions,
+under a condition on the limiting support at a single prime.
+
+\paragraph{Two exponent directions.}
+Condition~(1) counts directions. It holds when the $P_i$
+together involve at most two primes, and also when all $P_i$ are
+polynomials in $V_b$ and $V_{b'}$ for integers $b,b'\ge2$, which may
+share prime factors. For instance $1-V_2-V_{15}$ involves three primes,
+but its exponent differences are spanned by $(1,0,0)$ and $(0,1,1)$.
+The differences are taken within each equation, so multiplying an
+equation by a monomial changes nothing: for $X_7(1-X_2-X_3)$ the
+exponents span three dimensions and the differences span two.
+
+The given equations enter only through the normal form of
+Section~\ref{normal}. Let $\Delta$ be the least common multiple of the
+reduced denominators of all entries of the symbols of the list,
+normalized by $\Delta(0)=1$. The symbol of $f_i$ is the vector of
+rational functions in the $X_p$ that produces $f_i$ from the seeds
+defined below (Section~\ref{operatorspace}). The support of $\Delta$
+lies in $L(P_1)+\cdots+L(P_t)$ (Proposition~\ref{diffspan}), and the
+conclusions of Theorem~A(1) hold at every contracting place whenever
+the support of $\Delta$ spans at most two dimensions
+(Corollary~\ref{twodirections}). This condition depends only on the
+span of the classes. It holds exactly when a single nonzero operator
+$Q(V_b,V_{b'})$, in two integer bases, takes every $f_i$ to a rational
+function (Proposition~\ref{twoforms}). Remark~\ref{twobases} compares
+this with two separate Mahler equations in multiplicatively
+independent bases, which force rationality
+\cite{AB}. For a single function the dimension
+of the span of $\operatorname{supp}\Delta$ is also the least
+multiplicative rank of a monoid on which its dilates are algebraically
+dependent (Proposition~\ref{orbitcriterion}).
+
+\paragraph{The opening example.}
+Evaluating \eqref{pas} at $\alpha$ gives
+\[
+ \begin{pmatrix}G(\alpha)\\G(\alpha^2)\\G(\alpha^3)\end{pmatrix}
+ =
+ \begin{pmatrix}0\\0\\-\alpha\end{pmatrix}
+ +\begin{pmatrix}1&0\\0&1\\1&-1\end{pmatrix}
+ \begin{pmatrix}G(\alpha)\\G(\alpha^2)\end{pmatrix}.
+\]
+Theorem~A(1) and the rank calculation above give
+independence of the two coordinates on the right.
+Every two rows of the matrix are independent. Thus any two of the
+three values are algebraically independent, even at $\alpha=2/3$,
+and the displayed equation accounts for every relation among the three.
+Theorem~\ref{localbound} gives the same conclusion in the $2$-adic
+completion at both $2/3$ and $2$.
+
+\par\smallskip\noindent
+\begin{minipage}[c]{.76\linewidth}
+For $G$ on a rectangle of iterates, the last row and column form a
+transcendence basis. The equation determines every other entry
+from its neighbours to the right and below. The nine filled
+points give this basis for a $5\times5$ grid.
+On a $10\times10$ grid of arguments $\alpha^{2^i3^j}$ the rank is
+$19$. Including the first two derivatives at each argument gives
+$300$ numbers of transcendence degree $57$ (Corollary~\ref{rectangle}).
+\end{minipage}\hfill
+\begin{minipage}[c]{.22\linewidth}
+\centering
+\begin{tikzpicture}[x=4.5mm,y=-4.5mm]
+ \draw[step=1,black!26,thin] (0,0) grid (4,4);
+ \foreach \i in {0,...,3} {
+  \foreach \j in {0,...,3} \draw[fill=white] (\i,\j) circle (1.7pt);
+  \fill (\i,4) circle (2.15pt);
+  \fill (4,\i) circle (2.15pt);
+ }
+ \fill (4,4) circle (2.15pt);
+ \draw[ink,semithick,->] (1.14,1)--(1.86,1);
+ \draw[ink,semithick,->] (1,1.14)--(1,1.86);
+\end{tikzpicture}
+\end{minipage}\par
+
+\paragraph{Geometry of the support.}
+Part~I also proves rank preservation at every contracting place under
+conditions on the dilations that occur, in any number of directions.
+A \emph{seed} is one of the rational functions that are dilated:
+$\iota(z)=z$, or $\Theta_{k,\chi}(z)=\sum_{t\ge1}t^k\chi(t)z^t$, the
+kernel of a twisted Lambert series, where $k\ge0$ is an integer and
+$\chi$ a primitive Dirichlet character. The \emph{support} of a list is the
+set of dilations $s$ that carry a nonzero coefficient in its symbols,
+before the seeds are expanded (Section~\ref{operatorspace}). For each supported $s>1$, record its logarithmic
+prime proportions
+\[
+ x(s)=\Big(\frac{\nu_\ell(s)\log\ell}{\log s}\Big)_{\ell\in S},
+\]
+a point of the standard simplex. The limit points of $x(s)$ as
+$s\to\infty$ in the support form the \emph{limiting support}
+$\Lambda$, and $\Lambda\cap\{x_p=0\}$ is its \emph{trace} at a prime
+$p$. Both depend only on the span of the classes of the list
+(Lemma~\ref{thininv}). Theorem~\ref{paircones} applies when $\Lambda$ is
+covered by regions $\{x\ge b_i\}$ of total cost
+$\sum_i(1-\|b_i\|_1)<1$. Theorem~\ref{face} fixes two primes $p,q$.
+Each supported $s$ must have bounded cofactor outside $\{p,q\}$,
+satisfy $\nu_p(s)\log p\ge c\log s-C$ for fixed $c>0,C\ge1$, or
+be a bounded integer multiple of a power of one of finitely many bases.
+The following theorem asks for a condition at a single prime.
+
+\begin{thinintro}[Finite trace of the limiting support]
+Let $f_1,\ldots,f_t\in\mathcal F$, and suppose that the trace of their
+limiting support at some prime is finite. Then the conclusions of
+Theorem~A hold for every nonzero algebraic $\alpha$ at every
+contracting place.
+\end{thinintro}
+
+Fix a contracting place $v$ and write $y$ for the list of values at $v$. For polynomials $R$ of
+bounded degree with coefficients in a fixed number field,
+Theorem~\ref{thin} also gives
+$|R(y)|_v\ge\exp(-C(1+h))$ outside the ideal of relations,
+where $h$ is the absolute logarithmic affine height of the
+coefficient vector.
+The linear bound uses Evertse's consequence of the subspace theorem
+(Lemma~\ref{ev}) and gives no effective constant. Without that lemma the
+theorem gives $|R(y)|_v\ge\exp(-C_\eps(1+h)^{1+\eps})$.
+Proposition~\ref{thintest} characterizes finiteness of the trace at
+$p\in S$ in terms of supported exponents. A sufficient condition is that
+each reduced denominator restrict at $X_p=0$ to a polynomial in one
+monomial, which may depend on the entry.
+
+The proof requires no separate rate of approach to the trace.
+Each list covered by Theorem~\ref{face} or
+Corollary~\ref{twodirections} has finite trace at some prime, so
+Theorem~\ref{thin} contains their qualitative conclusions. It does not
+contain Theorem~\ref{paircones}, and one prime must serve for the
+whole list (Remark~\ref{thinscope}). The bases $6$, $10$ and $15$ give
+an example covered by Theorem~\ref{thin} and by none of the other
+support criteria. Their exponent vectors $(1,1,0)$, $(1,0,1)$ and $(0,1,1)$
+are independent, so neither Theorem~A(1) nor
+Corollary~\ref{twodirections} applies, and no prime divides all three.
+Their limiting support is the triangle with vertices
+$x(6)$, $x(10)$ and $x(15)$, which regions $\{x\ge b_i\}$ of total cost
+less than one do not cover. But $x_2$
+vanishes on this triangle only at $x(15)$. Thus, if $F_{6,10,15}(0)=0$ and
+\[
+ F_{6,10,15}(z)=\frac z{1-z}+F_{6,10,15}(z^6)+F_{6,10,15}(z^{10})+F_{6,10,15}(z^{15}),
+\]
+then for every nonzero algebraic $\alpha$, at every contracting place,
+the values $F_{6,10,15}(\alpha^n)$ with $1\le n\le100$ have transcendence
+degree $94=100-\lfloor100/15\rfloor$ (Corollaries~\ref{steps}
+and~\ref{firstpowers}).
+
+The geometry alone does not determine the scope of our results.
+For $(1-V_2-V_3-V_5)F=\Theta$ with either $\Theta=z$ or
+$\Theta=z/(1-z)$, the limiting support is the whole simplex.
+Theorem~A(3) applies to the first input. With the second, even
+transcendence of $F(2/3)$ in the real embedding remains open
+(Section~\ref{opencases}). Theorem~B below covers a different
+full simplex example, with weight $\nu_2\nu_3\nu_5$.
+
+\input{supports}
+
+\paragraph{Methods.}
+The proofs differ in how they use a prescribed evaluation. In Parts~I
+and~III a gap separates the first nonzero Taylor coefficient from the
+tail, except in Section~\ref{thinsec}, where the gap follows the first
+packet with nonzero weighted sum.
+Part~II forces an algebraic partial sum to vanish simultaneously at
+the contracting places. Part~IV uses zeros at preimages of $\alpha$.
+The table lists the principal outside results used in the written
+proofs. The formal proofs are discussed in the note preceding the
+references.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.20\linewidth}p{.53\linewidth}>{\raggedright\arraybackslash}p{.20\linewidth}@{}}
+\toprule
+Result & Argument & External input\\
+\midrule
+Theorem~\ref{main}(a) & Order of contact for a fixed list
+(\S\ref{ordersec}) & ---\\
+Theorem A(1), Corollary~\ref{twodirections} & Separation for two
+coprime bases, or a common prime, and exponent differences
+(\S\S\ref{pointsec}--\ref{localpart}) & ---\\
+Theorem A(2), Theorem~\ref{main}(b), Corollary~\ref{markedbound} & Degree descent over all
+contracting places, then rotation and conjugation
+(\S\S\ref{bandsec}--\ref{proof}) & Evertse \cite{Ev}\\
+Theorem A(3) & Sections modulo an integer and contact in finite
+characteristic (\S\ref{sparsesec}) & Matveev \cite{mat}\\
+Theorem B & A common auxiliary function at preimages and Jensen's
+formula (\S\ref{valpart}) & ---\\
+\midrule
+Theorem~\ref{face} & A pair of primes with additional directions
+(\S\ref{phasepart}) & ---\\
+Theorem~\ref{paircones} & Covering the support by regions of prime exponents
+(\S\ref{pointsec}) & Evertse \cite{Ev}\\
+Theorem~\ref{localbound} & Either of the two preceding criteria
+(\S\ref{localpart}) & as for the criterion\\
+Theorem~\ref{thin} & Phases on packets of shifts under a finite trace
+(\S\ref{thinsec}) & Evertse \cite{Ev}, for the linear bound only\\
+Theorem~\ref{main}(c), Corollary~\ref{singleorbit} (existence)
+& Degree descent over the contracting places
+(\S\S\ref{bandsec}--\ref{proof}, \ref{question}) & Evertse \cite{Ev}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Two ways to count a dilation}
+
+For a set $S$ of primes let $M_S$ consist of the positive integers
+all of whose prime divisors lie in $S$. In particular $1\in M_S$.
+
+\paragraph{Ordered factorizations.}\phantomsection\label{orderedfact}
+For finite nonempty $S$, count each ordered factorization of $d\in M_S$
+into primes of $S$, including the empty factorization of $1$. The
+generating series $G_S$ of these counts can be computed by separating
+the first factor. This gives
+\[
+  G_S(z)=z+\sum_{p\in S}G_S(z^p),\qquad G_S(0)=0.
+\]
+Thus $G_{\{2,3\}}=G$. For distinct nonempty finite prime sets $S_1,\ldots,S_t$, the values $G_{S_i}(\alpha)$ are algebraically
+independent at any contracting place of any nonzero algebraic $\alpha$.
+Indeed, in the notation of Section~\ref{operatorspace}, these series
+have seed $z$ and symbols $1/(1-\sum_{p\in S_i}X_p)$. The denominators
+are distinct linear polynomials with constant term one, hence pairwise
+coprime. Lemma~\ref{privfactors} gives independent classes and
+Theorem~A(3) gives the assertion. For $|S_i|\ge3$ the limiting support
+of $G_{S_i}$ is the whole simplex, so none of the support criteria
+above applies; the proof of Theorem~A(3) uses the seed $z$ instead.
+
+\paragraph{Divisors.}
+Now count each $d\in M_S$ just once and include all its multiples. Put
+\[
+ T_S(z)=\sum_{d\in M_S}\frac{z^d}{1-z^d}
+       =\sum_{n\ge1}\left(\prod_{\substack{p\mid n\\p\in S}}
+                       (1+\nu_p(n))\right)z^n ,
+\]
+where $\nu_p(n)$ is the exponent of $p$ in $n$. The product counts
+the divisors of $n$ in $M_S$. For finite $S$ one obtains
+$\prod_{p\in S}(1-V_p)T_S=z/(1-z)$ by removing multiples of one prime
+at a time. For $S=\{2,3\}$ this reads
+\[
+ T_{\{2,3\}}(z)-T_{\{2,3\}}(z^2)-T_{\{2,3\}}(z^3)
+                    +T_{\{2,3\}}(z^6)=\frac z{1-z}.
+\]
+The term at $z^6$ restores the multiples removed twice. It is the
+only term in this operator that has no counterpart in \eqref{pas}.
+
+Passing from $G_S$ to $T_S$ replaces the seed $z$ by $z/(1-z)$ and
+the operator $1-\sum_pV_p$ by $\prod_p(1-V_p)$. These two changes can be
+made separately. With three primes, keeping the operator of $G_S$ but
+taking the seed $z/(1-z)$ leads to the first open case of
+Section~\ref{opencases}.
+
+\paragraph{The numerator also matters.}
+Write $X,Y$ for the variables corresponding to $V_2,V_3$.
+The same denominator $(1-X)(1-Y)$ gives
+\[
+  \frac{1}{(1-X)(1-Y)},\qquad
+  \frac{2-X-Y}{(1-X)(1-Y)}=\frac1{1-X}+\frac1{1-Y}.
+\]
+The support of the first fraction fills a quadrant. The second
+has support on its axes. Applied to $z/(1-z)$, they give
+$T_{\{2,3\}}$ and $T_{\{2\}}+T_{\{3\}}$, respectively.
+
+\subsection{Polynomial weights on valuations}
+To generalize $T_S$, put $\nu(n)=(\nu_p(n))_{p\in S}$ and consider
+\begin{equation}\tag{W}\label{valform}
+ a(n)=A_{n\bmod M,\,\nu(n)\bmod b}(\nu(n)),\qquad
+ f_a(z)=\sum_{n\ge1}a(n)z^n ,
+\end{equation}
+where $M,b\ge1$ and the $A_{r,\tau}$ are polynomials over $K$ of
+degree at most $D$. Periods can be made common in any finite list.
+
+\pdfbookmark[2]{Theorem B. Rank for valuation weights}{resultB}
+\phantomsection\label{valrank}
+\begin{valtheorem}[Rank for valuation weights]
+Let $a_1,\ldots,a_t$ be weights \eqref{valform} on a finite prime set $S$.
+Write $[a]$ for the class modulo periodic sequences. For $\alpha\in K$
+with $0<|\alpha|<1$ in the given complex embedding,
+\[
+ \tr_K K\big(f_{a_i}(\alpha):i\le t\big)
+ =\tr_{\C(z)}\C(z)\big(f_{a_i}:i\le t\big)
+ =\dim_K\langle[a_i]:i\le t\rangle .
+\]
+The ideal of relations among the values is generated over $K$ by
+$\sum_i c_i Z_i-f_a(\alpha)$ for $c_i\in K$ with
+$a=\sum_i c_i a_i$ periodic.
+\end{valtheorem}
+
+The value and ideal assertions extend to every contracting finite place
+of every nonzero algebraic point (Corollary~\ref{valfinite}).
+The middle term may equally be taken over $K(z)$, as in Theorem~A.
+The transcendence degree over $K(z)$ is at least that over $\C(z)$,
+and it is at most the class rank, since a periodic weight with values
+in $K$ gives a rational function over $K$.
+
+With $M=b=1$ the only periodic weights are constants
+(Lemma~\ref{valperiod}). For $P\in K[x_p:p\in S]$ put
+\[
+  \Phi_P(z)=\sum_{n\ge1}P\big((\nu_p(n))_{p\in S}\big)z^n.
+\]
+\begin{cor}[Weighted valuations]\label{valuation}
+For every finite list $P_1,\ldots,P_t$ and every $\alpha\in K$ with
+$0<|\alpha|<1$ in the given complex embedding,
+\[
+ \tr_K K\big(\Phi_{P_1}(\alpha),\ldots,\Phi_{P_t}(\alpha)\big)
+   =\dim_K\langle 1,P_1,\ldots,P_t\rangle-1 .
+\]
+In particular the values for distinct nonconstant monomials in prime
+exponents are jointly algebraically independent.
+\end{cor}
+
+The assertion extends to the family of all nonconstant monomials
+in all primes, since each relation uses only finitely many of them.
+For a single base $q$, the series $\sum_n\nu_q(n)z^n$ is shown in
+\cite{CPZ} to be non-holonomic, and its values at certain rational
+points to be transcendental, by Roth's theorem. As the series satisfies
+$f(z)=f(z^q)+z^q/(1-z^q)$, Mahler's method~\cite{Mahler} gives
+transcendence at every algebraic $\alpha$ with $0<|\alpha|<1$; for
+prime $q$ this is also a case of Corollary~\ref{valuation}.
+We record the consequence for Lambert series.
+\begin{cor}[Lambert sums with restricted prime factors]\label{smoothlambert}
+For fixed algebraic $\alpha$ with $0<|\alpha|<1$, the values
+$T_S(\alpha)$, indexed by all nonempty finite sets of primes $S$,
+are algebraically independent over $K$. In particular this holds
+for the sums $\sum_{d\in M_S}1/(2^d-1)$.
+\end{cor}
+\begin{proof}
+For finitely many distinct sets take their union as the prime set in
+Corollary~\ref{valuation}. In a linear relation among $1$ and the
+polynomials $\prod_{p\in S}(1+x_p)$, take an inclusion-maximal $S$
+with nonzero coefficient. Only this term contributes to
+$\prod_{p\in S}x_p$, a contradiction. Now put $\alpha=1/2$.
+\end{proof}
+These are restrictions of the Erd\H{o}s--Borwein series to integers
+supported on $S$. We draw no conclusion about the transcendence
+of the full sum over all positive integers. For irrationality results
+on the full series see \cite{Erdos48,Borwein92}.
+For comparison, when $b\ge2$ is an integer, Cook's criterion
+\cite[Theorem~A.1]{Cook} gives irrationality of $T_S(1/b)$ since
+$\sum_{d\in M_S}1/d<\infty$. The criterion for signed coefficients in
+the preprint \cite[Theorem~1]{SparseLambert} would give linear
+independence over $\Q$ together with $1$. Indeed, in a nontrivial
+integral combination of the sums choose an inclusion-maximal $S$
+with nonzero coefficient. That coefficient survives at every positive
+power of $\prod_{p\in S}p$. Our proof uses neither criterion.
+
+For one prime the series are $M_p$-functions \cite{AF}. For
+weights each depending on the valuation at one prime, the linear
+disjointness theorem \cite[Theorem~1.1(b)]{Dis} reduces
+Corollary~\ref{valuation} to one prime at a time; the mixed monomials
+are not covered by it. For instance, the Lambert series
+$\sum_{j\ge0}z^{p^j}/(1-z^{p^j})$ studied in \cite{BV} has coefficient
+$1+\nu_p(n)$. A mixed weight such as $\nu_p(n)\nu_q(n)$ multiplies
+two valuations of the same index. Multiplying the two generating
+functions would instead convolve their coefficients.
+Lam \cite{Lam} studies a different one-prime function,
+$\prod_{j\ge1}(1-z^{p^j})^{-1/p^j}$, at multiplicatively
+independent arguments. Here the argument is fixed.
+Part~IV proves Theorem~B also for pairwise coprime bases.
+Corollary~\ref{valrotations} counts the rank after simultaneous
+rotations and dilations for prime valuations.
+
+\paragraph{Three primes at the same point.}
+Consider $\nu_2,\nu_3,\nu_2\nu_3,\nu_5$ and $\nu_2\nu_3\nu_5$ at
+$2/3$. The two-prime face and the additional ray of powers of five
+give independence for the first four by Theorem~\ref{face}. The last
+weight involves every dilation $2^a3^b5^c$ with $a,b,c>0$, and its
+limiting support is the whole triangle, outside every support
+criterion of Part~I. Theorem~\ref{main}(c) gives rank five at the real
+or the $2$-adic place. Corollary~\ref{valuation} gives rank five at the
+real place, and Corollary~\ref{valfinite} at the $2$-adic place.
+Section~\ref{threeprime} contrasts this with a multinomial
+weight on the same prime set.
+
+\paragraph{What the hypotheses measure.}
+We do not know which property of the operators decides Conjecture~C.
+Theorem~A(1) allows any number of primes, and Theorem~\ref{thin} any
+number of exponent directions, whether they are read from the equations
+or from the reduced common denominator (Remark~\ref{fourconditions}).
+For $G_{\{2,3,5\}}$ and for the weight $\nu_2\nu_3\nu_5$ the limiting
+support is the whole simplex, outside every support criterion of
+Part~I, yet Theorems~A(3) and~B give the rank. In Theorem~A(2) the
+condition \eqref{mark} on $\alpha$ replaces any condition on the
+operators, and in Theorem~\ref{main}(c) the place is not prescribed.
+
+\subsection{Related work and open cases}\label{toc:related}
+\paragraph{Relation to Mahler's method.}
+Mahler's iteration \cite{Mahler} uses one transformation, possibly in
+several variables. For early work on transformations in several
+variables see Loxton and van der Poorten \cite{LvdP1,LvdP82}, and see \cite{NLNM,Ad19} for the theory. For a single monomial
+transformation, Nishioka \cite[Theorem~1 and its corollary, pp.~51--52]{N96}
+treats systems with a constant matrix and a rational inhomogeneous term.
+Under her hypotheses on the system and the complex point, linear
+independence modulo rational functions implies algebraic independence
+of the corresponding values. See also \cite{N90c,N94}. Philippon's lifting theorem \cite{P}
+and its homogeneous refinement \cite{AF17} relate functional identities
+to identities at regular points. Adamczewski and Faverjon \cite{AF}
+prove purity for separate systems with pairwise multiplicatively
+independent spectral radii, among other results. Their addendum
+\cite{AFadd} replaces the multiplicative independence of the points in
+\cite[Theorem~1.1(i)]{AF} by pairwise multiplicative independence.
+Nishioka, Tanaka and Tanuma \cite{NTT} give a vanishing theorem
+for polynomials in the setting of Mahler systems. For earlier
+estimates of orders of zeros see Nishioka \cite{N90} and
+T\"opfer \cite{Top}. Theorem~\ref{fixedorder} bounds the order at zero
+of $P(z,\mathbf f(z))$ linearly in the degree of $P$ in $z$, for a fixed
+list $\mathbf f$ of coupled solutions with linearly independent classes
+and a fixed degree in these functions. These solutions need not satisfy a
+linear Mahler equation in any single base (Remark~\ref{one}), and the
+proof in Section~\ref{ordersec} uses rotations by roots of unity of
+prime power order instead of such an equation.
+Brechler \cite{Bre} strengthens lifting for functions in a
+multivariate Mahler system. The linear disjointness theorem of
+\cite{Dis} separates the algebras of values of $M_q$-functions at a
+point for multiplicatively independent $q$. To use such results on
+\eqref{pas} one would first need an appropriate finite system. In fact
+Remark~\ref{one} excludes a linear Mahler equation for $G$ in any
+single integral base.
+
+A series satisfying Mahler equations in two multiplicatively
+independent bases is rational \cite{AB}. Independence for solutions
+of separate difference equations is studied in \cite{ADHW}.
+For consistent systems see \cite{SS}, and for
+differential relations for Mahler systems in one base see \cite{DHR}.
+
+Adamczewski and Faverjon \cite[Theorem~5.1]{Dis} also describe
+relations among values of Fredholm series and their derivatives.
+Two recent preprints allow the radix to vary across a family.
+Salp \cite{Salp} studies sums and products along power orbits with
+terms chosen from finite sets of rational functions. At a fixed complex
+or $p$-adic place, he describes the relations among the values and
+derivatives at regular nonzero algebraic arguments in the open unit
+disc, assuming nonzero product values.
+Larsen \cite{Larsen} treats one Fredholm series per integer base
+$d\ge2$ at a common nonzero algebraic point in the complex disc.
+For nonzero coefficients in a fixed number field for each series,
+of logarithmic height $o(d^h)$ at exponent $d^h$, he obtains algebraic
+independence and a lower bound for nonzero polynomial evaluations
+of bounded degree.
+
+In \eqref{pas} two substitutions occur in the same equation.
+Another example is $f(z)=\sum_{a,b\ge0}z^{2^a3^b}$, for which
+$(1-V_2)(1-V_3)f=z$. The numerator $1$ is not divisible by
+$(1-X_2)(1-X_3)$, so Corollary~\ref{scalar} gives transcendence of
+$f(2/3)$. This answers the preliminary irrationality question in
+\cite[Question~8.2]{Krisman}.
+
+We reserve the term $M_q$-function for a solution of a linear
+Mahler equation in powers of the single operator $V_q$. A polynomial
+in several commuting $V_p$ need not give such a reduction.
+If every symbol of a list is a sum of rational functions of monomials
+$X^a$ with $a$ in finitely many primitive directions, then each function of the
+list is a finite sum of $M_{s(a)}$-functions, and distinct primitive directions
+give pairwise multiplicatively independent bases $s(a)$. For such
+functions the algebras of values at the complex place are linearly
+disjoint over $K$ \cite[Theorem~1.1(b)]{Dis}. Theorem~\ref{face} does not
+use this: its gap argument also gives the finite contracting places and
+the bound of Theorem~\ref{localbound}, and it covers supports on a
+two-prime face, which meet infinitely many rays.
+For integer polynomials of bounded degree and logarithmic coefficient
+size $h$, we obtain lower bounds outside the affine ideal.
+Theorem~\ref{localbound} has exponent $O(h)$ under a strict cover and
+$h^{1+o(1)}$ on the supports of Theorem~\ref{face}, and
+Theorem~\ref{thin}(b) has exponent $O(h)$ under a finite trace
+using Lemma~\ref{ev}.
+Corollary~\ref{markedbound} allows arbitrary rational operators
+at points satisfying \eqref{mark}, with exponent $h^C$.
+
+There is a shorter route to the transcendence of the single value
+$G(1/b)$. For binary digit bounds see \cite{BBCP} and for independence with sparse digits see \cite{K12}. More directly,
+Kaneko \cite[Theorem~3.2]{Kaneko} applies at the reciprocal of any
+real Pisot or Salem number. Indeed the support meets every $[R,2R)$
+for $R\ge1$ by powers of two, has $O((1+\log R)^2)$ elements up to
+$R$, and $\binom{a+c}{a}\le 2^{a+c}\le 2^a3^c$. In contrast, the
+fixed-step gap hypothesis (ii) in \cite[Corollary~4]{CZ} fails for this
+support. Finitely many multiples of $\log 3$ form an arbitrarily fine
+net modulo $\log 2$. Translating by nonnegative multiples of $\log 2$
+shows that the gaps on the logarithmic scale tend to zero.
+Our question concerns all relations on a grid, including those
+involving cancellations between translates. For another criterion,
+covering triples of values at reciprocals of Pisot or Salem numbers
+without assuming a Mahler equation, see \cite{KOT}.
+If the coefficients form a Sturmian sequence, or are
+$f(\lfloor n\theta+\rho\rfloor)$ with $0<\theta,\rho<1$, $\theta$
+irrational and $f\in\Z[x]$ nonconstant, the value at every nonzero algebraic point of
+the open disc is transcendental, by Mahler's method for a chain of
+functional equations in two variables \cite{BL} or by the subspace
+theorem \cite{LOW,LOWhm}. The coefficients of $G$ have neither form,
+since they are unbounded and vanish off $\{2^a3^c\}$.
+
+\paragraph{Variable coefficients.}
+For powers of one base, at points where the functions are defined,
+functional identities involving dilates
+account for relations even at singular points
+\cite[Th\'eor\`eme~1\,(M$_q$)]{AF24}. In the companion
+paper~\cite{II}, Conjecture~L asks for such a lifting statement
+when several substitutions occur with polynomial coefficients.
+For constant coefficients and the inputs considered here, this is
+equivalent to Conjecture~C (Proposition~\ref{equivCL}). Whenever rank
+is preserved, the lift can be chosen without additional dilates. The companion proves a
+lifting theorem under residual hypotheses for substitutions
+$z^q,z^{q\ell},z^{qd}$ with a common factor $q$ in their exponents.
+In both papers the final calculation expresses the values as affine
+functions of independent quantities. Here the linear part can be
+chosen independently of the point whenever rank is preserved.
+In~\cite{II} its rank can drop at a point by cancellation.
+Neither paper uses the other's main theorem in its proofs.
+
+\paragraph{What remains open.}
+The solution $F_{2,3,5}$ of
+$F_{2,3,5}-V_2F_{2,3,5}-V_3F_{2,3,5}-V_5F_{2,3,5}=z/(1-z)$ is not rational by the divisibility criterion of
+Corollary~\ref{scalar}. Its limiting support is the whole simplex, so
+none of the support criteria applies. At $2/3$, Theorem~\ref{main}(c) gives
+transcendence of at least one of the real and $2$-adic sums.
+We do not know whether the real sum is transcendental. At $3/2$ the only
+contracting place is $3$-adic, so the sum there is transcendental
+(Corollary~\ref{singleorbit}). Some restriction on the coefficients is
+necessary. With logarithmically bounded weights on powers of two, even three
+algebraically independent series can have values $x,y,xy$ at $1/2$
+(Proposition~\ref{bandfailure}).
+
+The solution $\widetilde F$ of
+$\widetilde F-V_2\widetilde F-V_6\widetilde F-V_{10}\widetilde F=z/(1-z)$
+uses the same three primes, but every supported dilation is
+$s=2^k3^b5^c$ with $b+c\le k$, so $\nu_2(s)\log2\ge(\log2/\log10)\log s$.
+The denominator $1-X_2-X_2X_3-X_2X_5$ does not divide the seed
+numerator $1$, so $\widetilde F$ is not rational. Theorem~\ref{face}(ii)
+with $p=2$ now gives transcendence of $\widetilde F(2/3)$.
+In this example every sufficiently large dilation has a large power
+of two as a divisor. This gives a direct proof of a quantitative bound
+at the prescribed place (Section~\ref{localpart}).
+Section~\ref{opencases} lists the open cases closest to these results.
+
+\subsection{Proof guide}\label{toc:proof}
+Sections~\ref{operatorspace} and~\ref{normal} reduce the three cases
+of Theorem~A, and Theorem~\ref{thin}, to one problem: choose a basis of classes and show that
+its values are algebraically independent; the affine map then
+determines the whole ideal. Section~\ref{engine-sec} isolates the
+arithmetic step shared by Parts~I--III and compares the four
+arguments.
+
+\paragraph{Terms used in the proofs.}
+A \emph{two-prime face}
+consists of the dilations supported on a fixed pair of primes. A
+\emph{cover} (Section~\ref{pointsec}) encloses the limiting support in
+finitely many regions $\{x\ge b_i\}$ of total cost less than one, and a
+\emph{finite trace}
+(Section~\ref{thinsec}) restricts its intersection with one coordinate
+face. A \emph{band}
+(Section~\ref{bandsec}) asks that the weights of each seed type have
+full rank on the logarithmic intervals $[T,T^B]$, for a fixed $B>1$ and
+all large $T$. A \emph{filter}
+(Section~\ref{filters}) is a polynomial multiplier that clears selected
+denominators, so that a prescribed range of Taylor coefficients of the
+auxiliary series can be computed. A \emph{section} (Part~III) keeps the
+Taylor coefficients in one residue class.
+
+\paragraph{Four specialization arguments.}
+Part~I bounds the order of contact of an auxiliary polynomial for a
+fixed list (Section~\ref{ordersec}), which gives Theorem~\ref{main}(a).
+For Theorem~A(1) and Theorem~\ref{localbound}, a strict cover, a
+common prime or the phases of Section~\ref{phasepart} give separated
+shifts (Lemma~\ref{transfer}). For Theorem~\ref{thin} we retain enough
+rank after grouping shifts into packets (Proposition~\ref{thinrank}).
+The gap follows the first packet with nonzero weighted sum
+(Lemma~\ref{thintransfer}). For two coprime bases or a common
+prime we avoid Lemma~\ref{ev}. Under a finite trace only the linear
+bound uses it. Part~II lowers the degree of a relation one step at a
+time: a gap makes the same algebraic prefix small at every contracting
+place, and the product formula forces it to vanish. It proves
+Theorem~\ref{main}(c), hence~(b) by rotation and conjugation, and
+Corollary~\ref{markedbound}, without Section~\ref{ordersec}.
+The scalar argument even gives transcendence of
+$\sum_{s\in M_S}\omega(s)/(b^s-1)$ for integers $|b|\ge2$ and
+integer weights of polynomial growth with infinite support
+(Theorem~\ref{scalarcells}). Part~III
+treats polynomial right-hand sides with residue sections, an order
+estimate over a finite field and Matveev's lower bound
+(Theorem~\ref{sp:t}), which gives Theorem~A(3). Part~IV proves
+Theorem~B with one auxiliary function that vanishes at every preimage
+of $\alpha$ under many dilations, combining the elimination of
+Section~\ref{ordersec} with Jensen's formula.
+
+\paragraph{Quantifiers.}
+For rational operators a common place works for every list
+(Theorem~\ref{main}(c)). For general weights the place may
+depend on the list (Theorem~\ref{descent}), and the place attaining
+the quantitative maximum may even depend on the polynomial.
+
+\paragraph{Use of AI and formal verification.}
+AI systems contributed to the mathematical arguments and to the text
+of this article. The \hyperref[verification]{note preceding the
+references} describes this contribution and the formal verification,
+including which statements are covered and on which external formal
+statements they depend.

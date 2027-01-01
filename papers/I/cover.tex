@@ -1,0 +1,38 @@
+\subsection{Reading a cover from the operators}
+Write all nonzero operator entries, across all functions and seeds,
+over their least common denominator
+$D=\prod_{\ell} f_\ell^{m_\ell}$ in $A=K[X_p:p\in S]$, with numerators
+$N_j$ and distinct irreducibles normalized at zero. Assume $D\ne1$.
+For a block $B$ of factors put $D_B=\prod_{\ell\in B}f_\ell^{m_\ell}$ and
+\[
+ b_p(B)=\min_{\ell\in B,\ 0\ne a\in\operatorname{supp} f_\ell}
+ \frac{a_p\log p}{\sum_{q\in S}a_q\log q},
+ \qquad w(B)=1-\sum_{p\in S}b_p(B).
+\]
+It suffices to take the nonzero vertices of each Newton polytope,
+since normalizing a convex combination gives an average of the
+normalized vertices.
+
+\begin{rem}[Covers from partitions]\label{covercost}
+Let $\mathcal P$ be a partition of the factors with
+$N_j\in(D/D_B:B\in\mathcal P)$ for every $j$. Then each entry is a sum
+of fractions with denominators $D_B$, $B\in\mathcal P$. Every monomial
+in the expansion of $1/D_B$ is a product of nonzero monomials of the
+$f_\ell$ with $\ell\in B$, and its normalized vector of logarithmic
+prime shares is a convex combination of theirs. Since the numerators
+add only finitely many shifts, all limiting directions of the support
+lie in the regions $x\ge b(B)$, $B\in\mathcal P$, and
+Theorem~\ref{paircones} applies when $\sum_{B\in\mathcal P}w(B)<1$.
+This reduces the test to finitely many partitions, ideal memberships
+and real inequalities.
+\end{rem}
+
+For distinct primes $p,q,r$ with $r<\min(p,q)$ put $X=X_p,Y=X_q,Z=X_r$
+and take $U=1-X(1+Z)$, $V=1-Y(1+Z)$. The two widths $w(\{U\})$ and
+$w(\{V\})$ are below $1/2$, so $1/U,1/V$ pass jointly. The fraction
+$1/(UV)$ has no strict cover at all, since setting $Z=0$ shows that
+its support contains the whole face of $p$ and $q$. Multiplicity
+matters in the ideal test. For denominator $U^2V^2$ the numerator
+$U+V$ vanishes on the common zero set but does not belong to
+$(U^2,V^2)$, as its $X$-derivative at $(1,1,0)$ is $-1$; the numerator
+$U^2+V^2$ does belong to that ideal.

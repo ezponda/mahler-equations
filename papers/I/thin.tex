@@ -1,0 +1,1392 @@
+\section{Specialization under a finite coordinate trace}\label{thinsec}
+Theorem~\ref{paircones} encloses the limiting directions of the support
+in finitely many regions $x\ge b_i$ of total cost less than one.
+The three alternatives of Theorem~\ref{face} place limiting directions
+on a two-prime face, in a region $x_p\ge c>0$, or among finitely many
+ray directions. Here we fix a prime $p$ and require that only finitely
+many limiting directions have $x_p=0$. We adapt the auxiliary
+polynomial of Section~\ref{pointsec}, replacing the separated shifts
+of \eqref{shifts} by short packets of shifts. Several families of
+divisibility regions give simultaneous phases, and each summand of a
+shift can violate the condition for at most one family. Taking a
+weighted sum of the Taylor coefficients in each packet can reduce
+the rank. Rotations of $p$-power order act diagonally on
+these sums, and a linear form of the Pl\"unnecke inequality shows
+that enough rank survives. A second proof replaces Lemma~\ref{ev} by
+a comparison of determinants at nested scales.
+
+\subsection{Limiting support and traces}\label{thindef}
+Let $\Delta_S=\{x\in[0,1]^S:\sum_\ell x_\ell=1\}$. For a dilation
+$s>1$ in $\sm$ put, as in Theorem~\ref{paircones},
+\[
+ x(s)=\Big(\frac{\nu_\ell(s)\log\ell}{\log s}\Big)_{\ell\in S}\in\Delta_S .
+\]
+For a vector $u=(u_\Theta)_\Theta$ of fractions in $\R$ let
+$\operatorname{supp}u\subset\sm$ be the set of dilations $s(a)$ with
+$[X^a]u_\Theta\ne0$ for some $\Theta$; as in
+Section~\ref{operatorspace}, the seeds are not expanded. For a
+finite-dimensional subspace $U$ of $\bigoplus_\Theta\R$ let
+$\mathcal S(U)$ be the union of the supports of its elements, and let
+$\Lambda(U)\subset\Delta_S$ be the set of limit points of $x(s)$ as
+$s\to\infty$ in $\mathcal S(U)$. Since
+$\operatorname{supp}\sum_ic_iu_i\subset\bigcup_i\operatorname{supp}u_i$,
+the set $\mathcal S(U)$ is the union of the supports of any spanning
+set of $U$.
+
+\begin{lem}[Invariance of the limiting support]\label{thininv}
+Let $U$ be a finite-dimensional subspace of $\bigoplus_\Theta\R$ with
+image $W$ in $\mathcal Q_S$.
+\begin{enumerate}\renewcommand{\theenumi}{\alph{enumi}}\renewcommand{\labelenumi}{(\theenumi)}
+\item $\Lambda(U)$ is closed and depends only on $W$. It is empty if
+and only if $W=0$.
+\item For a second such subspace $U'$,
+$\Lambda(U+U')=\Lambda(U)\cup\Lambda(U')$. For $0\ne P\in A$,
+$\Lambda(PU)\subset\Lambda(U)$, with equality if $P$ is a monomial.
+\item If $S\subset S'$, then the elements of $U$ are also symbols over
+$S'$, and $\Lambda_{S'}(U)$ is the image of $\Lambda_S(U)$ under the
+inclusion $\Delta_S\subset\Delta_{S'}$ that sets the new coordinates to
+zero.
+\end{enumerate}
+\end{lem}
+\begin{proof}
+(a) Let $u_1,\ldots,u_h$ be a basis of $U$. The limit set of
+the finite union $\bigcup_i\operatorname{supp}u_i$ is the union of the
+limit sets, and each is closed. If $U'$ has the same image, write
+$u_i=u'_i+w_i$ with $u'_i\in U'$ and polynomial vectors $w_i$. Then
+$\operatorname{supp}u_i\subset\operatorname{supp}u'_i\cup
+\operatorname{supp}w_i$ with $\operatorname{supp}w_i$ finite, so
+$\Lambda(U)\subset\Lambda(U')$, and the converse holds by symmetry. If
+$W=0$ we may take $U=0$. If $W\ne0$, some $u\in U$ has an entry in
+$\R\setminus A$, which has infinitely many monomials; since $s$ is
+injective on $\N^S$ and $\Delta_S$ is compact, $\Lambda(U)\ne\emptyset$.
+
+(b) The first assertion holds because $\mathcal S(U+U')=\mathcal S(U)\cup
+\mathcal S(U')$. Since $s(a+e)=s(a)s(e)$, every dilation in
+$\operatorname{supp}Pu$ has the form $ss'$ with
+$s\in\operatorname{supp}u$ and $s'$ in the finite set
+$\operatorname{supp}P$. For $s>1$ and fixed $s'\ge1$ the vector
+\[
+ x(ss')=\frac{x(s)\log s+(\nu_\ell(s')\log\ell)_{\ell\in S}}{\log(ss')}
+\]
+differs from $x(s)$ by $O(1/\log s)$. For $P=X^e$ the support is
+multiplied exactly by $s(e)$.
+
+(c) A symbol over $S$ is a symbol over $S'$ with the same function and
+the same coefficients, by Lemma~\ref{seed}, and $\nu_q(s)=0$ for
+$s\in\sm$ and $q\in S'\setminus S$.
+\end{proof}
+
+We write $\Lambda(W)$ for $\Lambda(U)$. The \emph{limiting support}
+of a list $B_1,\ldots,B_t$ in normal form is $\Lambda=\Lambda(W)$ for
+the span $W$ of its classes. By the lemma it is the set of limit
+points of $x(s)$ along the support of the list in the sense of
+Section~\ref{operatorspace}. The \emph{trace} of the list at a prime
+$p$ is
+\[
+ \Lambda_p=\Lambda\cap\{x\in\Delta_S:x_p=0\},
+\]
+where for $p\notin S$ we read $x_p=0$, so that $\Lambda_p=\Lambda$, in
+accordance with Lemma~\ref{thininv}(c). For functions in $\mathcal F$
+we use their symbols in a common alphabet (Lemma~\ref{seed}).
+Thus $\Lambda$ and its traces depend only on the span of the classes.
+They do not depend on the representatives, on the choice of a class
+basis or on the alphabet, and they do not involve the point or the
+place. A dilation $V_n$ multiplies a symbol by $X^{\nu(n)}$ and does
+not change $\Lambda$. Nor does the passage from $B$ to $B^{[s]}$ in
+Corollary~\ref{jetcor}, which multiplies each coefficient
+$[X^a]B_\Theta$ by $s(a)^s$ and reindexes the seed as in
+Corollary~\ref{jetcor}, fixing $\iota$.
+
+For a polynomial $R$ with coefficients in a number field let
+$h_{\rm aff}(R)$ be the absolute logarithmic height of the vector of
+its coefficients augmented by the coordinate $1$, as in the
+\hyperref[commonprime]{common-prime paragraph}.
+
+\begin{thm}[Finite trace of the limiting support]\label{thin}
+Let $B_1,\ldots,B_t$ be a list in normal form whose trace at some
+prime $p$ is finite. Let $\alpha\ne0$ be algebraic, let $v$ be a place
+of $\Q(\alpha)$ with $|\alpha|_v<1$, and fix an embedding of $K$
+extending this realization in a completed algebraic closure. Write
+$y$ for the values $F_{B_i}(\alpha)$ in that embedding.
+\begin{enumerate}\renewcommand{\theenumi}{\alph{enumi}}\renewcommand{\labelenumi}{(\theenumi)}
+\item The transcendence degree of $K(y)$ over $K$ is the class rank of
+the list, and the ideal of relations over $K$ among the $y_i$ is
+generated by the affine forms \eqref{ideal} evaluated at $\alpha$.
+\item Fix $u\ge1$ and a number field $E_0$. There is $C$ such that
+every $R\in E_0[Y_1,\ldots,Y_t]$ of degree at most $u$ outside this
+ideal satisfies
+\[
+ \log^+|R(y)|_v^{-1}\le C\big(1+h_{\rm aff}(R)\big).
+\]
+\item For every $\eps>0$ there is $C_\eps$ such that the same
+polynomials satisfy
+$\log^+|R(y)|_v^{-1}\le C_\eps(1+h_{\rm aff}(R))^{1+\eps}$.
+\end{enumerate}
+The constants depend on the list, $p$, $\alpha$, $v$, the embedding,
+$u$, $E_0$ and, in~(c), $\eps$. Assertions (a) and (c) are proved
+without Lemma~\ref{ev}.
+\end{thm}
+
+Only (b) uses Lemma~\ref{ev}. Our proof gives no effective
+constant in (b) or (c). The proof of (c)
+avoids the subspace theorem, but its thresholds come from compactness
+and from Theorem~\ref{fixedorder} (Remark~\ref{thineff}). For $R\in\Z[\mathbf Y]$ we have
+$h_{\rm aff}(R)\le\log(2+\|R\|_\infty)$, so (b) has the shape of the
+first bound in Theorem~\ref{localbound}. The hypothesis concerns the
+whole list and one prime: in the proof, the same $p$ determines the
+rotations, the fixed space $I_p$ of Section~\ref{rotinv} and the
+condition of cleanness below.
+
+For any finite list $(\theta^jF_{B_i})(z^n)$, $n\ge1$, the limiting
+support is the union of the limiting supports of the $F_{B_i}$
+used in that list (Lemma~\ref{thininv} and Corollary~\ref{jetcor}).
+Thus the theorem applies under the same trace hypothesis.
+Suppose the orders for each pair $(i,n)$ form an initial interval
+starting at zero. At $\beta=\alpha^n$ the change from ordinary to Euler
+derivative values is triangular over $K$, since
+\[
+ (\theta^j F)(\beta)=\sum_{a=0}^j S(j,a)\beta^a F^{(a)}(\beta),
+\]
+where $S(j,a)$ are Stirling numbers of the second kind. Its diagonal
+entries $\beta^j$ are nonzero. Hence the transcendence degree of the
+ordinary derivative values is the class rank of the \emph{Euler}
+list. Substituting these linear forms for the Euler coordinates in
+the affine generators of (a) gives generators of the entire ideal of
+relations among the ordinary derivative values.
+
+The following test is proved in Section~\ref{thintestproof}. For a
+supported exponent $a\in\N^S$, that is, $[X^a]B_\Theta\ne0$ for some
+entry, write $a=a_pe_p+a'$ and let $|a'|$ be the sum of the entries
+of $a'$.
+
+\begin{prop}[Recognizing a finite trace]\label{thintest}
+Let $Q$, normalized by $Q(0)=1$, be the least common multiple of the
+reduced denominators of all entries of a list, let $p\in S$, and let
+$D\in K[X_\ell:\ell\ne p]$ be the restriction of $Q$ to $X_p=0$.
+\begin{enumerate}\renewcommand{\theenumi}{\alph{enumi}}\renewcommand{\labelenumi}{(\theenumi)}
+\item The trace at $p$ has at most as many connected components as
+$D$ has distinct irreducible factors.
+\item The following conditions are equivalent.
+ \begin{enumerate}\renewcommand{\labelenumii}{(\roman{enumii})}
+ \item The trace at $p$ is finite.
+ \item The trace at $p$ is totally disconnected.
+ \item There are $h\ge0$ nonzero vectors $v_1,\ldots,v_h\in\N^S$ with
+ vanishing $p$-entry, and $C\ge1$, such that every supported exponent
+ satisfies $|a'|\le C(1+a_p)$ or $a'=jv_i+w$ for some $i$, $j\in\N$ and
+ $w\in\N^S$ with $|w|\le C(1+a_p)$.
+ \end{enumerate}
+\item If the trace at $p$ is finite, each of its points is $x(s(v))$
+for a primitive $v\in\N^S$ with vanishing $p$-entry such that
+$1-\lambda X^v$ divides $D$ for some $\lambda\in K^\times$.
+\end{enumerate}
+\end{prop}
+
+In particular the trace at $p$ is finite when each reduced
+denominator, restricted to $X_p=0$, is a polynomial in a single
+monomial, which may depend on the entry. Indeed, if the restriction
+of the denominator of an entry is a polynomial in $Y^v$, the expansion
+at the beginning of Section~\ref{thintestproof} writes the coefficient
+of $X_p^k$ as a polynomial of degree $O(1+k)$ times a power series in
+$Y^v$, which gives (iii). This sufficient
+condition is not necessary. For $S=\{2,3,5\}$, $p=2$, $Y=X_3$ and
+$Z=X_5$,
+\[
+ \frac{1-YZ}{(1-Y)(1-Z)}=\frac1{1-Y}+\frac1{1-Z}-1
+\]
+has its support on the two axes, so its trace at $2$ consists of the
+two vertices $e_3$ and $e_5$, while its reduced denominator is
+$(1-Y)(1-Z)$. The finite set of candidate directions in (c)
+depends on $D$ alone, but finiteness of the trace does not.
+The symbol $1/((1-Y)(1-Z))$ has the same denominator, and
+its trace at $2$ is the whole edge from $e_3$ to $e_5$.
+
+\subsection{Scope}\label{thinscopesec}
+The following table compares Theorem~\ref{thin} with the earlier
+criteria for prescribed places. The entries are justified in
+Remark~\ref{thinscope} and in the example that follows it.
+\begin{center}\small
+\begin{tabular}{@{}p{.3\linewidth}p{.27\linewidth}p{.36\linewidth}@{}}
+\toprule
+Criterion & Trace & Relation to Theorem~\ref{thin}\\
+\midrule
+Theorem~\ref{face}, Theorem~\ref{localbound} under its face condition
+& at the distinguished prime, at most $1+\#\{i:p\nmid b_i\}$ points
+& qualitative conclusions contained; better bound without
+Lemma~\ref{ev}\\
+Corollary~\ref{twodirections}, Theorem~A(1)
+& at a prime of one base, at most one point
+& contained; Corollary~\ref{twodirections} gives its bound without Lemma~\ref{ev}\\
+\hyperref[commonprime]{One common prime}
+& empty at that prime
+& contained; shorter proof of the linear bound\\
+Theorem~\ref{paircones}
+& may be infinite at every prime
+& neither contains the other\\
+Theorems~A(2), A(3) and~B
+& often the whole simplex
+& not contained\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{rem}[Scope of the finite-trace condition]\label{thinscope}
+(1) Let the support satisfy the hypothesis of Theorem~\ref{face} with
+primes $p,q$ and bases $b_i$. If supported dilations $s\to\infty$ have
+$x(s)\to x$ with $x_p=0$, pass to a subsequence satisfying a single
+condition of that theorem. Condition (ii) would give $x_p\ge c$,
+condition (i) gives $x=e_q$ and condition (iii), with a fixed $b_i$,
+gives $x=x(b_i)$, which has $x_p=0$ only if $p\nmid b_i$. Hence the
+trace at $p$ is finite, and Theorem~\ref{thin} contains the rank and
+ideal conclusions of Theorems~\ref{face} and~\ref{localbound} on these
+supports. Assertion (b) improves the exponent of
+Theorem~\ref{localbound} on them to $O(h)$, at the cost of
+Lemma~\ref{ev}. Without that lemma the bound
+$\exp\{-C_1h\exp(C_2(\log\log h)^a)\}$ of Theorem~\ref{localbound}
+is better than (c), since $h\exp(C_2(\log\log h)^a)=o(h^{1+\eps})$
+for each fixed $\eps>0$.
+
+(2) Under the hypothesis of Corollary~\ref{twodirections}, its proof
+writes every supported dilation as $s=wb^rb'^k$ with $1\le w\le C$,
+$r,k\in\N$ and two bases $b,b'\ge2$ (called $p$ and $q$ there, where
+they need not be prime), or with a single base. By the
+formula for $x(ss')$ in the proof of Lemma~\ref{thininv}, $\Lambda$ is
+contained in the segment from $x(b)$ to $x(b')$. For a prime $\ell\mid b$
+the coordinate $x_\ell$ is positive at $x(b)$, so the trace at $\ell$
+is contained in $\{x(b')\}$, and it is empty if $\ell\mid b'$ or if there
+is a single base. By Proposition~\ref{diffspan} the hypothesis of
+Theorem~A(1) implies that of Corollary~\ref{twodirections}, so
+Theorem~\ref{thin} contains the qualitative conclusions of both.
+Corollary~\ref{twodirections} gives its bound without Lemma~\ref{ev};
+for a common prime that bound is linear.
+
+(3) In the \hyperref[commonprime]{common-prime paragraph} every
+supported dilation satisfies $\nu_p(s)\log p\ge c\log s-C$. Then
+$\Lambda\subset\{x_p\ge c\}$ and the trace at $p$ is empty. That
+paragraph proves the linear bound directly, without packets.
+
+(4) Theorem~\ref{thin} does not contain Theorem~\ref{paircones}. On
+$S=\{2,3,5\}$ take the symbol
+\[
+ \sum_{i\ne j}\frac1{(1-X_i)(1-X_i^5X_j)}
+\]
+at the seed $\Theta_{0,1}$, the sum over ordered pairs of distinct
+primes. The summand for $(i,j)$ has support $\{i^aj^b:a\ge5b\ge0\}$
+with all coefficients equal to $1$, so the coefficients of the sum are
+positive on the union of these supports. Hence $\Lambda$ is the union
+of the six segments from $e_i$ to
+\[
+ P_{ij}=\frac{5\log i\,e_i+\log j\,e_j}{5\log i+\log j}.
+\]
+The trace at $2$ contains the segments from $e_3$ to $P_{35}$ and from
+$e_5$ to $P_{53}$, and similarly at $3$ and $5$; at any other prime
+the trace is $\Lambda$. No trace is finite. On the segment from $e_i$
+to $P_{ij}$ the coordinate $x_i$ is at least
+$\lambda_i=\min_{j\ne i}5\log i/(5\log i+\log j)$. The regions
+$\{x_i\ge\lambda_i\}$ cover $\Lambda$, with total cost
+$\sum_i(1-\lambda_i)=0.317\ldots+0.226\ldots+0.120\ldots<0.67$, so
+Theorem~\ref{paircones} applies. Conversely the example below
+satisfies the hypothesis of Theorem~\ref{thin} and admits no strict
+cover.
+
+(5) One prime must serve for the whole list. Let $F_{23}$ and $F_{57}$
+be the solutions of $f-V_2f-V_3f=z/(1-z)$ and
+$f-V_5f-V_7f=z/(1-z)$. Each satisfies the hypothesis, with trace
+$\{e_3\}$ at $2$ and $\{e_7\}$ at $5$ respectively. The limiting
+support of the pair is the union of the edges $[e_2,e_3]$ and
+$[e_5,e_7]$, and every trace of the pair contains an edge. In the
+real embedding no result of this article decides whether
+$F_{23}(2/3)$ and $F_{57}(2/3)$ are algebraically independent:
+Theorem~\ref{main}(c) gives the rank formula at the real or at the
+$2$-adic place, and the proof does not identify which
+(Section~\ref{opencases}).
+
+(6) A finite trace is not necessary for the conclusions of Theorem~A.
+For the solutions of $(1-V_2-V_3-V_5)f=\Theta$ with
+$\Theta=\iota$ or $\Theta_{0,1}$, the support
+consists of all dilations $2^a3^b5^c$, the limiting support is
+$\Delta_{\{2,3,5\}}$, and every trace is an edge or the whole simplex.
+The weight $\nu_2\nu_3\nu_5$ of Theorem~B has the symbol
+$\prod_{q\in\{2,3,5\}}X_q/(1-X_q)$ at $\Theta_{0,1}$, since the
+coefficient of $z^n$ in $F_B$ counts the $a\le\nu(n)$ with all
+$a_q\ge1$; its limiting support is again the whole simplex.
+Theorem~\ref{thin} does not apply to these functions and says nothing
+about their values. Theorem~A(3) gives the rank for the seed $\iota$,
+and Theorem~B for the weight $\nu_2\nu_3\nu_5$. For the seed
+$\Theta_{0,1}$ the value at $2/3$ in the real embedding is not decided
+by this article (Section~\ref{opencases}).
+\end{rem}
+
+\paragraph{Three bases.} Let $F_{6,10,15}(0)=0$ and
+\[
+ F_{6,10,15}(z)=\frac z{1-z}+F_{6,10,15}(z^6)+F_{6,10,15}(z^{10})+F_{6,10,15}(z^{15}).
+\]
+Its symbol is $1/\Delta$ at $\Theta_{0,1}$, with
+$\Delta=1-X_2X_3-X_2X_5-X_3X_5$. The exponent vectors $(1,1,0)$,
+$(1,0,1)$ and $(0,1,1)$ have determinant $-2$, so each product
+$6^i10^j15^l$ has a unique such representation, and its coefficient in
+$1/\Delta$ is the multinomial coefficient of $(i,j,l)$. Hence the
+support is the set of these products, and $\Lambda$ is the triangle
+with vertices $x(6)$, $x(10)$ and $x(15)$. Its traces at $2$, $3$ and
+$5$ are $\{x(15)\}$, $\{x(10)\}$ and $\{x(6)\}$. None of the earlier
+support criteria for specialization at every contracting place applies.
+\begin{itemize}
+\item The support of $\Delta$ spans $\Q^3$, so neither
+Corollary~\ref{twodirections} nor Theorem~A(1) applies, and the powers
+of $15$ have no share of $2$, those of $10$ none of $3$ and those of $6$
+none of $5$, so there is no common prime.
+\item Theorem~\ref{face} does not apply, for any choice of the primes
+$p,q$ and of the bases $b_i$. Let $b\in\{6,10,15\}$ be prime to $p$
+and let $b',b''$ be the other two bases. The dilations
+$s_j=b^{j^2}(b'b'')^j$ are supported, their share of $p$ tends to zero,
+and they are divisible by $30^j$, so for large $j$ they satisfy
+neither (i) nor (ii). If infinitely many of them satisfied (iii) with
+the same base $b_i$, comparing directions would give that $\nu(b_i)$ is
+parallel to $\nu(b)$. A linear form vanishing on $\nu(b)$ but not on
+$\nu(b')+\nu(b'')$ would then be bounded on these $\nu(s_j)$, whereas
+its value at $\nu(s_j)$ is $j$ times a nonzero constant.
+\item There is no strict cover. Discard the regions that miss $\Lambda$.
+If two regions $\{x\ge b\}$ and
+$\{x\ge b'\}$ meet, then $\|\max(b,b')\|_1\le1$, and the region of
+$\min(b,b')$ contains both, with cost
+$1-\|b\|_1-\|b'\|_1+\|\max(b,b')\|_1$ at most the sum of the two costs.
+Since $\Lambda$ is connected, merging regions that meet $\Lambda$
+reduces any finite cover to a single region of no greater total cost.
+That region contains $\Lambda$, on which every coordinate has minimum
+zero, so its anchor is zero and its cost is one.
+\end{itemize}
+The same arguments apply to $m\ge3$ distinct primes and the $m$
+products of all but one of them. The exponent matrix has zeros on the
+diagonal and ones elsewhere, so its determinant is $(-1)^{m-1}(m-1)$;
+the limiting support is the simplex
+spanned by the points $x(b)$ of the bases, and the trace at each of
+these primes is the single point $x(b)$ for the base $b$ prime to it.
+
+\begin{cor}[Several bases]\label{steps}
+Let $b_1,\ldots,b_m\ge2$ be integers and $p$ a prime. If any $b_i$
+are prime to $p$, assume that all such $b_i$ are powers of a single
+integer $b\ge2$. For
+$1\le l\le h$ let $\Theta_l$ be a seed, $a_{l,1},\ldots,a_{l,m}\in K$,
+and let $F_l\in zK[[z]]$ be the solution of
+\[
+ F_l(z)=\Theta_l(z)+\sum_{i=1}^ma_{l,i}F_l(z^{b_i}).
+\]
+Every finite list of functions $(\theta^jF_l)(z^n)$, with $j\ge0$ and
+$n\ge1$, has empty trace at $p$ if $p$ divides every $b_i$, and trace
+contained in $\{x(b)\}$ otherwise. Hence, for every nonzero algebraic
+$\alpha$, every
+place $v$ of $\Q(\alpha)$ with $|\alpha|_v<1$ and every embedding as in
+Theorem~\ref{thin}, the values $(\theta^jF_l)(\alpha^n)$ satisfy (a),
+(b) and (c) of that theorem.
+\end{cor}
+\begin{proof}
+Enlarge $S$ by $p$, the prime factors of the $b_i$ and of the indices
+$n$, and the conductors of the seeds. Put
+$P_l=1-\sum_ia_{l,i}X^{\nu(b_i)}$, so that $P_l(0)=1$. By
+Corollary~\ref{scalar}, $F_l=F_{B_l}$ for the symbol with the single
+entry $1/P_l$ at $\Theta_l$. By the proof of Corollary~\ref{jetcor},
+$\theta^jF_l$ has the single entry $1/P_l^{(j)}$, with
+$P_l^{(j)}=1-\sum_ia_{l,i}b_i^jX^{\nu(b_i)}$, at the seed
+$\theta^j\Theta_l$, and $V_n$ multiplies a symbol by $X^{\nu(n)}$.
+Expanding the reciprocal geometrically, every supported dilation of
+$(\theta^jF_l)(z^n)$ has the form $n\prod_ib_i^{k_i}$ with
+$k_i\in\N$. By the formula for $x(ss')$ in the proof of
+Lemma~\ref{thininv}, its limit points lie in the convex hull of the
+$x(b_i)$. A convex combination has vanishing $p$-coordinate only if
+its weights are carried by the $b_i$ prime to $p$. If there are none,
+the trace is empty. Otherwise all such $b_i$ have $x(b_i)=x(b)$.
+By Lemma~\ref{thininv}(b) the same holds for any finite
+list. Theorem~\ref{thin} now applies.
+\end{proof}
+
+For the bases $6$, $10$ and $15$ take $p=2$ and $b=15$.
+Corollary~\ref{firstpowers} then computes the rank: for the function
+$F_{6,10,15}$ above, the values $F_{6,10,15}(\alpha^n)$ with $1\le n\le N$ have
+transcendence degree $N-\lfloor N/15\rfloor$ at every contracting
+place of every nonzero algebraic $\alpha$, for instance $94$ for
+$N=100$.
+
+\subsection{An adapted basis and the order of choices}\label{thinplan}
+We now prove Theorem~\ref{thin}. Until the end of
+Section~\ref{thintr} we assume that the list is a class basis of
+$t\ge1$ functions; the reduction is made there. Enlarge $S$ to contain
+$p$, and let $I_p\subset\mathcal Q_S$ be the space of classes fixed by
+all rotations of $p$-power order (Section~\ref{rotinv}).
+
+\paragraph{The adapted basis.} Let $W$ be the span of the classes.
+Choose functions $\mathbf y=(y_1,\ldots,y_{t-r})$ in the $K$-span of the
+list whose classes form a basis of $W\cap I_p$, and complete them by
+$\mathbf f=(f_1,\ldots,f_r)$ to a basis of $W$. Their symbols are linear
+combinations of the given ones, so by Lemma~\ref{thininv} they have
+the same limiting support. Let $\mathcal S$ be the union of their
+supports. Write $\xi=(\mathbf y,\mathbf f)(\alpha)$ in the fixed
+embedding.
+
+\paragraph{Rotations.} The classes of $\mathbf f$ are independent
+modulo $I_p$. Put $k=r+1$. By Lemma~\ref{rotcopies}, applied to the
+span of these classes in $\mathcal Q_S/I_p$, there are roots of unity
+$\zeta_1=1,\zeta_2,\ldots,\zeta_k$ of $p$-power order whose rotated
+copies of that span are in direct sum. Fix a power $q\ge p$ of $p$
+with $\zeta_i^q=1$ for all $i$. The functions
+\begin{equation}\label{thintuple}
+ \mathbf y,\qquad \mathbf f(\zeta_iz)-\mathbf f(z)\quad(2\le i\le k)
+\end{equation}
+have the form $F_B$ by (F1) of Section~\ref{rotinv}, and their classes are
+independent. Indeed, reducing a linear relation modulo $I_p$ removes
+$\mathbf y$ and leaves $\sum_{i\ge2}(g_i-1)w_i\equiv0$, where
+$g_i$ is the rotation by $\zeta_i$ and $w_i$ is a combination of the
+classes of $\mathbf f$; since $g_1=1$, directness gives $g_iw_i\equiv0$,
+hence $w_i\equiv0$ and $w_i=0$, and then the relation among the
+classes of $\mathbf y$ is trivial. If $r=0$ then $k=1$ and
+\eqref{thintuple} is $\mathbf y$.
+
+\paragraph{The share of $p$ in $\mathbf y$.} By (F2) of Section~\ref{rotinv},
+each reduced denominator of an entry of a symbol of $\mathbf y$,
+normalized at the origin, has the form $1-X_pQ'$ with $Q'\in A$. In
+the geometric expansion each monomial of $X_pQ'$ contributes at least
+one to the exponent of $p$ and a bounded amount to the logarithm of the dilation,
+and the numerators add finitely many translations. Hence there are
+$c_y>0$ and $C_y$ with $\nu_p(s)\log p\ge c_y\log s-C_y$ on the
+supports of the symbols of $\mathbf y$. Put $c=\min(1/2,c_y/2)$, and
+$c=1/2$ if $r=t$.
+
+\paragraph{Scales, witnesses and clean indices.} For a real $H\ge3$
+put $M=\log H$, $G=\lfloor M^2\rfloor$, $s_0=|S|+2$ and $B=H/M^{s_0}$.
+Fix $J\ge2$. The sets $\mathcal N$ and $\mathcal T_L$ below differ from
+those of Section~\ref{shiftsec} by the range $2JH$. A \emph{witness} of a
+positive integer $n$ is an $s\in\mathcal S$ with $s\ge B$ and $s\mid n$.
+Let $\mathcal N$ be the set of $n\le2JH$ having a witness. We call $n$
+\emph{clean} if it has a witness $s$ with $p^{\nu_p(s)}\le q$ or
+$\nu_p(s)\log p\ge cM$. For $L\ge1$ let $\mathcal T_L$ be the set of
+sums of at most $L$ members of $\mathcal N$, allowing repetitions and
+the empty sum, and $\mathcal T_L^{\rm cl}$ the subset of sums of clean
+members.
+
+\paragraph{Tails.} Split each function of the adapted basis into the
+prefix of complete terms of dilation $s<B$ and its tail, writing
+$\mathbf y=\boldsymbol\tau_y+\mathbf y^\circ$,
+$\mathbf f=\boldsymbol\tau_f+\mathbf f^\circ$, and put
+$\mathbf F_i=\mathbf f^\circ(\zeta_iz)$, so that $\mathbf F_1=\mathbf f^\circ$.
+Through degree $2JH$ every tail has its coefficients on $\mathcal N$.
+For large $M$ two further facts hold. If $\coef n y_l^\circ\ne0$, then
+$n$ has a witness from the support of $y_l$, with
+$\nu_p(s)\log p\ge c_y(M-s_0\log M)-C_y\ge cM>\log q$; thus $n$ is
+clean and divisible by $q$, and $\mathbf y^\circ(\zeta_iz)=\mathbf y^\circ(z)$.
+Moreover, if $\coef n(\mathbf F_i-\mathbf F_1)=(\zeta_i^n-1)\coef n\mathbf f^\circ$
+is nonzero, then $q\nmid n$ and $\coef n\mathbf f^\circ\ne0$. Hence $n$
+has a witness and every such witness satisfies $p^{\nu_p(s)}<q$,
+so $n$ is clean. Through degree $2JH$ the tails
+of \eqref{thintuple} have their coefficients on clean indices.
+
+\paragraph{Order of choices.} The constants are chosen in the order
+of the following table; each depends only on those in earlier rows.
+Here $e=[E:\Q]$, $\lambda=-\log|\alpha|_v$, and $C=c_\alpha+1$, with
+$c_\alpha=\log a_\alpha+\max_\varsigma\log^+|\varsigma\alpha|$ for a
+positive integer $a_\alpha$ with $a_\alpha\alpha$ integral, the maximum
+over the complex embeddings $\varsigma$ of $E$. By the
+\hyperref[transfertrunc]{truncation step} of the proof of
+Lemma~\ref{transfer}, applied with $d'=2d$, the integer
+$Q=a_\alpha^{\lfloor H\rfloor}Q_\tau^{2d}$ and the cleared houses of the coefficients of
+$\alpha^j(\mathbf Y-\boldsymbol\tau(\alpha))^\nu$ for $j\le H$ and
+$|\nu|\le2d$ are at most $\exp(CH)$, for fixed $d$ and $J$ and all
+large $H$; $C$ does not depend on $d$ or $J$. Put
+$C_\alpha=(e+1)c_\alpha/50$. The number $C_{2d}$ is the constant of
+Theorem~\ref{fixedorder} for the functions \eqref{thintuple} and
+degree $2d$.
+\begin{center}\small
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{.79\linewidth}@{}}
+\toprule
+Stage & Choices\\
+\midrule
+List & $\mathbf y$, $\mathbf f$, $r$, $k=r+1$; $\zeta_1,\ldots,\zeta_k$
+and $q$; $c_y$, $C_y$, $c$; the trace points $x^{(1)},\ldots,x^{(g)}$
+and $m=g+1$.\\
+Point & A number field $E$ containing $E_0$, $\alpha$ and the data;
+$e$, $\lambda$, $C$, $C_\alpha$; $\rho,\eta>0$ with
+$(e+1)\rho+C_\alpha\eta<\lambda/2$ and $\eta<1/10$;
+$c_0=9/(672q\lceil200\pi q/\eta\rceil)$ and
+$c_1=c_0/(k\,(t-r)!\,((k-1)r)!^{1/k})$.\\
+Degree & $u$; $d\ge\max(u,t)$ with
+$\rho c_1d^{\,t-r/k}\ge4e(C+2)u(3d)^{t-1}$;
+$K_d=8e\binom{t+2d}{t}/(\rho c_1d^{\,t-r/k})$; $L=(k+1)d$;
+$J>2C_{2d}+2$; $N\ge(400(4L+1)q/\eta)^2$.\\
+Families & $\tau_j,\nu_j,\kappa_j$ for $j\le N$ (Lemma~\ref{thinfam});
+$\sigma\le\min_j\Delta_j^2/(100(m+1))$ for (b), or $\omega_j$ and
+$\sigma$ as in Section~\ref{thinnest} for (c).\\
+Scale & $H\ge\max(H_0,K_d\ell(R_0))$ for (b); a selected scale for (c).\\
+\bottomrule
+\end{tabular}
+\end{center}
+The choice of $d$ is possible because $k>r$, so that
+$t-r/k>t-1$. The density $c_0$ depends only on $q$ and $\eta$, and
+$c_1$ only on $q$, $\eta$, $t$ and $r$; neither depends on $d$, $J$,
+$N$ or the families.
+
+\subsection{Families of regions}\label{thinfamsec}
+For $b\in[0,1]^S$ with $\|b\|_1\le1$ the region $\{x\ge b\}$ is taken
+in $\Delta_S$, coordinatewise, and has cost $1-\|b\|_1$, as in
+Theorem~\ref{paircones}. For $b$ as above put
+\[
+ D(b)=\prod_{\ell\in S}\ell^{\lfloor b_\ell M/\log\ell\rfloor},\qquad
+ c_S=\prod_{\ell\in S}\ell,
+\]
+so that $H^{\|b\|_1}/c_S\le D(b)\le H^{\|b\|_1}$.
+
+\begin{lem}[Families of regions]\label{thinfam}
+Suppose that $\Lambda_p=\{x^{(1)},\ldots,x^{(g)}\}$ is finite, $g\ge0$,
+put $m=g+1$, and fix $N\ge1$. Choose $0<\tau_1<c$ and recursively, for
+$j=1,\ldots,N$, numbers $\nu_j,\kappa_j\in(0,\tau_j/(4m)]$ and
+$\tau_{j+1}$ as follows. The family $\mathfrak F_j$ consists of the
+anchors $b_{j,l}=(1-\nu_j)x^{(l)}$ for $l\le g$ and $b_{j,m}=\tau_je_p$.
+Let $O_j$ be the union of the interiors, relative to $\Delta_S$, of
+their regions. Then $\Lambda\setminus O_j$ is compact and disjoint from
+$\{x_p=0\}$. If it is empty, take $\tau_{j+1}=\tau_j/2$.
+Otherwise take $\tau_{j+1}$ to be half the smaller of $\tau_j$ and
+the minimum of $x_p$ on it. Put $b'_{j,i}=(1-\kappa_j)b_{j,i}$,
+$\beta_{j,i}=\|b'_{j,i}\|_1$ and $D_{j,i}=D(b'_{j,i})$.
+\begin{enumerate}\renewcommand{\theenumi}{\roman{enumi}}\renewcommand{\labelenumi}{(\theenumi)}
+\item The margin $\Delta_j=1-\sum_i(1-\beta_{j,i})$ is at least
+$\tau_j/2$. Moreover $\beta_{j,m}\ge\tau_j/2$, $\beta_{j,i}\ge\Delta_j$
+for all $i$, and $\beta_{j,l}\ge1-\nu_j-\kappa_j$ for $l\le g$.
+\item Every point of $\Lambda$ lies in $O_j$ for all $j$ except at most
+one, and every point of $\Lambda$ with $x_p=0$ or $x_p\ge c$ lies in
+every $O_j$.
+\item For all sufficiently large $H$, every $s\in\mathcal S$ with
+$B\le s\le2JH$ is divisible by some $D_{j,i}$ for all $j$ except at
+most one, and for all $j$ if $p^{\nu_p(s)}\le q$ or $\nu_p(s)\log p\ge cM$.
+\end{enumerate}
+\end{lem}
+\begin{proof}
+(i) Since $\|x^{(l)}\|_1=1$, the total cost is
+\[
+ 1-(1-\kappa_j)\tau_j+g\big(1-(1-\kappa_j)(1-\nu_j)\big)
+ \le1-\tau_j+\kappa_j\tau_j+g(\kappa_j+\nu_j)\le1-\frac{\tau_j}2 .
+\]
+A single cost is at most the total, which gives $\beta_{j,i}\ge\Delta_j$.
+The other inequalities are immediate.
+
+(ii) Points with $x_p>\tau_j$ lie in the relative interior of the broad
+region. Each $x^{(l)}$ lies in the relative interior of
+$\{x\ge(1-\nu_j)x^{(l)}\}$, because $x^{(l)}_\ell>(1-\nu_j)x^{(l)}_\ell$
+whenever $x^{(l)}_\ell>0$. Hence $\Lambda\setminus O_j$ is a compact
+subset of $\{0<x_p\le\tau_j\}$, and by the choice of $\tau_{j+1}$ it
+lies in $\{x_p>\tau_{j+1}\}$. For $j<j'$ we have
+$\Lambda\setminus O_j\subset\{x_p>\tau_{j'}\}$ and
+$\Lambda\setminus O_{j'}\subset\{x_p\le\tau_{j'}\}$, so no point lies
+outside two of the $O_j$.
+Points with $x_p\ge c>\tau_1$ and the trace points lie in every $O_j$.
+
+(iii) If $x(s)\ge(1-\kappa_j/2)b_{j,i}$ and $s\ge B$, then
+$\nu_\ell(s)\log\ell\ge(1-\kappa_j/2)b_{j,i,\ell}(M-s_0\log M)\ge
+b'_{j,i,\ell}M$ as soon as $\kappa_jM\ge2s_0\log M$, so
+$D_{j,i}\mid s$. Suppose that along a sequence $H\to\infty$ there are
+$s_H\in\mathcal S$, $B\le s_H\le2JH$, with
+$x(s_H)\not\ge(1-\kappa_j/2)b_{j,i}$ for all $i$, for two fixed indices
+$j$. Since $s_H\to\infty$, a subsequence has $x(s_H)\to x\in\Lambda$.
+By (ii), $x\in O_j$ for one of the two indices, so $x\ge b_{j,i}$ for
+some $i$. Then $x_\ell>(1-\kappa_j/2)b_{j,i,\ell}$ whenever
+$b_{j,i,\ell}>0$, and the same holds for $x(s_H)$ when $H$ is large, a
+contradiction. If $p^{\nu_p(s_H)}\le q$, then $x_p(s_H)\le\log q/\log B\to0$.
+If $\nu_p(s_H)\log p\ge cM$, then $x_p(s_H)\ge cM/\log(2JH)\to c$. In
+both cases the limit lies in every $O_j$, and the same argument
+excludes a single failing index.
+\end{proof}
+
+\subsection{Simultaneous phases}\label{thinphasesec}
+In this subsection and the next, $\|\cdot\|$ denotes the distance from
+a real number to the nearest integer, and
+$\mathbf e(x)=\exp(2\pi ix)$ for real $x$. For a family $\mathfrak F_j$ and a scale
+$H$ consider the condition
+\begin{equation}\tag{NR}\label{thinNR}
+ \text{no }x\in\Z^m\text{ has }D_{j,i}\mid x_i,\ |x_i|\le H^{1+3\sigma}
+ \ (1\le i\le m)\text{ and }0<|x_1+\cdots+x_m|\le H^{3\sigma}.
+\end{equation}
+
+\begin{lem}[No short relations]\label{thinnr}
+If $0<\sigma\le\Delta_j^2/(100(m+1))$, then \eqref{thinNR} holds for
+$\mathfrak F_j$ at every sufficiently large $H$. This proof gives
+no effective threshold.
+\end{lem}
+\begin{proof}
+Suppose that $x$ violates \eqref{thinNR} at arbitrarily large $H$, and
+put $x_0=-(x_1+\cdots+x_m)$, so that $0<|x_0|\le H^{3\sigma}$. Among
+the subsets $I\subset\{1,\ldots,m\}$ with $x_0+\sum_{i\in I}x_i=0$
+choose one of least cardinality. The terms $x_0$ and $x_i$, $i\in I$,
+are nonzero, sum to zero and have no nonempty proper zero subsum: such
+a subsum containing $x_0$ would contradict minimality, and its
+complement would contain $x_0$. Let $Y=\max_{i\in I}|x_i|=|x_l|$. Then
+$H^{\Delta_j}/c_S\le D_{j,l}\le Y\le H^{1+3\sigma}\le H^2$, since
+$\sigma<1/3$. With $b(\cdot)$ as in Lemma~\ref{ev}, $b(D_{j,i})=1$,
+so $b(x_i)\le|x_i|/D_{j,i}\le c_SH^{1-\beta_{j,i}+3\sigma}$, and
+$b(x_l)\le c_SYH^{-\beta_{j,l}}$. Since
+$\sum_{i\ne l}(1-\beta_{j,i})=\beta_{j,l}-\Delta_j$,
+\[
+ b(x_0)\prod_{i\in I}b(x_i)\le c_S^m\,Y H^{3m\sigma-\Delta_j}
+ \le c_S^mYH^{-\Delta_j/2}\le c_S^mY^{1-\Delta_j/4}\le Y^{1-\Delta_j/8}
+\]
+for large $H$, using $3m\sigma\le\Delta_j/2$ and $H\ge Y^{1/2}$. Apply
+Lemma~\ref{ev} with $L=Y$, $\gamma=1-\Delta_j/8$, $\eps=\Delta_j/16$
+and length bound $m+1$. It gives
+$\htq(x_l/x_0)\le Y^{1-\Delta_j/16}$. But
+$\htq(x_l/x_0)\ge Y/|x_0|\ge YH^{-3\sigma}\ge Y(c_SY)^{-3\sigma/\Delta_j}$,
+and $3\sigma/\Delta_j<\Delta_j/16$. This is a contradiction for
+large $H$.
+\end{proof}
+
+\begin{lem}[Simultaneous phases]\label{thinphase}
+Let $\sigma>0$. For all sufficiently large $H$ the following holds
+whenever every family satisfies \eqref{thinNR} at $H$. For every
+$\theta_0\in\mathbb R/\Z$ there are $\theta_1,\ldots,\theta_N$ with
+$\|\theta_j-\theta_0\|\le H^{-\sigma}$ such that for every
+$n\in\mathcal N$
+\[
+ \|n\theta_j\|\le H^{-\sigma/2}\qquad(j\notin E(n)),
+\]
+where $E(n)$ has at most one element and is empty if $n$ is clean.
+\end{lem}
+\begin{proof}
+For each family the lemma is a quantitative form of Kronecker's
+theorem on inhomogeneous approximation (compare \cite{Cassels}): the
+absence of short relations \eqref{thinNR} takes the place of
+Kronecker's condition on integer relations, and the Fej\'er kernels give
+the exponents needed here. For an integer $Q\ge1$ let
+$F_Q(t)=\sum_{|h|<Q}(1-|h|/Q)\mathbf e(ht)=\sin^2(\pi Qt)/(Q\sin^2\pi t)$
+be the Fej\'er kernel. Put $w=\lceil1/\sigma\rceil+m+2$ and
+$\Phi_Q=F_Q^w/\int_0^1F_Q^w$. Its Fourier coefficients are
+nonnegative, vanish at frequencies $|h|\ge wQ$, and equal $1$ at
+$h=0$. From $|\sin\pi t|\ge2\|t\|$ we get
+$F_Q(t)\le\min(Q,(4Q\|t\|^2)^{-1})$, and on $\|t\|\le1/(2Q)$ we have
+$F_Q(t)\ge4Q/\pi^2$. Hence
+\[
+ \Phi_Q(t)\le Q(\pi^2/4)^w\min\big(1,(2Q\|t\|)^{-2w}\big).
+\]
+Fix a family $j$ and put $Q_0=\lceil H^{2\sigma}\rceil$ and
+$Q_i=\lceil H^{1-\beta_{j,i}+2\sigma}\rceil$. Expanding in Fourier series,
+\[
+ I=\int_0^1\Phi_{Q_0}(t-\theta_0)\prod_{i=1}^m\Phi_{Q_i}(D_{j,i}t)\,\dd t
+\]
+is a sum over the integer solutions of $h+\sum_ih_iD_{j,i}=0$ with
+$|h|<wQ_0$ and $|h_i|<wQ_i$. For large $H$ the vector
+$x_i=h_iD_{j,i}$ satisfies $|x_i|\le H^{1+3\sigma}$, and
+$|h|\le H^{3\sigma}$, so \eqref{thinNR} leaves only solutions with
+$h=0$. Their terms are nonnegative, and the term with all $h_i=0$
+equals $1$, so $I\ge1$. Outside the box
+\[
+ \|t-\theta_0\|\le H^{-\sigma},\qquad
+ \|D_{j,i}t\|\le H^{\beta_{j,i}-1-\sigma}\quad(1\le i\le m),
+\]
+one factor has $2Q\|\cdot\|\ge2H^\sigma$, and since
+$Q_0\prod_iQ_i\le2^{m+1}H^{1+2(m+1)\sigma}$ the integrand is at most
+$(\pi^2/4)^{w(m+1)}2^{m+1}H^{1+2(m+1)\sigma-2w\sigma}\ll H^{-1}$. For
+large $H$ the box therefore has positive measure; let $\theta_j$ be a
+point of it.
+
+Let $E(n)$ be the set of $j$ such that no witness of $n$ is divisible
+by any $D_{j,i}$. By Lemma~\ref{thinfam}(iii), applied to one witness,
+$|E(n)|\le1$, and $E(n)=\emptyset$ if $n$ is clean. For $j\notin E(n)$
+write $n=n'D_{j,i}$ with $n'\le2JH/D_{j,i}\le2Jc_SH^{1-\beta_{j,i}}$.
+Then $\|n\theta_j\|\le n'\|D_{j,i}\theta_j\|\le2Jc_SH^{-\sigma}\le
+H^{-\sigma/2}$ for large $H$.
+\end{proof}
+
+\subsection{Packets of shifts}\label{thinpacksec}
+\begin{lem}[Packets]\label{thinpack}
+Let $0<\eta<1/10$, $L\ge1$ and $N\ge(400(4L+1)q/\eta)^2$, and put
+$N_1=\lceil200\pi q/\eta\rceil$ and $c_0=9/(672qN_1)$. Let $\sigma>0$ and
+suppose that $\theta_1,\ldots,\theta_N$ satisfy the conclusion of
+Lemma~\ref{thinphase} with this $\sigma$ and $\theta_0=1/(3qG)-1/q$. For
+all $H$ larger than a threshold depending on $\sigma$ and on the data
+above, there is $\mathcal E\subset[0,H]\cap\Z$ with
+$|\mathcal E|\ge c_0H/G$ such that the following holds. Call
+\emph{packets} the classes of the equivalence relation on
+$\mathcal P=(\mathcal E+\mathcal T_L)\cap[0,2JH]$ generated by
+$|a-a'|\le G$.
+\begin{enumerate}\renewcommand{\theenumi}{\roman{enumi}}\renewcommand{\labelenumi}{(\theenumi)}
+\item Every packet has diameter less than $\eta G/50$, and distinct
+packets are at distance greater than $G$.
+\item If $j+n$ and $j'+n'$ lie in one packet, with $j,j'\in\mathcal E$
+and $n,n'\in\mathcal T_L$, then $n\equiv n'\pmod q$.
+\item Each packet contains at most one element of
+$\mathcal E+\mathcal T_L^{\rm cl}$.
+\end{enumerate}
+\end{lem}
+\begin{proof}
+Put $\varphi_0=1/(3qG)$ and $\varphi_i=\theta_i+1/q$, so that
+$\|\varphi_i-\varphi_0\|\le H^{-\sigma}$. Take $t_1,\ldots,t_N$ independently and uniformly in
+$\{0,1/3,2/3\}$. For an integer $j$ put
+$Z_j=\sum_i\mathbf e(t_i+j\varphi_i)$. In the second and fourth
+moments each $t_i$ has frequency between $-2$ and $2$. Averaging
+kills every nonzero frequency in this range. Matching indices gives
+$\mathbb E|Z_j|^2=N$ and $\mathbb E|Z_j|^4=2N^2-N$, so the
+Paley--Zygmund inequality gives $|Z_j|\ge\sqrt N/2$ with probability at
+least $(9/16)N^2/(2N^2-N)\ge9/32$. Since $[0,H]$ contains
+$\lfloor H\rfloor+1\ge H$ integers, the expected number of
+$j\in[0,H]$ with $|Z_j|\ge\sqrt N/2$ is at least $9H/32$. Fix $t$ for
+which at least $9H/32$ integers $j\in[0,H]$ have $|Z_j|\ge\sqrt N/2$.
+Among them
+keep those with $\arg Z_j$ in a common sector of angle
+$2\pi/N_1\le\eta/(100q)$, and then those with $j\varphi_1$ in a common
+arc of $\mathbb R/\Z$ of length $1/N_2$, where $N_2=\lceil20qG\rceil\le21qG$.
+The retained set $\mathcal E$ has at least
+$9H/(32N_1N_2)\ge c_0H/G$ elements. A direct pigeonhole on the $N$
+phases $j\varphi_i$ would cost a factor $N_2^{-N}$ in the density and
+make $c_0$ depend on $d$; the random sums $Z_j$ cost only $N_1^{-1}$,
+independently of $N$.
+
+Let $a=j+n$ and $a'=j'+n'$ with $j,j'\in\mathcal E$, $n,n'\in\mathcal T_L$
+and $|a-a'|\le G$, and put $h=a-a'$. Write $n$ and $n'$ as sums of
+members of $\mathcal N$, and exclude the at most $2L$ indices $i$ lying
+in some $E(\cdot)$ of a summand. For the other indices
+$\|(n-n')\theta_i\|\le2LH^{-\sigma/2}$, and since
+$(j-j')\varphi_i=h\varphi_i-(n-n')\theta_i-(n-n')/q$,
+\[
+ (j-j')\varphi_i\equiv\psi+\eps_i\pmod1,\qquad
+ \psi=h\varphi_0-(n-n')/q,\qquad
+ |\eps_i|\le2LH^{-\sigma/2}+GH^{-\sigma}.
+\]
+Hence $|Z_j-\mathbf e(\psi)Z_{j'}|\le4L+1$ for large $H$. For nonzero
+complex numbers the distance between their unit directions is at most
+twice their distance divided by the smaller modulus. Together with the
+common sector this gives
+\[
+ |\mathbf e(\psi)-1|\le\frac{4(4L+1)}{\sqrt N}+\frac\eta{100q}\le
+ \frac\eta{50q},
+\]
+and since $|1-\mathbf e(\psi)|\ge4\|\psi\|$, $\|\psi\|\le\eta/(200q)$. If
+$q\nmid n-n'$, the residue $\nu\in(-q/2,q/2]$ of $n-n'$ modulo $q$ is
+nonzero, $|h\varphi_0|\le1/(3q)$, and then $\|h\varphi_0-\nu/q\|\ge2/(3q)$,
+which is impossible. Thus $q\mid n-n'$, $\psi\equiv h\varphi_0$, and
+$|h|=3qG\|h\varphi_0\|<\eta G/50$. If all summands are clean, no index
+is excluded, and the common arc gives
+$\|h\varphi_0\|\le\|(j-j')\varphi_1\|+|\eps_1|\le1/(20qG)+|\eps_1|$, so
+$|h|\le3/20+3qG|\eps_1|<1$ and $h=0$.
+
+We have shown that two elements of $\mathcal P$ at distance at most $G$
+are at distance less than $\eta G/50$. Consecutive elements of a packet
+differ by at most $G$, since a larger gap would split it. If a packet
+had diameter at least $\eta G/50$, let $a_*$ be its least element and
+$a$ the first element at distance at least $\eta G/50$ from $a_*$. Its
+predecessor in the packet is at distance less than $\eta G/50$ from
+both, so
+$a-a_*<2\eta G/50<G$, a contradiction. This proves (i), and (ii)
+and (iii) follow from what was shown.
+\end{proof}
+
+\subsection{Rank after compression}\label{thinranksec}
+Fix the choices of the first four stages and let $H$ be large with
+\eqref{thinNR} for every family. Take $\theta_1,\ldots,\theta_N$ from
+Lemma~\ref{thinphase} with $\theta_0=1/(3qG)-1/q$, and $\mathcal E$ and
+the packets of Lemma~\ref{thinpack}, with $L=(k+1)d$, and let $\mathfrak C$ be the set
+of packets $\mathcal C$ with $\min\mathcal C\le JH$. For a power series
+$A$ put
+\[
+ \langle A\rangle_{\mathcal C}=\sum_{n\in\mathcal C}\coef nA\,\alpha^n,
+ \qquad
+ \operatorname{ob}(A)=\big(\langle A\rangle_{\mathcal C}\big)_{\mathcal C\in\mathfrak C}
+ \in K^{\mathfrak C}.
+\]
+Write $\mu,\mu_i\in\N^r$ and $\nu\in\N^{t-r}$ for exponents, with
+$|\cdot|$ the sum of the entries. Let $R_d$ be the dimension of the
+span of the observations of the \emph{columns}
+\[
+ z^j(\mathbf y^\circ)^\nu(\mathbf f^\circ)^\mu,\qquad
+ j\in\mathcal E,\quad|\nu|\le d,\quad|\mu|\le d .
+\]
+For $0\le l\le k$ let $V_l$ be the span of the series
+$z^j(\mathbf y^\circ)^\nu\prod_{i=1}^k\mathbf F_i^{\mu_i}$ with
+$j\in\mathcal E$, $|\nu|\le d$ and $\sum_i|\mu_i|\le ld$, and put
+$X_l=\operatorname{ob}(V_l)$. Through degree $2JH$ the series in $V_l$
+have their coefficients on $\mathcal P_l=(\mathcal E+\mathcal T_{(l+1)d})
+\cap[0,2JH]\subset\mathcal P$. The observations read only coefficients
+of index below $JH+G<2JH$.
+
+\begin{lem}[Compressed multiplication]\label{thincomp}
+\leavevmode
+\begin{enumerate}\renewcommand{\theenumi}{\roman{enumi}}\renewcommand{\labelenumi}{(\theenumi)}
+\item For $l<k$, $A\in V_l$, $1\le i\le k$ and $|\mu|\le d$, the
+observation $\operatorname{ob}(\mathbf F_i^\mu A)$ depends only on
+$\operatorname{ob}(A)$. The induced maps $T_{i,\mu}:X_l\to X_{l+1}$,
+extended by zero on $X_k$, are pairwise commuting endomorphisms of the
+external direct sum $\mathcal W=X_0\oplus\cdots\oplus X_k$.
+\item Let $\mathcal O$ be the set of the $T_{i,\mu}$, put
+$\mathcal OX=\sum_{T\in\mathcal O}TX$ for a subspace $X$, and define
+$\mathcal O^lX$ by iteration. Then $\dim\mathcal OX_0\le kR_d$.
+\item $\dim X_0=|\mathcal E|\binom{t-r+d}{d}$. If $X\subset X_0$, then
+$\dim\mathcal O^kX\ge\dim X\cdot\binom{(k-1)r+d}{d}$.
+\end{enumerate}
+\end{lem}
+\begin{proof}
+(i) Fix a shift and a target packet. All contributing source indices
+must lie in a single observed packet. Conversely, the shift must
+carry every index of that packet in $\mathcal P_l$ into the target.
+Otherwise the weighted sum over the source packet need not determine
+its contribution to the product.
+
+The series $\mathbf F_i^\mu$ has its coefficients through degree
+$2JH$ on $\mathcal T_d$, and on positive integers $e\ge B$ if $\mu\ne0$.
+Fix such an exponent $e$ and a packet $\mathcal C'\in\mathfrak C$. If
+some $n\in\mathcal P$ has $n+e\in\mathcal C'$, let
+$\mathcal C(e,\mathcal C')$ be the packet of $n$. It does not depend on
+the choice of $n$: two such elements $n,n'$ satisfy
+$|n-n'|=|(n+e)-(n'+e)|<\eta G/50<G$, so they lie in one packet. If
+$e>0$ then $\min\mathcal C(e,\mathcal C')\le\max\mathcal C'-e<\min\mathcal C'\le JH$,
+since $e\ge B>\eta G/50$; if $e=0$ then $\mathcal C(e,\mathcal C')=\mathcal C'$.
+In either case $\mathcal C(e,\mathcal C')\in\mathfrak C$. Define a linear
+map $\widetilde T_{i,\mu}$ of $K^{\mathfrak C}$, independent of any level, by
+\[
+ (\widetilde T_{i,\mu}\xi)_{\mathcal C'}
+ =\sum_e\coef e\mathbf F_i^\mu\,\alpha^e\,\xi_{\mathcal C(e,\mathcal C')},
+\]
+where the sum runs over the exponents $e$ for which
+$\mathcal C(e,\mathcal C')$ exists.
+
+Now let $l<k$ and $A\in V_l$. We claim that, for $e$ and $\mathcal C'$
+as above, the $n\in\mathcal P_l$ with $n+e\in\mathcal C'$ are exactly
+the elements of $\mathcal C(e,\mathcal C')\cap\mathcal P_l$; when
+$\mathcal C(e,\mathcal C')$ does not exist there are none. The first
+set is contained in the second by definition. Conversely, let
+$n'\in\mathcal C(e,\mathcal C')\cap\mathcal P_l$ and let
+$n\in\mathcal C(e,\mathcal C')$ with $n+e\in\mathcal C'$. Since
+$n'\in\mathcal E+\mathcal T_{(l+1)d}$ and $e\in\mathcal T_d$, we have
+$n'+e\in\mathcal E+\mathcal T_{(l+2)d}\subset\mathcal E+\mathcal T_L$,
+because $l+2\le k+1$ and $L=(k+1)d$. Moreover
+$n'+e<n+e+\eta G/50<JH+2G<2JH$. Hence $n'+e\in\mathcal P$, and it lies
+at distance less than $\eta G/50\le G$ from $n+e\in\mathcal C'$, so
+$n'+e\in\mathcal C'$. This proves the claim.
+
+All indices in the claim are below $2JH$, where $A$ has its coefficients
+on $\mathcal P_l$ and $\mathbf F_i^\mu$ on $\mathcal T_d$. For
+$\mathcal C'\in\mathfrak C$, collecting the products of coefficients
+by the exponent $e$ and using the claim gives
+\[
+ \langle\mathbf F_i^\mu A\rangle_{\mathcal C'}
+ =\sum_e\coef e\mathbf F_i^\mu\,\alpha^e
+ \sum_{\substack{n\in\mathcal P_l\\ n+e\in\mathcal C'}}\coef nA\,\alpha^n
+ =\sum_e\coef e\mathbf F_i^\mu\,\alpha^e\langle A\rangle_{\mathcal C(e,\mathcal C')},
+\]
+that is, $\operatorname{ob}(\mathbf F_i^\mu A)=\widetilde T_{i,\mu}\operatorname{ob}(A)$.
+Since $\mathbf F_i^\mu A\in V_{l+1}$, the map $\widetilde T_{i,\mu}$ sends $X_l$
+into $X_{l+1}$ for every $l<k$, and $T_{i,\mu}$ is its restriction
+$X_l\to X_{l+1}$. For $x=\operatorname{ob}(A)\in X_l$ with $l+2\le k$,
+both $T_{i,\mu}T_{i',\mu'}x$ and $T_{i',\mu'}T_{i,\mu}x$ equal
+$\operatorname{ob}(\mathbf F_i^\mu\mathbf F_{i'}^{\mu'}A)$; for $l\ge k-1$
+both vanish.
+
+(ii) Since $\mathbf y^\circ$ is invariant under $z\mapsto\zeta_iz$,
+\[
+ \coef n\big(z^j(\mathbf y^\circ)^\nu\mathbf F_i^\mu\big)
+ =\zeta_i^{\,n-j}\coef n\big(z^j(\mathbf y^\circ)^\nu(\mathbf f^\circ)^\mu\big).
+\]
+When the right side is nonzero and $n$ lies in a packet $\mathcal C$,
+$n=j+(n-j)$ is a representation with $n-j\in\mathcal T_{2d}$, so by
+Lemma~\ref{thinpack}(ii) $\zeta_i^{n-j}=\zeta_i^{\varrho(\mathcal C)}$
+for a residue $\varrho(\mathcal C)$ modulo $q$ depending only on
+$\mathcal C$. With the diagonal map
+$\Omega_i=\operatorname{diag}(\zeta_i^{\varrho(\mathcal C)})$ on
+$K^{\mathfrak C}$ we get $T_{i,\mu}X_0\subset\Omega_iY_d$, where $Y_d$
+is the span of the observations of the columns. Hence
+$\mathcal OX_0\subset\sum_i\Omega_iY_d$ has dimension at most $kR_d$.
+
+(iii) Let $x_1,\ldots,x_h$ be a basis of $X$, $x_\gamma=\operatorname{ob}(A_\gamma)$
+with $A_\gamma\in V_0$, and consider the series
+$A_\gamma\prod_{i=2}^k(\mathbf F_i-\mathbf F_1)^{\lambda_i}$ with
+$\lambda_i\in\N^r$ and $\sum_i|\lambda_i|\le d$. Expanding the product
+into monomials $\prod_i\mathbf F_i^{\mu_i}$, each with $|\mu_i|\le d$,
+and applying (i) $k$ times, their observations lie in $\mathcal O^kX$.
+There are $h\binom{(k-1)r+d}d$ of them, and we show that they are
+independent. Suppose a nontrivial combination $\Phi$ of these series
+has $\operatorname{ob}(\Phi)=0$. Writing $A_\gamma$ as a polynomial in
+$z$ and $\mathbf y^\circ$, we get
+$\Phi=P_\Phi(z,\mathbf y^\circ,\mathbf F_2-\mathbf F_1,\ldots,\mathbf F_k-\mathbf F_1)$
+with $P_\Phi$ of degree at most $H$ in $z$ and at most $2d$ in the
+other variables. The polynomial $P_\Phi$ is nonzero: the coefficient of
+a monomial in the difference variables is $\sum_\gamma c_\gamma A_\gamma$,
+which is nonzero as a series when some $c_\gamma\ne0$, since its
+observation $\sum_\gamma c_\gamma x_\gamma$ is nonzero. Now substitute the
+functions \eqref{thintuple} minus their prefixes and clear the common
+denominator of the prefixes, a unit at zero of degree $O(H/M^2)$
+(\hyperref[transfertrunc]{truncation step} of the proof of
+Lemma~\ref{transfer}). By Theorem~\ref{fixedorder},
+$w=\operatorname{ord}_0\Phi\le C_{2d}(H+O_d(H/M^2)+1)<JH$. Let
+$\mathcal C$ be the packet of $w$; then $\mathcal C\in\mathfrak C$.
+Through degree $2JH$ the coefficients of $\Phi$ lie on
+$\mathcal E+\mathcal T^{\rm cl}_{2d}$, by the paragraph on tails, so by
+Lemma~\ref{thinpack}(iii) $w$ is the only index in $\mathcal C$ with a
+nonzero coefficient. Thus
+$\langle\Phi\rangle_{\mathcal C}=\coef w\Phi\,\alpha^w\ne0$, a
+contradiction. Taking only $\lambda=0$ and the series
+$z^j(\mathbf y^\circ)^\nu$ themselves, the same argument shows that their
+observations are independent, which gives $\dim X_0$.
+\end{proof}
+
+\begin{lem}[A linear Pl\"unnecke inequality]\label{thinpet}
+Let $\mathcal O$ be a finite set of pairwise commuting endomorphisms of
+a finite-dimensional vector space $\mathcal W$ over a field, and let
+$X_0\ne0$ be a subspace. Let $X\subset X_0$ be a nonzero subspace
+minimizing $K_*=\dim\mathcal OX/\dim X$. Then
+$\dim\mathcal O^lX\le K_*^l\dim X$ for every $l\ge0$.
+\end{lem}
+\begin{proof}
+We adapt Petridis's minimal-growth argument
+\cite[Proposition~2.1]{Petridis}. For linear versions see Lecouvey
+\cite[Proposition~3.1 and Theorems~3.3 and~4.2]{Lecouvey}.
+Theorem~4.2 there assumes that the multipliers are units.
+For the corresponding bounds in representations of abelian groups
+see Beck and Lecouvey \cite[Theorem~8 and Corollary~4]{BeckLecouvey}.
+The maps in Lemma~\ref{thincomp} raise the summand index and vanish on
+the last summand, so they are nilpotent.
+We first show that
+$\dim\mathcal OZ\le K_*\dim Z$ for
+$Z=\sum_{i=1}^hc_iX$, where the $c_i$ commute with every element of
+$\mathcal O$. Put $Z_0=0$, $Z_i=Z_{i-1}+c_iX$ and
+$X'_i=\{x\in X:c_ix\in Z_{i-1}\}$. Then $c_iX\cap Z_{i-1}=c_iX'_i$ and
+$\ker c_i\cap X\subset X'_i$, so
+$\dim Z_i-\dim Z_{i-1}=\dim c_iX-\dim c_iX'_i=\dim X-\dim X'_i$. By commutation
+$\mathcal OZ_i=\mathcal OZ_{i-1}+c_i\mathcal OX$ and
+$c_i\mathcal OX'_i=\mathcal Oc_iX'_i\subset\mathcal OZ_{i-1}$. Since $c_i$
+maps $\mathcal OX$ onto $c_i\mathcal OX$ and $\mathcal OX'_i$ onto
+$c_i\mathcal OX'_i$,
+\[
+ \begin{aligned}
+ \dim\mathcal OZ_i-\dim\mathcal OZ_{i-1}
+ &\le\dim c_i\mathcal OX-\dim c_i\mathcal OX'_i\\
+ &\le\dim\mathcal OX-\dim\mathcal OX'_i
+ \le K_*(\dim X-\dim X'_i).
+ \end{aligned}
+\]
+The second inequality holds because, for any linear map $c$ and
+subspaces $Y'\subset Y$,
+$\dim cY-\dim cY'=\dim Y-\dim Y'-\dim(\ker c\cap Y)+\dim(\ker c\cap Y')$,
+and the last inequality by the minimality of $X$ when $X'_i\ne0$, and
+trivially otherwise.
+Summing over $i$ proves the claim. Now $\mathcal O^lX$ is the sum of
+the spaces $cX$ over the products $c$ of $l$ elements of $\mathcal O$,
+which commute with $\mathcal O$. The claim gives
+$\dim\mathcal O^{l+1}X\le K_*\dim\mathcal O^lX$, and the assertion
+follows by induction.
+\end{proof}
+
+The commutation is used in the identity
+$\mathcal Oc_iX=c_i\mathcal OX$; no other property of the operators
+enters.
+
+\begin{prop}[Rank after compression]\label{thinrank}
+For every $H\ge H_0$ at which every family satisfies \eqref{thinNR},
+with $H_0$ depending only on the choices of the first four stages of
+the table,
+\[
+ R_d\ge\frac1k\,|\mathcal E|\binom{t-r+d}{d}\binom{(k-1)r+d}{d}^{1/k}
+ \ge c_1\frac HG\,d^{\,t-r/k}.
+\]
+\end{prop}
+\begin{proof}
+Apply Lemma~\ref{thinpet} to $\mathcal O$ on $\mathcal W$ and choose
+$X$. By Lemma~\ref{thincomp}(iii) and the lemma,
+$\binom{(k-1)r+d}d\dim X\le\dim\mathcal O^kX\le K_*^k\dim X$. Since
+$X_0$ is a candidate in the minimization, Lemma~\ref{thincomp}(ii)
+and (iii) give
+$K_*\le kR_d/(|\mathcal E|\binom{t-r+d}d)$. This proves the first
+inequality. The second follows from $\binom{a+d}d\ge d^a/a!$ and
+$|\mathcal E|\ge c_0H/G$.
+\end{proof}
+
+Since $X_0\subset Y_d$, trivially $R_d\ge|\mathcal E|\binom{t-r+d}d$,
+which is of order $(H/G)d^{\,t-r}$. The rotations raise the exponent
+of $d$ to $t-r/k$, which exceeds $t-1$ because $k>r$; this is the
+reason for taking $k=r+1$ rotations.
+
+\subsection{Arithmetic transfer}\label{thintr}
+For a polynomial $R_0$ over $\OF$ let $\ell(R_0)$ be as in
+Lemma~\ref{transfer}.
+
+\begin{lem}[Specialization from packets]\label{thintransfer}
+Make the choices of the first four stages. There are $H_0$ and $C_2$
+such that for every $H\ge H_0$ at which every family satisfies
+\eqref{thinNR}, and every nonconstant $R_0\in\OF[\mathbf Y]$ of degree
+at most $u$ with $H\ge K_d\ell(R_0)$,
+\[
+ |R_0(\xi)|_v\ge\exp(-C_2H).
+\]
+\end{lem}
+\begin{proof}
+\emph{The auxiliary polynomial.} Let $u'=\deg R_0$. Choose $R_d$
+columns whose observations are independent, and let $P(z,\mathbf Y)$
+range over the polynomials supported on the corresponding monomials
+$z^j\mathbf Y^{(\nu,\mu)}$, with integer coefficients in
+$[0,\exp(\rho G)]$. We apply Lemma~\ref{shortmultiple} in degree $2d$,
+with $R_d$ prescribed monomials, coefficient bound $\exp(\rho G)$,
+$B'=(C+2)H$, $\Psi(P)=QP(\alpha,\mathbf Y-\boldsymbol\tau(\alpha))$ for
+the integer $Q\le \exp(CH)$ clearing the translated monomials, and with
+$\ell(R_0)+o_{d,J}(H)$ as the term added to $B'$ in its first
+condition. The first
+condition of that lemma holds as in the
+\hyperref[transferaux]{construction step} of the proof of
+Lemma~\ref{transfer}. For the second, the number of conditions is
+\[
+ \binom{t+2d}t\delta_{t,2d,u'}=\binom{t+2d}t-\binom{t+2d-u'}t
+ \le u\binom{t-1+2d}{t-1}\le u(3d)^{t-1},
+\]
+since $d\ge t$. By Proposition~\ref{thinrank} we must compare
+\[
+ \rho GR_d\ge\rho c_1Hd^{\,t-r/k}
+ \quad\text{with}\quad
+ e(C+2)H\Big(\binom{t+2d}t-\binom{t+2d-u'}t\Big)\le e(C+2)u(3d)^{t-1}H .
+\]
+The factor $G$ in $\rho GR_d$ cancels the loss $1/G$ in the density of
+$\mathcal E$. By the choice of $d$ the right side is at most a quarter
+of the left. By the choice of $K_d$ and $H\ge K_d\ell(R_0)$,
+$e\binom{t+2d}t\ell(R_0)$ is at most an eighth of the left side, and
+so is $e\binom{t+2d}t\,o_{d,J}(H)$ for $H\ge H_0$. Lemma~\ref{shortmultiple}
+gives a nonzero $P$ with coefficients of absolute value at most
+$\exp(\rho G)$ and a polynomial $V$ with log house $O_{d,J}(H)$ such that
+\[
+ QP(\alpha,\mathbf Y-\boldsymbol\tau(\alpha))=R_0(\mathbf Y)V(\mathbf Y).
+\]
+
+\emph{The first packet.} Put
+$U(z)=P(z,\mathbf y^\circ,\mathbf f^\circ)=\sum_nu_nz^n$, a combination of
+the chosen columns. Their observations are independent and $P\ne0$, so
+$\operatorname{ob}(U)\ne0$. Let $\mathcal C_*$ be the first packet in
+$\mathfrak C$ with $\langle U\rangle_{\mathcal C_*}\ne0$, and put
+$n_0=\min\mathcal C_*$ and $k_*=\max\mathcal C_*<JH+G$. Through degree
+$2JH$ the coefficients of $U$ lie on $\mathcal P$. Every index below
+$k_*$ with $u_n\ne0$ therefore lies in $\mathcal C_*$ or in an earlier
+packet, whose observation vanishes, and $u_n=0$ for $k_*<n\le k_*+G$
+by Lemma~\ref{thinpack}(i). Hence Lemma~\ref{gaplemma} applies at the
+index $k_*$ with gap $G+1$, and the number $\delta$ of that lemma is
+\[
+ \delta_U=\sum_{n\le k_*}u_n\alpha^{n-k_*}=\alpha^{-k_*}\langle U\rangle_{\mathcal C_*}
+ =\alpha^{n_0-k_*}\beta,\qquad
+ \beta=\sum_{n\in\mathcal C_*}u_n\alpha^{n-n_0}\ne0 .
+\]
+As in the \hyperref[transfertail]{last step} of the proof of
+Lemma~\ref{transfer}, through degree $2JH$ the $u_n$
+have a common integer denominator $Q_U$ with $\log Q_U=O_{d,J}(M)$ and
+cleared log houses at most $\rho G+O_{d,J}(M)$, and
+$|u_n|_v\le B_v(2+n)^{O_{d,J}(1)}$ for all $n$, with
+$B_v=H^{O_{d,J}(1)}\exp(\rho G)$ at infinite $v$ and
+$B_v=H^{O_{d,J}(1)}$ at finite $v$.
+
+\emph{Lower bound for $\beta$.} Put $g'=\lceil\eta G/50\rceil\ge
+k_*-n_0$. Then $\beta_*=Q_Ua_\alpha^{g'}\beta$ is a nonzero algebraic
+integer with $\log^+$ of its house at most
+$\rho G+g'c_\alpha+O_{d,J}(M)$. By the product formula
+\eqref{productformula}, since $\beta_*$ is a nonzero algebraic integer and
+$n_v\ge1/e$, $\log|\beta_*|_v$ is at least $-e$ times this. Since $|Q_Ua_\alpha^{g'}|_v\le Q_Ua_\alpha^{g'}$ and
+$|\alpha|_v<1$,
+\[
+ \log|\delta_U|_v\ge\log|\beta|_v\ge-(e\rho+C_\alpha\eta)G-O_{d,J}(M).
+\]
+
+\emph{The tail and the conclusion.} Lemma~\ref{gaplemma}(1) gives
+$\log|\alpha^{-k_*}U(\alpha)-\delta_U|_v\le-\lambda G+\mathbf1_{v\mid\infty}\rho G
++O_{d,J}(M)$. Since $(e+1)\rho+C_\alpha\eta<\lambda/2$, this is less than
+$\log|\delta_U|_v-\log2$ for large $H$, and
+$|U(\alpha)|_v\ge|\alpha|_v^{k_*}|\delta_U|_v/2\ge\exp(-O_{d,J}(H))$.
+Finally $U(\alpha)=P(\alpha,\xi-\boldsymbol\tau(\alpha))$, so
+$QU(\alpha)=R_0(\xi)V(\xi)$, and $|Q|_v\ge \exp(-CH)$ and
+$|V(\xi)|_v\le\exp(O_{d,J}(H))$ give the bound.
+\end{proof}
+
+\paragraph{Proof of Theorem~\ref{thin}(a) and (b).} Let $R$ be as in
+(b). Choose a sublist whose classes form a basis, with values $y_0$,
+and write $y=b+A_0y_0$ by the affine relations. The substitution
+$\mathbf Y\mapsto b+A_0\mathbf Y_0$ annihilates every affine form of~(a):
+for $\sum_ic_iF_{B_i}=F_C$, comparing classes shows that the
+coefficients of $\mathbf Y_0$ vanish, and evaluation at $\alpha$ shows
+that the constant vanishes. Conversely the forms
+$\mathbf Y-b-A_0\mathbf Y_0$ belong to the ideal of~(a). Hence
+$R_1(\mathbf Y_0)=R(b+A_0\mathbf Y_0)$ is nonzero. Form the adapted
+basis of Section~\ref{thinplan} from the sublist, so that its values are
+$\xi=Ty_0$ for an invertible matrix $T$ over $K$, and put
+$R_2(\mathbf Y)=R_1(T^{-1}\mathbf Y)$. Take $E$ to contain the entries
+of $b$, $A_0$ and $T$. The coefficients of $R_2$ are fixed linear
+combinations of those of $R$, so the triangle inequality at each place
+gives $h_{\rm aff}(R_2)\le h_{\rm aff}(R)+O(1)$. Let $a$ be the absolute
+norm of the denominator ideal of the coefficients of $R_2$ in $E$.
+Then $R_0=aR_2$ has integral coefficients,
+$\log a\le eh_{\rm aff}(R_2)$ and $\ell(R_0)\le2eh_{\rm aff}(R_2)+2$,
+by the local formula for the height. Moreover
+$|R(y)|_v=|R_0(\xi)|_v/|a|_v\ge|R_0(\xi)|_v/a$.
+
+If $R_0$ is a nonzero constant, in particular if the rank is zero, the
+product formula gives $\log|R_0|_v\ge-e\ell(R_0)$, as in
+Lemma~\ref{gaplemma}(2). Otherwise take
+$\sigma\le\min_j\Delta_j^2/(100(m+1))$. By Lemma~\ref{thinnr}, after
+enlarging $H_0$, every $H\ge H_0$ satisfies \eqref{thinNR} for every
+family. Lemma~\ref{thintransfer} at
+$H=\max(H_0,\lceil K_d\ell(R_0)\rceil)$ gives
+$\log^+|R_0(\xi)|_v^{-1}\le C_2(H_0+K_d\ell(R_0)+1)$. Adding $\log a$
+proves (b), with $C$ independent of $R$.
+
+A polynomial over $K$ has coefficients in a number field, so (b)
+shows that no polynomial outside the ideal of~(a) vanishes at $y$. The
+affine forms vanish at $y$, by evaluating the identities
+$\sum_ic_iF_{B_i}=F_C$ at $\alpha$ in the completion. Hence the ideal
+of relations is the ideal of~(a). A nonzero polynomial in $\mathbf Y_0$
+alone is fixed by the substitution above, so it does not lie in that
+ideal and does not vanish at $y_0$. Thus $y_0$ is algebraically
+independent and the transcendence degree is the rank. This proves (a)
+with Lemma~\ref{ev}; the proof of (c) below gives (a) without it.\qed
+
+\subsection{Nested scales without the subspace theorem}\label{thinnest}
+Lemma~\ref{ev} entered only through Lemma~\ref{thinnr}. We now obtain
+\eqref{thinNR} at selected scales by comparing determinants, using
+that the narrow anchors have mass close to one. A \emph{bad row} at
+time $t$ for positive integers $D_1(t),\ldots,D_m(t)$ and a parameter
+$\gamma>0$ is an $x\in\Z^m$ with
+\[
+ D_i(t)\mid x_i,\qquad |x_i|\le e^{(1+\gamma)t}\quad(1\le i\le m),
+ \qquad 0<|x_1+\cdots+x_m|\le e^{\gamma t}.
+\]
+
+\begin{lem}[Nested scales]\label{thintiming}
+Let $m\ge1$, $0<\tau\le1$ and $0<\omega\le1$. Put
+$\ell_0=\min(\omega/2,\tau/(8m),1/4)$, $\vartheta=1/(8m)$, and
+$\gamma=\ell_0\vartheta^{m-2}/(64m)$ if $m\ge2$, $\gamma=\tau/2$ if
+$m=1$. Let $D_i(t)$, for real $t\ge1$, be positive integers with
+$D_i(t)\mid D_i(t')$ for $t\le t'$ and $|\log D_i(t)-\beta_it|\le C_0$,
+where $1-\gamma\le\beta_i\le1$ for $i<m$ and $\tau\le\beta_m\le1$.
+\begin{enumerate}\renewcommand{\theenumi}{\roman{enumi}}\renewcommand{\labelenumi}{(\theenumi)}
+\item For every $T\ge T_0(m,\tau,\omega,C_0)$ some integer
+$t\in[T,(1+\omega)T]$ admits no bad row with parameter $\gamma$. The
+threshold $T_0$ is effective.
+\item If $t$ admits no bad row with parameter $\gamma$, then no real
+$t'\in[t,(1+\gamma/3)t]$ admits a bad row with parameter $\gamma/3$.
+\end{enumerate}
+\end{lem}
+\begin{proof}
+(ii) A bad row at $t'$ with parameter $\gamma/3$ has $D_i(t)\mid x_i$,
+$|x_i|\le e^{(1+\gamma/3)^2t}\le e^{(1+\gamma)t}$ and
+$0<|\sum_ix_i|\le e^{\gamma(1+\gamma/3)t/3}\le e^{\gamma t}$.
+
+(i) For $m=1$ a bad row has $e^{\tau t-C_0}\le D_1(t)\le|x_1|\le
+e^{\tau t/2}$, which fails for large $t$. Let $m\ge2$ and suppose that
+every integer $t$ in $[T,(1+\ell_0)T]$ has a bad row $x(t)$. Build a
+binary tree of intervals of depth $m-1$: the root is
+$[T,(1+\ell_0)T]$, and an interval $[a,a+zT]$ has the children
+$[a,a+wT]$ and $[b,b+wT]$ with $w=\vartheta z$ and $b=a+(z-w)T$. The
+rank of an interval is the dimension of the $\Q$-span of the rows
+$x(t)$ at the integers $t$ it contains. The leaves have length
+$\ell_0\vartheta^{m-1}T\ge1$ for large $T$ and therefore rank at least
+one.
+
+Suppose both children of $[a,a+zT]$ have rank at least $\varrho$ and
+the parent has rank at most $\varrho$. Then all three spans equal one
+space $V$ of dimension $\varrho$. Write $\Sigma(x)=\sum_ix_i$. Choose a
+set $I$ of $\varrho$ coordinates on which the projection of $V$ is
+injective, and write $\Sigma|_V=\sum_{i\in I}\varkappa_ix_i|_V$. For
+$\varrho$ independent rows from one child, Cramer's rule expresses
+$\varkappa_i$ as a quotient of two determinants: in the numerator the
+column $i$ is replaced by the values of $\Sigma$. The unreplaced
+columns of a determinant formed from a child with left end $a'$ are
+divisible by the $D_{i'}(\lceil a'\rceil)$, since the divisors are
+nested.
+
+If $e_m\in V$, choose $I$ to contain $m$; then $\varkappa_m=1$ by
+evaluation at $e_m$. Using rows from $[b,b+wT]$, the denominator has
+modulus at least $\exp(((\varrho-1)(1-\gamma)+\tau)b-O(1))$ and the
+numerator at most $\exp((\varrho-1+\varrho\gamma)(b+wT)+O(1))$. Since
+$b\ge T$ and $w\le\ell_0$, equality of the two moduli requires
+\[
+ \tau\le(2m-1)\gamma+(m-1+m\gamma)\ell_0+O(1/T),
+\]
+which fails for large $T$ because the right side is below $\tau/4+O(1/T)$.
+If $e_m\notin V$, take $I\subset\{1,\ldots,m-1\}$ and some
+$\varkappa=\varkappa_{i_0}\ne0$, which exists because $\Sigma$ does not
+vanish on the rows. The numerator is then a nonzero integer divisible
+by the $D_i(\lceil a\rceil)$, $i\in I\setminus\{i_0\}$. Rows from
+$[a,a+wT]$ and from $[b,b+wT]$ give respectively
+\[
+ \begin{aligned}
+ \log|\varkappa|&\ge(\varrho-1)(1-\gamma)a-\varrho(1+\gamma)(a+wT)-O(1),\\
+ \log|\varkappa|&\le(\varrho-1+\varrho\gamma)(b+wT)-\varrho(1-\gamma)b+O(1).
+ \end{aligned}
+\]
+Since $a,b\le2T$, the difference gives
+$(z-w)T\le8m\gamma T+2mwT+O(1)$, that is
+$z(1-(2m+1)\vartheta)\le8m\gamma+O(1/T)$. But
+$1-(2m+1)\vartheta\ge1/2$ and $z\ge\ell_0\vartheta^{m-2}=64m\gamma$ for
+every parent, so this fails for large $T$.
+
+Hence the rank of each parent is at least one plus the smaller of
+its two child ranks. The root therefore has rank $m$. Then $V=\Q^m$, and
+the first case with $I=\{1,\ldots,m\}$, rows from the root, $b=T$ and
+$w=\ell_0$ gives the same contradiction. Thus some integer in
+$[T,(1+\ell_0)T]\subset[T,(1+\omega)T]$ admits no bad row. All
+thresholds are explicit in $m,\tau,\omega$ and $C_0$.
+\end{proof}
+
+For the family $\mathfrak F_j$ and real $M\ge1$ let $D_i(M)=D(b'_{j,i})$,
+computed with this value of $M$, with the broad anchor last. We apply
+Lemma~\ref{thintiming} to these integers, with the time equal to $M$.
+They are nested in $M$ and satisfy
+$|\log D_i(M)-\beta_{j,i}M|\le\log c_S$. A violation of
+\eqref{thinNR} at a scale $H$ is a bad row at the time $M=\log H$ with
+parameter $3\sigma$. By Lemma~\ref{thintiming}(ii), if the time $M$
+admits no bad row with parameter $\gamma$, then \eqref{thinNR} holds
+with any $\sigma\le\gamma/9$ at every $H$ with
+$\log H\in[M,(1+\gamma/3)M]$.
+
+\paragraph{Proof of Theorem~\ref{thin}(c).} Let $0<\eps\le1$ and
+$\omega_0=\eps$. Construct the families of Lemma~\ref{thinfam} with the
+following additional choices, made for $j=1,\ldots,N$ after $\tau_j$:
+let $\gamma_j$ be the constant of Lemma~\ref{thintiming} for $m$,
+$\tau=\tau_j/2$ and $\omega=\omega_{j-1}/4$; require
+$\nu_j,\kappa_j\le\gamma_j/2$; and choose
+$0<\omega_j\le\min(\gamma_j/3,\omega_{j-1}/4)$. Then the narrow masses
+are at least $1-\gamma_j$ and the broad mass lies in $[\tau_j/2,1]$ by
+Lemma~\ref{thinfam}(i). Put $\sigma=\min_j\gamma_j/9$.
+
+Let $R$ be as in (b) and define $R_0$ as in the proof of (a) and (b).
+Constants are treated as there, so let $R_0$ be nonconstant. Let $M_0$
+be the least integer with $\exp(M_0)\ge\max(H_0,K_d\ell(R_0))$ and $M_0$
+beyond the thresholds of Lemma~\ref{thintiming} for all families. For
+$j=1,\ldots,N$ in turn, Lemma~\ref{thintiming}(i) applied to the family
+$j$ with $T=M_{j-1}$ gives an integer
+$M_j\in[M_{j-1},(1+\omega_{j-1}/4)M_{j-1}]$ without bad rows. The
+intervals $I_j=[M_j,(1+\omega_j)M_j]$ are nested, since
+$(1+\omega_{j-1}/4)^2\le1+\omega_{j-1}$, and $I_1\subset[M_0,(1+\omega_0)M_0]$.
+Put $H=\lceil \exp(M_N)\rceil$. For large $M_0$, $\log H\in I_N\subset I_j$
+for every $j$, and $\omega_j\le\gamma_j/3$, so every family satisfies
+\eqref{thinNR} at $H$. Lemma~\ref{thintransfer} applies, because
+$H\ge\max(H_0,K_d\ell(R_0))$, and gives
+$\log^+|R_0(\xi)|_v^{-1}\le C_2H$. Since
+$\log H\le(1+\eps)M_0+1$, we have
+$H\ll(1+\ell(R_0))^{1+\eps}$, and the passage from $R_0$ to $R$ is as
+in the proof of (b). No step uses Lemma~\ref{ev}. As in the proof of
+(a), the bound shows that no polynomial outside the ideal vanishes at
+$y$, which proves (a) without Lemma~\ref{ev}.\qed
+
+\begin{rem}[Where the subspace theorem enters]\label{thineff}
+Lemma~\ref{ev} rests on Evertse's theorem \cite[Corollary~1]{Ev} and hence
+on the subspace theorem. In the proof of Theorem~\ref{thin} it enters
+only through Lemma~\ref{thinnr}. We separate four aspects.
+\begin{enumerate}\renewcommand{\theenumi}{\arabic{enumi}}\renewcommand{\labelenumi}{(\theenumi)}
+\item The qualitative specialization (a) follows from (c), and so does
+not use Lemma~\ref{ev}.
+\item Of the fixed-degree bounds, (b) uses Lemma~\ref{ev}; (c) uses
+Lemma~\ref{thintiming} instead, at the cost of the exponent $1+\eps$.
+Both rest on Theorem~\ref{fixedorder}, the facts (F1)--(F3) of
+Section~\ref{rotinv}, Lemmas~\ref{rotcopies}, \ref{shortmultiple}
+and~\ref{gaplemma}, and the lemmas of this section.
+\item Thresholds. Our proof gives an effective threshold for
+Lemma~\ref{thintiming} but not for Lemma~\ref{thinnr}. The remaining thresholds, in
+Lemmas~\ref{thinfam}(iii), \ref{thinphase}, \ref{thinpack}
+and~\ref{thintransfer}, depend on the compactness argument of
+Lemma~\ref{thinfam} and on the constants of Theorem~\ref{fixedorder}.
+\item Constants. We do not claim effective constants in (b) or (c). In
+(b) the constant inherits the threshold of Lemma~\ref{thinnr}. In (c)
+it depends on the thresholds chosen by compactness in Lemma~\ref{thinfam}
+and on the constants of Theorem~\ref{fixedorder}, which are not made
+explicit here. The rotations can be found by the finite search of
+Remark~\ref{eff:remark}.
+\end{enumerate}
+Lemma~\ref{thintiming} needs narrow anchors of mass close to one, so
+this route uses the finite trace and does not extend to a general
+strict cover.
+\end{rem}
+
+\subsection{Proof of Proposition~\ref{thintest}}\label{thintestproof}
+Write $Y=(X_\ell)_{\ell\ne p}$ and work in exponent coordinates. For
+nonzero $a\in\N^S$ put $\dot a=a/|a|\in\Delta_S$. The map
+$y\mapsto(y_\ell\log\ell)_\ell/\sum_\ell y_\ell\log\ell$ is a
+homeomorphism of $\Delta_S$ onto itself that preserves each coordinate
+face and sends $\dot a$ to $x(s(a))$. Hence it maps the set of limits
+of $\dot a$ along supported exponents with $|a|\to\infty$ and
+$a_p/|a|\to0$ onto the trace at $p$. These two conditions together
+are equivalent to $|a'|/(1+a_p)\to\infty$, in which case $\dot a$
+and $\dot a'$ have the same limits. We call this set of limits the
+trace in this proof.
+
+If the trace is empty, $|a'|/(1+a_p)$ is bounded on the support by
+compactness. Thus (iii) holds with $h=0$, and (a) and (c) are
+immediate. We may now assume that the trace is nonempty.
+
+For an entry $F=N/Q$ and $k\ge0$ let $F_k=[X_p^k]F\in K[[Y]]$, and put
+$n_k=1+k$. Writing $Q=D+X_pQ_1$ and expanding $1/Q$ in powers of
+$X_pQ_1/D$ shows that $D^{n_k}F_k$ is a polynomial of degree at most
+$C_0n_k$, with $C_0\ge\deg D$ independent of the entry and of $k$.
+
+\emph{Splitting by pieces.} Let the trace be the disjoint union of
+nonempty closed subsets $\Pi_1,\ldots,\Pi_\varkappa$, and choose closed
+neighbourhoods $\mathcal U_i$ of the $\Pi_i$ in the face, at positive mutual
+distances. There is $A_1$ such that every supported exponent with
+$|a'|>A_1n_{a_p}$ has $\dot a'$ in $\bigcup_i\mathcal U_i$; otherwise a limit
+point outside the interiors of the $\mathcal U_i$ would belong to the trace.
+For $A\ge A_1$ split $F_k=P_k+\sum_iG_{k,i}$, where $P_k$ collects the
+monomials of degree at most $An_k$ and $G_{k,i}$ those of larger degree
+with direction in $\mathcal U_i$. Multiplication by $D^{n_k}$ moves a direction
+by at most $2C_0/A$. Choosing $A$ so large that the
+$(2C_0/A)$-neighbourhoods of the $\mathcal U_i$ are disjoint, the monomials of
+degree above $(A+C_0)n_k$ in the different $D^{n_k}G_{k,i}$ cannot
+cancel against each other or against $D^{n_k}P_k$, while their sum
+$D^{n_k}F_k$ has degree at most $C_0n_k$. Hence
+\[
+ D^{n_k}G_{k,i}\in K[Y],\qquad \deg D^{n_k}G_{k,i}\le(A+C_0)n_k .
+\]
+
+\emph{Each piece carries a denominator.} For each $i$ some $G_{k,i}$,
+for some entry and some $k$, is not a polynomial. Otherwise each
+$G_{k,i}$ has degree at most $(A+C_0)n_k$, since degrees add, and no
+supported exponents can approach a point of $\Pi_i$ with
+$|a'|/n_{a_p}\to\infty$. Write a nonpolynomial $G_{k,i}$ in lowest
+terms as $U/V$ with $V(0)=1$; then $V$ divides $D^{n_k}$. Suppose an
+irreducible $\varpi$ divides such denominators $V_1$ and $V_2$ for two
+different pieces $i\ne i'$. Then $U_1U_2/\varpi$ is not a polynomial, and it
+is a polynomial multiple of both $G_{k,i}$ and $G_{k',i'}$. For a fixed
+index, the limit directions of the support of $G_{k,i}$ lie in $\mathcal U_i$,
+and multiplication by a polynomial does not create new limit
+directions. A series with infinite support has a limit direction, so
+$U_1U_2/\varpi$ would have one in $\mathcal U_i\cap\mathcal U_{i'}=\emptyset$, a
+contradiction. Thus distinct pieces have distinct irreducible factors
+of $D$.
+
+\emph{Proof of (a) and of (i)$\Leftrightarrow$(ii).} The trace is
+compact. If it had more connected components than $D$ has irreducible
+factors, repeated splitting of a piece containing two components,
+which are separated by a clopen set in a compact Hausdorff space, would
+give a partition into more pieces, contrary to the preceding
+paragraph. This proves (a). A totally disconnected compact space with
+finitely many components is finite, and finite sets are totally
+disconnected.
+
+\emph{Proof of (i)$\Rightarrow$(iii) and of (c).} Let the pieces be the
+trace points $x_1,\ldots,x_\varkappa$, with small neighbourhoods, and
+let $G_{k,i}=U/V$, in lowest terms with $V(0)=1$, be one that is not a
+polynomial. Since $k$ is fixed, the limit directions of its support lie
+in the trace and in $\mathcal U_i$, hence equal $x_i$. Let $\phi$ be a
+real linear form with $\phi(x_i)>0$. Then only finitely many monomials
+of $G_{k,i}$ have weight $\phi$ below any bound, so the
+\hyperref[minweight]{minimum-weight argument} shows that the
+lowest-weight part of $V$ is its constant term, that is, $\phi(e)>0$
+for every exponent $e\ne0$ of $V$. If such an $e$ were not on the ray
+through $x_i$, the form
+$\phi(y)=\langle y,x_i\rangle|e|_2^2-\langle y,e\rangle\langle e,x_i\rangle$
+would have $\phi(x_i)>0$ and $\phi(e)=0$, which is impossible. Since
+$V$ is not constant, the ray through $x_i$ contains a nonzero lattice
+point; let $v_i$ be the primitive one. It depends only on $i$, and
+$V\in K[Y^{v_i}]$ and $x_i=\dot v_i$, which corresponds to $x(s(v_i))$.
+Moreover $\deg U\le\deg D^{n_k}G_{k,i}\le(A+C_0)n_k$, because
+$D^{n_k}/V$ is a polynomial. Expanding $1/V$ in powers of $Y^{v_i}$,
+every monomial of $G_{k,i}$ is $jv_i+w$ with $|w|\le(A+C_0)n_k$. The
+monomials of $P_k$ and of the polynomial $G_{k,i}$ have degree at most
+$(A+C_0)n_k$. This is (iii) with $C=A+C_0$. Over
+$K$ we have $V=\prod_\mu(1-\lambda_\mu Y^{v_i})$. Each factor is
+irreducible: after a change of basis of $\Z^{S\setminus\{p\}}$ sending
+$v_i$ to a basis vector it becomes linear in one variable of the
+Laurent ring, and a factor that is a unit there is a monomial dividing
+a polynomial with constant term one, hence constant. Each factor
+divides $D^{n_k}$, hence $D$. This proves (c).
+
+\emph{Proof of (iii)$\Rightarrow$(i).} Fix a trace point and take
+supported exponents with $\dot a'$ tending to it and
+$|a'|/(1+a_p)\to\infty$. By (iii), after passing to a subsequence
+we have $a'=jv_i+w$ for a fixed $i$, with $|w|=o(|a'|)$. Hence the
+point is $\dot v_i$, and the trace is contained in the finite set
+$\{\dot v_1,\ldots,\dot v_h\}$.\qed
+
+The bound in (a) is attained. For distinct primitive
+$v_1,\ldots,v_\varkappa\in\N^S$ with vanishing $p$-entry, the sum of the
+$(1-X^{v_i})^{-1}$ has support on the rays through the $v_i$, its trace
+at $p$ consists of the $\varkappa$ points $x(s(v_i))$, and its reduced
+denominator $\prod_i(1-X^{v_i})$ has $\varkappa$ irreducible factors.

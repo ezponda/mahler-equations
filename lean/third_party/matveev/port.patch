@@ -1,0 +1,150 @@
+diff --git a/Matveev/CohenMacaulay.lean b/Matveev/CohenMacaulay.lean
+index 1b9a7bd..ffd909b 100644
+--- a/Matveev/CohenMacaulay.lean
++++ b/Matveev/CohenMacaulay.lean
+@@ -238,2 +238,2 @@ lemma exists_associatedPrime_quot {x : A} (hx : x ∈ maximalIdeal A) (hxM : IsS
+-    have hbot := Submodule.eq_bot_of_le_smul_of_le_jacobson (maximalIdeal A) N
+-      (IsNoetherian.noetherian N) hle (IsLocalRing.ringJacobson_eq_maximalIdeal A).ge
++    have hbot := Submodule.eq_bot_of_le_smul_of_le_jacobson_bot (maximalIdeal A) N
++      (IsNoetherian.noetherian N) hle (IsLocalRing.jacobson_eq_maximalIdeal _ bot_ne_top).ge
+diff --git a/Matveev/HeightBaseChange.lean b/Matveev/HeightBaseChange.lean
+index 9828171..3b8fbb5 100644
+--- a/Matveev/HeightBaseChange.lean
++++ b/Matveev/HeightBaseChange.lean
+@@ -26 +25,0 @@ lemma liesOver_iff_comap (w : InfinitePlace L) (v : InfinitePlace K) :
+-  rw [InfinitePlace.LiesOver, AbsoluteValue.liesOver_iff]
+@@ -28,4 +27,5 @@ lemma liesOver_iff_comap (w : InfinitePlace L) (v : InfinitePlace K) :
+-  · intro h; ext x
+-    rw [comap_apply]
+-    exact (congrArg (fun u : AbsoluteValue K ℝ ↦ u x) h).symm.trans rfl |>.symm
+-  · intro h; subst h; ext x; rfl
++  · intro h
++    exact LiesOver.comap_eq w v
++  · intro h
++    subst v
++    exact ⟨by ext x; rfl⟩
+@@ -41 +41 @@ lemma sum_mult_fiber (v : InfinitePlace K) :
+-  have key := unramifiedPlacesOver_ncard_add_eq_finrank L v
++  have key := unramifedPlacesOver_ncard_add_eq_finrank L v
+diff --git a/Matveev/KummerField.lean b/Matveev/KummerField.lean
+index 1b55b7a..2a90048 100644
+--- a/Matveev/KummerField.lean
++++ b/Matveev/KummerField.lean
+@@ -46 +46 @@ lemma house_le_of {F : Type*} [Field F] [NumberField F] {x : F} {G : ℝ} (hG :
+-      rw [← NNReal.coe_le_coe, coe_nnNorm, Real.coe_toNNReal _ hG]; exact h τ
++      rw [← NNReal.coe_le_coe, coe_nnnorm, Real.coe_toNNReal _ hG]; exact h τ
+diff --git a/Matveev/KummerProof.lean b/Matveev/KummerProof.lean
+index 5243fb5..2c60167 100644
+--- a/Matveev/KummerProof.lean
++++ b/Matveev/KummerProof.lean
+@@ -30 +30 @@ lemma exists_conj_neg {K A : Type*} [Field K] [Field A] [Algebra K A] [Normal K
+-    have hdeg : (X ^ 2 - C a : K[X]).natDegree = 2 := natDegree_X_pow_sub_C _
++    have hdeg : (X ^ 2 - C a : K[X]).natDegree = 2 := natDegree_X_pow_sub_C
+diff --git a/Matveev/Lemma151.lean b/Matveev/Lemma151.lean
+index 52e72b5..74c81f2 100644
+--- a/Matveev/Lemma151.lean
++++ b/Matveev/Lemma151.lean
+@@ -21,0 +22 @@ namespace Matveev
++set_option maxHeartbeats 1600000
+@@ -485 +486 @@ theorem Valid.poly_bound (hP : P.Valid) (hH : 1 ≤ P.H) (m₀ l₀ : ℕ) (hl
+-              (fun l _ ↦ by positivity) (mem_range.mpr (Nat.lt_succ_of_le hl₀))
++              (fun l _ ↦ div_nonneg (sum_nonneg fun k _ => mul_nonneg (pow_nonneg (add_nonneg zero_le_one (norm_nonneg _)) _) (norm_nonneg _)) (pow_nonneg hQ0.le _)) (mem_range.mpr (Nat.lt_succ_of_le hl₀))
+diff --git a/Matveev/MahlerDet.lean b/Matveev/MahlerDet.lean
+index 8670a89..929b63e 100644
+--- a/Matveev/MahlerDet.lean
++++ b/Matveev/MahlerDet.lean
+@@ -143 +143 @@ lemma adjoin_pow_eq_top {x : K} (hx : IntermediateField.adjoin ℚ {x} = ⊤) (h
+-    have hirr : Irreducible (X ^ p - C β) := irreducible_X_pow_sub_C_of_prime hp hβ
++    have hirr : Irreducible (X ^ p - C β) := X_pow_sub_C_irreducible_of_prime hp hβ
+diff --git a/Matveev/PsiRecurrence.lean b/Matveev/PsiRecurrence.lean
+index eea86fd..cb5dbcf 100644
+--- a/Matveev/PsiRecurrence.lean
++++ b/Matveev/PsiRecurrence.lean
+@@ -4 +4 @@ import Mathlib.NumberTheory.ArithmeticFunction.Misc
+-import Mathlib.Analysis.SpecialFunctions.Log.Sum
++import Matveev.CompatSum
+diff --git a/Matveev/Size.lean b/Matveev/Size.lean
+index f223fba..51cd2dd 100644
+--- a/Matveev/Size.lean
++++ b/Matveev/Size.lean
+@@ -33 +33 @@ theorem house_le_mulHeight₁ (x : K) : house x ≤ mulHeight₁ x := by
+-  rw [house_eq_sup', hφ, coe_nnNorm]
++  rw [house_eq_sup', hφ, coe_nnnorm]
+diff --git a/Matveev/SmallCircle.lean b/Matveev/SmallCircle.lean
+index 15f5a59..ca46979 100644
+--- a/Matveev/SmallCircle.lean
++++ b/Matveev/SmallCircle.lean
+@@ -25,0 +26 @@ namespace SmallCircle
++set_option maxHeartbeats 1600000
+diff --git a/Matveev/SmallRelations.lean b/Matveev/SmallRelations.lean
+index 601ed19..2026039 100644
+--- a/Matveev/SmallRelations.lean
++++ b/Matveev/SmallRelations.lean
+@@ -177 +177,2 @@ lemma finrank_relGroup (ℓ : ι → ℂ) :
+-  have h2 := LinearMap.finrank_range_add_finrank_ker φ
++  have h2 := (LinearMap.ker φ).finrank_quotient_add_finrank
++  rw [φ.quotKerEquivRange.finrank_eq] at h2
+diff --git a/Matveev/Thm22.lean b/Matveev/Thm22.lean
+index 4d86967..6ef0d90 100644
+--- a/Matveev/Thm22.lean
++++ b/Matveev/Thm22.lean
+@@ -40 +40 @@ lemma exists_generator {ι : Type*} [Fintype ι] (ℓ : ι → ℂ) (j₁ : ι)
+-  have h1 := (finrank_eq_one_iff_of_ne_zero' v hv).mp hr
++  have h1 := (finrank_eq_one_iff_of_nonzero' v hv).mp hr
+diff --git a/Matveev/ZeroChar.lean b/Matveev/ZeroChar.lean
+index 8487e7c..472cb2f 100644
+--- a/Matveev/ZeroChar.lean
++++ b/Matveev/ZeroChar.lean
+@@ -111 +111 @@ lemma polyFun_mem (A : Subgroup (G ι)) (l : ι → ℤ) (x : A) (n : ℕ) :
+-    rw [pow_zero, one_apply_eq_self]
++    rw [pow_zero, Module.End.one_apply]
+@@ -127 +127 @@ lemma polyFun_mem (A : Subgroup (G ι)) (l : ι → ℤ) (x : A) (n : ℕ) :
+-    rw [pow_succ, mul_apply_eq_comp, hstep]
++    rw [pow_succ, Module.End.mul_apply, hstep]
+diff --git a/Matveev/ZeroDer.lean b/Matveev/ZeroDer.lean
+index c5ee7b0..4414970 100644
+--- a/Matveev/ZeroDer.lean
++++ b/Matveev/ZeroDer.lean
+@@ -36 +36 @@ lemma der_apply (w : ℂ × (ι → ℂ)) (f : R ι) :
+-  rw [der, add_apply, smul_apply, h]
++  rw [der, add_apply, h]; rfl
+diff --git a/Matveev/ZeroMain.lean b/Matveev/ZeroMain.lean
+index f292d9c..7a11d24 100644
+--- a/Matveev/ZeroMain.lean
++++ b/Matveev/ZeroMain.lean
+@@ -135,8 +135,19 @@ omit [Fintype ι] in
+-lemma trs_trs (γ : G ι) (X X' : ℕ) (U : Submodule ℂ (R ι)) : trs γ X (trs γ X' U) ≤ trs γ (X' + X) U := by
+-  refine trs_le fun x hx f hf ↦ ?_
+-  have h : trs γ X' U ≤ (trs γ (X' + X) U).comap (tr (γ ^ x)).toLinearMap := by
+-    refine trs_le fun x' hx' f hf ↦ ?_
+-    show tr (γ ^ x) (tr (γ ^ x') f) ∈ trs γ (X' + X) U
+-    rw [tr_tr, ← pow_add]
+-    exact tr_mem_trs (by omega) hf
+-  exact h hf
++private lemma tr_tr_mem {γ : G ι} {X X' x x' : ℕ} (hx : x ≤ X) (hx' : x' ≤ X')
++    {U : Submodule ℂ (R ι)} {f : R ι} (hf : f ∈ U) :
++    tr (γ ^ x) (tr (γ ^ x') f) ∈ trs γ (X' + X) U := by
++  have eq : tr (γ ^ x) (tr (γ ^ x') f) = tr (γ ^ (x + x')) f :=
++    (tr_tr _ _ _).trans (congrArg (fun g : G ι => tr g f) (pow_add γ x x').symm)
++  exact eq.symm ▸ tr_mem_trs (γ := γ) (x := x + x') (X := X' + X) (by omega) hf
++
++omit [Fintype ι] in
++private lemma tr_aux {γ : G ι} {X' : ℕ} {U V : Submodule ℂ (R ι)}
++    (T : R ι →ₐ[ℂ] R ι)
++    (hh : ∀ x' ≤ X', ∀ g ∈ U, T (tr (γ ^ x') g) ∈ V) :
++    ∀ f ∈ trs γ X' U, T f ∈ V := by
++  have h : trs γ X' U ≤ V.comap T.toLinearMap := trs_le hh
++  exact fun _ hf => h hf
++
++omit [Fintype ι] in
++lemma trs_trs (γ : G ι) (X X' : ℕ) (U : Submodule ℂ (R ι)) : trs γ X (trs γ X' U) ≤ trs γ (X' + X) U :=
++  trs_le fun x hx => tr_aux (γ := γ) (X' := X') (U := U) (V := trs γ (X' + X) U)
++    (tr (γ ^ x)) fun _ hx' _ hf' => tr_tr_mem hx hx' hf'
+diff --git a/Matveev/ZeroSub.lean b/Matveev/ZeroSub.lean
+index 9ed3560..d9a4c57 100644
+--- a/Matveev/ZeroSub.lean
++++ b/Matveev/ZeroSub.lean
+@@ -400 +400,2 @@ theorem exists_pow_mul_mem {M : Set (ι → ℤ)} {e : Prop}
+-    simp only [hΦ, Pi.smul_apply, smul_eq_mul, ← prod_zpow]
++    simp only [hΦ, Pi.smul_apply, smul_eq_mul]
++    rw [← Finset.prod_zpow (fun j => u j ^ l j) univ k]

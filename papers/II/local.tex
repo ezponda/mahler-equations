@@ -1,0 +1,506 @@
+\section{Local obstructions for the reduced equations}\label{loc:sec}
+
+Put \(C=\overline{\F}_{\ell}\), \(k=C(x)\), let \(\mathcal L\) be an
+algebraic closure of \(C((x))\), and let \(\Omega\) be the algebraic
+closure of \(k\) in \(\mathcal L\). The substitution \(x\mapsto x^q\),
+fixing \(C\), extends to an automorphism \(\sigma\) of \(\mathcal L\),
+since the Laurent series field is finite over its image; likewise
+\(\sigma\Omega=\Omega\). By uniqueness of the extension of the valuation
+from the complete field, \(\ord_x(\sigma f)=q\ord_x f\), and the residue
+field is \(C\). A nonzero element fixed by a positive iterate of
+\(\sigma\) has order zero and equals its residue, as one sees by
+applying the same argument to the difference. Thus
+\(\mathcal L^{\sigma^h}=C\) for \(h\ge1\).
+
+A \emph{site} is an integer \(m\ge1\) prime to \(q\ell\). For a site
+\(m\) put
+\[
+ a_{c,m}=\overline A_c(x^m),\qquad
+ b_{c,m}=\overline B_c(x^m),\qquad
+ d_{c,m}=\overline D_c(x^m),\qquad
+ \delta_{c,m}=\left(\frac{\theta\overline A_c}{\overline A_c}\right)(x^m).
+\]
+In the last expression we differentiate before substituting. At one
+pair \((c,m)\) abbreviate these functions to \(a,b,d_0,\delta\).
+
+\begin{proposition}[Local criterion]\label{loc:criterion}
+The functions \(a,b,d_0\) are nonzero by the standing condition
+\(\bar A_c\bar B_c\bar D_c\ne0\) of Section~\ref{main:tests}. Under
+\textup{(R1)--(R3)} the following assertions hold.
+\begin{enumerate}[label=\textup{(K\arabic*)},leftmargin=*]
+\item If \(f\in\Omega^\times\), \(\gamma\in C^\times\) and
+\(e,e'\ge0\) are integers with
+\[
+ \frac{\sigma f}{f}=\gamma\frac{a_{c,m}^{e}}{a_{c',m'}^{e'}},
+\]
+then \(e=e'\). If their common value is positive, then
+\((c,m)=(c',m')\).
+\item The equations
+\[
+ \sigma u-u=d_0/a,\qquad
+ \sigma v_0-a^{\ell-1}v_0=(b/a)\big(u-(\sigma u)^\ell\big)
+\]
+have no simultaneous solution in \(\Omega\). Also
+\(q\sigma f-f=\delta+n\) has no solution there for \(n\in\F_\ell\).
+\item For every nontrivial finite \(C\)-linear combination \(G\) of the
+reduced inputs \(\bar g\), \(g\in\mathcal G_c\), the equation
+\[
+ f=G(x^m)+a\sigma f+b(\sigma f)^\ell
+\]
+has no solution in \(\Omega\) of positive order at zero,
+with \(\ord_x 0=+\infty\).
+\end{enumerate}
+\end{proposition}
+The proof of the \MainThm{} uses (R1) only through (K1).
+
+\subsection{Descent to a rational function field}\label{loc:descent}
+
+The following form of the stable extension argument of
+Roques \cite[Proposition~4]{loc:roques} and Fernandes
+\cite[Proposition~4.1]{main:fer} gives the explicit generator $t$
+needed for the projection in the proof of (K2). We include the argument
+to track the action of $\sigma$ on its powers.
+\begin{lemma}[Stable extensions of the rational function field]\label{loc:curve}
+Let $X=x^m$, $k_0=C(X)$ and $f\in\Omega$ with $f\in k_0(\sigma f)$.
+Then $L=k_0(f)=C(t)$ with $X=t^e$, $\sigma t=\xi t^q$,
+$\xi^e=1$ and $(e,q)=1$. If $f\in C((X))$, then $f\in k_0$.
+The same conclusions hold for any positive iterate with its own base.
+\end{lemma}
+\begin{proof}
+Substituting in the minimal polynomial gives
+$[k_0(\sigma f):k_0]\le [L:k_0]$, hence equality and
+$L=k_0\,\sigma L$. Therefore $[L:\sigma L]=q$. The resulting
+self-map $\phi$ on the smooth projective curve of $L$ is separable,
+since $\ell\nmid q$. The union $\Sigma$ of the fibres of $X$ over zero
+and infinity is totally invariant by $X\circ\phi=X^q$.
+The Riemann--Hurwitz formula with the different in positive
+characteristic (see, e.g., \RHcite) gives
+\[
+ (q-1)(2-2g)=\deg\operatorname{Diff}(\phi)
+ \ge \sum_{P\in \Sigma}(e_P-1)=(q-1)|\Sigma|\ge 2(q-1).
+\]
+Hence $g=0$ and each fibre consists of a single point. As $C$ is
+algebraically closed, a coordinate with its simple zero and pole
+there gives $X=t^e$ after scaling. This includes any inseparable
+multiplicity. Now $(\sigma t/t^q)^e=1$ and
+$C(t)=C(t^e,t^q)$, so $(e,q)=1$. If $L\subset C((X))$ the
+$X$-order of $t$ is integral, forcing $e=1$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{loc:criterion}]
+For (K1) put $R=\sigma f/f\in k^\times$ and $N=[k(f):k]$.
+As $k(f)=k(\sigma f)$, the minimal polynomial after substitution
+retains its degree and is irreducible. The product $D_*$ of the
+roots, with multiplicity, satisfies $\sigma D_*/D_*=R^N$.
+Taking orders on $C^\times$ and dividing in $\Q$ by $N$ gives
+$e[P_m d_c]=e'[P_{m'} d_{c'}]$. Both classes are nonzero by (R1).
+If $e$ and $e'$ are positive,
+(R1) gives $(c,m)=(c',m')$ and then $e=e'$. If one of them vanishes,
+so does the other. This proves (K1).
+
+For (K2), an affine equation $\sigma f=U f+V$ with $U,V\in k_0$,
+$U\ne0$, that has an algebraic solution has a rational one: project
+onto $k_0$ in $\bigoplus_{j=0}^{e-1}t^j k_0$, a projection that
+commutes with $\sigma$ because $(e,q)=1$, even if $\ell\mid e$. For
+the pair, first obtain a rational solution $u_0$ of the first equation.
+By the fixed field property all solutions have the form $u_0+c$ with
+$c\in C$, so the second equation descends as well. Now apply (R2).
+
+For (K3), all inputs vanish at zero, and iterating the right-hand side
+from zero gives a solution in $XC[[X]]$. Two distinct solutions of
+positive order would have a difference of some order $s>0$ with
+$s\ge qs$, which is impossible. So an algebraic solution of positive
+order lies in $C((X))$, hence in $C(X)$ by Lemma~\ref{loc:curve},
+contradicting (R3).
+\end{proof}
+
+\subsection{A finite representative of the divisor class}\label{loc:divisor}
+\begin{proposition}[A finite divisor test]\label{loc:exact}
+Condition (R1) is equivalent to (K1). It can be decided by one
+nonvanishing test per index and at most one comparison per pair.
+\end{proposition}
+\begin{proof}
+The norm argument in the proof of Proposition~\ref{loc:criterion}
+shows that (R1) gives (K1). For the converse, suppose that the orders
+of a rational function $R$ on $C^\times$ have the form $(P_q-1)u$. Give
+the divisor $u$ coefficient $\ord_0 R/(q-1)$ at zero and complete it to
+degree zero at infinity. After clearing denominators by $N$ it is the
+divisor of some $D_*\in k^\times$. Then $\sigma D_*/D_*$ is a constant
+times $R^N$. Any $N$-th root $f$ of $D_*$ satisfies $\sigma f/f=\gamma R$
+for a constant $\gamma$. This realizes any violation of (R1) as a
+violation of (K1): a proportionality after clearing the rational ratio,
+and a vanishing class with $R=a_{c,m}$, $e=1$ and $e'=0$.
+
+On finitely supported functions with values in $\Q$ put
+\[
+ Vu(y)=q^{-1}\sum_{z^q=y}u(z),\qquad
+ R_q(d)=d-(P_q-1)(1-V)^{-1}Vd .
+\]
+Here $VP_q=1$ and $\|V\|_1\le 1/q$. The forward orbit of each
+support is finite, so the inverse is computed on a finite rational
+space. Hence $R_q(d)$ is the unique representative in $\ker V$:
+indeed $V(P_q-1)=1-V$. If $(m,q\ell)=1$, the $m$-th power
+bijects the $q$-preimages of $y$ with those of $y^m$, giving
+$R_q(P_m d)=P_mR_q(d)$. These pullbacks are injective, so the
+nonvanishing is the single test $R_q(d_c)\ne0$ for each index.
+For a nonzero representative let $L_c$ be the greatest order of a
+point in its support. The greatest order after pullback is $mL_c$,
+since a primitive root of order $L_c$ lifts to one of order $mL_c$
+by the Chinese remainder theorem. Thus a collision requires
+$m L_c=m'L_{c'}$. Cancel the common factor of $m,m'$ by injectivity
+and test the unique reduced pair if admissible.
+\end{proof}
+
+\begin{proposition}[Nonvanishing of the divisor classes]\label{loc:nonzero}
+Fix an index $c$.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item For $m,m'\in\mathcal M_*$ we have $[P_md_c]=0$ exactly when
+$[P_{m'}d_c]=0$.
+\item Let $m\ge1$ be prime to $\ell$, not necessarily to $q$. Put
+$P_mu(y)=u(y^m)$ and
+$\delta_{c,m}=(\theta\overline A_c/\overline A_c)(x^m)$. If
+$[P_md_c]=0$, then $q\sigma f-f=\delta_{c,m}+n$ has a solution
+$f\in C(x)$ for some $n\in\F_\ell$.
+\end{enumerate}
+In particular \textup{(R2)(b)} implies $[P_md_c]\ne0$ for every
+$m\ge1$ prime to $\ell$, including the sites of
+Proposition~\ref{core:labels}.
+\end{proposition}
+\begin{proof}
+(i) By the proof of Proposition~\ref{loc:exact}, $[P_md_c]=0$ exactly
+when $R_q(d_c)=0$, for every $m\in\mathcal M_*$.
+
+(ii) Suppose $P_md_c=(P_q-1)u$ for a finitely supported $\Q$-valued
+function $u$. Modulo $\Z$ we have $u(y^q)=u(y)$. A nonintegral value
+would therefore occur at all $q^j$ preimages of $y$ under the $j$th
+iterate, for every $j$, since $\ell\nmid q$. Thus $u$ is integral. Put
+$H=\prod_y(x-y)^{u(y)}\in C(x)$. As $x\mapsto x^q$ is unramified on
+$C^\times$, the divisor of $\sigma H/H$ there is $(P_q-1)u$, which is
+that of $\overline A_c(x^m)$ because $\ell\nmid m$. Hence
+$\overline A_c(x^m)=\gamma x^b\sigma H/H$ with $\gamma\in C^\times$ and
+$b\in\Z$. Taking logarithmic derivatives with $\theta$, and using
+$\theta(\sigma H)/\sigma H=q\sigma(\theta H/H)$, we get
+\[
+ m\,\delta_{c,m}=b+q\sigma f_0-f_0,\qquad f_0=\theta H/H .
+\]
+Since $\ell\nmid m$, $f=f_0/m$ is a solution with $n=-b/m$.
+
+For the last assertion put $X=x^m$ and $k_0=C(X)$. Then
+$\sigma X=X^q$, and $\Omega$ is also the algebraic closure of $k_0$ in
+$\mathcal L$. The solution $f$ of (ii) satisfies $f\in k_0(\sigma f)$,
+so Lemma~\ref{loc:curve}, whose statement allows any $m$, gives
+$k_0(f)=C(t)$ with $X=t^e$, $\sigma t=\xi t^q$ and $(e,q)=1$. In
+$k_0(f)=\bigoplus_{j<e}t^jk_0$ we have $\sigma(t^jk_0)\subseteq t^{qj}k_0$,
+and $qj\equiv0$ modulo $e$ only for $j\equiv0$. So the projection onto
+$k_0$ commutes with $\sigma$, and applied to the equation it gives a
+solution in $C(X)$. In the variable $X$ this is the equation of
+(R2)(b), which has none. No step requires $m$ to be prime to $q$.
+\end{proof}
+
+\paragraph{Dependences among the conditions.}\phantomsection\label{loc:redundant}
+Two of the hypotheses are partly implied by others. First, (R2)(a) implies $\bar D_c\ne0$: if $\bar D_c=0$, then
+$u=v_0=0$ solves the pair. The longer test of
+Corollary~\ref{ext:longer-test} then has the solution
+$u_0=\cdots=u_h=0$ as well. Thus $\bar D_c\ne0$ need not be checked
+separately where the pair or the longer test is assumed. The variant
+with a fixed second parameter in Section~\ref{core:proofsec} does not
+require it.
+
+Second, given (R2)(b), condition (R1) reduces to its comparison of
+distinct indices. The classes are nonzero by
+Proposition~\ref{loc:nonzero}. For one index $c$ and distinct
+$m,m'\in\mathcal M_*$ the representatives $P_mR_q(d_c)$ and
+$P_{m'}R_q(d_c)$ in $\ker V$ have greatest orders $mL_c\ne m'L_c$, by
+the proof of Proposition~\ref{loc:exact}, so the two classes are not
+proportional. In particular, for a single index (R2)(b) implies (R1).
+
+\subsection{Finite tests for the additive equations}\label{loc:add}
+For a rational function $f$ let $\operatorname{pd}(f)$ denote its
+total polar degree, with $\operatorname{pd}(0)=0$. Write $p$ for the
+degree of the coefficientwise maximum of the polar divisors of the
+chosen inputs. A solution in (R3) satisfies
+\[
+ \operatorname{pd}(f)\le N_{\mathrm{pol}}=\left\lfloor
+ \frac{\operatorname{pd}(A)+\operatorname{pd}(B)+p}{q(\ell-1)-1}\right\rfloor :
+\]
+move the long term to the other side and use subadditivity for sums
+and products to obtain
+$q\ell \operatorname{pd}(f)\le \operatorname{pd}(B)+\operatorname{pd}(f)
++\operatorname{pd}(A)+q\operatorname{pd}(f)+p$.
+For $\sigma f=Uf+V_0$ with $U$ polynomial use instead
+$N_{\mathrm{pol}}=\lfloor(\operatorname{pd}(U)+\operatorname{pd}(V_0))/(q-1)\rfloor$,
+or a common upper bound.
+
+In (R3) let $\Sigma$ consist of the nonzero finite poles of the inputs
+and the nonzero zeros of $B$; in the affine case, of the possible
+nonzero finite poles of $V_0$. Choose $q^J>N_{\mathrm{pol}}$ with $J\ge1$ and put
+\[
+ Y=\{s^{q^j}:s\in \Sigma,\ 1\le j\le J\},\qquad
+ R=X^{N_{\mathrm{pol}}}\prod_{y\in Y}(X-y)^{N_{\mathrm{pol}}} .
+\]
+A nonzero finite pole outside $Y$ would propagate to $q^J$ distinct
+preimages, since no intermediate point meets $\Sigma$; in (R3) the
+long term strictly dominates any arriving pole. It therefore suffices
+to use the finite space with basis $X^j/R$, $0\le j\le\deg R+N_{\mathrm{pol}}$,
+keeping only $j>N_{\mathrm{pol}}$ for (R3).
+
+For (R2) the affine tests are ordinary linear systems. After solving
+for $u_0$ the second right hand side ranges over
+$(B/A)(u_0-(\sigma u_0)^\ell+\eta)$ with arbitrary $\eta\in C$
+since $c-c^\ell$ runs over $C$. Use one common polar bound and
+include $\eta$ as a linear unknown.
+
+In (R3) the basis $h_j$ is defined over $\F_\ell$ because $Y$ is
+Frobenius stable. Clear a common denominator to obtain coefficient
+matrices with columns
+\[
+ U_j=h_j-Ah_j(X^q),\qquad V_j=B h_j(X^{q\ell}),\qquad W_i=\bar g_i.
+\]
+Then \textup{(R3)} holds exactly when
+\[
+        M(Z)=[\,U-ZV\mid -W\,]
+ \quad\text{has full column rank at every }Z\in C^\times .
+\]
+Indeed, at the coefficient Frobenius $\mathrm{Fr}(c)=c^\ell$ the kernel
+of $M(\mathrm{Fr})$ consists of the solution vectors with their input
+coefficients, and the part with zero input coefficients is trivial by
+contraction. Reduction to Smith normal form over $\F_\ell[Z]$ gives
+invertible additive operations on evaluation at $\mathrm{Fr}$. A
+missing diagonal entry gives a free coordinate, and a diagonal factor
+$Z^e P(Z)$ with $P(0)\ne0$ has trivial kernel exactly when $P$ is
+constant, since otherwise $P(\mathrm{Fr})$ is a separable additive
+polynomial of degree $\ell^{\deg P}>1$.
+
+\begin{example}[A soluble first equation]\label{loc:pair}
+Over $\F_2$ let $q=3$, $A=1-X$, $B=1$, $D=A(X^3-X)$,
+$\bar g=X/(1-X)$. The first equation of (R2) admits $u=X$.
+The next would require
+\[
+  \sigma v_0-(1-X)v_0=(X-X^6+\eta)/(1-X),\qquad \eta\in C .
+\]
+If $v_0$ had $s$ distinct poles on the torus, then $3s\le s+1$; so it
+has none, which forces $\eta=0$. A pole at zero is excluded by comparing
+orders. For a polynomial $v_0$ the left side has degree at most one for
+constants and $3\deg v_0$ otherwise, whereas the right side has degree
+five. So the pair has no solution. The logarithmic equation has a pole
+at $1$ on the right, which the same pole count excludes. Conditions
+(R1) and (R3) follow from (H1) and (H3) below, using the simple root
+and the simple pole at $1$.
+\end{example}
+
+\subsection{Polynomial inputs}\label{loc:polysec}
+\begin{proposition}[Independent polynomial inputs]\label{loc:poly}
+Let $a=\deg A$, $b=\deg B$, $a<b+q(\ell-1)$ and suppose every
+nonzero root of $B$ has multiplicity less than $\ell-1$.
+For $d\ge1$ put $r=\max(0,\lfloor(d-b)/(q\ell)\rfloor)$.
+Among polynomial inputs of degree at most $d$ vanishing at zero,
+the maximum size of a list passing (R3) is $d-r$. One such list
+contains the monomials $X^i$ for $1\le i\le d$ except
+$i=b+q\ell j$, $1\le j\le r$.
+\end{proposition}
+\begin{proof}
+A largest positive pole order $s$ on the torus would give order
+at least $\ell s-\ell+2>s$ at a preimage, which is impossible. So a
+normalized solution is polynomial. For positive degree $j$ its
+output has degree exactly $b+q\ell j$. This proves the monomial test.
+If the list $\bar g_1,\ldots,\bar g_s$ is linearly dependent, then $f=0$
+solves $T(f)=\sum\lambda_i\bar g_i$ for a nonzero $\lambda$, so (R3)
+fails. If an independent
+list has length $s>d-r$, project $T(f)$ modulo its span for
+$f$ of degree at most $r$ vanishing at zero. This gives $d-s<r$
+polynomial equations in $r$ coefficients with the origin a solution.
+The dimension theorem gives a nonzero solution, with nonzero output
+by contraction.
+\end{proof}
+
+\begin{example}[A nonperiodic root]\label{loc:nonperiod}
+Take $q=4$, $\ell=5$, $A=X-2$, $B=D=1$ and all $X^i$ with
+$20\nmid i$, $i\ge1$. The root $2$ is not periodic. Its point
+divisor cannot be $(P_4-1)u$ since a nonempty support of size $s$
+would give at least $3s$ points in the difference, so (R1) holds by
+Proposition~\ref{loc:exact}. The first and logarithmic equations
+in (R2) have a single pole on their right. A solution with $s$ distinct
+poles on the torus would have $4s\le s+1$, hence none, which is
+impossible. Proposition~\ref{loc:poly} supplies (R3). Normalization
+matters here:
+a nonzero constant $c$ with $c^4=3$ gives $T(c)=-cX$.
+In characteristic zero, the equations
+\[
+ F_i(z)=z^i+(z-2)F_i(z^4)+F_i(z^{20}),\qquad F_i(0)=0,\quad
+ i\ge1,\quad 20\nmid i,
+\]
+have a constant long weight at $(v,w)=(1,0)$, so \eqref{main:pivot}
+holds with the vertex $\ell$, and the \MainThm\ gives joint independence of all $(\theta^jF_i)(\alpha^n)$ for
+odd $n\ge1$, $j\ge0$, at every nonzero algebraic point in the disc.
+\end{example}
+
+\subsection{Sufficient conditions using cycles and poles}\label{loc:easy}
+Every point of $C^\times$ is a root of unity of order prime to $\ell$.
+Such a point is periodic for $y\mapsto y^q$ exactly when its order is
+prime to $q$, and on the subgroup of periodic points raising to the
+power $q$ is bijective. For a periodic $\zeta$ the \emph{tower}
+$T(\zeta)$ consists of the nonperiodic points that eventually enter
+the cycle of $\zeta$. Each point of a cycle has $q-1$ further
+preimages, all in the tower of that cycle, and all preimages of a point
+of a tower stay in the tower. A periodic root $\zeta$ of $\bar A_c$ is
+\emph{free} if $\bar A_c$ has no zero on $T(\zeta)$. On
+$\{1\}\cup T(1)$ the \emph{depth} of $y$ is the least $j\ge0$ with
+$y^{q^j}=1$. Raising to the power of a site $m$ preserves
+nonperiodicity, because it preserves the part of the order supported on
+the primes dividing $q$; it maps $T(\zeta)$ into $T(\zeta^m)$ and
+permutes the points of each depth over $1$, as it permutes the $q^j$-th roots of
+unity for every $j$. Both power maps are unramified on $C^\times$.
+For a cycle $\mathcal O'$ put
+\[
+ \lambda_{c,m}(\mathcal O')=\sum_{y\in\mathcal O'}
+                  \ord_y\bar A_c(x^m),\qquad m\in\mathcal M_* .
+\]
+The following conditions involve only reductions.
+\begin{enumerate}[label=\textup{(H\arabic*)},leftmargin=*]
+\item The functions $\lambda_{c,m}$ are nonzero and pairwise
+nonproportional over $\Q$ for distinct pairs $(c,m)$.
+\item Each $\bar A_c$ is nonzero and has a free root of multiplicity
+prime to $\ell$ and a free root at which $\ord\bar D_c<\ord\bar A_c$.
+The two roots may coincide, and the zero polynomial has order $+\infty$.
+\item For each $c$, $\bar B_c(1)\ne0$. There is a depth $j_c\ge0$
+such that every nontrivial finite $C$-linear combination of the
+indexed $\bar g$ has a pole somewhere at depth $j_c$ and is regular
+at every other depth. The polynomial $\bar B_c$ has no zero at depths
+above $\max(1,j_c)$. If $j_c=0$, for each such combination of pole
+order $e$ at $1$ there is a point $\zeta_1$ of depth one with
+\[
+  \bar A_c(\zeta_1)\ne0,\qquad
+  \ell\ord_{\zeta_1}\bar B_c\ne(\ell-1)e .
+\]
+\end{enumerate}
+
+\begin{lemma}[Testing proportionality on cycles]\label{loc:finite}
+Suppose each \(\overline A_c\) has a periodic root, and let \(T_c\) be
+the largest multiplicative order of such a root. For a single \(c\),
+\textup{(H1)} holds automatically. For several indices it suffices to
+test nonproportionality of the two cycle functions
+\[
+ \lambda_{c,T_{c'}/g},\qquad \lambda_{c',T_c/g},
+ \qquad g=\gcd(T_c,T_{c'}),
+\]
+for each pair of distinct indices \(c,c'\). The comparison is over
+\(\Q\), retaining the integer multiplicities.
+\end{lemma}
+
+\begin{proof}
+The largest order of a point on a cycle in the support of
+\(\lambda_{c,m}\) is \(mT_c\). Indeed, if \(y^m\) is a periodic root of
+\(\overline A_c\), the order of \(y\) divides \(m\) times that of
+\(y^m\). Conversely, every primitive \(T_c\)-th root is the \(m\)-th
+power of a primitive \(mT_c\)-th root, since a unit modulo \(T_c\) lifts
+to a unit modulo \(mT_c\) by the Chinese remainder theorem. These roots
+are periodic since \(mT_c\) is prime to \(q\ell\). This proves the
+single-index assertion. For distinct indices proportionality requires
+\(mT_c=m'T_{c'}\), so \((m,m')=u(T_{c'}/g,T_c/g)\) for some \(u\)
+prime to \(q\ell\).
+
+For any cycle \(\mathcal O\), the map \(y\mapsto y^u\) sends it onto
+a cycle \(\mathcal O^u\) with constant fibre size, since it intertwines
+the cyclic permutations. Every cycle occurs as an image, by the same
+lifting argument. Unramifiedness gives
+\[
+ \lambda_{c,mu}(\mathcal O)
+ =\frac{|\mathcal O|}{|\mathcal O^u|}
+   \lambda_{c,m}(\mathcal O^u).
+\]
+Thus removing a common factor from the sites preserves and reflects
+proportionality. Each test involves only cycles meeting one of two
+finite root sets.
+\end{proof}
+
+\begin{proposition}[From cycles and poles to the residual tests]\label{loc:H}
+Assume that the reduced weights $\bar A_c,\bar B_c,\bar D_c$ are
+nonzero. Then \textup{(H1)}, \textup{(H2)} and \textup{(H3)} imply
+\textup{(R1)}, \textup{(R2)} and \textup{(R3)} respectively.
+\end{proposition}
+\begin{proof}
+Cycle sums annihilate $(P_q-1)u$, which proves the first implication.
+For (H2), use the free root for $D$ in the first equation of
+(R2), and the free root of multiplicity prime to $\ell$ in the
+logarithmic equation. In each case the right side has a pole there
+and none on the associated tower. A rational solution must then have a
+pole somewhere on the cycle, and this pole propagates to all preimages
+off the cycle, which is impossible.
+
+For (H3) let $G$ denote the input combination and suppose $T(f)=G$.
+Let $s$ be the pole order of $f$ at $1$, or zero at a regular point.
+If $j_c=0$ and $G$ has pole order $e$, the unit $B(1)$ gives
+$\ell s=e$ by comparison of orders. At the specified point of
+depth one the terms $A\sigma f$ and $B(\sigma f)^\ell$ have orders
+$-s$ and $\ord_{\zeta_1}B-e$. These are distinct, so $f$ has a pole.
+If $j_c>0$, regularity of $G$ at $1$ forces $s=0$. Regularity
+propagates through all smaller depths until a pole of $G$ at depth
+$j_c$ gives a pole of $f$ there. In either case every subsequent
+preimage has a pole of strictly larger order since $B$ is a unit
+and $G$ regular. This is a contradiction.
+\end{proof}
+
+\begin{corollary}[Specialization under the cycle and pole tests]\label{loc:Hcor}
+If $\bar A_c\bar B_c\bar D_c\ne0$ and \textup{(H1)--(H3)} hold, then
+both assertions of the \MainThm\ hold.
+\end{corollary}
+\begin{proof}
+Proposition~\ref{loc:H} gives \textup{(R1)--(R3)}.
+\end{proof}
+
+\begin{example}[Two cubics on one cycle]\label{loc:example}
+Take \(q=2\), \(\ell=3\), no additional substitutions, and
+\[
+ A_1=z^3+z^2-1,\qquad A_2=z^3+z^2+z-1,\qquad
+ B_c=D_c=1,\qquad \mathcal G_c=\{z/(1-z)\}.
+\]
+Modulo three the two cubics divide \(\Phi_{13}\) by direct division.
+They are distinct irreducible factors since \(3\) has order three
+modulo \(13\). The roots of \(\Phi_{13}\) form a single squaring cycle
+as \(2\) has order twelve modulo \(13\). Thus at the test sites
+\(m=m'=1\) both cycle functions take the value three on this cycle
+and zero elsewhere, violating \textup{(H1)}. However a solution of
+$(P_2-1)u=d_1-d_2$ with finite support must vanish off that
+cycle, since otherwise infinitely many preimages carry the same
+nonzero value. A preimage off the cycle then forces zero at each
+cycle point, impossible for disjoint roots. As the cycle masses
+agree, no other proportionality is possible at these sites.
+Proposition~\ref{loc:exact} thus gives (R1). All roots are simple and free, giving
+\textup{(H2)}, and \textup{(H3)} holds with depth zero and \(\ord_{-1}\bar B_c=0\).
+The exact test permits the two families to be taken together. Its
+necessity concerns \textup{(K1)} alone.
+\end{example}
+
+\subsection{Verification of the introductory examples}\label{main:verif}
+We check the hypotheses for the examples of Section~\ref{main:sec}
+with the cycle and pole criteria above. For Corollary~\ref{ex:universal} take
+$A=1-z$, $B=D=1$, $(v,w)=(1,0)$ and no further substitutions. The root
+$1$ of $\bar A$ is free and simple. The pole of $\Theta_{0,1}$ has order one and
+$\ord_{\zeta}\bar B=0$ at every point $\zeta$ of depth one.
+Lemma~\ref{loc:finite} handles the single weight.
+
+For Corollary~\ref{ext:example} take $(q,\ell)=(2,3)$,
+$A_c=(1-z)\Sigma_c^2$, $D_c=z\Sigma_c^2$, $B_c=1+z^c$ and $(v,w)=(1,3)$.
+The root $1$ is free and simple, and $\bar D_c(1)\bar B_c(1)\ne0$.
+Distinct pole orders preclude cancellation of the highest pole.
+At $-1$ the order of $\bar B_c$ is one, and $3\ne 2e$ for every
+positive integer $e$. All points of greater depth avoid the zeros of $\bar B_c$.
+The cycle functions have value one at $\{1\}$. Since
+\[
+ \bar A_c(x^m)=(1-x^{cm})^2/(1-x^m),
+\]
+the largest order of a point in their support is $cm$. A root $\zeta$
+has multiplicity $2-[\zeta^m=1]$, so for fixed $cm$ the simple roots
+are exactly the $m$-th roots of unity, a union of cycles that
+determines $m$. This proves \textup{(H1)}.
+Replacing $A_c$ by $1-z^c$ would make the cycle counts depend only on
+$cm$.
+
+For a single weight with $(q,\ell)=(2,3)$, $B=D=1$ and $g=\Theta_{0,1}$, one
+may also take any one of
+\[
+  \Sigma_5,\qquad 1+z+z^2,\qquad (1-z)(1-z+z^2-z^3+z^4).
+\]
+The first has free roots of order five, the second a double free root
+at $1$, and the third a simple free root at $1$ despite its nonperiodic
+roots of order ten. In each case $-1$ is not a root.

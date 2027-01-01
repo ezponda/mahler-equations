@@ -1,0 +1,76 @@
+\documentclass[11pt,a4paper]{article}
+\input{glyphtounicode}
+\pdfgentounicode=1
+% Map the extensible delimiters in Latin Modern to Unicode.
+\newcommand{\sizedglyph}[2]{%
+  \pdfglyphtounicode{#1big}{#2}\pdfglyphtounicode{#1Big}{#2}%
+  \pdfglyphtounicode{#1bigg}{#2}\pdfglyphtounicode{#1Bigg}{#2}}
+\sizedglyph{parenleft}{0028}\sizedglyph{parenright}{0029}
+\sizedglyph{bracketleft}{005B}\sizedglyph{bracketright}{005D}
+\sizedglyph{braceleft}{007B}\sizedglyph{braceright}{007D}
+\sizedglyph{angbracketleft}{27E8}\sizedglyph{angbracketright}{27E9}
+\sizedglyph{floorleft}{230A}\sizedglyph{floorright}{230B}
+\sizedglyph{ceilingleft}{2308}\sizedglyph{ceilingright}{2309}
+\pdfglyphtounicode{parenlefttp}{239B}\pdfglyphtounicode{parenleftex}{239C}
+\pdfglyphtounicode{parenleftbt}{239D}\pdfglyphtounicode{parenrighttp}{239E}
+\pdfglyphtounicode{parenrightex}{239F}\pdfglyphtounicode{parenrightbt}{23A0}
+\pdfglyphtounicode{bracelefttp}{23A7}\pdfglyphtounicode{braceleftmid}{23A8}
+\pdfglyphtounicode{braceleftbt}{23A9}\pdfglyphtounicode{braceex}{23AA}
+\pdfglyphtounicode{bracerighttp}{23AB}\pdfglyphtounicode{bracerightmid}{23AC}
+\pdfglyphtounicode{bracerightbt}{23AD}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=30mm,top=27mm,bottom=29mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,array,enumitem,microtype,xcolor}
+\usepackage{fancyhdr,hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape Mahler equations in several bases and Witt vectors}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\definecolor{navy}{RGB}{27,66,100}
+\hypersetup{colorlinks=true,allcolors=navy,pdfdisplaydoctitle=true,bookmarksnumbered=true,bookmarksdepth=2,
+pdftitle={Mahler Equations in Several Bases: Algebraic Independence via Witt Vectors},pdfauthor={Alberto Ezpondaburu},
+pdfsubject={II-R11. Revised text. Specialization with polynomial weights and a common factor},
+pdfkeywords={Mahler's method, algebraic independence, polynomial weights, Witt vectors, reduction modulo a prime, multiplicity estimate, lifting of relations}}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\newtheorem*{mainthm}{Main Theorem}
+\newtheorem*{conjL}{Conjecture L}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\trdeg}{trdeg}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\Frac}{Frac}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\im}{im}
+\newcommand{\K}{\overline{\mathbb Q}}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+% The main theorem is unnumbered; refer to it through this macro.
+\newcommand{\MainThm}{\hyperref[ext:class]{Main Theorem}}
+\newcommand{\ConjL}{\hyperref[conjL]{Conjecture~L}}
+% Riemann--Hurwitz with the different (Lemma loc:curve); one place only.
+\newcommand{\RHcite}{\cite[Theorems~3.4.13 and~3.5.1(a)]{loc:stichtenoth}}
+\input{companion.tex}
+\allowdisplaybreaks[2]
+\emergencystretch=1.5em
+\raggedbottom
+\widowpenalty=8000
+\clubpenalty=8000

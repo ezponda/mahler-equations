@@ -1,0 +1,1601 @@
+[
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.opening_series_relations",
+  "alias": "MahlerEquations.ArticleI.abstract_statement",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.abstract_statement",
+  "title": "Abstract, first paragraph"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.smooth_exponent_series_transcendental",
+  "alias": "MahlerEquations.ArticleI.introduction_value",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.introduction_value",
+  "title": "Section 1.3"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.functional_rank_eq_class_rank",
+  "alias": "MahlerEquations.ArticleI.functional_rank",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.functional_rank",
+  "title": "Section 1, \"Functional rank\""
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.rank_preservation",
+  "alias": "MahlerEquations.ArticleI.theorem_A",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_A",
+  "title": "Theorem A"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.valuation_weights_rank_and_ideal",
+  "alias": "MahlerEquations.ArticleI.theorem_B",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_B",
+  "title": "Theorem B"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.valuation_polynomials_rank",
+  "alias": "MahlerEquations.ArticleI.corollary_1_1",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.corollary_1_1",
+  "title": "Corollary 1.1"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.valuation_monomials_algebraicIndependent",
+  "alias": "MahlerEquations.ArticleI.corollary_1_1_monomials",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.corollary_1_1_monomials",
+  "title": "Corollary 1.1"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.smooth_lambert_sums_algebraicIndependent",
+  "alias": "MahlerEquations.ArticleI.corollary_1_2",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.corollary_1_2",
+  "title": "Corollary 1.2"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.smooth_lambert_sums_one_half",
+  "alias": "MahlerEquations.ArticleI.corollary_1_2_half",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.corollary_1_2_half",
+  "title": "Corollary 1.2"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.exists_symbols",
+  "alias": "MahlerEquations.ArticleI.symbols_of_list",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.symbols_of_list",
+  "title": "From `𝓕` to symbols"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.symbols_functional_rank",
+  "alias": "MahlerEquations.ArticleI.theorem_2_1_a",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_2_1_a",
+  "title": "Theorem 2.1 (a)"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.symbols_values_of_pisot_salem",
+  "alias": "MahlerEquations.ArticleI.theorem_2_1_b",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_2_1_b",
+  "title": "Theorem 2.1 (b)"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.symbols_values_at_common_place",
+  "alias": "MahlerEquations.ArticleI.theorem_2_1_c",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_2_1_c",
+  "title": "Theorem 2.1 (c)"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.symbols_values_of_two_prime_faces",
+  "alias": "MahlerEquations.ArticleI.theorem_2_8",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_2_8",
+  "title": "Theorem 2.8"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.zero_estimate_of_fixed_list",
+  "alias": "MahlerEquations.ArticleI.theorem_5_1",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_5_1",
+  "title": "Theorem 5.1"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.symbols_values_of_strict_cover",
+  "alias": "MahlerEquations.ArticleI.theorem_6_3",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_6_3",
+  "title": "Theorem 6.3"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.lower_bound_of_strict_cover",
+  "alias": "MahlerEquations.ArticleI.theorem_8_1_cover",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_8_1_cover",
+  "title": "Theorem 8.1, under the support condition of Theorem 6.3"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.lower_bound_of_two_prime_faces",
+  "alias": "MahlerEquations.ArticleI.theorem_8_1_face",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_8_1_face",
+  "title": "Theorem 8.1, under the support condition of Theorem 2.8"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.lower_bound_of_common_prime",
+  "alias": "MahlerEquations.ArticleI.common_prime",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.common_prime",
+  "title": "One common prime"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.rank_preservation_of_finite_trace",
+  "alias": "MahlerEquations.ArticleI.theorem_9_2_introduction",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_9_2_introduction",
+  "title": "Theorem 9.2 as stated in the introduction"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.finite_trace_values_and_bound",
+  "alias": "MahlerEquations.ArticleI.theorem_9_2_ac",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_9_2_ac",
+  "title": "Theorem 9.2 (a), (c)"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.finite_trace_linear_bound",
+  "alias": "MahlerEquations.ArticleI.theorem_9_2_b",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_9_2_b",
+  "title": "Theorem 9.2 (b)"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.polynomial_seed_values",
+  "alias": "MahlerEquations.ArticleI.theorem_14_1",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_14_1",
+  "title": "Theorem 14.1"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.polynomial_seed_lower_bound",
+  "alias": "MahlerEquations.ArticleI.theorem_14_1_measure",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.theorem_14_1_measure",
+  "title": "Theorem 14.1"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.three_prime_series_transcendental",
+  "alias": "MahlerEquations.ArticleI.series_after_14_1",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.series_after_14_1",
+  "title": "The series displayed after Theorem 14.1"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.polynomial_seed_values_at_place",
+  "alias": "MahlerEquations.ArticleI.corollary_14_4",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.corollary_14_4",
+  "title": "Corollary 14.4"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.polynomial_seed_lower_bound_at_place",
+  "alias": "MahlerEquations.ArticleI.corollary_14_4_measure",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.corollary_14_4_measure",
+  "title": "Corollary 14.4"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.valuation_weights_at_place",
+  "alias": "MahlerEquations.ArticleI.corollary_15_4",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.corollary_15_4",
+  "title": "Corollary 15.4"
+ },
+ {
+  "article": "I",
+  "name": "MahlerEquations.ArticleI.common_place_of_contracting_place",
+  "alias": "MahlerEquations.ArticleI.corollary_17_3",
+  "file": "MahlerEquations/ArticleI/Main.lean",
+  "source": "CandidateI.Principal.corollary_17_3",
+  "title": "Corollary 17.3"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.opening_series_algebraicIndependent",
+  "alias": "MahlerEquations.ArticleII.abstract_statement",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.abstract_statement",
+  "title": "Abstract, first statement"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.universal_example_algebraicIndependent",
+  "alias": "MahlerEquations.ArticleII.corollary_1_1",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.corollary_1_1",
+  "title": "Corollary 1.1"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.weighted_example_algebraicIndependent",
+  "alias": "MahlerEquations.ArticleII.corollary_1_2",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.corollary_1_2",
+  "title": "Corollary 1.2"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.solves_iff",
+  "alias": "MahlerEquations.ArticleII.equation_1_2",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.equation_1_2",
+  "title": "The equation (1.2)"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.residual_hypotheses_iff",
+  "alias": "MahlerEquations.ArticleII.hypotheses_1_2",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.hypotheses_1_2",
+  "title": "The hypotheses of Section 1.2"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.pivot_iff",
+  "alias": "MahlerEquations.ArticleII.pivot_1_3",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.pivot_1_3",
+  "title": "The pivot condition (1.3)"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.vertex_iff",
+  "alias": "MahlerEquations.ArticleII.vertex_def",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.vertex_def",
+  "title": "Vertices"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.value_iff",
+  "alias": "MahlerEquations.ArticleII.value_def",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.value_def",
+  "title": "The observed numbers"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.value_at_place_iff",
+  "alias": "MahlerEquations.ArticleII.value_def_place",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.value_def_place",
+  "title": "The observed numbers at any place"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.independence_with_pivot",
+  "alias": "MahlerEquations.ArticleII.main_theorem_independence",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.main_theorem_independence",
+  "title": "Main Theorem, independence"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.rank_and_ideal_without_pivot",
+  "alias": "MahlerEquations.ArticleII.main_theorem_rank",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.main_theorem_rank",
+  "title": "Main Theorem, rank at every point"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.main_theorem_at_finite_place",
+  "alias": "MahlerEquations.ArticleII.remark_4_5_finite",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.remark_4_5_finite",
+  "title": "Remark 4.5"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.divisor_class_nonvanishing",
+  "alias": "MahlerEquations.ArticleII.proposition_2_4",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.proposition_2_4",
+  "title": "Proposition 2.4"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.regular_value_iff",
+  "alias": "MahlerEquations.ArticleII.reg_def",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.reg_def",
+  "title": "The rational functions regular at `0` and at `α`"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.lifting_of_relations",
+  "alias": "MahlerEquations.ArticleII.corollary_5_1",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.corollary_5_1",
+  "title": "Corollary 5.1"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.lifting_of_relations_at_finite_place",
+  "alias": "MahlerEquations.ArticleII.corollary_5_1_finite",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.corollary_5_1_finite",
+  "title": "Corollary 5.1"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.functions_algebraicIndependent",
+  "alias": "MahlerEquations.ArticleII.corollary_5_2",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.corollary_5_2",
+  "title": "Corollary 5.2"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.hypertranscendental",
+  "alias": "MahlerEquations.ArticleII.corollary_5_2_hypertranscendental",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.corollary_5_2_hypertranscendental",
+  "title": "Corollary 5.2, last sentence"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.constant_weight_equation",
+  "alias": "MahlerEquations.ArticleII.equation_of_W",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.equation_of_W",
+  "title": "The constant equations of Theorem 5.6"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.mixed_weights",
+  "alias": "MahlerEquations.ArticleII.theorem_5_6_infinite",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.theorem_5_6_infinite",
+  "title": "Theorem 5.6"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.mixed_weights_at_finite_place",
+  "alias": "MahlerEquations.ArticleII.theorem_5_6_finite",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.theorem_5_6_finite",
+  "title": "Theorem 5.6"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.mixed_example_algebraicIndependent",
+  "alias": "MahlerEquations.ArticleII.example_1_6",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.example_1_6",
+  "title": "The example of Section 1.6"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.mixed_example_ranks",
+  "alias": "MahlerEquations.ArticleII.example_1_6_ranks",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.example_1_6_ranks",
+  "title": "The ranks (1.7) and the last statement of the example of Section 1.6"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.multiplicity_estimate",
+  "alias": "MahlerEquations.ArticleII.theorem_A_1",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.theorem_A_1",
+  "title": "Theorem A.1, the bound (A.1)"
+ },
+ {
+  "article": "II",
+  "name": "MahlerEquations.ArticleII.multiplicity_estimate_logarithmic",
+  "alias": "MahlerEquations.ArticleII.theorem_A_1_logarithmic",
+  "file": "MahlerEquations/ArticleII/Main.lean",
+  "source": "CandidateII.Principal.theorem_A_1_logarithmic",
+  "title": ""
+ },
+ {
+  "article": "I",
+  "number": "Theorem A",
+  "label": "toc:rank",
+  "name": "MahlerEquations.ArticleI.rank_preservation_of_inputs",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.PrincipalInputs.theorem_A_of_inputs",
+  "about": "with input (a) and input (b) as a hypothesis"
+ },
+ {
+  "article": "I",
+  "number": "2.1 (b)",
+  "label": "main",
+  "name": "MahlerEquations.ArticleI.symbols_values_of_pisot_salem_of_evertse",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.PrincipalInputs.theorem_2_1_b_of_inputs",
+  "about": "with input (a) as a hypothesis"
+ },
+ {
+  "article": "I",
+  "number": "2.1 (c)",
+  "label": "main",
+  "name": "MahlerEquations.ArticleI.symbols_values_at_common_place_of_evertse",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.PrincipalInputs.theorem_2_1_c_of_inputs",
+  "about": "with input (a) as a hypothesis"
+ },
+ {
+  "article": "I",
+  "number": "6.3",
+  "label": "paircones",
+  "name": "MahlerEquations.ArticleI.symbols_values_of_strict_cover_of_evertse",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.PrincipalInputs.theorem_6_3_of_inputs",
+  "about": "with input (a) as a hypothesis"
+ },
+ {
+  "article": "I",
+  "number": "8.1",
+  "label": "localbound",
+  "name": "MahlerEquations.ArticleI.lower_bound_of_strict_cover_of_evertse",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.PrincipalInputs.theorem_8_1_cover_of_inputs",
+  "about": "with input (a) as a hypothesis"
+ },
+ {
+  "article": "I",
+  "number": "14.1",
+  "label": "sp:t",
+  "name": "MahlerEquations.ArticleI.polynomial_seed_values_of_logarithms",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.PrincipalInputs.theorem_14_1_of_inputs",
+  "about": "with input (b) as a hypothesis"
+ },
+ {
+  "article": "I",
+  "number": "14.1",
+  "label": "sp:t",
+  "name": "MahlerEquations.ArticleI.polynomial_seed_lower_bound_of_logarithms",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.PrincipalInputs.theorem_14_1_measure_of_inputs",
+  "about": "with input (b) as a hypothesis"
+ },
+ {
+  "article": "I",
+  "number": "Section 14",
+  "label": "sp:t",
+  "name": "MahlerEquations.ArticleI.three_prime_series_transcendental_of_logarithms",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.PrincipalInputs.series_after_14_1_of_inputs",
+  "about": "with input (b) as a hypothesis"
+ },
+ {
+  "article": "I",
+  "number": "14.4",
+  "label": "sp:finite",
+  "name": "MahlerEquations.ArticleI.polynomial_seed_values_at_place_of_logarithms",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.PrincipalInputs.corollary_14_4_of_inputs",
+  "about": "with input (b) as a hypothesis"
+ },
+ {
+  "article": "I",
+  "number": "14.4",
+  "label": "sp:finite",
+  "name": "MahlerEquations.ArticleI.polynomial_seed_lower_bound_at_place_of_logarithms",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.PrincipalInputs.corollary_14_4_measure_of_inputs",
+  "about": "with input (b) as a hypothesis"
+ },
+ {
+  "article": "I",
+  "number": "17.3",
+  "label": "singleorbit",
+  "name": "MahlerEquations.ArticleI.common_place_of_contracting_place_of_evertse",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.PrincipalInputs.corollary_17_3_of_inputs",
+  "about": "with input (a) as a hypothesis"
+ },
+ {
+  "article": "I",
+  "number": "9.2 (b)",
+  "label": "thin",
+  "name": "MahlerEquations.ArticleI.finite_trace_linear_bound_of_evertse",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.Thin92.thin_of_evertse",
+  "about": "with input (a) as a hypothesis"
+ },
+ {
+  "article": "I",
+  "number": "9.2 (b)",
+  "label": "thin",
+  "name": "MahlerEquations.ArticleI.finite_trace_linear_bound_unconditional",
+  "file": "MahlerEquations/ArticleI/PublishedInputs.lean",
+  "source": "CandidateTrust.Thin92Provider.thin_provider",
+  "about": "without hypotheses"
+ },
+ {
+  "article": "I",
+  "number": "Theorem A",
+  "label": "toc:rank",
+  "name": "MahlerEquations.ArticleI.rank_preservation_two_directions",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.A1.complexVarying",
+  "module": "CandidateI.Directions",
+  "about": "case (1), two exponent directions, in the given complex embedding"
+ },
+ {
+  "article": "I",
+  "number": "Theorem A",
+  "label": "toc:rank",
+  "name": "MahlerEquations.ArticleI.rank_preservation_two_directions_at_place",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.A1.atPlaceVarying",
+  "module": "CandidateI.Directions",
+  "about": "case (1) at every contracting place"
+ },
+ {
+  "article": "I",
+  "number": "Theorem A",
+  "label": "toc:rank",
+  "name": "MahlerEquations.ArticleI.rank_preservation_pisot_salem",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I6bA2.atPowerCondition",
+  "module": "ArticleOne.I6bA2Marked",
+  "about": "case (2), the Pisot-Salem condition"
+ },
+ {
+  "article": "I",
+  "number": "Theorem A",
+  "label": "toc:rank",
+  "name": "MahlerEquations.ArticleI.rank_preservation_polynomial",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "StableI.Closed.thirdVarying",
+  "module": "StableI.Closures",
+  "about": "case (3), polynomial right-hand sides, in the given complex embedding"
+ },
+ {
+  "article": "I",
+  "number": "Theorem A",
+  "label": "toc:rank",
+  "name": "MahlerEquations.ArticleI.rank_preservation_polynomial_at_place",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.SparsePlace.thirdAtPlaceVarying",
+  "module": "CandidateI.SparsePlaceRank",
+  "about": "case (3) at every contracting place"
+ },
+ {
+  "article": "I",
+  "number": "Theorem A",
+  "label": "toc:rank",
+  "name": "MahlerEquations.ArticleI.pisot_salem_integer_reciprocal",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I6bA2.atIntegerReciprocal",
+  "module": "ArticleOne.I6bA2Examples",
+  "about": "the points 1/b"
+ },
+ {
+  "article": "I",
+  "number": "Theorem A",
+  "label": "toc:rank",
+  "name": "MahlerEquations.ArticleI.pisot_salem_sqrt_two",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I6bA2.atSqrtTwoReciprocal",
+  "module": "ArticleOne.I6bA2Examples",
+  "about": "the point 1/√2"
+ },
+ {
+  "article": "I",
+  "number": "2.3",
+  "label": "scalar",
+  "name": "MahlerEquations.ArticleI.scalar_values_at_place",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Places.scalarAtPlace",
+  "module": "CandidateI.Places",
+  "about": "values of one solution, two exponent directions, every contracting place"
+ },
+ {
+  "article": "I",
+  "number": "2.3",
+  "label": "scalar",
+  "name": "MahlerEquations.ArticleI.scalar_rational_iff",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "ArticleI.scalarRational",
+  "module": "Exact.Divisibility",
+  "about": "when the solution is rational"
+ },
+ {
+  "article": "I",
+  "number": "2.3",
+  "label": "scalar",
+  "name": "MahlerEquations.ArticleI.scalar_functional_transcendental",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I4Base.PrimitiveSeeds.scalarFunctionalTranscendental",
+  "module": "ArticleOne.I4BasePrimitiveScalar",
+  "about": "otherwise it is transcendental over K(z)"
+ },
+ {
+  "article": "I",
+  "number": "2.4",
+  "label": "affine",
+  "name": "MahlerEquations.ArticleI.affine_elimination",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "AffineElimination.affine_elimination",
+  "module": "Common.Degree",
+  "about": "affine elimination"
+ },
+ {
+  "article": "I",
+  "number": "2.5",
+  "label": "liftdegree",
+  "name": "MahlerEquations.ArticleI.lifting_without_degree_increase",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.Cons.liftdegree_cases",
+  "module": "CandidateI.Thin.ConsPrinted",
+  "about": "lifting relations without increasing the degree, in the cases of the article"
+ },
+ {
+  "article": "I",
+  "number": "2.6",
+  "label": "homlift",
+  "name": "MahlerEquations.ArticleI.homogeneous_lifting",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.Cons.homlift_cases",
+  "module": "CandidateI.Thin.ConsPrinted",
+  "about": "homogeneous lifting, in the cases of the article"
+ },
+ {
+  "article": "I",
+  "number": "2.7",
+  "label": "jetcor",
+  "name": "MahlerEquations.ArticleI.euler_derivatives_rank_and_ideal",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I4Base.Operators.eulerRankIdeal",
+  "module": "ArticleOne.I4BaseJetsR4",
+  "about": "Euler derivatives at a point with (PS)"
+ },
+ {
+  "article": "I",
+  "number": "2.7",
+  "label": "jetcor",
+  "name": "MahlerEquations.ArticleI.ordinary_derivatives_rank",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I4Base.Operators.ordinaryRankGenerators",
+  "module": "ArticleOne.I4BaseJetsR4",
+  "about": "ordinary derivatives at a point with (PS)"
+ },
+ {
+  "article": "I",
+  "number": "2.8",
+  "label": "face",
+  "name": "MahlerEquations.ArticleI.face_criterion",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.FacePrinted.face_printed",
+  "module": "CandidateI.FacePrinted",
+  "about": "the two-prime face criterion in the notation of the section"
+ },
+ {
+  "article": "I",
+  "number": "3.1",
+  "label": "seed",
+  "name": "MahlerEquations.ArticleI.seed_expansion_unique",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I4Base.PrimitiveSeeds.action_injective",
+  "module": "ArticleOne.I4BasePrimitiveSeeds",
+  "about": "uniqueness of the seed expansion"
+ },
+ {
+  "article": "I",
+  "number": "3.3",
+  "label": "ev",
+  "name": "MahlerEquations.ArticleI.minimal_sums",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "Check103.minimal",
+  "module": "ArticleOne.Subspace103",
+  "about": "minimal sums; through the imported subspace theorem"
+ },
+ {
+  "article": "I",
+  "number": "4.1",
+  "label": "gaplemma",
+  "name": "MahlerEquations.ArticleI.taylor_gap",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.Arith.gaplemma_one",
+  "module": "CandidateI.Thin.ArithGap",
+  "about": "first assertion, archimedean places"
+ },
+ {
+  "article": "I",
+  "number": "4.1",
+  "label": "gaplemma",
+  "name": "MahlerEquations.ArticleI.taylor_gap_ultrametric",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.Arith.gaplemma_one_ultra",
+  "module": "CandidateI.Thin.ArithGap",
+  "about": "first assertion, finite places"
+ },
+ {
+  "article": "I",
+  "number": "4.1",
+  "label": "gaplemma",
+  "name": "MahlerEquations.ArticleI.product_formula_gap",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.Arith.gaplemma_two",
+  "module": "CandidateI.Thin.ArithGap",
+  "about": "second assertion"
+ },
+ {
+  "article": "I",
+  "number": "5.1",
+  "label": "fixedorder",
+  "name": "MahlerEquations.ArticleI.order_of_contact",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I4Contacto.fixedorderByGrlexMinors",
+  "module": "ArticleOne.I4ContactoFixedOrderByGrlex",
+  "about": "the order of contact of a fixed list"
+ },
+ {
+  "article": "I",
+  "number": "5.2",
+  "label": "fixedspace",
+  "name": "MahlerEquations.ArticleI.order_of_contact_fixed_space",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.BridgeFixed.fixedspace_printed",
+  "module": "CandidateI.BridgeFixed",
+  "about": "the subspace fixed by the rotations"
+ },
+ {
+  "article": "I",
+  "number": "5.6",
+  "label": "onestepfixed",
+  "name": "MahlerEquations.ArticleI.one_elimination_step_zero_slope",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.ZeroSlope.zeroSlope",
+  "module": "CandidateI.ZeroSlope",
+  "about": "one elimination step at slope zero"
+ },
+ {
+  "article": "I",
+  "number": "8.3",
+  "label": "twodirections",
+  "name": "MahlerEquations.ArticleI.two_exponent_directions",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Forms.twodirections",
+  "module": "CandidateI.Forms",
+  "about": "Corollary 8.3, a common denominator in two directions"
+ },
+ {
+  "article": "I",
+  "number": "8.4",
+  "label": "width",
+  "name": "MahlerEquations.ArticleI.width_mul",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Width.width_mul",
+  "module": "CandidateI.Width",
+  "about": "width of a product"
+ },
+ {
+  "article": "I",
+  "number": "8.4",
+  "label": "width",
+  "name": "MahlerEquations.ArticleI.exponent_span_of_dvd",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Width.mem_diffSpan_of_dvd",
+  "module": "CandidateI.Width",
+  "about": "exponent span of a divisor"
+ },
+ {
+  "article": "I",
+  "number": "8.5",
+  "label": "diffspan",
+  "name": "MahlerEquations.ArticleI.exponent_span_of_solution",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Inclusion.diffspan",
+  "module": "CandidateI.Inclusion",
+  "about": "the support of the reduced denominator lies in L(P_1)+...+L(P_t)"
+ },
+ {
+  "article": "I",
+  "number": "8.6",
+  "label": "twoforms",
+  "name": "MahlerEquations.ArticleI.dim_iff_lcm",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Forms.span_lcm",
+  "module": "CandidateI.Forms",
+  "about": "(i) iff (ii)"
+ },
+ {
+  "article": "I",
+  "number": "8.6",
+  "label": "twoforms",
+  "name": "MahlerEquations.ArticleI.dim_iff_two_base_operator",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Enlarge.iff_operator_printed",
+  "module": "CandidateI.Enlarge",
+  "about": "(i) iff (iii)"
+ },
+ {
+  "article": "I",
+  "number": "8.6",
+  "label": "twoforms",
+  "name": "MahlerEquations.ArticleI.dim_iff_equations",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Inclusion.dim_of_equations",
+  "module": "CandidateI.Inclusion",
+  "about": "(iv) implies (i)"
+ },
+ {
+  "article": "I",
+  "number": "8.8",
+  "label": "twobases",
+  "name": "MahlerEquations.ArticleI.two_base_operator_example",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Examples.twobases_product",
+  "module": "CandidateI.Examples",
+  "about": "the product operator of the example"
+ },
+ {
+  "article": "I",
+  "number": "8.8",
+  "label": "twobases",
+  "name": "MahlerEquations.ArticleI.not_two_dilations",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Examples.not_two_dilations",
+  "module": "CandidateI.Examples",
+  "about": "no equation with two dilations"
+ },
+ {
+  "article": "I",
+  "number": "9.1",
+  "label": "thininv",
+  "name": "MahlerEquations.ArticleI.limiting_support_sup",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.Fam.lam_sup",
+  "module": "CandidateI.Thin.Invariance",
+  "about": "limiting support of a sum of spaces"
+ },
+ {
+  "article": "I",
+  "number": "9.1",
+  "label": "thininv",
+  "name": "MahlerEquations.ArticleI.limiting_support_of_classes",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.Cons.limitingSupport_eq_of_printed",
+  "module": "CandidateI.Thin.ConsInv",
+  "about": "the limiting support depends on the classes only"
+ },
+ {
+  "article": "I",
+  "number": "9.2",
+  "label": "thin",
+  "name": "MahlerEquations.ArticleI.finite_trace_ac",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.Final.thin_ac_proved",
+  "module": "CandidateI.Thin.FinalMain",
+  "about": "Theorem 9.2 (a) and (c)"
+ },
+ {
+  "article": "I",
+  "number": "9.3",
+  "label": "thintest",
+  "name": "MahlerEquations.ArticleI.trace_finite_of_rays",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.TraceTest.trace_finite",
+  "module": "CandidateI.Thin.TraceTest",
+  "about": "Proposition 9.3 (b), (iii) implies (i)"
+ },
+ {
+  "article": "I",
+  "number": "9.3",
+  "label": "thintest",
+  "name": "MahlerEquations.ArticleI.trace_finite_of_restriction",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.TraceTest.trace_finite_of_restriction",
+  "module": "CandidateI.Thin.TraceTest",
+  "about": "the sufficient condition after Proposition 9.3"
+ },
+ {
+  "article": "I",
+  "number": "9.5",
+  "label": "steps",
+  "name": "MahlerEquations.ArticleI.several_bases",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.Cons.steps_printed_euler",
+  "module": "CandidateI.Thin.ConsEuler",
+  "about": "Corollary 9.5 (a) and (c)"
+ },
+ {
+  "article": "I",
+  "number": "9.5",
+  "label": "steps",
+  "name": "MahlerEquations.ArticleI.example_six_ten_fifteen",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.Cons.example_6_10_15_N",
+  "module": "CandidateI.Thin.ConsExample",
+  "about": "the bases 6, 10, 15"
+ },
+ {
+  "article": "I",
+  "number": "9.6",
+  "label": "thinfam",
+  "name": "MahlerEquations.ArticleI.families_of_regions",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.Fam.famChoice_exists",
+  "module": "CandidateI.Thin.Families",
+  "about": "Lemma 9.6, the choice"
+ },
+ {
+  "article": "I",
+  "number": "9.8",
+  "label": "thinphase",
+  "name": "MahlerEquations.ArticleI.simultaneous_phases",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.phases",
+  "module": "CandidateI.Thin.PhasesFam",
+  "about": "Lemma 9.8"
+ },
+ {
+  "article": "I",
+  "number": "9.11",
+  "label": "thinpet",
+  "name": "MahlerEquations.ArticleI.linear_pluennecke",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Petridis.iterate_le",
+  "module": "CandidateI.Petridis",
+  "about": "Lemma 9.11"
+ },
+ {
+  "article": "I",
+  "number": "9.11",
+  "label": "thinpet",
+  "name": "MahlerEquations.ArticleI.linear_pluennecke_lower",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Petridis.lower_bound",
+  "module": "CandidateI.Petridis",
+  "about": "its consequence"
+ },
+ {
+  "article": "I",
+  "number": "9.14",
+  "label": "thintiming",
+  "name": "MahlerEquations.ArticleI.nested_scales",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Scales.timing",
+  "module": "CandidateI.Scales",
+  "about": "Lemma 9.14 (i) for m ≥ 2"
+ },
+ {
+  "article": "I",
+  "number": "9.14",
+  "label": "thintiming",
+  "name": "MahlerEquations.ArticleI.nested_scales_persist",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Nested.persist",
+  "module": "CandidateI.Nested",
+  "about": "Lemma 9.14 (ii)"
+ },
+ {
+  "article": "I",
+  "number": "10.2",
+  "label": "rationalband",
+  "name": "MahlerEquations.ArticleI.rational_operators_band",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I4Descenso.RationalBands.typedRank",
+  "module": "ArticleOne.I4DescensoRationalBands",
+  "about": "rational operators satisfy the strong band condition"
+ },
+ {
+  "article": "I",
+  "number": "10.3",
+  "label": "prefixlemma",
+  "name": "MahlerEquations.ArticleI.prefix_estimate",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I4Descenso.prefixEstimateAtContracting",
+  "module": "ArticleOne.I4DescensoPrefix",
+  "about": "prefix estimate at the contracting places"
+ },
+ {
+  "article": "I",
+  "number": "13.2",
+  "label": "rotclasses",
+  "name": "MahlerEquations.ArticleI.rotation_of_classes",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I4Descenso.PrintedRotation.rotclasses_apply",
+  "module": "ArticleOne.I4DescensoPrintedRotClasses",
+  "about": "rotation of classes"
+ },
+ {
+  "article": "I",
+  "number": "14.1",
+  "label": "sp:t",
+  "name": "MahlerEquations.ArticleI.polynomial_seed_measure",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "Port103.measure",
+  "module": "ArticleOne.Endpoints",
+  "about": "the lower bound of Theorem 14.1"
+ },
+ {
+  "article": "I",
+  "number": "14.2",
+  "label": "sp:mod",
+  "name": "MahlerEquations.ArticleI.small_exponent_moduli",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I4Base.Moduli.spMod",
+  "module": "ArticleOne.I4BaseSaving",
+  "about": "moduli with small group exponent"
+ },
+ {
+  "article": "I",
+  "number": "14.2",
+  "label": "sp:mod",
+  "name": "MahlerEquations.ArticleI.small_exponent_residues",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I4Base.Moduli.residues",
+  "module": "ArticleOne.I4BaseMod",
+  "about": "number of residues"
+ },
+ {
+  "article": "I",
+  "number": "15.1",
+  "label": "coprimebases",
+  "name": "MahlerEquations.ArticleI.pairwise_coprime_bases",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I6B.corollary_13_1",
+  "module": "ArticleOne.BArticle",
+  "about": "pairwise coprime bases"
+ },
+ {
+  "article": "I",
+  "number": "15.2",
+  "label": "valperiod",
+  "name": "MahlerEquations.ArticleI.periodicity_test",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I6B.test13A",
+  "module": "ArticleOne.BPeriod",
+  "about": "periodicity test"
+ },
+ {
+  "article": "I",
+  "number": "15.3",
+  "label": "valcontact",
+  "name": "MahlerEquations.ArticleI.uniform_contact",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I6B.Elim.contact13B",
+  "module": "ArticleOne.BContact",
+  "about": "uniform contact"
+ },
+ {
+  "article": "I",
+  "number": "15.4",
+  "label": "valfinite",
+  "name": "MahlerEquations.ArticleI.valuation_weights_finite_place",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.ValuePlace.corollary_15_4",
+  "module": "CandidateI.ValuePlaceMain",
+  "about": "Theorem B at every contracting place"
+ },
+ {
+  "article": "I",
+  "number": "16.1",
+  "label": "grid:convex",
+  "name": "MahlerEquations.ArticleI.convex_regions",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.GridConvex.grid_convex",
+  "module": "CandidateI.GridConvex",
+  "about": "convex regions and omitted columns, values"
+ },
+ {
+  "article": "I",
+  "number": "16.1",
+  "label": "grid:convex",
+  "name": "MahlerEquations.ArticleI.convex_regions_functions",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.GridConvex.grid_convex_functions",
+  "module": "CandidateI.GridFunctions",
+  "about": "the same for functions"
+ },
+ {
+  "article": "I",
+  "number": "16.2",
+  "label": "firstpowers",
+  "name": "MahlerEquations.ArticleI.first_powers_polynomial_seed",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.PlaceCompositions.firstpowers_iota",
+  "module": "CandidateI.PlaceCompositions",
+  "about": "the first N powers, polynomial inputs"
+ },
+ {
+  "article": "I",
+  "number": "16.2",
+  "label": "firstpowers",
+  "name": "MahlerEquations.ArticleI.first_powers_finite_trace",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Thin.Cons.firstpowers_thin_case",
+  "module": "CandidateI.Thin.ConsMain",
+  "about": "the first N powers under Theorem 9.2"
+ },
+ {
+  "article": "I",
+  "number": "16.4",
+  "label": "rectangle",
+  "name": "MahlerEquations.ArticleI.rectangle_functions",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "I4Base.SeedBox.ordinaryFunctional",
+  "module": "ArticleOne.I4BaseSeedBoxFormalOrdinary",
+  "about": "boundary of a rectangle, functions"
+ },
+ {
+  "article": "I",
+  "number": "16.4",
+  "label": "rectangle",
+  "name": "MahlerEquations.ArticleI.rectangle_values",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.PlaceCompositions.rectangle_small",
+  "module": "CandidateI.PlaceCompositions",
+  "about": "boundary of a rectangle, at most two primes"
+ },
+ {
+  "article": "I",
+  "number": "16.5",
+  "label": "orbitcriterion",
+  "name": "MahlerEquations.ArticleI.orbit_relation",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.Orbits.orbit_iff_monoid",
+  "module": "CandidateI.Orbits",
+  "about": "orbit criterion, the relation"
+ },
+ {
+  "article": "I",
+  "number": "16.5",
+  "label": "orbitcriterion",
+  "name": "MahlerEquations.ArticleI.orbit_converse",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.BridgeOrbit.orbit_converse_monoid",
+  "module": "CandidateI.BridgeOrbit",
+  "about": "orbit criterion, converse"
+ },
+ {
+  "article": "I",
+  "number": "16.7",
+  "label": "rotdiff",
+  "name": "MahlerEquations.ArticleI.rotated_differences",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.RotDiff.rotdiff",
+  "module": "CandidateI.RotDiff",
+  "about": "rotated differences, part 1"
+ },
+ {
+  "article": "I",
+  "number": "16.8",
+  "label": "movedpoints",
+  "name": "MahlerEquations.ArticleI.moved_points_one",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.MovedPoints.movedpoints_one_printed",
+  "module": "CandidateI.MovedPointsRoots",
+  "about": "points moved by a local automorphism, part 1"
+ },
+ {
+  "article": "I",
+  "number": "16.8",
+  "label": "movedpoints",
+  "name": "MahlerEquations.ArticleI.moved_points_complex",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.MovedPoints.movedpoints_three",
+  "module": "CandidateI.MovedPointsComplex",
+  "about": "part 3"
+ },
+ {
+  "article": "I",
+  "number": "16.8",
+  "label": "movedpoints",
+  "name": "MahlerEquations.ArticleI.moved_points_opposite",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.MovedPoints.movedpoints_four",
+  "module": "CandidateI.MovedPoints",
+  "about": "part 4"
+ },
+ {
+  "article": "I",
+  "number": "17.1",
+  "label": "equivCL",
+  "name": "MahlerEquations.ArticleI.rank_iff_lifting",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.EquivCL.proposition_17_1",
+  "module": "CandidateI.EquivCL",
+  "about": "rank preservation is equivalent to lifting"
+ },
+ {
+  "article": "I",
+  "number": "17.3",
+  "label": "singleorbit",
+  "name": "MahlerEquations.ArticleI.common_place_any_field",
+  "file": "MahlerEquations/ArticleI/Results.lean",
+  "source": "CandidateI.OnePlace.onePlace_printed",
+  "module": "CandidateI.OnePlaceFinite",
+  "about": "first assertion"
+ },
+ {
+  "article": "II",
+  "number": "1.1",
+  "label": "ex:universal",
+  "name": "MahlerEquations.ArticleII.universal_example_euler_derivatives",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "CandidateII.Bridge.cor11_euler",
+  "module": "CandidateII.Bridge.Corollaries",
+  "about": "the values of the derivatives `θ^j U`, as printed, for the power series solution"
+ },
+ {
+  "article": "II",
+  "number": "1.2",
+  "label": "ext:example",
+  "name": "MahlerEquations.ArticleII.weighted_example_euler_derivatives",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "CandidateII.Bridge.cor12_euler",
+  "module": "CandidateII.Bridge.Corollaries",
+  "about": "the same for the family `G_{c,e}`, with `θ^j`"
+ },
+ {
+  "article": "II",
+  "number": "2.1",
+  "label": "loc:criterion",
+  "name": "MahlerEquations.ArticleII.local_criterion",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II174.printed21",
+  "module": "Core.Printed174",
+  "about": "Proposition 2.1, (K1)-(K3) from (R1)-(R3)"
+ },
+ {
+  "article": "II",
+  "number": "2.2",
+  "label": "loc:curve",
+  "name": "MahlerEquations.ArticleII.stable_extensions",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II174.lemma22",
+  "module": "Core.Printed174",
+  "about": "stable extensions of the rational function field"
+ },
+ {
+  "article": "II",
+  "number": "2.3",
+  "label": "loc:exact",
+  "name": "MahlerEquations.ArticleII.divisor_test",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II176.prop23",
+  "module": "Core.Return176",
+  "about": "a finite divisor test"
+ },
+ {
+  "article": "II",
+  "number": "2.4",
+  "label": "loc:nonzero",
+  "name": "MahlerEquations.ArticleII.divisor_class_nonzero",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "CandidateII.Bridge.nonzero_i",
+  "module": "CandidateII.Bridge.LocNonzero",
+  "about": "Proposition 2.4 (i)"
+ },
+ {
+  "article": "II",
+  "number": "2.4",
+  "label": "loc:nonzero",
+  "name": "MahlerEquations.ArticleII.tests_iff_distinct",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "CandidateII.Bridge.tests_iff",
+  "module": "CandidateII.Bridge.LocNonzero",
+  "about": "(R1) reduces to distinct indices"
+ },
+ {
+  "article": "II",
+  "number": "2.6",
+  "label": "loc:poly",
+  "name": "MahlerEquations.ArticleII.independent_polynomials",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II172.prop25",
+  "module": "Core.Return172",
+  "about": "independent polynomial inputs"
+ },
+ {
+  "article": "II",
+  "number": "2.8",
+  "label": "loc:finite",
+  "name": "MahlerEquations.ArticleII.cycle_tests",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II175.finiteCycles",
+  "module": "Core.Cycle175",
+  "about": "proportionality on cycles"
+ },
+ {
+  "article": "II",
+  "number": "2.9",
+  "label": "loc:H",
+  "name": "MahlerEquations.ArticleII.cycles_and_poles",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II175.prop28",
+  "module": "Core.Return175",
+  "about": "from cycles and poles to the residual tests"
+ },
+ {
+  "article": "II",
+  "number": "2.10",
+  "label": "loc:Hcor",
+  "name": "MahlerEquations.ArticleII.specialization_under_cycle_tests",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II175.cor29204",
+  "module": "Core.Apps204",
+  "about": "specialization under the cycle and pole tests"
+ },
+ {
+  "article": "II",
+  "number": "3.1",
+  "label": "norm:place",
+  "name": "MahlerEquations.ArticleII.parameter_polynomials",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II120.lemma31",
+  "module": "Core.Nodes120",
+  "about": "polynomials for the parameter nodes"
+ },
+ {
+  "article": "II",
+  "number": "3.2",
+  "label": "norm:wittlaws",
+  "name": "MahlerEquations.ArticleII.witt_addition_integral",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II121.add",
+  "module": "Core.Tri121",
+  "about": "ghost components, part (b): addition"
+ },
+ {
+  "article": "II",
+  "number": "3.8",
+  "label": "norm:wittsub",
+  "name": "MahlerEquations.ArticleII.witt_subgroups",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II107.wittSubgroup",
+  "module": "Core.WittConcrete",
+  "about": "Witt subgroups with dense level-zero projection"
+ },
+ {
+  "article": "II",
+  "number": "4.2",
+  "label": "arith:box",
+  "name": "MahlerEquations.ArticleII.short_multiple",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II211.lemma42",
+  "module": "Core.Scale211",
+  "about": "a short multiple at the chosen point"
+ },
+ {
+  "article": "II",
+  "number": "4.3",
+  "label": "core:height",
+  "name": "MahlerEquations.ArticleII.heights_under_transport",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II208.lemma43",
+  "module": "Core.Clearing208",
+  "about": "heights under affine transport"
+ },
+ {
+  "article": "II",
+  "number": "4.4",
+  "label": "main:affine",
+  "name": "MahlerEquations.ArticleII.affine_elimination",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "AffineElimination.affine_elimination",
+  "module": "Common.Degree",
+  "about": "affine elimination"
+ },
+ {
+  "article": "II",
+  "number": "5.3",
+  "label": "core:labels",
+  "name": "MahlerEquations.ArticleII.composite_labels_values",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II261.values",
+  "module": "Core.Independent261",
+  "about": "labels for a composite base, values"
+ },
+ {
+  "article": "II",
+  "number": "5.5",
+  "label": "core:orbit",
+  "name": "MahlerEquations.ArticleII.orbits_of_one_base",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II271.orbit",
+  "module": "Core.Dichotomy271",
+  "about": "orbits of a single base"
+ },
+ {
+  "article": "II",
+  "number": "5.6",
+  "label": "mixed:weights",
+  "name": "MahlerEquations.ArticleII.constant_family_values",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "CandidateII.Mixed.constants_complex",
+  "module": "CandidateII.Mixed.Constants56",
+  "about": "Theorem 5.6 (ii), the constant family alone"
+ },
+ {
+  "article": "II",
+  "number": "5.8",
+  "label": "mixed:diff",
+  "name": "MahlerEquations.ArticleII.divided_differences",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "CandidateII.Mixed.integral_divided_differences",
+  "module": "CandidateII.Mixed.Integrality",
+  "about": "Lemma 5.8 (a)"
+ },
+ {
+  "article": "II",
+  "number": "5.10",
+  "label": "mixed:diffgen",
+  "name": "MahlerEquations.ArticleII.constant_system_generic",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "CandidateII.Mixed.const_witt_generic",
+  "module": "CandidateII.Mixed.ConstLevels",
+  "about": "genericity of the constant system"
+ },
+ {
+  "article": "II",
+  "number": "5.12",
+  "label": "mixed:transport",
+  "name": "MahlerEquations.ArticleII.transport",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "CandidateII.Mixed.transport_complex",
+  "module": "CandidateII.Mixed.Main56",
+  "about": "Lemma 5.12 in the complex embedding"
+ },
+ {
+  "article": "II",
+  "number": "5.12",
+  "label": "mixed:transport",
+  "name": "MahlerEquations.ArticleII.transport_at_finite_place",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "CandidateII.Mixed.transport_finite",
+  "module": "CandidateII.Mixed.Main56",
+  "about": "Lemma 5.12 at a finite place"
+ },
+ {
+  "article": "II",
+  "number": "6.1",
+  "label": "profiles:depth",
+  "name": "MahlerEquations.ArticleII.uniform_depth",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II228.theorem61",
+  "module": "Core.Depth228",
+  "about": "uniform depth"
+ },
+ {
+  "article": "II",
+  "number": "6.2",
+  "label": "profiles:direct",
+  "name": "MahlerEquations.ArticleII.algebraic_value_criterion",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II230.direct",
+  "module": "Core.Direct230",
+  "about": "a criterion for algebraic values"
+ },
+ {
+  "article": "II",
+  "number": "6.3",
+  "label": "profiles:loss",
+  "name": "MahlerEquations.ArticleII.total_loss",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II226.loss",
+  "module": "Core.Total226",
+  "about": "total loss of rank"
+ },
+ {
+  "article": "II",
+  "number": "6.4",
+  "label": "profiles:test",
+  "name": "MahlerEquations.ArticleII.zero_test_necessary",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II222.necessary",
+  "module": "Core.Return222",
+  "about": "a test on two zero sets, necessity"
+ },
+ {
+  "article": "II",
+  "number": "6.4",
+  "label": "profiles:test",
+  "name": "MahlerEquations.ArticleII.zero_test_sufficient",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II222.sufficient",
+  "module": "Core.Return222",
+  "about": "a test on two zero sets, sufficiency"
+ },
+ {
+  "article": "II",
+  "number": "A.2",
+  "label": "mult:compare",
+  "name": "MahlerEquations.ArticleII.power_map_comparison",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "A167.compareStatement",
+  "module": "AppendixA.Compare.Statement",
+  "about": "comparison under the power map"
+ },
+ {
+  "article": "II",
+  "number": "A.3",
+  "label": "mult:projection",
+  "name": "MahlerEquations.ArticleII.finite_projection",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "StableII.projection",
+  "module": "StableII.Projection",
+  "about": "finite projection of a graph"
+ },
+ {
+  "article": "II",
+  "number": "A.4",
+  "label": "mult:cut",
+  "name": "MahlerEquations.ArticleII.cutting",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "StableII.cutHT",
+  "module": "StableII.Cut",
+  "about": "cutting with a prescribed order"
+ },
+ {
+  "article": "II",
+  "number": "A.5",
+  "label": "mult:hilbert",
+  "name": "MahlerEquations.ArticleII.hilbert_upper",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "A173.hilbertUpper",
+  "module": "AppendixA.HilbertUpper.Upper",
+  "about": "upper bound for the Hilbert function"
+ },
+ {
+  "article": "II",
+  "number": "A.5",
+  "label": "mult:hilbert",
+  "name": "MahlerEquations.ArticleII.hilbert_lower",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "A186.hilbertLower",
+  "module": "AppendixA.HilbertLower.Lower",
+  "about": "lower bound"
+ },
+ {
+  "article": "II",
+  "number": "A.6",
+  "label": "mult:separation",
+  "name": "MahlerEquations.ArticleII.separation",
+  "file": "MahlerEquations/ArticleII/Results.lean",
+  "source": "II187.separation",
+  "module": "Core.Apps187",
+  "about": "separation at a bounded degree"
+ }
+]
