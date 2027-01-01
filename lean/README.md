@@ -1,48 +1,26 @@
 # Mahler equations in several bases: Lean 4 formalization
 
-Lean 4 statements and proofs for two articles.
-
-* **Article I** studies the values at algebraic points of power series that satisfy linear functional
-  equations with several dilations `z ↦ z^d`: rank preservation, explicit lower bounds, families of
-  exponents.
-* **Article II** studies equations over a two-letter base with a mixed characteristic residue test:
-  algebraic independence of values, derivatives and parameters, and zero tests.
+[Paper I](../papers/Mahler-I.pdf) studies rank preservation for equations with constant coefficients. [Paper II](../papers/Mahler-II.pdf) treats polynomial coefficients using reduction modulo a prime. The formalization covers selected results from both papers.
 
 ## Where to start
 
-| You want | Open |
-|---|---|
-| the principal theorems of Article I | `MahlerEquations/ArticleI/Main.lean` |
-| the principal theorems of Article II | `MahlerEquations/ArticleII/Main.lean` |
-| the other numbered results that are proved | `MahlerEquations/Article{I,II}/Results.lean` |
-| examples, remarks and steps of the text, cited in `COVERAGE.md` by their internal names | the modules imported by `MahlerEquations/Article{I,II}/Further.lean` |
-| the current list of declarations | [INDEX.md](INDEX.md) |
-| historical proof coverage by statement | `COVERAGE.md` |
-| what the proofs rest on besides Mathlib | `TRUST.md`, `DEPENDENCIES.md` |
-| the objects of the articles and their Lean names | `GLOSSARY.md` |
-| how to compile and check | `BUILD.md` |
+| Paper | Statements | Further results | Correspondence with the paper |
+|---|---|---|---|
+| I | [Main](MahlerEquations/ArticleI/Main.lean) | [Results](MahlerEquations/ArticleI/Results.lean) | [Guide](../papers/I/README.md) |
+| II | [Main](MahlerEquations/ArticleII/Main.lean) | [Results](MahlerEquations/ArticleII/Results.lean) | [Guide](../papers/II/README.md) |
 
-To check a theorem you need its statement in `Main.lean`, the definitions it uses (listed in the
-glossary at the top of that file), and the result of the audits. The proofs need not be read: Lean
-checks them. What Lean does not check is that the formal statement says what the article prints.
-`Main.lean` therefore writes the statements out as far as possible, and a line "Difference:" marks each
-point where the formal statement is not literally the printed one.
+See the [build instructions](BUILD.md), [declaration index](INDEX.md), [glossary](GLOSSARY.md) and [verification status](../VERIFICATION.md). The comments headed “Difference” in the principal files describe differences between the formal and printed statements.
+
+## Dependencies
+
+[PublishedInputs.lean](MahlerEquations/ArticleI/PublishedInputs.lean) states the external inputs for Paper I explicitly. [TRUST.md](TRUST.md) explains the role of the bundled proofs, including the stronger subspace theorem. For Paper II, the commutative algebra used in Appendix A is supplied by the library in `third_party/openai/`. See [dependencies](DEPENDENCIES.md) and [licences](THIRD_PARTY.md).
 
 ## Folders
 
 | Folder | Contents |
 |---|---|
-| `MahlerEquations/` | the public statements; every proof there is one line that calls the development |
-| `development/` | the proofs, in the order in which they were written. Module and lemma names there are internal: many are codes such as `II241` or `I4Base`, and nothing in them needs to be read to use the results |
-| `third_party/` | proofs by other authors, with their licences: see `THIRD_PARTY.md` |
-| `verification/` | the theorems that show which published inputs suffice, and the audits |
-| `coverage/` | the table that compares each printed claim with Lean |
-
-## Two warnings
-
-1. Some results of Article I use the subspace theorem and a lower bound for linear forms in logarithms.
-   Lean proofs of both by other authors are included, so these results have no unproved hypothesis. The
-   proof of the subspace theorem has 2,700 modules, and we have not reviewed it as mathematics. `TRUST.md`
-   lists the theorems that depend on it, and gives for them a version whose hypothesis is the
-   published theorem.
-2. Coverage is partial. [COVERAGE.md](COVERAGE.md) records the historical baseline. The [declaration index](INDEX.md) reflects the sources in this snapshot. Final clean verification is pending.
+| `MahlerEquations/` | Public statements, proofs and aliases |
+| `development/` | Underlying proofs and shared definitions |
+| `third_party/` | Bundled libraries and attribution notices |
+| `verification/` | Dependency checks and audits |
+| `coverage/` | [Historical comparison](COVERAGE.md) with an earlier revision |

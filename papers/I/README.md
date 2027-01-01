@@ -1,6 +1,6 @@
 # Article I · Rank and Algebraic Relations among Values
 
-[Read the paper](../Mahler-I-R9.pdf) · [TeX source](main.tex) · [Verification status](../../VERIFICATION.md) · [Full Lean index](../../lean/INDEX.md)
+[Read the paper](../Mahler-I.pdf) · [TeX source](main.tex) · [Verification status](../../VERIFICATION.md) · [Full Lean index](../../lean/INDEX.md)
 
 [Theorem 2.1(c)](operators.tex#L68) gives one contracting place for all lists. For a prescribed place, compare the criteria in [Theorem A](opening.tex#L102) with [Theorem 9.2](thin.tex#L105) on finite trace. Theorem B treats polynomials in the prime valuations. For the first N powers, see [Corollary 16.2](grids.tex#L67).
 
@@ -8,7 +8,7 @@
 
 These 29 entries follow the principal statements in `Main.lean`. The paper link opens the relevant TeX passage. The next two links lead to the formal statement and its proof in the development. Several entries can describe one printed result.
 
-The input column follows the source annotations. Input (a) is Evertse and input (b) is the logarithmic lower bound from Matveev. “None” refers to these two inputs. [PublishedInputs.lean](../../lean/MahlerEquations/ArticleI/PublishedInputs.lean) isolates the hypotheses and supplies the alternative statements for Theorem 9.2(b). The selection of infinite prime sets in Corollary 1.3 is not part of this formalization.
+Input (a) is Evertse’s corollary and input (b) is Matveev’s bound. “None” refers only to these inputs. For Theorem 9.2(b), the linked statement assumes Lemma 3.3. See [PublishedInputs.lean](../../lean/MahlerEquations/ArticleI/PublishedInputs.lean) for the deduction from (a) and the version using the bundled proof. The Lean sources here do not cover Corollary 1.3.
 
 | Paper | Lean statement | Proof | Input |
 |---|---|---|---|
@@ -21,7 +21,7 @@ The input column follows the source annotations. Input (a) is Evertse and input 
 | [Corollary 1.1](opening.tex#L435) | [`valuation_monomials_algebraicIndependent`](../../lean/MahlerEquations/ArticleI/Main.lean#L323) | [proof](../../lean/development/extensions/CandidateI/Principal.lean#L375) | none |
 | [Corollary 1.2](opening.tex#L455) | [`smooth_lambert_sums_algebraicIndependent`](../../lean/MahlerEquations/ArticleI/Main.lean#L332) | [proof](../../lean/development/extensions/CandidateI/Principal.lean#L384) | none |
 | [Corollary 1.2](opening.tex#L455) | [`smooth_lambert_sums_one_half`](../../lean/MahlerEquations/ArticleI/Main.lean#L340) | [proof](../../lean/development/extensions/CandidateI/Principal.lean#L392) | none |
-| [From `𝓕` to symbols](operators.tex#L39) | [`exists_symbols`](../../lean/MahlerEquations/ArticleI/Main.lean#L359) | [proof](../../lean/development/extensions/CandidateI/Principal.lean#L411) | none |
+| [From `𝓕` to symbols](normal.tex#L16) | [`exists_symbols`](../../lean/MahlerEquations/ArticleI/Main.lean#L359) | [proof](../../lean/development/extensions/CandidateI/Principal.lean#L411) | none |
 | [Theorem 2.1 (a)](operators.tex#L68) | [`symbols_functional_rank`](../../lean/MahlerEquations/ArticleI/Main.lean#L376) | [proof](../../lean/development/extensions/CandidateI/Principal.lean#L432) | none |
 | [Theorem 2.1 (b)](operators.tex#L68) | [`symbols_values_of_pisot_salem`](../../lean/MahlerEquations/ArticleI/Main.lean#L394) | [proof](../../lean/development/extensions/CandidateI/Principal.lean#L450) | input (a) |
 | [Theorem 2.1 (c)](operators.tex#L68) | [`symbols_values_at_common_place`](../../lean/MahlerEquations/ArticleI/Main.lean#L413) | [proof](../../lean/development/extensions/CandidateI/Principal.lean#L470) | input (a) |

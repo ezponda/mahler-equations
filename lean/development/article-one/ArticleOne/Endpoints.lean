@@ -1,10 +1,9 @@
 /-
 Port103: closed forms of the Article I declarations that took Matveev's bound as a premise.
-Source: research/c3/runs/103-codex-external-inputs/lean/Endpoints.lean (Codex, run 103), commit fbcfe93,
-with the audit commands removed. The statements and proofs below are unchanged.
+Adapted with Codex. Audit commands omitted.
 `Matveev.matveev_real` comes from Javier Cobos del Alamo's lean-matveev-theorem, tag v0.1.0
 (commit 4ecdc9f1dc6bac40a7f61ca41f620b176704e550, Apache-2.0), ported to Lean 4.34.1 by port.patch
-and CompatSum.lean (see PROVENANCE.md).
+and CompatSum.lean (see THIRD_PARTY.md).
 -/
 import ArticleOne.Run102Real
 import ArticleOne.Run102Sparse

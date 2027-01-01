@@ -1,31 +1,27 @@
 # Mahler equations in several bases
 
-Alberto Ezpondaburu · Private distribution for author review
+Alberto Ezpondaburu · [ORCID](https://orcid.org/0009-0003-9211-2498)
 
-These papers study algebraic relations among values of functions satisfying Mahler equations with several substitutions. The first paper studies rank preservation. The second uses reduction modulo a prime and Witt vectors to handle coefficients that are polynomials in the argument.
+When do algebraic relations among values of a power series come from relations among the functions themselves? These two papers study the question for equations involving several substitutions of the form $z \mapsto z^d$.
 
-**Review status.** The Article I candidate adds Corollary 1.3 on infinite prime sets. Its Lean proof is pending. Article II is unchanged. Author review of the additions and a clean verification of this combined Lean export are pending. See [verification status](VERIFICATION.md) before citing coverage.
-
-| Manuscript | Reading copy | Sources | Paper → statement → proof |
+| Paper | PDF | LaTeX | Lean guide |
 |---|---|---|---|
-| I. Rank and Algebraic Relations among Values | [I-R9.5 · 111 pages](papers/Mahler-I-R9.pdf) | [pdfLaTeX](papers/I/main.tex) | [29 entries](papers/I/README.md) |
-| II. Algebraic Independence via Witt Vectors | [II-R11.2 · 60 pages](papers/Mahler-II-R11.pdf) | [pdfLaTeX](papers/II/main.tex) | [25 entries](papers/II/README.md) |
+| I. Rank and Algebraic Relations among Values | [Mahler-I.pdf](papers/Mahler-I.pdf) | [Source](papers/I/main.tex) | [Statements and proofs](papers/I/README.md) |
+| II. Algebraic Independence via Witt Vectors | [Mahler-II.pdf](papers/Mahler-II.pdf) | [Source](papers/II/main.tex) | [Statements and proofs](papers/II/README.md) |
 
-## Reading the formalization
+**Paper I** treats constant coefficients. It computes the functional rank and gives conditions under which evaluation at an algebraic point preserves that rank. [Corollary 1.3](papers/I/opening.tex#L484) applies the finite results to infinite sets of primes.
 
-The guides above link the original TeX, the public Lean statement and its proof. For example, compare [Theorem A](papers/I/opening.tex#L102) with [its formal statement](lean/MahlerEquations/ArticleI/Main.lean#L244) and [the proof](lean/development/extensions/CandidateI/Principal.lean#L266). For Article II, the [Main Theorem](papers/II/opening.tex#L316) has separate formalizations [with a pivot](lean/MahlerEquations/ArticleII/Main.lean#L269) and [without a pivot](lean/MahlerEquations/ArticleII/Main.lean#L293).
+**Paper II** treats polynomial coefficients under arithmetic hypotheses on the coefficients and substitutions. Reduction modulo a prime and Witt vectors give criteria for algebraic independence of values and derivatives. [Theorem Z](papers/II/opening.tex#L56) illustrates the method.
 
-**Lean 4.34.1** · [Mathlib revision](lean/lakefile.toml) · [Article I statements](lean/MahlerEquations/ArticleI/Main.lean) · [Article II statements](lean/MahlerEquations/ArticleII/Main.lean)
+## Formalization
 
-Start with the [declaration index](lean/INDEX.md) and [glossary](lean/GLOSSARY.md). A printed assertion can have several formal versions. Some intermediate arguments remain outside Lean. The [coverage tables](lean/COVERAGE.md) are an earlier baseline, pending reconciliation.
+The Lean formalization is partial. Start with the statements for [Paper I](lean/MahlerEquations/ArticleI/Main.lean) or [Paper II](lean/MahlerEquations/ArticleII/Main.lean). The guides above link each principal statement to the corresponding passage in the paper and the underlying proof.
 
-Article I uses Evertse and Matveev. [PublishedInputs.lean](lean/MahlerEquations/ArticleI/PublishedInputs.lean) exposes the published hypotheses. The [supplementary proof sources](lean/THIRD_PARTY.md) are bundled with this combined build. [Trust boundaries](lean/TRUST.md) explains the distinction between stating the inputs and deriving them from imported results. This snapshot does not claim a separate, independently verified provider-free build.
+[Verification status](VERIFICATION.md) · [Build instructions](lean/BUILD.md) · [Declaration index](lean/INDEX.md) · [External inputs](lean/TRUST.md)
 
-Article II can be built independently. See the [build instructions](lean/BUILD.md) and [verification status](VERIFICATION.md).
+## Reproduction
 
-## Checking the files
-
-Run these lightweight checks from the repository root before starting Lean.
+From the repository root, check file integrity and the links between the manuscripts and Lean with Python 3.11 or later and `shasum`.
 
 ```sh
 shasum -a 256 -c --quiet SHA256SUMS
@@ -33,12 +29,16 @@ python3 -B tools/reading_map.py
 python3 -B lean/scripts/check_sources.py
 ```
 
-To compile either paper, enter `papers/I` or `papers/II` and run the following command three times.
+To typeset a paper, run the following in `papers/I` or `papers/II`. The output is `main.pdf`.
 
 ```sh
-pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode main.tex
+for pass in 1 2 3; do
+  pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode main.tex || exit 1
+done
 ```
 
-## Licences
+## Citation and licences
 
-The author's original code is released under [Apache-2.0](LICENSE). The articles and their TeX sources are licensed under [CC BY 4.0](papers/LICENSE.md). Bundled dependencies retain their own [licences and notices](lean/THIRD_PARTY.md).
+Cite each paper by its title, author and date. For the Lean code, include the Git commit and see [CITATION.cff](CITATION.cff).
+
+The manuscripts and their LaTeX sources are licensed under [CC BY 4.0](papers/LICENSE.md). The author's original code is licensed under [Apache 2.0](LICENSE). [Third-party licences and notices](lean/THIRD_PARTY.md) apply to the bundled libraries.

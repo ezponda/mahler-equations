@@ -1,6 +1,6 @@
 # Article II · Algebraic Independence via Witt Vectors
 
-[Read the paper](../Mahler-II-R11.pdf) · [TeX source](main.tex) · [Verification status](../../VERIFICATION.md) · [Full Lean index](../../lean/INDEX.md)
+[Read the paper](../Mahler-II.pdf) · [TeX source](main.tex) · [Verification status](../../VERIFICATION.md) · [Full Lean index](../../lean/INDEX.md)
 
 Start with the test on zeros in [Theorem Z](opening.tex#L56). Compare its [proof in Section 6.3](profiles.tex#L269) with the [Lean statement](../../lean/MahlerEquations/ArticleII/Results.lean#L75) and [proof](../../lean/development/extensions/CandidateII/Zeros/Opening.lean#L326).
 

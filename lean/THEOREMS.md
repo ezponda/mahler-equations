@@ -1,8 +1,8 @@
-# Selected statements in the verification audit
+# Selected statements for readers
 
-For the extended source list see [INDEX.md](INDEX.md). The audit list is a subset.
+For the extended source list see [INDEX.md](INDEX.md). This selection differs from the [public audit list](verification/PublicAudit.lean).
 
-Generated from `theorems.json`. The principal theorems are in `MahlerEquations/Article{I,II}/Main.lean`, the others in `Results.lean`. Names are given without the prefix `MahlerEquations.ArticleI.` or `MahlerEquations.ArticleII.`. For a principal theorem the name `theorem_9_2_b`, `corollary_1_1`, etc. (third column) is an alias.
+Generated from `theorems.json`. The principal theorems are in `MahlerEquations/Article{I,II}/Main.lean`, with additional entries in `Results.lean` and, for Article I, `PublishedInputs.lean`. Names are given without the prefix `MahlerEquations.ArticleI.` or `MahlerEquations.ArticleII.`. For a principal theorem the name `theorem_9_2_b`, `corollary_1_1`, etc. (third column) is an alias.
 
 ## Article I, principal theorems
 

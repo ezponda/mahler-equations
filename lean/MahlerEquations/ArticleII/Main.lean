@@ -9,9 +9,9 @@ follows Theorem 5.6. The proofs only call the development. To check a statement,
 the proofs need not be read.
 
 Statements of the article that this file does not restate: the other examples, Sections 2 and 3 except
-Proposition 2.4, Section 5 except Corollaries 5.1 and 5.2 and Theorem 5.6, and Section 6. Some of them are
-checked elsewhere in the project and some are not (Corollary 5.13, Proposition 6.5 and the examples of
-Section 5.4, among others). The coverage table of the project lists every statement with its status.
+Proposition 2.4, Section 5 except Corollaries 5.1 and 5.2 and Theorem 5.6, and Section 6. See Results.lean for Corollary 5.13
+and the finite-set description in Proposition 6.5.
+Computing the centres is outside the scope of the formalization.
 
 In the comments of each theorem:
 

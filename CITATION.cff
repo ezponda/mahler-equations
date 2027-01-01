@@ -1,9 +1,15 @@
 cff-version: 1.2.0
-message: "For mathematical results, cite the relevant article and its version. For this formalization, include the Git revision."
-title: "Mahler equations in several bases — Lean formalization"
 type: software
+title: "Mahler Equations in Several Bases: Lean Formalization"
+message: "For mathematical results, cite the relevant paper by title and date. For the Lean formalization, include the Git commit."
 authors:
   - family-names: "Ezpondaburu"
     given-names: "Alberto"
+    orcid: "https://orcid.org/0009-0003-9211-2498"
 repository-code: "https://github.com/ezponda/mahler-equations"
 license: Apache-2.0
+keywords:
+  - Mahler equations
+  - algebraic independence
+  - Witt vectors
+  - Lean 4

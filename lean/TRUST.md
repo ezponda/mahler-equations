@@ -1,11 +1,8 @@
 # What the results rest on
 
-This is a private review snapshot. The audit checks for axioms other than `propext`, `Classical.choice` and `Quot.sound`. The combined distribution awaits a clean build and audit. The dependency notes below describe the underlying development.
+The audit checks for axioms other than `propext`, `Classical.choice` and `Quot.sound`. See the [verification record](../VERIFICATION.md) for the status of the combined build. The dependency notes below describe the underlying development.
 
-This says less than it seems, for two reasons. The answer of `#print axioms` does not show which *libraries* a
-proof uses, and Lean does not check that a formal statement says what the article prints. This file is about
-the first point. For the second, see the lines "Difference:" in `MahlerEquations/Article{I,II}/Main.lean`, and
-`COVERAGE.md`.
+The output of `#print axioms` does not identify the libraries a proof uses. This file describes those dependencies. For differences between statements and the printed text, consult the “Difference” notes in each article's `Main.lean`. The table in `COVERAGE.md` records an earlier revision.
 
 ## In short
 
@@ -14,15 +11,12 @@ the first point. For the second, see the lines "Difference:" in `MahlerEquations
 * **Article I** uses two published theorems, called input (a) and input (b) in its Section 3. The theorems
   that need neither are marked "none" in the first table. They depend only on Mathlib and on the files of this
   project.
-* The theorems of Article I that need (a) or (b) are given twice. In `Main.lean` they have no hypothesis:
-  (a) and (b) are replaced by Lean proofs, by other authors, of a subspace theorem and of Matveev's bound. In
-  `PublishedInputs.lean` they have (a) or (b) as a hypothesis, stated as printed, and do not use those proofs.
-* **We have not reviewed the imported proof of the subspace theorem as mathematics.** It has 2,700 modules, and
+* For results using (a) or (b), compare `Main.lean` with `PublishedInputs.lean`. Most versions in `Main.lean` rely on the bundled proofs. Theorem 9.2(b) is an exception. Its statement in `Main.lean` assumes the conclusion of Lemma 3.3. In `PublishedInputs.lean` one version assumes Evertse's corollary and another derives it from the bundled subspace theorem.
+* **We have not reviewed the imported proof of the subspace theorem as mathematics.** The bundled subset has 2,716 modules, and
   its statement is much stronger than what the article needs. For the theorems that use (a) we recommend citing
   the version of `PublishedInputs.lean`.
 
-The libraries by other authors are used only in proofs. No principal theorem, and no definition that its statement uses, names a
-constant of one of them.
+For the role of the OpenAI library in Article II, see the table and the note on polynomial coefficients below.
 
 ## The two inputs of Article I
 
@@ -100,11 +94,8 @@ It enters as compiled proofs, not as hypotheses. No module of Article II imports
 * It is a subspace theorem over every number field, not a statement on sums of integers. Input (a) follows from
   its case over `ℚ`.
 * It is effective. Beyond an explicit height, every solution lies in a hyperplane of explicitly bounded height.
-* It is therefore much stronger than input (a). We derived from it in Lean an inequality of `abc` type with a fixed
-  exponent: `log max(a, b) ≤ max(144, B (1 + log rad(ab(a + b))))` for coprime `a, b ≥ 1`, with an explicit constant `B`.
 
-We do not know a published proof of an inequality of that kind, but we have not made a systematic search. No theorem
-of the articles needs the stronger form: `PublishedInputs.lean` uses input (a) in its place.
+The paper needs only the qualitative consequence above. The version with Evertse's corollary as an explicit hypothesis lets the reader assess this step independently of the stronger imported result.
 
 **Matveev's bound.** The imported theorem is `Matveev.matveev_real`, the real case, with explicit constants, of
 Y. Bugeaud, M. Mignotte and S. Siksek, Ann. of Math. 163 (2006), Theorem 9.4. It gives input (b). The explicit
@@ -114,11 +105,11 @@ constant is not used.
 
 * Evertse's Corollary 1 was read in the original (conditions (9) to (12), p. 227) and compared with `EvertseCorollary`.
 * Theorem 9.4 of Bugeaud, Mignotte and Siksek was read in the arXiv version, `math/0403046`.
-* Matveev's paper was **not** read. Input (b) was compared with two later papers that quote its Corollary 2.3.
+* Input (b) was checked against [Matveev](https://www.mathnet.ru/eng/im314), pp. 1218–1219, including Corollary 2.3. The supplementary proof instead uses a multiplicative bound on the distance of a product from 1. This comparison concerns the application in the paper. It does not certify the imported proof.
 
-An AI system made these comparisons. They do not replace those of a specialist.
+These AI-assisted comparisons have not been independently certified.
 
 ## How to check this file
 
-The dependencies above come from the graph of constants of the compiled project, not from `#print axioms`.
+The dependency notes reflect an earlier analysis of the graph of constants. Check them again for this tree.
 `scripts/verify.sh` recomputes which public theorems reach the third-party proofs. See `BUILD.md`.
