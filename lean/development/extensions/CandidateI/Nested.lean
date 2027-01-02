@@ -3,7 +3,7 @@ import Mathlib
 /-!
 # Lemma `thintiming` (nested scales): part (ii) and the case `m = 1` of part (i)
 
-Article I-R9, Section `thinnest` (`paper/thin.tex`). A *bad row* at time `t`
+Article I, Section `thinnest` (`papers/I/thin.tex`). A *bad row* at time `t`
 for positive integers `D_1(t), ..., D_m(t)` and a parameter `γ > 0` is an
 `x ∈ ℤ^m` with
 
@@ -19,7 +19,7 @@ This file proves
   threshold, the integer `⌈T⌉ ∈ [T, (1+ω)T]` admits no bad row.
 
 Part (i) for `m ≥ 2` (tree of intervals and determinants; see
-`CandidateI.Cramer`) is not formalized here.
+`CandidateI.Cramer`) is `CandidateI.Scales.timing`.
 -/
 
 set_option autoImplicit false

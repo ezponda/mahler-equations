@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.PrincipalNotation
 import CandidateI.Thin.TraceTest
 import CandidateI.Thin.TraceFace
@@ -5,7 +6,7 @@ import CandidateI.Thin.TraceFace
 /-!
 # Theorem 6.3 (`paircones`): the sentences after the theorem
 
-Article I, Section 6 (`transfer.tex`, lines 252 to 262): the two special cases of the strict cover
+Article I, Section 6 (`transfer.tex`): the two special cases of the strict cover
 test, and the full two-prime face.
 
 * `limSupport_ray`: a ray `s = u g^j` has one limiting direction, `(ν_p(g) log p / log g)_p`.
@@ -122,7 +123,7 @@ theorem limiting_simplex (hS : PrimeSet S) (B : I → L → RowRing S) {x : S �
 /-! ### The strict cover test: two special cases -/
 
 /-- Theorem 6.3, values and ideal, as in `CandidateI.Principal.theorem_6_3`. Uses: input (a). -/
-theorem strictCover [Fintype I] (hS : PrimeSet S) (B : I → L → RowRing S)
+theorem strictCover [ExternalInput.Evertse] [Fintype I] (hS : PrimeSet S) (B : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (B i j))
     (conductors : ∀ h : Label, some h ∈ L → h.level.primeFactors ⊆ S)
     {ι : Type} [Fintype ι] (b : ι → S → ℝ) (hb : ∀ i p, 0 ≤ b i p) (hb₁ : ∀ i, ∑ p, b i p ≤ 1)
@@ -141,7 +142,7 @@ theorem strictCover [Fintype I] (hS : PrimeSet S) (B : I → L → RowRing S)
 with `β_1 + β_2 > 1`." If every limiting direction has a share of `p₁` at least `β₁` or a share of
 `p₂` at least `β₂`, the conclusions of Theorem 6.3 hold.
 Uses: input (a). -/
-theorem two_shares [Fintype I] (hS : PrimeSet S) (B : I → L → RowRing S)
+theorem two_shares [ExternalInput.Evertse] [Fintype I] (hS : PrimeSet S) (B : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (B i j))
     (conductors : ∀ h : Label, some h ∈ L → h.level.primeFactors ⊆ S)
     (p₁ p₂ : S) (β₁ β₂ : ℝ) (h₁ : 0 ≤ β₁ ∧ β₁ ≤ 1) (h₂ : 0 ≤ β₂ ∧ β₂ ≤ 1) (sum : 1 < β₁ + β₂)
@@ -199,7 +200,7 @@ dilation lies on one of finitely many rays `u_i g_i^j`, `u_i ≥ 1`, `g_i ≥ 2`
 algebraic `0 < |α| < 1` in the given complex embedding have the class rank as transcendence degree,
 and the affine forms generate the ideal of relations.
 Uses: input (a), as Theorem 6.3. Theorem 2.8 with condition (iii) gives the same without it. -/
-theorem rays [Fintype I] (hS : PrimeSet S) (B : I → L → RowRing S)
+theorem rays [ExternalInput.Evertse] [Fintype I] (hS : PrimeSet S) (B : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (B i j))
     (conductors : ∀ h : Label, some h ∈ L → h.level.primeFactors ⊆ S)
     {ι : Type} [Fintype ι] (u g : ι → ℕ) (hu : ∀ i, 1 ≤ u i) (hg : ∀ i, 2 ≤ g i)

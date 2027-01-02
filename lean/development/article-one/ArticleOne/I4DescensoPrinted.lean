@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoBandRank
 namespace I4Descenso
 open ArticleI ArticleI.Manuscript Finset Filter Real Mesh PowerSeries MvPolynomial
@@ -8,7 +9,7 @@ variable {S : Alphabet} {I : Type} [Fintype I] [Nonempty I] {D : ℕ} {ρ δ m �
 def logBand (S : Alphabet) (T U : ℝ) (Q : ℕ) :=
   0 < Q ∧ Q.primeFactors ⊆ S ∧ T ≤ log Q ∧ log Q ≤ U
 
-theorem printedDetection (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem printedDetection [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) :
     ∃ (J : ℕ) (cat : Catalogue S (A.columns.poles D) (boxes S J)),
       ∀ᶠ T : ℝ in atTop, ∀ U : ℝ, A.bandRank (logBand S T U) →

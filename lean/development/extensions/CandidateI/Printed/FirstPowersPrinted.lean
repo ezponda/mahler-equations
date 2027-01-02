@@ -1,10 +1,11 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.Printed.Widening
 import CandidateI.Printed.Mark
 
 /-!
 # Corollary 16.2 (`firstpowers`) as printed: values and functions
 
-Article I, Section 16 (`grids.tex`, lines 67 to 80). `B` is a row over `S`, `B j = num j / den j` in lowest
+Article I, Section 16 (`grids.tex`). `B` is a row over `S`, `B j = num j / den j` in lowest
 terms, `P = Δ` is the least common multiple of the denominators with `Δ(0) = 1`, `a ∈ E_Δ` has the largest
 index `D = s(a)`, and `N` is any natural number. There is no condition relating `S` and `N`; the enlargement
 of `S` is in `CandidateI.Printed.Widening`.
@@ -116,7 +117,7 @@ theorem first_powers_at_point {α : K} (lt : ‖embed α‖ < 1) (pt : ∀ T : A
 include eq red lcm unit ha pa in
 /-- **Corollary 16.2, values, under (PS)**: the first case of Proposition 16.1, in the given complex
 embedding, with no condition on `B`. Uses: input (a), through Theorem 2.1 (b). -/
-theorem first_powers_marked {α : K} (nz : α ≠ 0) (lt : ‖embed α‖ < 1) {e : ℕ} (he : 1 ≤ e)
+theorem first_powers_marked [ExternalInput.Evertse] {α : K} (nz : α ≠ 0) (lt : ‖embed α‖ < 1) {e : ℕ} (he : 1 ≤ e)
     (mark : PisotSalem α e) : PrintedValues embed α (action hs B) P (index S a) N :=
   first_powers_at_point hs B den num eq red P lcm unit a ha pa N lt
     (markedAtPoint α e ⟨⟨nz, lt⟩, he, mark.1, mark.2⟩)
@@ -139,7 +140,7 @@ theorem first_powers_two (hd : Bridge.dim P.support ≤ 2) (nz : α ≠ 0) (lt :
 
 include eq red lcm unit ha pa in
 /-- Corollary 16.2, values, only the `ι`-entry of `B` nonzero, from input (b) as a hypothesis. -/
-theorem first_powers_only_iota_of (mat : I4ExternalInputs.MatveevRealQ)
+theorem first_powers_only_iota_of (mat : I4Base.AllPrimeLogs)
     (iota : ∀ j : Λ, j.val ≠ none → B j = 0) (nz : α ≠ 0) (lt : ‖φ α‖ < 1) :
     PrintedValues φ α (action hs B) P (index S a) N := by
   refine printed_values hs B den num eq red P lcm unit a ha pa N φ lt fun U hU => ?_
@@ -158,7 +159,7 @@ theorem first_powers_only_iota_of (mat : I4ExternalInputs.MatveevRealQ)
 include eq red lcm unit ha pa in
 /-- **Corollary 16.2, values, only the `ι`-entry of `B` nonzero**: every contracting place of every nonzero
 algebraic `α`. Uses: input (b), through Theorem A(3). -/
-theorem first_powers_only_iota (iota : ∀ j : Λ, j.val ≠ none → B j = 0) (nz : α ≠ 0) (lt : ‖φ α‖ < 1) :
+theorem first_powers_only_iota [ExternalInput.Logarithms] (iota : ∀ j : Λ, j.val ≠ none → B j = 0) (nz : α ≠ 0) (lt : ‖φ α‖ < 1) :
     PrintedValues φ α (action hs B) P (index S a) N :=
   first_powers_only_iota_of hs B den num eq red P lcm unit a ha pa N v φ Port103.realQ iota nz lt
 

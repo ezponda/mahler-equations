@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4ContactoStrict
 open ArticleI ArticleI.Manuscript Finset Real NumberField MvPolynomial
 open scoped Classical
@@ -49,7 +50,7 @@ theorem packingLocalHouse (hs : PrimeSet S) (sol : ∀ i, SolutionOn S (f i))
     (by linarith [Nat.cast_nonneg (α:=ℝ) start]) l' th
   simpa only [Real.rpow_zero,one_mul,mul_one,mul_right_comm (C*k*exp 1) (height) (exp 1)] using z
 theorem strictLocalHouse {b : ι → S → ℝ} (a : Family S I)
-    (arith : RationalPadicSubspaceTheorem)
+    (arith : ExternalInput.MinimalTuples)
     (pb : ∀ i p, 0 ≤ b i p) (le : ∀ i, mass (b i) ≤ 1)
     (strict : ∑ i, (1-mass (b i)) < 1) (cov : LimitCover (operatorSupport a) b)
     (li : LinearIndependent K (cl ∘ a.series)) (φ : K →+* F) (nz : α ≠ 0) (lt : ‖φ α‖ < 1) :

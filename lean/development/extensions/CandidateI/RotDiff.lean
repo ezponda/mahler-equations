@@ -3,9 +3,9 @@ import ArticleOne.I4DescensoRotationAction
 import ArticleOne.I4BaseOperatorJets
 
 /-!
-# Lemma `rotdiff`(1) of Article I-R9 (rotated differences)
+# Lemma `rotdiff`(1) of Article I (rotated differences)
 
-Article I-R9, Section `app:moved`, Lemma `rotdiff`(1): for `S = {2,3,5}`, the
+Article I, Section `app:moved`, Lemma `rotdiff`(1): for `S = {2,3,5}`, the
 series `F_a` with `F_a(0) = 0` and `(1 - V_2 - V_3 - V_5)^a F_a = z/(1-z)`, a
 prime `p ∈ S` and a root of unity `η` whose order is a power of `p`, the rotated
 difference `D_{a,k,η}(z) = (θ^k F_a)(ηz) - (θ^k F_a)(z)` lies in `𝓕` and

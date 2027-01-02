@@ -1,0 +1,25 @@
+PUBLIC MahlerEquations.ArticleI.Supplement.band_independence_at_place | propext, Classical.choice, Quot.sound | (a) proved | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.common_place_of_contracting_place | propext, Classical.choice, Quot.sound | (a) proved | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.evertse | propext, Classical.choice, Quot.sound | (a) proved | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.evertseCorollary | propext, Classical.choice, Quot.sound | (a) proved | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.finite_trace_linear_bound | propext, Classical.choice, Quot.sound | (a) proved | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.finite_trace_theorem | propext, Classical.choice, Quot.sound | (a) proved | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.finite_trace_three_assertions | propext, Classical.choice, Quot.sound | (a) proved | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.infinite_prime_sets | propext, Classical.choice, Quot.sound | (a) proved, (b) proved | subspace, Matveev
+PUBLIC MahlerEquations.ArticleI.Supplement.logarithmBound | propext, Classical.choice, Quot.sound | none | Matveev
+PUBLIC MahlerEquations.ArticleI.Supplement.logarithms | propext, Classical.choice, Quot.sound | (b) proved | Matveev
+PUBLIC MahlerEquations.ArticleI.Supplement.lower_bound_of_strict_cover | propext, Classical.choice, Quot.sound | (a) proved | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.polynomial_seed_lower_bound | propext, Classical.choice, Quot.sound | (b) proved | Matveev
+PUBLIC MahlerEquations.ArticleI.Supplement.polynomial_seed_lower_bound_at_place | propext, Classical.choice, Quot.sound | (b) proved | Matveev
+PUBLIC MahlerEquations.ArticleI.Supplement.polynomial_seed_values | propext, Classical.choice, Quot.sound | (b) proved | Matveev
+PUBLIC MahlerEquations.ArticleI.Supplement.polynomial_seed_values_at_place | propext, Classical.choice, Quot.sound | (b) proved | Matveev
+PUBLIC MahlerEquations.ArticleI.Supplement.rank_preservation | propext, Classical.choice, Quot.sound | (a) proved, (b) proved | subspace, Matveev
+PUBLIC MahlerEquations.ArticleI.Supplement.rank_preservation_case_three | propext, Classical.choice, Quot.sound | (b) proved | Matveev
+PUBLIC MahlerEquations.ArticleI.Supplement.rank_preservation_case_two | propext, Classical.choice, Quot.sound | (a) proved | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.rationalSubspace | propext, Classical.choice, Quot.sound | none | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.symbols_values_at_common_place | propext, Classical.choice, Quot.sound | (a) proved | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.symbols_values_of_pisot_salem | propext, Classical.choice, Quot.sound | (a) proved | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.symbols_values_of_strict_cover | propext, Classical.choice, Quot.sound | (a) proved | subspace
+PUBLIC MahlerEquations.ArticleI.Supplement.three_prime_series_transcendental | propext, Classical.choice, Quot.sound | (b) proved | Matveev
+PUBLIC MahlerEquations.ArticleI.finite_trace_linear_bound_unconditional | propext, Classical.choice, Quot.sound | (a) proved | subspace
+TOTAL 24 public theorems, 0 declarations cited in the coverage table, 170453 constants in their closure

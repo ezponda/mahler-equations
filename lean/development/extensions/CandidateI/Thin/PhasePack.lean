@@ -4,7 +4,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 /-!
 # Lemmas `thinphase` and `thinpack` together, at the printed scales
 
-Article I-R9, Sections `thinphasesec` and `thinpacksec` (`paper/thin.tex`).
+Article I, Sections `thinphasesec` and `thinpacksec` (`papers/I/thin.tex`).
 
 * `small_eventually`: at the printed scales `G = ⌊(log H)²⌋`, `δ₀ = H^{-σ}`,
   `δ₁ = H^{-σ/2}`, the two conditions `small₁`, `small₂` that `CandidateI.Thin.packets`

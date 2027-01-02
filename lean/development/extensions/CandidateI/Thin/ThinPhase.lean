@@ -5,7 +5,7 @@ import CandidateI.Thin.NoRelations
 /-!
 # Lemmas `thinfam`, `thinphase`, `thinpack` (and `thinnr`) assembled at the printed scales
 
-Article I-R9, Sections `thinplan`, `thinfamsec`, `thinphasesec`, `thinpacksec` (`paper/thin.tex`).
+Article I, Sections `thinplan`, `thinfamsec`, `thinphasesec`, `thinpacksec` (`papers/I/thin.tex`).
 
 With the objects of `CandidateI.Thin.Families` (`S`, `𝒮 = T`, `Λ`, the trace points `xt`, the
 families of `FamChoice`), the printed witnesses and the sets `𝒩`, `𝒩^cl` are:

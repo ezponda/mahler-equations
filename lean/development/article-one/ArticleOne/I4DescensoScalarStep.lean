@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoScalarPoly
 import ArticleOne.I4DescensoBandSchedule
 
@@ -63,7 +64,7 @@ theorem sumPoly_active (A : Data S I) (distinct : Function.Injective A.kind)
 
 /-- The scalar descent output, with Q already exhibiting one nonzero weight
 of a type of maximal conductor. -/
-theorem scalarStepAtQ (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem scalarStepAtQ [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p)
     (distinct : Function.Injective A.kind) (ne : α ≠ 0)
     (ex : ∃ v : Place K, mag v α < 1) :
@@ -113,7 +114,7 @@ theorem scalarStepAtQ (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
 def supportedWeights (A : Data S I) (i : I) : Set ℕ :=
   {Q | 0 < Q ∧ Q.primeFactors ⊆ S ∧ A.c i Q ≠ 0}
 
-theorem scalarStepUnbounded (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem scalarStepUnbounded [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p)
     (distinct : Function.Injective A.kind) (infinite : ∀ i, (supportedWeights A i).Infinite)
     (ne : α ≠ 0) (ex : ∃ v : Place K, mag v α < 1) :

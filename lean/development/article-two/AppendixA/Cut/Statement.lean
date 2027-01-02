@@ -1,10 +1,10 @@
 import AppendixA.Cut.Core
 
 /-!
-# Run 192 · `A152.CutStatement` without Kollár
+# `A152.CutStatement` without Kollár
 
 `arcVal C`: `Ω = \overline{Frac C[[z]]}` with a valuation subring dominating `C[[z]]`
-(Chevalley, `IsLocalRing.exists_factor_valuationRing`; precision P1 of round 188).
+(Chevalley, `IsLocalRing.exists_factor_valuationRing`).
 
 `cut`: the statement of `A158.cut` without its Kollár premise. The ambient case `X = ⊥` is
 the factorization argument of `A158.cut`; otherwise `cut_core`, with dimension and degree

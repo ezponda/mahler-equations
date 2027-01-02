@@ -3,7 +3,6 @@ import CandidateI.Values.DensityConstant
 import CandidateI.Sections.DataField
 import CandidateI.Trace.Rays
 import TwoBases
-import trust.CutLib
 
 /-!
 # Article I, Section 6, "How much density is sufficient": the second construction
@@ -277,15 +276,3 @@ end Lists
 end
 
 end CandidateI.Values
-
-open Lean Meta Elab Command CandidateTrust.CutLib in
-run_meta do
-  let names := #[``CandidateI.Values.face_scales, ``CandidateI.Values.two_bases_scales,
-    ``CandidateI.Values.two_directions_scales, ``CandidateI.Values.independent_complex,
-    ``CandidateI.Values.face_independent_at_place, ``CandidateI.Values.face_independent,
-    ``CandidateI.Values.two_directions_independent]
-  let size ← checkUnion names
-    [`w546447.w765667, `Check103.rational, `Check103.published, `I4Descenso.arithmetic,
-      `Matveev.matveev_real, `Matveev.matveev, `Port103.provider, `Port103.realQ]
-    [`P, `Q, `Statements.EffectiveSubspaceProved, `Matveev]
-  logInfo m!"Second construction: {names.size} theorems free of the provider and of Matveev (union {size})"

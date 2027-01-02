@@ -3,7 +3,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.Normed.Group.Ultra
 
 /-!
-# Lemma `gaplemma` of Article I-R9 (a Taylor gap at several places), both parts
+# Lemma `gaplemma` of Article I (a Taylor gap at several places), both parts
 
 Part (1) is local: it holds in every complete normed field `F` receiving `E` (in particular in
 every completion `E_v`), with `c_v = Σ_{j ≥ 0} (1+j)^C e^{-λ j}` (`cInf`, any `F`, the printed

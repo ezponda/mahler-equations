@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseJetTransport
 
 noncomputable section
@@ -41,7 +42,7 @@ theorem eulerFunctions (hs : PrimeSet S) (A : I → L → RowRing S)
   rw [eq]
   exact h E
 
-theorem eulerRankIdeal (hs : PrimeSet S) (A : I → L → RowRing S)
+theorem eulerRankIdeal [ExternalInput.Evertse] (hs : PrimeSet S) (A : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (A i j)) (s : I → ℕ) {x : K} (hx : InDisc x)
     (regime : JetRegime A x) :
     Algebra.trdeg K (IntermediateField.adjoin K (Set.range (eulerGerm hs A s x))) =
@@ -62,7 +63,7 @@ theorem eulerRankIdeal (hs : PrimeSet S) (A : I → L → RowRing S)
   exact yEq ▸ ⟨rank,ideal⟩
 
 open JetTransport in
-theorem ordinaryRankIdeal {J : Type} [Fintype J] (hs : PrimeSet S) (A : J → L → RowRing S)
+theorem ordinaryRankIdeal [ExternalInput.Evertse] {J : Type} [Fintype J] (hs : PrimeSet S) (A : J → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (A i j)) (m : J → ℕ) {x : K} (hx : InDisc x)
     (regime : JetRegime A x) :
     let A' := fun u : Initial m => A u.1
@@ -90,7 +91,7 @@ theorem ordinaryRankIdeal {J : Type} [Fintype J] (hs : PrimeSet S) (A : J → L 
   exact ⟨rank,changeVars,ide.trans (congrArg (Ideal.comap changeVars.toAlgHom.toRingHom) ideal)⟩
 
 open JetTransport in
-theorem ordinaryRankGenerators {J : Type} [Fintype J] (hs : PrimeSet S) (A : J → L → RowRing S)
+theorem ordinaryRankGenerators [ExternalInput.Evertse] {J : Type} [Fintype J] (hs : PrimeSet S) (A : J → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (A i j)) (m : J → ℕ) {x : K} (hx : InDisc x)
     (regime : JetRegime A x) :
     let A' := fun u : Initial m => A u.1
@@ -107,7 +108,7 @@ theorem ordinaryRankGenerators {J : Type} [Fintype J] (hs : PrimeSet S) (A : J �
   rw [← Ideal.map_span]
   exact (Ideal.map_comap_of_equiv e.symm.toRingEquiv).symm
 
-theorem eulerLifting (hs : PrimeSet S) (A : I → L → RowRing S)
+theorem eulerLifting [ExternalInput.Evertse] (hs : PrimeSet S) (A : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (A i j)) (s : I → ℕ) :
     let f := fun i => euler (s i) (action hs (A i))
     ∃ (J : Type) (fin : Fintype J)

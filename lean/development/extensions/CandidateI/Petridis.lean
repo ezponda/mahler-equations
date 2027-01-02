@@ -3,7 +3,7 @@ import Mathlib
 /-!
 # Linear Petridis lemma
 
-Lemma `thinpet` (A linear Plünnecke inequality) of Article I-R9, used in the
+Lemma `thinpet` (A linear Plünnecke inequality) of Article I, used in the
 proof of Proposition `thinrank` (rank after compression) for Theorem `thin`.
 Printed statement:
 

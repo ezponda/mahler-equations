@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoScalarPrune
 
 namespace I4Descenso.Scalar
@@ -35,7 +36,7 @@ theorem integerCommonRelation (A : Data S I) (ne : α ≠ 0)
   rw [map_prod]
   exact Finset.prod_eq_zero (mem_univ w) (root w)
 
-theorem scalarDescentOfLower {p : ℕ} (hs : PrimeSet S) (many : 2 ≤ S.card)
+theorem scalarDescentOfLower [ExternalInput.Evertse] {p : ℕ} (hs : PrimeSet S) (many : 2 ≤ S.card)
     (A : Data S I) (growth : A.WeightBound p) (distinct : Function.Injective A.kind)
     (someInfinite : ∃ i, (supportedWeights A i).Infinite)
     (ne : α ≠ 0) (ex : ∃ v : Place K, mag v α < 1)

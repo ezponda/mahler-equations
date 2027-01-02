@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.Opening.LambertRank
 import CandidateI.DescentMeasure
 
@@ -307,7 +308,7 @@ are distinct (`kind` injective) and common to the list; the sum `m` is `∑_i �
 theorem for its weights; its weight vector is `(i, s) ↦ c_{m,i}(s)`, `s ∈ M_S`. Uses: input (a), through Theorem 13.4.
 Difference: also for negative `b`, `|b| ≥ 2`. The sums are taken over one list of types; a list whose entries use fewer types has
 zero weights in the others. -/
-theorem scalar_linear_rank {S : Alphabet} (hs : PrimeSet S) {I J : Type} [Fintype I] [Fintype J]
+theorem scalar_linear_rank [ExternalInput.Evertse] {S : Alphabet} (hs : PrimeSet S) {I J : Type} [Fintype I] [Fintype J]
     (kind : I → Option BasisSeed) (sup : ∀ r, ((kind r).elim 0 BasisSeed.g).primeFactors ⊆ S)
     (distinct : Function.Injective kind) (c : J → I → ℕ → ℚ)
     (growth : ∀ m, ∃ p, (withWeights kind sup (c m)).WeightBound p) {b : ℤ} (hb : 2 ≤ |b|) :

@@ -3,7 +3,7 @@ import CandidateI.Printed.TwoOperator
 /-!
 # Remark 8.8 (`twobases`), last sentence: the twist product for `1 - V₂₀ - V₃₀ - V₄₅`
 
-Article I, Section 8 (`local.tex`, lines 401 to 402): "For `P` above, `a₁ = (2,0,1)`, `a₂ = (0,2,1)`,
+Article I, Section 8 (`local.tex`): "For `P` above, `a₁ = (2,0,1)`, `a₂ = (0,2,1)`,
 `m = 2`, and `N` is the product just computed", that is `(1 - V₂₀ - V₄₅)² - V₂₀ V₄₅`.
 
 `p, q, r` are three distinct variables, `2, 3, 5` in the paper: `ray p r = (2,0,1)`, `ray q r = (0,2,1)`,

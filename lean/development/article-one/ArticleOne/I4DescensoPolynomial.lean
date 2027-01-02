@@ -1,10 +1,11 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoOriginal
 import ArticleOne.I4DescensoTx
 namespace I4Descenso
 open ArticleI Plan PowerSeries Finset Filter
 noncomputable section
 
-theorem polynomialWindow {budget R : ℕ} (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
+theorem polynomialWindow [ExternalInput.Evertse] {budget R : ℕ} (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
     (ρ C₀ : ℝ) (hp : 0 < ρ) (hc : 1 ≤ C₀) (tiny : (2*(D:ℝ)+5)*ρ < 1/2)
     (cat : Catalogue S budget R) :
     ∀ᶠ Q : ℕ in atTop, ∀ {u w cut : ℕ} {I J : Type} (A : Finset J)

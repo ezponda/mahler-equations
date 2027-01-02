@@ -3,7 +3,7 @@ import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 import Exact.FunctionalRank
 
-/-! Convex support of a product, as used in Proposition 9.2. -/
+/-! Convex support of a product, as used in Proposition 16.1. -/
 noncomputable section
 namespace ArticleI.ConvexSupport
 open MvPolynomial Finset

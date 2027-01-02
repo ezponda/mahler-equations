@@ -2,7 +2,7 @@ import AppendixA.HilbertLower.Interp
 import AppendixA.HilbertUpper.Algebra
 
 /-!
-# Choosing `n` equations that keep the selected zeros isolated (mult.tex 296–304)
+# Choosing `n` equations that keep the selected zeros isolated (mult.tex 389–397)
 
 Over an infinite field, if every zero `a` of `I` gives a minimal prime `m_a` of `J = (g)`, then
 `n = card σ` linear combinations `P` of the `g_j` have `m_a` among the minimal primes of `(P)`, in the
@@ -96,7 +96,7 @@ variable {σ : Type*} [Fintype σ]
 
 local notation "Rs" => MvPolynomial σ F
 
-/-- `n = card σ` combinations of `g` keeping every zero of `I` isolated (mult.tex 296–304). -/
+/-- `n = card σ` combinations of `g` keeping every zero of `I` isolated (mult.tex 389–397). -/
 theorem exists_iso [Infinite F] {r : ℕ} (g : Fin r → Rs) (I : Ideal Rs) (hgI : ∀ j, g j ∈ I)
     (hmin : ∀ a : σ → F, (∀ f ∈ I, eval a f = 0) →
       RingHom.ker (eval a) ∈ (Ideal.span (Set.range g)).minimalPrimes) :

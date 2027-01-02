@@ -15,9 +15,11 @@ When do algebraic relations among values of a power series come from relations a
 
 ## Formalization
 
-The Lean formalization is partial. Start with the statements for [Paper I](lean/MahlerEquations/ArticleI/Main.lean) or [Paper II](lean/MahlerEquations/ArticleII/Main.lean). The guides above link each principal statement to the corresponding passage in the paper and the underlying proof.
+The Lean formalization is partial. Start with the statements for [Paper I](lean/MahlerEquations/ArticleI/Main.lean) or [Paper II](lean/MahlerEquations/ArticleII/Main.lean). The guides above link each principal statement to the corresponding passage in the paper and the underlying proof. [What is formalized](lean/COVERAGE.md) has the status of every numbered statement and what is missing.
 
-[Verification status](VERIFICATION.md) · [Build instructions](lean/BUILD.md) · [Declaration index](lean/INDEX.md) · [External inputs](lean/TRUST.md)
+Paper I uses two published theorems, of Evertse and of Matveev. In Lean they are hypotheses of the theorems that need them, and Paper I compiles with Mathlib alone. An optional [supplement](lean/MahlerEquations/ArticleI/Supplement.lean) proves both from two libraries by other authors, with the [limits explained here](lean/TRUST.md).
+
+[Verification status](VERIFICATION.md) · [Build instructions](lean/BUILD.md) · [Index of the printed statements](lean/INDEX.md) · [External inputs](lean/TRUST.md)
 
 ## Reproduction
 
@@ -26,7 +28,7 @@ From the repository root, check file integrity and the links between the manuscr
 ```sh
 shasum -a 256 -c --quiet SHA256SUMS
 python3 -B tools/reading_map.py
-python3 -B lean/scripts/check_sources.py
+(cd lean && python3 -B scripts/check_sources.py && python3 -B scripts/check_coverage.py)
 ```
 
 To typeset a paper, run the following in `papers/I` or `papers/II`. The output is `main.pdf`.

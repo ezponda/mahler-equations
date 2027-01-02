@@ -1,6 +1,6 @@
 /-
-The vertex criterion (proof of Theorem A, specialization.tex 211–228; also the diagonal
-blocks in Corollary 6.3 `profiles:loss`, profiles.tex 69–81): a strictly exposed vertex gives
+The vertex criterion (proof of Theorem A, specialization.tex; also the diagonal
+blocks in Corollary 6.3 `profiles:loss`, profiles.tex): a strictly exposed vertex gives
 each maximizing row a private column, so the one-step transport has full row rank.
 
 Faithfulness. Labels `n` and letters `d` are written additively, as exponent vectors

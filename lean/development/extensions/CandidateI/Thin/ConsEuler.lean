@@ -4,7 +4,7 @@ import ArticleStatements
 /-!
 # Corollary `steps` as printed, for the Euler derivatives `(θ^j F_l)(z^n)`
 
-Article I, `paper/thin.tex`, Corollary `steps` and its proof. With the stable Euler operator
+Article I, `papers/I/thin.tex`, Corollary `steps` and its proof. With the stable Euler operator
 `ArticleI.Manuscript.theta` (`θ f = ∑ n f_n z^n`) and `euler j = θ^[j]`:
 `θ(F(z^b)) = b (θF)(z^b)` (`theta_V`), `θ Θ_{k,χ} = Θ_{k+1,χ}` and `θ ι = ι` (`theta_basisSeed`),
 so `θ^j F_l` is the normalized solution of `G = θ^jΘ_l + ∑_i a_i b_i^j G(z^{b_i})`

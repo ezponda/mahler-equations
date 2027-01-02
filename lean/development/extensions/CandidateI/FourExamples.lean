@@ -1,7 +1,7 @@
 import CandidateI.Width
 
 /-!
-# Remark `fourconditions` of Article I-R9: (a) ⇒ (b) and the three strictness examples
+# Remark `fourconditions` of Article I: (a) ⇒ (b) and the three strictness examples
 
 The conditions of the remark, for operators `P_i ∈ K[X_σ]`:
 (a) the `P_i` together involve at most two variables (primes);

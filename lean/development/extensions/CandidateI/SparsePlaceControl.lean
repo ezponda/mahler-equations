@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.SparsePlaceCorollary
 
 /-!
@@ -70,7 +71,7 @@ theorem symbol_class {c : K} (h : c • symbol ∈ polynomialRows two) : c = 0 :
   simpa [den] using z.symm
 
 /-- The value of `∑ z^(2^n)` at `2`, in the field at a place where `|2| < 1`, is transcendental. -/
-theorem value_transcendental : ∃ (v : FinitePlace ℚ)
+theorem value_transcendental [ExternalInput.Logarithms] : ∃ (v : FinitePlace ℚ)
     (φ : K →+* I4Descenso.evaluationField (.inr v)), ‖φ 2‖ < 1 ∧
       @Transcendental K _ _ _ φ.toAlgebra (symbolValue φ symbol 2) := by
   obtain ⟨v, φ, lt, -⟩ := exists_contracting

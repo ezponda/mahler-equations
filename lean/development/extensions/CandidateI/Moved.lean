@@ -2,9 +2,9 @@ import CandidateI.RotDiff
 import CandidateI.Powers
 
 /-!
-# The first step of the proof of Corollary `movedpoints` (Article I-R9)
+# The first step of the proof of Corollary `movedpoints` (Article I)
 
-The proof of Corollary `movedpoints` of I-R9 (Section `app:moved`) starts:
+The proof of Corollary `movedpoints` of Article I (Section `app:moved`) starts:
 "By Lemma `rotdiff`, Theorem A(1) applies to the list of the `D_{a_i,k_i,η}`,
 and this list has full rank. Hence for every `γ ∈ K^×` and every place with
 `|γ|_v < 1` ... `f(ηγ) - f(γ) = Σ_i c_i D_{a_i,k_i,η}(γ)` is transcendental."
@@ -77,7 +77,7 @@ theorem rescale_comb {ι : Type} [Fintype ι] (η : K) (c : ι → K) (k : ι �
   rw [RotDiff.rescale_smul, smul_sub]
 
 /-- **The first step of the proof of Corollary `movedpoints`**, conditional on the
-non-rationality of `f(ηz) - f(z)` (Lemma `rotdiff`(2), not formalized). -/
+non-rationality of `f(ηz) - f(z)`, which is Lemma `rotdiff`(2): `CandidateI/Orbits/RotDiffSeveral.lean`. -/
 theorem moved {E : Type} [Field E] [NumberField E] (hs : PrimeSet S) (p q r : S)
     (hS : ∀ j : S, j = p ∨ j = q ∨ j = r) (w : S → K) {ι : Type} [Fintype ι]
     (a k : ι → ℕ) (c : ι → K) (e : ℕ) {η : K} (hη : η ^ (p.val ^ e) = 1)

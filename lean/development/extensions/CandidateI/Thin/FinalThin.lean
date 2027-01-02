@@ -5,7 +5,7 @@ import ArticleOne.I4ContactoAffineDegree
 /-!
 # Theorem `thin` (finite trace) of Article I: the assembly
 
-Article I, `paper/thin.tex`, "Proof of Theorem `thin`(a) and (b)" and "Proof of
+Article I, `papers/I/thin.tex`, "Proof of Theorem `thin`(a) and (b)" and "Proof of
 Theorem `thin`(c)".
 
 * `Reduction`: the data of the reduction (a sublist whose classes form a basis, with the affine

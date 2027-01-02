@@ -124,7 +124,7 @@ theorem trdeg_eq_rank (M : Matrix I J K) (b : I → E) {ξ : J → L}
   rw [he]
   exact degree_independent hz
 
-/-- Principle 1.3, equation (1.6), including the explicit polynomial generators. -/
+/-- Lemma 2.4 (Affine elimination), with the explicit polynomial generators. -/
 theorem affine_elimination (M : Matrix I J K) (b : I → E) {ξ : J → L} (u : I → L)
     (hξ : AlgebraicIndependent E ξ)
     (hu : ∀ i, u i = algebraMap E L (b i) + ∑ j, algebraMap K L (M i j) * ξ j) :

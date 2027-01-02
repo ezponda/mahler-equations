@@ -2,7 +2,7 @@ import ArticleOne.I4ContactoTransfer
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
-# The final comparison of Lemma `thintransfer` (Article I-R9)
+# The final comparison of Lemma `thintransfer` (Article I)
 
 Printed (thin.tex, proof of Lemma `thintransfer`, "Lower bound for β" and "The tail and the
 conclusion"). At the place `v` (any normed field `F` receiving `E`):

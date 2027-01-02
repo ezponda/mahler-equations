@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoHeight
 namespace I4Descenso
 open ArticleI ArticleI.Manuscript Finset PowerSeries Mesh Filter Real
@@ -5,7 +6,7 @@ open scoped Classical
 noncomputable section
 variable {S : Alphabet} {I : Type} [Fintype I] [Nonempty I] {D p : ℕ} {ρ δ m η : ℝ}
 
-theorem clearStep (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem clearStep [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p) :
     ∃ (J : ℕ) (cat : Catalogue S (A.columns.poles D) (boxes S J)) (C : ℕ),
       ∀ᶠ T : ℝ in atTop, ∀ U : ℝ, A.bandRank (logBand S T U) →

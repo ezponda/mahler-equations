@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoPrintedRotClasses
 import ArticleOne.I4DescensoLambertBase
 
@@ -67,7 +68,7 @@ private theorem trivialGenerators {I : Type} [Fintype I] (f : I → Series)
 
 /-- At every reciprocal integer in the disc the printed marked ideal
 for a class-independent list is the zero ideal. -/
-theorem independentAtReciprocal {I : Type} [Fintype I] (f : I → Series)
+theorem independentAtReciprocal [ExternalInput.Evertse] {I : Type} [Fintype I] (f : I → Series)
     (mem : ∀ i, f i ∈ operatorSeries) (li : LinearIndependent ArticleI.K (cl ∘ f))
     (σ : ArticleI.K →+* ℂ) (b : ℕ) (hb : 2 ≤ b) :
     let _ := σ.toAlgebra
@@ -97,7 +98,7 @@ theorem reciprocalInfinite (B : ℕ) :
 
 /-- A polynomial-coefficient relation vanishes identically since every
 coefficient vanishes at all large reciprocal integers. -/
-theorem noPolynomialRelation {I : Type} [Fintype I] (f : I → Series)
+theorem noPolynomialRelation [ExternalInput.Evertse] {I : Type} [Fintype I] (f : I → Series)
     (mem : ∀ i, f i ∈ operatorSeries) (li : LinearIndependent ArticleI.K (cl ∘ f))
     (σ : ArticleI.K →+* ℂ) (B : ℕ) {D : Polynomial ArticleI.K} (dn : D ≠ 0)
     (P : MvPolynomial I (Polynomial ArticleI.K))

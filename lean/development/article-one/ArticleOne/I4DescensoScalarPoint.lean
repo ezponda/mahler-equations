@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoOneStepFull
 
 namespace I4Descenso
@@ -16,7 +17,7 @@ def ActiveRow (T : Typed L N K₀ F) (P : MP I) (d : ℕ) (z : I) (Q : ℕ) : Pr
   gradient (T.weights z Q) (homogeneousComponent (d+1) P) ≠ 0
 
 /-- Detectrow from one active row, with the same window and threshold as for the bands. -/
-theorem detectionAtQ (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem detectionAtQ [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (T : Typed L N K₀ F) :
     ∃ (J : ℕ) (cat : Catalogue S (L.poles D) (boxes S J)) (q₀ : ℕ),
       ∀ (Q : ℕ), q₀ ≤ Q → Q.primeFactors ⊆ S →
@@ -85,7 +86,7 @@ variable {K : Type*} [Field K] [NumberField K] {α : K}
   {S : Alphabet} {I : Type} [Fintype I] [Nonempty I] {D p : ℕ} {ρ δ m η : ℝ}
 
 /-- Coefficient costs and denominator clearing at the given Q. -/
-theorem clearStepAtQ (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem clearStepAtQ [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p) :
     ∃ (J : ℕ) (cat : Catalogue S (A.columns.poles D) (boxes S J)) (C : ℕ),
       ∀ᶠ Q : ℕ in atTop, Q.primeFactors ⊆ S →
@@ -134,7 +135,7 @@ theorem clearStepAtQ (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (localCost Q qp M R _ _ tx (by omega)).2.2.weaken (Nat.mul_le_mul_left _ nb)⟩
 
 /-- Onestep with the degree, height and local estimates at the given Q. -/
-theorem onestepAtQ (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem onestepAtQ [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p)
     (ne : α ≠ 0) (ex : ∃ v : Place K, mag v α < 1) :
     ∃ (J : ℕ) (cat : Catalogue S (A.columns.poles D) (boxes S J)) (C : ℕ) (ε : ℝ), 0 < ε ∧

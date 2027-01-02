@@ -8,7 +8,7 @@ import AppendixA.HilbertUpper.Chardin
 `K = k(a_0, …, a_{M-1})`. For `D ⊆ {0, …, M-1}` the ideal `P_D ⊂ K[σ]` is the kernel of
 `K[σ] → Frac(B[X_0, …, X_{M-1}])`, `x ↦ y`, `a_i ↦ ū_i` (`i ∈ D`), `a_i ↦ X_i` (`i ∉ D`): the
 section of `X ⊗ K` by the hyperplanes `ū_i = a_i`, `i ∈ D`. These are the "sections by all
-`d`-subsets of `m + d` general hyperplanes" of mult.tex 248–267.
+`d`-subsets of `m + d` general hyperplanes" of mult.tex 333–359.
 -/
 
 universe u v
@@ -281,7 +281,7 @@ lemma ubar_mem (hτs : ∀ l, τ l ∈ Submodule.span k (Set.range (coord I))) (
     ubar τ lam i ∈ productsLe k (coord I) 1 :=
   Submodule.sum_mem _ fun l _ => Submodule.smul_mem _ _ (span_coord_le I (hτs l))
 
-/-- mult.tex 248–267: the generic section `P_D` has dimension `d - #D` and degree `#S = deg X`. -/
+/-- mult.tex 333–359: the generic section `P_D` has dimension `d - #D` and degree `#S = deg X`. -/
 theorem rank_D [Fintype σ] (hlam : Function.Injective lam) (hD : D.card ≤ d)
     {S : Finset Bq} {Δ : Bq} {c : ℕ}
     (hτs : ∀ l, τ l ∈ Submodule.span k (Set.range (coord I))) (hSind : IndP (F := k) τ S id)

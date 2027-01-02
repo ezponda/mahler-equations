@@ -2,9 +2,9 @@ import AppendixA.Descent.Glue
 import AppendixA.Cut.Statement
 
 /-!
-# Run 192 · Theorem A.1 (`mult:explicit`) from Lemmas A.2, A.4 and A.6
+# Theorem A.1 (`mult:explicit`) from Lemmas A.2, A.4 and A.6
 
-Copy of `A163/Estimate.lean` (round 163) in which the premise `hK : ∀ t, KollarStatement …`
+Copy of `A163/Estimate.lean` in which the premise `hK : ∀ t, KollarStatement …`
 is replaced by `hCut : ∀ t, CutStatement …`, and each call `A158.cut (hK t)` by `hCut t`
 (the statements of `A158.cut` and `A152.CutStatement` agree). With `A192.cutStatement`, the
 cut no longer depends on Kollár.
@@ -90,7 +90,7 @@ lemma natCast_mu {t : ℕ} {y : Fin t → PowerSeries E}
     (((mu (arcOf y) V).toNat : ℕ) : ℕ∞) = mu (arcOf y) V :=
   ENat.natCast_toNat (mu_ne_top hy hV)
 
-/-- One step of the descent (mult.tex 412–447). -/
+/-- One step of the descent (mult.tex 513–542). -/
 lemma step_good (hCut : ∀ t, CutStatement E (Option (Fin t)))
     (hS : ∀ t, SeparationStatement E (Option (Fin t))) (hC : CompareStatement E)
     {q t D Δ : ℕ} {y : Fin t → PowerSeries E} {d : Polynomial E}
@@ -184,7 +184,7 @@ lemma step_good (hCut : ∀ t, CutStatement E (Option (Fin t)))
         _ ≤ (t + 1) * (L * degN V * C0 ^ (2 * r)) * (mu arc X').toNat := by
             rw [mul_assoc (t + 1) (degN X)]
             gcongr
-  · -- enlargement (mult.tex 432–447)
+  · -- enlargement (mult.tex 534–542)
     right
     have hdE : dimN E' = t + 1 - s := by
       rw [dim_eq_dimN hEp, card_opt] at hEdim; exact_mod_cast hEdim
@@ -210,7 +210,7 @@ lemma step_good (hCut : ∀ t, CutStatement E (Option (Fin t)))
           · exact hWμ.trans (mu_anti arc h)
         exact ENat.toNat_le_toNat hμE (mu_ne_top hy hE0)
 
-/-- Start of the descent (mult.tex 409–411): the ambient case of Lemma A.4. -/
+/-- Start of the descent (mult.tex 510–512): the ambient case of Lemma A.4. -/
 lemma start_good (hCut : ∀ t, CutStatement E (Option (Fin t))) {q t D Δ : ℕ}
     {y : Fin t → PowerSeries E} (hDC : D ≤ C0c (t + 1) q Δ D)
     (hy : ∀ P : MvPolynomial (Option (Fin t)) E, P ≠ 0 → germ y P ≠ 0)
@@ -241,7 +241,7 @@ lemma start_good (hCut : ∀ t, CutStatement E (Option (Fin t))) {q t D Δ : ℕ
     rw [← natCast_mu hy hX'0] at h
     exact_mod_cast h
 
-/-- Dominance (mult.tex 75–78): contact `> 1` forces positive dimension. -/
+/-- Dominance (mult.tex 104–107): contact `> 1` forces positive dimension. -/
 lemma codim_lt_good {t C0 : ℕ} {y : Fin t → PowerSeries E}
     {V : Ideal (MvPolynomial (Option (Fin t)) E)} (hV : Good t C0 V)
     (hμ : 1 < (mu (arcOf y) V).toNat) : t + 1 - dimN V < t + 1 := by
@@ -250,7 +250,7 @@ lemma codim_lt_good {t C0 : ℕ} {y : Fin t → PowerSeries E}
   have := ENat.toNat_le_toNat (mu_le_one_of_dimN_zero y hV.1 h0) ENat.one_ne_top
   simp at this; omega
 
-/-- **Theorem A.1, explicit bound (`mult:explicit`, mult.tex 27–51)**, from Kollár's
+/-- **Theorem A.1, explicit bound (`mult:explicit`, mult.tex 49–72)**, from Kollár's
 Lemma A.3, Lemma A.2 (comparison) and Lemma A.6 (separation). -/
 theorem estimate_of (hCut : ∀ t, CutStatement E (Option (Fin t)))
     (hS : ∀ t, SeparationStatement E (Option (Fin t))) (hC : CompareStatement E) :

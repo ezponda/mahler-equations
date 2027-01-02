@@ -6,7 +6,7 @@ import CandidateI.Thin.CompShare
 /-!
 # Theorem `thin` of Article I: Proposition `thinrank` for every adapted list
 
-Article I, `paper/thin.tex`, "The share of `p` in `𝐲`" and Proposition `thinrank`.
+Article I, `papers/I/thin.tex`, "The share of `p` in `𝐲`" and Proposition `thinrank`.
 
 * `shareP`: `log s(a) ≤ C + C' a_p` on the supports of the symbols of the functions fixed by the
   rotations of `p`-power order.

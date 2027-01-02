@@ -3,7 +3,7 @@ import CandidateI.Thin.Families
 /-!
 # Lemma `thinfam`(iii) (divisibility by the moduli of all families but one)
 
-Article I-R9, Lemma `thinfam`(iii) (`paper/thin.tex`), with the objects of
+Article I, Lemma `thinfam`(iii) (`papers/I/thin.tex`), with the objects of
 `CandidateI.Thin.Families`:
 
 > For all sufficiently large `H`, every `s ∈ 𝒮` with `B ≤ s ≤ 2JH` is divisible by some

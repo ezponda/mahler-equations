@@ -1,9 +1,9 @@
 import Mathlib
 
 /-!
-# Run 192 · roots near a point in a valued algebraically closed field
+# Roots near a point in a valued algebraically closed field
 
-Corte.md (round 188), the root count: `P ∈ Ω[B]` with integral coefficients, one of them a
+The root count: `P ∈ Ω[B]` with integral coefficients, one of them a
 unit, `α` integral, `v(P(α)) < 1`. Then some root `β` has `v(α − β)^N ≤ v(P(α))` for any
 `N ≥ deg P`.
 

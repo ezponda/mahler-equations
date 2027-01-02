@@ -1,7 +1,7 @@
 import ArticleOne.I4ContactoShort
 
 /-!
-# The counting step of Lemma `thintransfer` (Article I-R9)
+# The counting step of Lemma `thintransfer` (Article I)
 
 Printed (thin.tex, proof of Lemma `thintransfer`, "The auxiliary polynomial"): Lemma
 `shortmultiple` in degree `2d`, with `R_d` prescribed monomials, coefficient bound `e^{ρG}`,

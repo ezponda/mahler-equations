@@ -3,7 +3,7 @@ import StableI.Face.Dominance
 /-!
 # The dominance lemma for matrices with zero entries
 
-Article I, proof of Lemma 7.4 (`rayminors`, `phases.tex`, lines 563 to 600). The determinant
+Article I, proof of Lemma 7.4 (`rayminors`, `phases.tex`). The determinant
 criterion `StableI.Face.det_ne_zero_of_dominance` asks for nonzero coefficients. The printed lemma
 allows zero coefficients and asserts that a minor is nonzero whenever one product in its expansion is
 nonzero. This file proves the criterion in that form.

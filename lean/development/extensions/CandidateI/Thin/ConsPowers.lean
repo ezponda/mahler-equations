@@ -4,7 +4,7 @@ import CandidateI.PowersCases
 /-!
 # Corollary `firstpowers` (Corollary 16.2), third case, from Theorem `thin`
 
-Article I, `paper/grids.tex`, Corollary `firstpowers`, third case of `grid:convex`: the symbol `B`
+Article I, `papers/I/grids.tex`, Corollary `firstpowers`, third case of `grid:convex`: the symbol `B`
 satisfies the hypothesis of Theorem `thin` (finite trace at a prime `p`). The premise
 `ThinDilatesInterface` of `CandidateI.PowersCases.firstpowers_thin` (the conclusion of Theorem
 `thin` for every list of dilates `V_n F_B`, `n ∈ T ⊆ [1, N]`) is derived here from

@@ -3,7 +3,7 @@ import ArticleIFrozen.RotationSubspace
 /-!
 # Lemma 5.8 (`rotcopies`): independent rotations
 
-Article I, Section 5 (`orders.tex`, lines 663 to 669). The development states the lemma for a
+Article I, Section 5 (`orders.tex`). The development states the lemma for a
 subspace presented inside the span of a finite list. Here it is stated for a finite-dimensional
 subspace, with a direct sum of its translates.
 

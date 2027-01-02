@@ -4,7 +4,7 @@ import CandidateI.Directions
 /-!
 # Corollary 16.2 (`firstpowers`), derivatives
 
-Article I, Section 16 (`grids.tex`, lines 80 to 85): "If `B` has a single nonzero entry, at a seed
+Article I, Section 16 (`grids.tex`): "If `B` has a single nonzero entry, at a seed
 `Θ_{k,χ}`, then adjoining the Euler or the ordinary derivatives through order `J` at the same arguments
 multiplies the transcendence degree by `J + 1`, and the entries with `D ∤ n` still form a transcendence
 basis."

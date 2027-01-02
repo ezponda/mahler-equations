@@ -1,10 +1,11 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.Printed.FirstPowersPrinted
 import CandidateI.Printed.JetValues
 
 /-!
 # Corollary 16.2 (`firstpowers`), last sentence, as printed
 
-Article I, Section 16 (`grids.tex`, lines 80 to 85): "If `B` has a single nonzero entry, at a seed
+Article I, Section 16 (`grids.tex`): "If `B` has a single nonzero entry, at a seed
 `Θ_{k,χ}`, then adjoining the Euler or the ordinary derivatives through order `J` at the same arguments
 multiplies the transcendence degree by `J + 1`, and the entries with `D ∤ n` still form a transcendence
 basis."
@@ -101,7 +102,7 @@ theorem jets_at_point {α : K} (nz : α ≠ 0) (lt : ‖embed α‖ < 1) (pt : �
 include eq red unit ha pa in
 /-- **Corollary 16.2, derivatives, values, under (PS)**, in the given complex embedding. Uses: input (a),
 through Theorem 2.1 (b). -/
-theorem jets_marked {α : K} (nz : α ≠ 0) (lt : ‖embed α‖ < 1) {e : ℕ} (he : 1 ≤ e)
+theorem jets_marked [ExternalInput.Evertse] {α : K} (nz : α ≠ 0) (lt : ‖embed α‖ < 1) {e : ℕ} (he : 1 ≤ e)
     (mark : PisotSalem α e) : PrintedJets embed α (single hs θ b) (index S a) N J :=
   jets_at_point hs θ b P num eq red unit a ha pa J N nz lt
     (markedAtPoint α e ⟨⟨nz, lt⟩, he, mark.1, mark.2⟩)

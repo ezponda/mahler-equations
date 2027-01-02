@@ -4,7 +4,7 @@ import CandidateI.Thin.ArithBox
 /-!
 # `CountAt` from the box count and a bound for the coefficient houses
 
-Article I-R9, proof of Lemma `thintransfer`, first condition of Lemma `shortmultiple` ("as in
+Article I, proof of Lemma `thintransfer`, first condition of Lemma `shortmultiple` ("as in
 the construction step of the proof of Lemma `transfer`"). `countAt_of_house` proves LA's
 `CountAt` (`FinalShape.lean`) from
 

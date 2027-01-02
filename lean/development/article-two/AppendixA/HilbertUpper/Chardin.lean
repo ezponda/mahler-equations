@@ -1,9 +1,9 @@
 import AppendixA.HilbertUpper.Rank
 
 /-!
-# Run 173 · Chardin's count for a family of sections
+# Chardin's count for a family of sections
 
-mult.tex 248–267 (II-R10-rc2), upper bound of Lemma A.5: "degree `m` restrictions … are
+mult.tex 333–359, upper bound of Lemma A.5: "degree `m` restrictions … are
 determined by the sections by all `d`-subsets of `m+d` general hyperplanes … A degree `m`
 form vanishing at all these points vanishes on each first section by induction … Distinct
 first sections share no component. A proper cut by the form would therefore contain
@@ -66,7 +66,7 @@ lemma Fam.restrict {P : Finset ι → Ideal (MvPolynomial σ K)} {s : Finset ι}
     exact h.ne _ (hsub D hD) j (Finset.mem_of_mem_erase hj) j' (Finset.mem_of_mem_erase hj')
       (by simp [hji, hjD]) (by simp [hj'i, hj'D]) hjj' (by rw [hcard D hD]; omega)
 
-/-- mult.tex 256–262: a form of degree `≤ m` vanishing on all `d`-fold sections by `m + d`
+/-- mult.tex 341–354: a form of degree `≤ m` vanishing on all `d`-fold sections by `m + d`
 hyperplanes vanishes on the variety. -/
 theorem inj {m : ℕ} {F : MvPolynomial σ K} (hF : F.totalDegree ≤ m) :
     ∀ (d : ℕ) (P : Finset ι → Ideal (MvPolynomial σ K)) (s : Finset ι), Fam P s d →
@@ -159,7 +159,7 @@ lemma hilb_le_deg_of_dim_zero {Q : Ideal (MvPolynomial σ K)} (hQ : Q.IsPrime)
   rw [hdeg, hM.1]
   exact_mod_cast hilb_mono Q hM.2
 
-/-- mult.tex 265–267: counting evaluations, `h_{P_∅}(m) ≤ deg P_∅ · C(m+d, d)`. -/
+/-- mult.tex 357–359: counting evaluations, `h_{P_∅}(m) ≤ deg P_∅ · C(m+d, d)`. -/
 theorem count {P : Finset ι → Ideal (MvPolynomial σ K)} {s : Finset ι} {d m : ℕ}
     (hP : Fam P s d) (hs : s.card = m + d) :
     (hilb (P ∅) m : ℚ) ≤ deg (P ∅) * ((m + d).choose d) := by

@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoFiniteCompletion
 import ArticleOne.I4DescensoPlaceSpecialization
 
@@ -116,7 +117,7 @@ theorem rationalIndependenceInEvaluationField (r : PlaceRealization K₀) {I : T
 /-- One contracting place and its chosen coefficient embedding work for every finite
 class-independent list. The hypothesis on the initial infinite place is the one
 needed by the integer degree descent; the selected place can be finite. -/
-theorem commonPlace (r : PlaceRealization K₀) (j : K₀ →+* ArticleI.K) (α : K₀)
+theorem commonPlace [ExternalInput.Evertse] (r : PlaceRealization K₀) (j : K₀ →+* ArticleI.K) (α : K₀)
     (ne : α ≠ 0) (v₀ : InfinitePlace K₀) (initial : v₀ α < 1)
     (σ : (v : Place K₀) → ArticleI.K →+* evaluationField v)
     (restriction : ∀ v, (σ v).comp j = (r.inclusion v).comp (completionEmbedding v))
@@ -156,7 +157,7 @@ theorem commonPlace (r : PlaceRealization K₀) (j : K₀ →+* ArticleI.K) (α 
       ne v₀ initial A.rational
     exact contradict v lt (rationalIndependenceInEvaluationField r A (restriction v) α lt ind)
 
-theorem operatorCommonPlace (j : K₀ →+* ArticleI.K) (α : K₀)
+theorem operatorCommonPlace [ExternalInput.Evertse] (j : K₀ →+* ArticleI.K) (α : K₀)
     (ne : α ≠ 0) (v₀ : InfinitePlace K₀) (initial : v₀ α < 1) :
     ∃ (v : Place K₀) (σ : ArticleI.K →+* evaluationField v),
       mag v α < 1 ∧ σ.comp j = (evaluationInclusion v).comp (completionEmbedding v) ∧

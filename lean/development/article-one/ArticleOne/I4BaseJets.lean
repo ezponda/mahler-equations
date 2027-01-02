@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseEuler
 import ArticleOne.I4BaseTri
 noncomputable section
@@ -22,7 +23,7 @@ def sample (r : ℕ) (f : I → Series) (x : K) (i : I × Fin N) (n : ℕ) : ℂ
   embed (mix r i.2.val n) * term (f i.1) (embed x) n
 
 set_option maxHeartbeats 850000 in
-theorem mixed (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
+theorem mixed [ExternalInput.Evertse] (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
     (T : I → Finset S) (ne : ∀ i, (T i).Nonempty) (inj : Function.Injective T)
     (f : I → Series) (hf : ∀ i, PascalOn (T i) (f i))
     (x : K) (hx : InDisc x) (r : ℕ) :
@@ -72,7 +73,7 @@ theorem mixed (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
 def derivativeTerm (j : ℕ) (f : Series) (x : K) (n : ℕ) : ℂ :=
   embed ((x^j)⁻¹) * (embed (falling n j) * term f (embed x) n)
 
-theorem jointPure (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
+theorem jointPure [ExternalInput.Evertse] (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
     (T : I → Finset S) (ne : ∀ i, (T i).Nonempty) (inj : Function.Injective T)
     (f : I → Series) (hf : ∀ i, PascalOn (T i) (f i))
     (x : K) (hx : InDisc x) (m : ℕ) :

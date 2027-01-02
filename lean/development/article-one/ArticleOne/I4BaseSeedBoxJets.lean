@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseSeedBoxFunctions
 
 noncomputable section
@@ -95,7 +96,7 @@ private theorem rimOrdinaryIndependent (hs : PrimeSet S) (eq : Equation (S := S)
   rw [← e]
   exact (algebraicIndependent_iff_injective_aeval.mp ai').comp E.injective
 
-theorem ordinaryAt (hs : PrimeSet S) (sn : S.Nonempty) (eq : Equation (S := S) h f)
+theorem ordinaryAt [ExternalInput.Evertse] (hs : PrimeSet S) (sn : S.Nonempty) (eq : Equation (S := S) h f)
     (N : S → ℕ) (m : ℕ) {x : K} (ha : InDisc x) (regime : Regime S h x) :
     AlgebraicIndependent K (ordinary N f x ∘ rimInclusion (m := m)) ∧
       IntermediateField.adjoin K (Set.range (ordinary (m := m) N f x)) =

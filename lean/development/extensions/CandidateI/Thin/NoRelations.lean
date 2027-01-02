@@ -4,7 +4,7 @@ import Mathlib.NumberTheory.Padics.PadicNorm
 /-!
 # Lemma `thinnr` (no short relations), conditional on Lemma `ev`
 
-Article I-R9, Lemma `thinnr` (`paper/thin.tex`) and Lemma `ev` (`paper/normal.tex`, "Minimal
+Article I, Lemma `thinnr` (`papers/I/thin.tex`) and Lemma `ev` (`papers/I/normal.tex`, "Minimal
 sums"). Lemma `ev` rests on the subspace theorem (input (a)) and is not proved here: it enters
 as the named hypothesis `MinimalSumsHypothesis S`, with `b(y) = |y| ∏_{p∈S} |y|_p` (`bS`) and
 `ht(a/b) = max(|a|, |b|)` in lowest terms (`ht`). A finite family of integers is a finset `T`

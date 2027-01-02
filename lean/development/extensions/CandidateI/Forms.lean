@@ -1,7 +1,7 @@
 import CandidateI.Directions
 
 /-!
-# Proposition `twoforms` of Article I-R9 (equivalent forms of the hypothesis)
+# Proposition `twoforms` of Article I (equivalent forms of the hypothesis)
 
 The printed Corollary `twodirections` is stated for `Δ`, the least common
 multiple, normalized by `Δ(0) = 1`, of the reduced denominators of all entries

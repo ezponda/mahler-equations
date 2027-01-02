@@ -1,7 +1,7 @@
 import BandFactorGrouping
 import BandNonbinomial
 
-/-! Proposition 3.2 reduced to the separated-monomial lemma of §3. -/
+/-! Lemma 10.2 (Rational operators) reduced to the case of separated monomials. -/
 namespace ArticleI.Manuscript
 open Finset Filter MvPolynomial
 open scoped Classical

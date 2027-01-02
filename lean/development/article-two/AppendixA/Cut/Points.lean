@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# Run 192 · points of integral extensions
+# Points of integral extensions
 
 * `lift_point`: if `A` is integral over `C[s]` via `s ↦ z`, a point `p ∈ Kᵐ` of an
   algebraically closed field on which the relations of `z` vanish lifts to `ψ : A → K` with

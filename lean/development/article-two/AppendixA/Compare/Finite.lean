@@ -1,7 +1,7 @@
 import AppendixA.Compare.Choice
 
 /-!
-# Run 167 · Lemma A.2: `dim W = dim U` from finiteness on the parameter fiber (mult.tex 129–136)
+# Lemma A.2: `dim W = dim U` from finiteness on the parameter fiber (mult.tex 158–165)
 
 The hypothesis `finiteEndomorphism` of `FiniteSystem` says that `C(s)[Y]` is finite over
 `C(s)[Φ_s(Y)]`, `Φ_s = num/d`. Each `Y_j` then satisfies a monic relation over the image.
@@ -384,7 +384,7 @@ lemma χ_φ_rat (G : MvPolynomial (Option (Fin t)) E) :
         simp [ψ, div_eq_inv_mul]
   exact congrArg (fun f => f G) h
 
-/-- mult.tex 129–136: `dim U ≤ dim W` from finiteness on the parameter fiber. -/
+/-- mult.tex 158–165: `dim U ≤ dim W` from finiteness on the parameter fiber. -/
 theorem dimN_le_W
     (hfin : finiteEndomorphism (aeval (R := RatFunc E) (fun i =>
       C ((algebraMap (Polynomial E) (RatFunc E) d)⁻¹) * rationalize (num i))).toRingHom) :

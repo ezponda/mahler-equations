@@ -17,10 +17,10 @@ alphabet of two or three primes, `p ≠ q` (printed: `{2,3,5}`).
   field with `σ(β) = ξβ`, `ξ ≠ 1` a root of unity of `p`-power order, `p ∈ S`, forces
   `f(β)` to be transcendental over `ℚ`. The root `ξ` is taken in `K` (printed: in `ℂ_v`;
   every root of unity of `ℂ_v` is the image of one in `K`, since `φ(K)` is algebraically
-  closed in `ℂ_v`; that remark is not formalized here).
+  closed in `ℂ_v`).
 
-Part (1) with the root of unity in `ℂ_v` is `CandidateI/MovedPointsRoots.lean`; part (3) is
-`CandidateI/MovedPointsComplex.lean`. Part (2) is not formalized (local Galois theory).
+Part (1) with the root of unity in `ℂ_v` is `CandidateI/MovedPointsRoots.lean`; part (2) is
+`CandidateI/Orbits/MovedTwoAdic.lean`; part (3) is `CandidateI/MovedPointsComplex.lean`.
 
 Route: `RotDiffTwo.moved_step` (Lemma `rotdiff`, Theorem A(1)), `values_rescale`, rational
 coefficients of `F_a` (`coeff_rat`), and `CandidateI.Torsion` (continuity of `σ`).

@@ -3,7 +3,7 @@ import Mathlib
 /-!
 # The determinant estimates of Lemma `thintiming`
 
-Lemma `thintiming` (Nested scales) of Article I-R9 gives the scales of the
+Lemma `thintiming` (Nested scales) of Article I gives the scales of the
 proof of Theorem `thin` without the subspace theorem. For `m ≥ 2` its proof
 compares, for two subintervals of times with a common span `V` of the bad rows,
 the coefficient `λ_i` of the form `Σ(x) = Σ_i x_i` restricted to `V`, in a set

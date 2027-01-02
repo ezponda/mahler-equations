@@ -1,7 +1,7 @@
 import CandidateI.Thin.ArithSeries
 
 /-!
-# Lemma `thintransfer` (Article I-R9): `U(α) = P(α, ξ - τ(α))`
+# Lemma `thintransfer` (Article I): `U(α) = P(α, ξ - τ(α))`
 
 Printed (end of the proof of Lemma `thintransfer`): "`U(α) = P(α, ξ - τ(α))`, so
 `QU(α) = R_0(ξ)V(ξ)`", where `U(z) = P(z, y°, f°)` and `ξ - τ(α) = (y°, f°)(α)` (the value

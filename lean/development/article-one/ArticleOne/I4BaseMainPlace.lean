@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseMain
 
 noncomputable section
@@ -106,7 +107,7 @@ variable {K₀ : Type} [Field K₀] [NumberField K₀]
 
 /-- At each place the extension is fixed before the choice of a single place
 which works for all finite alphabets and lists. -/
-theorem onePlace (r : PlaceRealization K₀) (j : K₀ →+* K) (α : K₀) (nz : α ≠ 0)
+theorem onePlace [ExternalInput.Evertse] (r : PlaceRealization K₀) (j : K₀ →+* K) (α : K₀) (nz : α ≠ 0)
     (v₀ : InfinitePlace K₀) (initial : v₀ α < 1)
     (σ : (v : Place K₀) → K →+* evaluationField v)
     (restrict : ∀ v, (σ v).comp j = (r.inclusion v).comp (completionEmbedding v)) :
@@ -123,7 +124,7 @@ theorem onePlace (r : PlaceRealization K₀) (j : K₀ →+* K) (α : K₀) (nz 
   intro S hs L I inst A reg
   exact rankAtEmbedding (σ v) hs A reg (j α) ((norm_evaluationPoint r (restrict v) α).trans_lt lt) ind
 
-theorem onePlaceAt (a : K) (ha : InDisc a) (r : PlaceRealization (pointField a))
+theorem onePlaceAt [ExternalInput.Evertse] (a : K) (ha : InDisc a) (r : PlaceRealization (pointField a))
     (σ : (v : Place (pointField a)) → K →+* evaluationField v)
     (restrict : ∀ v, (σ v).comp (pointInclusion a) =
       (r.inclusion v).comp (completionEmbedding v)) :

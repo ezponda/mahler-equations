@@ -6,7 +6,7 @@ import ArticleOne.I4DescensoSpecialization
 /-!
 # Theorem `thin` of Article I: the arithmetic data of Lemma `thintransfer`
 
-Article I, `paper/thin.tex`, Lemma `thintransfer`: the point (`E ⊃ E₀`, `a_α`), the truncated
+Article I, `papers/I/thin.tex`, Lemma `thintransfer`: the point (`E ⊃ E₀`, `a_α`), the truncated
 series over `E` with their denominators, houses and growth, and the values of the prefixes.
 
 * `field_exists`: one number field `E ⊃ E₀` containing `α` and any finite set of constants.

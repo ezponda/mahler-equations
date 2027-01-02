@@ -5,7 +5,7 @@ import Mathlib.NumberTheory.NumberField.House
 /-!
 # Theorem `thin` of Article I: from `R` to `R₀ = a R₂`
 
-Article I, `paper/thin.tex`, "Proof of Theorem `thin`(a) and (b)": a polynomial `R` over `E₀` of
+Article I, `papers/I/thin.tex`, "Proof of Theorem `thin`(a) and (b)": a polynomial `R` over `E₀` of
 degree at most `u` is transformed by a fixed substitution with coefficients in a number field
 `E ⊃ E₀` into `R₂`, and `R₀ = a R₂` has integral coefficients, where `a` is a positive integer
 with `log a` and `ℓ(R₀)` bounded by a constant times `1 + h_aff(R)`.

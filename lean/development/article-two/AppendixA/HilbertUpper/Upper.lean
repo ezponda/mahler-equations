@@ -1,7 +1,7 @@
 import AppendixA.HilbertUpper.Generic
 
 /-!
-# Lemma A.5, upper bound (mult.tex 229–233, proof 248–267)
+# Lemma A.5, upper bound (mult.tex 303–317, proof 333–359)
 
 `h_X(m) ≤ deg X · C(m+d, d)` for a prime `X` of dimension `d` over an infinite field: the generic
 sections `P_D` (`A173.Generic`) form a Chardin family (`A173.Fam`), `A173.count` bounds the Hilbert
@@ -39,7 +39,7 @@ lemma C_sub_X_ne (b : Bq) (i : Fin M) (hB : Nontrivial Bq) :
   rw [h2] at h1
   exact one_ne_zero (neg_eq_zero.mp h1.symm)
 
-/-- `P_D ⊆ P_{D ∪ i}` (mult.tex 261: the sections are nested). -/
+/-- `P_D ⊆ P_{D ∪ i}` (mult.tex 353: the sections are nested). -/
 lemma mono_of {D : Finset (Fin M)} {i : Fin M} (h : HInj I τ lam M D)
     (h' : HInj I τ lam M (insert i D)) :
     RingHom.ker (psi I τ lam M D h) ≤ RingHom.ker (psi I τ lam M (insert i D) h') := by
@@ -57,7 +57,7 @@ lemma mono_of {D : Finset (Fin M)} {i : Fin M} (h : HInj I τ lam M D)
       (mem_nonZeroDivisors_of_ne_zero ha))
   exact (mul_eq_zero.mp h2).resolve_left hne
 
-/-- Distinct first sections are distinct (mult.tex 262). -/
+/-- Distinct first sections are distinct (mult.tex 354). -/
 lemma ne_of {D : Finset (Fin M)} {i j : Fin M} (hij : i ≠ j) (hiD : i ∉ D)
     (hi : HInj I τ lam M (insert i D)) (hj : HInj I τ lam M (insert j D)) :
     RingHom.ker (psi I τ lam M (insert i D) hi) ≠ RingHom.ker (psi I τ lam M (insert j D) hj) := by
@@ -169,7 +169,7 @@ theorem hilbert_upper_prime (I : Ideal (MvPolynomial σ k)) (hI : I.IsPrime) {d 
 
 end Main
 
-/-- **Lemma A.5, upper bound** (mult.tex 229–233), as stated in `A152.HilbertUpperStatement`. -/
+/-- **Lemma A.5, upper bound** (mult.tex 303–317), as stated in `A152.HilbertUpperStatement`. -/
 theorem hilbertUpper (C : Type u) [Field C] (σ : Type v) [Fintype σ] [IsAlgClosed C] :
     HilbertUpperStatement C σ := by
   intro X d hX hd m

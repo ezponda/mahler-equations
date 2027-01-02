@@ -3,8 +3,8 @@ import CandidateI.Thin.ThinPhase
 /-!
 # Tails of dilation `≥ B` and their supports on witnesses
 
-Article I-R9, Section `thinplan`, paragraphs "The share of `p` in `𝐲`" and "Tails"
-(`paper/thin.tex`). A function of the adapted basis is a sum of complete terms indexed by the
+Article I, Section `thinplan`, paragraphs "The share of `p` in `𝐲`" and "Tails"
+(`papers/I/thin.tex`). A function of the adapted basis is a sum of complete terms indexed by the
 dilations `s ∈ 𝒮`, the term of dilation `s` having its coefficients on the multiples of `s`
 (`DilExp`). The tail at `B` keeps the terms with `s ≥ B` (`tailB`); the prefix is the rest.
 

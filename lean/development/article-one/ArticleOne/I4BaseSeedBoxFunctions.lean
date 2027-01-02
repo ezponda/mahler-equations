@@ -59,7 +59,7 @@ theorem jetsFunctional (hs : PrimeSet S) (sn : S.Nonempty) (eq : Equation (S := 
   let _ : Algebra (Functional.Rat L) (LaurentSeries L) := CoeffExtension.rationalLaurent.toAlgebra
   let y := fun i => Functional.formalMap (K := K) (L := L) (jets N f m i)
   have ind : Function.Injective (functionEval (jets N f m ∘ rimInclusion)) :=
-    functionIndependentReciprocal (reciprocalWithReleasedProvider S hs)
+    PrintedFace.functionEval_injective hs
       (fun i => jetSolutions hs eq (rimInclusion i)) (boundaryClasses hs sn eq N m)
   have ai0 : AlgebraicIndependent K[X] (jets N f m ∘ rimInclusion) :=
     (algebraicIndependent_iff_injective_aeval).mpr ind

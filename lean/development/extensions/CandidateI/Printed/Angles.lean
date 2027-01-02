@@ -6,7 +6,7 @@ import ArticleOne.I4ContactoAngleFaceAvailable
 /-!
 # Lemma 7.3 (`anglestage`): angles at a common scale
 
-Article I, Section 7.3 (`phases.tex`, lines 336 to 349), for coprime integers `p, q > 1`. The
+Article I, Section 7.3 (`phases.tex`), for coprime integers `p, q > 1`. The
 development uses the lemma merged with the tests that follow it
 (`I4Contacto.Angles.angleSupplyWithAbscissae`); here the pairs `(a, v)`, the inverses of `q^v`
 modulo `p^a` and the separation of the numbers `a log p` are stated as printed.

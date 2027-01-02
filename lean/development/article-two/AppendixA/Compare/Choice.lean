@@ -1,7 +1,7 @@
 import AppendixA.Compare.Image
 
 /-!
-# Run 167 · Lemma A.2: choice of the component and assembly (mult.tex 161–167)
+# Lemma A.2: choice of the component and assembly (mult.tex 201–207)
 
 `exists_comp_notMem`: for `R` with `ν(R) = μ(V)`, the polynomial `d(s)^m R(s, num/d)`
 does not vanish on some component `U` of `u⁻¹V`. Otherwise it lies in the radical ideal
@@ -9,7 +9,7 @@ does not vanish on some component `U` of `u⁻¹V`. Otherwise it lies in the rad
 For that `U`, `R ∉ I(W)`, so `W ≠ V`.
 
 `compare_of_dim`: Lemma A.2 for the data of Theorem A.1, given `dim U ≤ dim W` for the
-components (the finiteness step of mult.tex 129–136, proved in `A167.Finite`).
+components (the finiteness step of mult.tex 158–165, proved in `A167.Finite`).
 -/
 
 noncomputable section

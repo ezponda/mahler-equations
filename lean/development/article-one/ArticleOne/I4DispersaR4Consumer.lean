@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4ExternalInputs
 import ArticleOne.I4DispersaMeasure
 import ArticleOne.I4DispersaPascalFamily
@@ -10,15 +11,15 @@ namespace I4Dispersa.R4
 open ArticleI ArticleI.Manuscript I4Base I4Base.Operators I4Base.SeedBox
 open scoped Classical
 
-private theorem a3 (mat : I4ExternalInputs.MatveevRealQ) : A3 :=
-  (theoremAOfMatveevQ (I4ExternalInputs.matveevQ_of_realQ mat)).2.2
+private theorem a3 [ExternalInput.Evertse] (mat : I4Base.AllPrimeLogs) : A3 :=
+  (theoremAOfLogs mat).2.2
 
 section Measure
 variable {F I : Type} [Field F] [NumberField F] [Fintype I] {S : Alphabet}
 
 /-- The coefficient house bound and strict nonvanishing in (sp:measure), over the
     specified number field and at the specified embedding. -/
-theorem measure (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem measure (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     (B : I → MvPowerSeries S F) (D : MvPolynomial S F) (hd : D.coeff 0 = 1)
     (presentation : ∀ i, ∃ N : MvPolynomial S F, (D : MvPowerSeries S F) * B i = N)
     (ind : IndependentClasses B) (τ : F →+* ℂ) (α : F) (nz : α ≠ 0)
@@ -27,11 +28,11 @@ theorem measure (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
   rcases isEmpty_or_nonempty I with empty | nonempty
   · exact Printed.emptyMeasureForHouse τ _
   · obtain ⟨w⟩ := Reduction.model D hd B presentation
-    exact measure_at_house_fromMatveevQ w hs (I4ExternalInputs.matveevQ_of_realQ mat) ind nz disc β
+    exact measure_at_house w hs (mat _ hs) ind nz disc β
 
 /-- The version of (sp:measure) in which regularity is supplied one row
     at a time over the specified number field. -/
-theorem measureOfRegularRows (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem measureOfRegularRows (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     (B : I → MvPowerSeries S F)
     (reg : ∀ i, ∃ N D : MvPolynomial S F, D.coeff 0 = 1 ∧ (D : MvPowerSeries S F) * B i = N)
     (ind : IndependentClasses B) (τ : F →+* ℂ) (α : F) (nz : α ≠ 0)
@@ -116,7 +117,7 @@ private theorem pureValueOfSum (hs : PrimeSet S) (B : I → RowRing S) {α : K}
 
 /-- The rank and all affine generators in Theorem (sp:t), with any offsets
     and without an independence hypothesis on the list of classes. -/
-theorem monomialSeed (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem monomialSeed [ExternalInput.Evertse] (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     (B : I → RowRing S) (reg : ∀ i, RegularOperator S (B i))
     {α : K} (ha : InDisc α) (β : I → K) :
     let ξ := Reduction.xi B embed α β
@@ -177,7 +178,7 @@ variable {S : Alphabet} {L : Labels} {I : Type} [Fintype I]
 
 /-- Corollary (jetcor) on the impulse components, at any nonzero algebraic point
     of the unit disc. Each row has its own Euler order. -/
-theorem eulerJets (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem eulerJets [ExternalInput.Evertse] (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     (A : I → L → RowRing S) (reg : ∀ i j, RegularOperator S (A i j))
     (pure : ∀ i j, j.val ≠ none → A i j = 0)
     (s : I → ℕ) {α : K} (ha : InDisc α) :
@@ -189,7 +190,7 @@ theorem eulerJets (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
 
 open JetTransport in
 /-- Ordinary derivatives through order `m i - 1` for each input row of (jetcor). -/
-theorem ordinaryJets (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem ordinaryJets [ExternalInput.Evertse] (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     (A : I → L → RowRing S) (reg : ∀ i j, RegularOperator S (A i j))
     (pure : ∀ i j, j.val ≠ none → A i j = 0)
     (m : I → ℕ) {α : K} (ha : InDisc α) :
@@ -229,7 +230,7 @@ theorem pascalRectangleFunctional (hs : PrimeSet S) (hn : S.Nonempty)
 
 /-- Corollary (rectangle) for the monomial seed, including all ordinary orders
     in `Fin (l+1)`, the boundary basis, and the transported local equations. -/
-theorem pascalRectangle (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem pascalRectangle [ExternalInput.Evertse] (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     (hn : S.Nonempty) {f : Series} (hf : PascalOn (S := S) Finset.univ f)
     (N : S → ℕ) (l : ℕ) {α : K} (ha : InDisc α) :
     AlgebraicIndependent K (ordinary N f α ∘ rimInclusion (m := l+1)) ∧
@@ -248,7 +249,7 @@ theorem pascalRectangle (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
 
 /-- The box of side ten on the three primes `2,3,5`, including derivative orders
     zero through `l`. -/
-theorem pascalCube (mat : I4ExternalInputs.MatveevRealQ) (l : ℕ) {α : K} (ha : InDisc α) :
+theorem pascalCube [ExternalInput.Evertse] (mat : I4Base.AllPrimeLogs) (l : ℕ) {α : K} (ha : InDisc α) :
     Algebra.trdeg K (IntermediateField.adjoin K (Set.range
       (ordinary (m := l+1) (fun _ : threePrimes.val => 10)
         (sparsePascalSeries threePrimes) α))) = ((271 * (l+1) : ℕ) : Cardinal) := by
@@ -258,14 +259,13 @@ theorem pascalCube (mat : I4ExternalInputs.MatveevRealQ) (l : ℕ) {α : K} (ha 
   simpa [Finset.prod_const,count] using rank
 
 /-- Corollary (jointpure) for any family satisfying the printed equations. -/
-theorem jointPure (mat : I4ExternalInputs.MatveevRealQ) (f : PrimeAlphabet → Series)
+theorem jointPure (mat : I4Base.AllPrimeLogs) (f : PrimeAlphabet → Series)
     (hf : ∀ T, PascalOn (S := T.val) Finset.univ (f T)) {α : K} (ha : InDisc α) :
     AlgebraicIndependent K (fun i : PrimeAlphabet × ℕ =>
       iteratedDeriv i.2 (germ (f i.1)) (embed α)) :=
-  sparsePascalFamily (fun _ hs => logInput_fromMatveevQ
-    (I4ExternalInputs.matveevQ_of_realQ mat) hs) f hf α ha
+  sparsePascalFamily (fun _ hs => mat _ hs) f hf α ha
 
-theorem sparsePascalAtTwoThirds (mat : I4ExternalInputs.MatveevRealQ) :
+theorem sparsePascalAtTwoThirds (mat : I4Base.AllPrimeLogs) :
     Transcendental K (germ (sparsePascalSeries threePrimes) (embed (2/3))) := by
   have h := jointPure mat sparsePascalSeries sparsePascalSeries_spec twoThirds
   simpa using h.transcendental (threePrimes,0)

@@ -3,11 +3,10 @@ import AppendixA.Cut.Val
 import AppendixA.Cut.Arc
 
 /-!
-# Run 192 · the cut without Kollár
+# The cut without Kollár
 
 `cut_core`: for `X` prime of degree `H`, `Q ∉ X` of degree `≤ T`, an arc with `μ(X) ≥ w`,
-`ν(Q) ≥ w`, `w > 0`, some minimal prime `X'` of `X + (Q)` has `w ≤ HT · μ(X')`
-(Corte.md, audited in round 188), given a valued algebraically closed field `ArcVal C Ω`.
+`ν(Q) ≥ w`, `w > 0`, some minimal prime `X'` of `X + (Q)` has `w ≤ HT · μ(X')`, given a valued algebraically closed field `ArcVal C Ω`.
 
 Proof. `noether_data` gives `U` finite on the cut and `(U, u)` covering `C[x]/X`. The fiber
 `F` of the cut over `U(y)` is finite and integral. For each `t ∈ F` with `t ≠ y`, `sep` gives

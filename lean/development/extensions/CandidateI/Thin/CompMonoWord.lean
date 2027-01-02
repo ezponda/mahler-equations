@@ -3,7 +3,7 @@ import CandidateI.Thin.CompExpand
 /-!
 # Lemma `thincomp`(iii): monomials as words of `k` operators
 
-Article I-R9, proof of Lemma `thincomp`(iii) (`paper/thin.tex`). The operator index of the printed
+Article I, proof of Lemma `thincomp`(iii) (`papers/I/thin.tex`). The operator index of the printed
 set `𝒪` is `(i, μ)` with `|μ| ≤ d` (`Expo r d`), acting through `F_i^μ` (`Fop`). A monomial with
 at most `d` factors of each index `i` is the product of the word
 `(1, μ_1)(2, μ_2) ⋯ (k, μ_k)` of length `k` (`monoM_eq_word`), so `spanM F d` lies in the span of

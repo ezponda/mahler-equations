@@ -1,14 +1,14 @@
 import AppendixA.Order.Order
 
 /-!
-# Run 158 · Lemma A.4 (`mult:cut`) from Kollár's Lemma A.3
+# Lemma A.4 (`mult:cut`) from Kollár's Lemma A.3
 
 `A152.CutStatement` is proved assuming only `A152.KollarStatement`.
 
-* Non-ambient case (mult.tex 212–225): Kollár's prime product, the weighted pigeonhole
+* Non-ambient case (mult.tex 288–299): Kollár's prime product, the weighted pigeonhole
   `cut_from_prime_product`, then a minimal prime below the chosen `P_j`; its dimension and
-  degree come from the single-component Bézout `section_dim_deg` (mult.tex 84–95).
-* Ambient case `X = ⊥` (mult.tex 209–211): factorization of `Q` into primes; one factor `F`
+  degree come from the single-component Bézout `section_dim_deg` (mult.tex 113–124).
+* Ambient case `X = ⊥` (mult.tex 286–286): factorization of `Q` into primes; one factor `F`
   has `T · ν(F) ≥ w`; a minimal prime of `(Q)` inside `(F)`.
 -/
 
@@ -43,7 +43,7 @@ lemma one_le_totalDegree_of_not_isUnit {f : MvPolynomial σ C} (hf : f ≠ 0) (h
   refine (isUnit_iff_ne_zero.mpr fun hc => hf ?_).map (MvPolynomial.C : C →+* MvPolynomial σ C)
   rw [h0, hc, map_zero]
 
-/-- Ambient case (mult.tex 209–211): some prime factor `F` of `Q` has `w ≤ T · ν(F)`. -/
+/-- Ambient case (mult.tex 286–286): some prime factor `F` of `Q` has `w ≤ T · ν(F)`. -/
 lemma exists_factor (arc : σ → PowerSeries C) {Q : MvPolynomial σ C} (hQ : Q ≠ 0) {T w : ℕ}
     (hT : Q.totalDegree ≤ T) (hw : 0 < w) (hν : (w : ℕ∞) ≤ nu arc Q) :
     ∃ F, Prime F ∧ F ∣ Q ∧ (w : ℕ∞) ≤ (T : ℕ∞) * nu arc F := by

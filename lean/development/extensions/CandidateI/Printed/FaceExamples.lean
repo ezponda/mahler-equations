@@ -4,7 +4,7 @@ import CandidateI.Printed.Cover
 /-!
 # The two examples after Theorem 2.8 (`face`)
 
-Article I, Section 2 (`operators.tex`, lines 380 to 397). For three distinct primes, with variables
+Article I, Section 2 (`operators.tex`). For three distinct primes, with variables
 `X`, `Y`, `Z`:
 
 * `face_example`: the fraction `(1 - X - Y - XZ)⁻¹`. Its support is the set of all `(a, b, j)` with

@@ -5,7 +5,7 @@ import CandidateI.PrincipalNotation
 /-!
 # The first remark after Theorem 2.8 (`face`)
 
-Article I, Section 2 (`operators.tex`, lines 350 to 354): "Condition (i) covers both `G` and
+Article I, Section 2 (`operators.tex`): "Condition (i) covers both `G` and
 `∑_{a,c ≥ 0} z^{2^a 3^c}`, giving transcendence at `2/3`." For distinct primes `p, q` the second series is
 `F_B` for the fraction `B = ((1 - X_p)(1 - X_q))⁻¹` at the seed `z`, and condition (i) holds with `C = 1`.
 

@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoAtQ
 namespace I4Descenso
 open ArticleI ArticleI.Manuscript Plan Finset PowerSeries Filter
@@ -36,7 +37,7 @@ theorem Plan.joinFilters (p : Plan N B D) (cat : Catalogue S budget R) (Q : ℕ)
     ext; simp [boxesOn]
   rw [J,J,eq,boxesOn,prod_filter_mul_prod_filter_not]
 
-theorem fullWindow (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
+theorem fullWindow [ExternalInput.Evertse] (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
     (ρ C₀ : ℝ) (hp : 0 < ρ) (hc : 1 ≤ C₀) (tiny : (2*(D:ℝ)+5)*ρ < 1/2)
     (cat : Catalogue S budget R) :
     ∀ᶠ Q : ℕ in atTop, ∀ {u w cut : ℕ} {I J : Type} (A : Finset J)

@@ -1,7 +1,7 @@
 import AppendixA.Compare.Tools
 
 /-!
-# Run 167 · Lemma A.2, first part: the components of `u⁻¹V` (mult.tex 111–126)
+# Lemma A.2, first part: the components of `u⁻¹V` (mult.tex 140–155)
 
 Coordinates `Option (Fin t)`: `none` is `x` on the target and `s` on the source of
 `u(s, Y) = (s^q, Y)`. With `A = C[V]` and `x̄ ≠ 0`, the coordinate algebra of `u⁻¹V` is
@@ -10,7 +10,7 @@ ring because `T^q − x̄` is separable. Hence `J` is radical, and `u^*(g)` is a
 modulo `J` for `g ∉ I(V)`: every component `U` dominates `V`.
 
 `h_V(m) ≤ h_U(q m)` and `h_U(m) ≤ q · h_V(m)` then give `dim U = dim V` and `deg U ≤ q deg V`.
-The second inequality replaces the printed cylinder-and-cut argument (mult.tex 120–126) by the
+The second inequality replaces the printed cylinder-and-cut argument (mult.tex 149–155) by the
 division `s^{qa+j} = s^j u^*(x^a)`, which keeps degrees.
 -/
 
@@ -175,7 +175,7 @@ lemma natCast_notMem (hq : (q : E) ≠ 0) : (q : MvPolynomial (Option (Fin t)) E
   have h1 : C (q : E)⁻¹ * C (q : E) ∈ V := V.mul_mem_left _ h
   rwa [← C_mul, inv_mul_cancel₀ hq, C_1] at h1
 
-/-- `J = u^*(I(V))` is radical (mult.tex 112–116). -/
+/-- `J = u^*(I(V))` is radical (mult.tex 141–145). -/
 lemma isRadical_ker (hq : (q : E) ≠ 0) (hx : X none ∉ V) : (RingHom.ker (Θ q V)).IsRadical := by
   have hq' : ((q : ℕ) : FractionRing (MvPolynomial (Option (Fin t)) E ⧸ V)) ≠ 0 := by
     rw [← map_natCast (ι V), Ne, ι_eq_zero]
@@ -191,7 +191,7 @@ lemma isRadical_ker (hq : (q : E) ≠ 0) (hx : X none ∉ V) : (RingHom.ker (Θ 
   rw [← hP, AdjoinRoot.mk_eq_zero]
   exact hrad 2 P hf
 
-/-- `u^*(g)` is a nonzerodivisor modulo `J` when `g ∉ I(V)` (mult.tex 117–119). -/
+/-- `u^*(g)` is a nonzerodivisor modulo `J` when `g ∉ I(V)` (mult.tex 146–148). -/
 lemma mem_ker_of_mul {g f : MvPolynomial (Option (Fin t)) E} (hg : g ∉ V)
     (h : pw q g * f ∈ RingHom.ker (Θ q V)) : f ∈ RingHom.ker (Θ q V) := by
   rw [RingHom.mem_ker, map_mul, Θ_pw] at h
@@ -208,7 +208,7 @@ section Components
 
 variable {q : ℕ} {V : Ideal (MvPolynomial (Option (Fin t)) E)} [hV : V.IsPrime]
 
-/-- Every component of `u⁻¹V` dominates `V` (mult.tex 117–119). -/
+/-- Every component of `u⁻¹V` dominates `V` (mult.tex 146–148). -/
 theorem comap_pw (hq0 : 0 < q) (hq : (q : E) ≠ 0) (hx : X none ∉ V)
     {U : Ideal (MvPolynomial (Option (Fin t)) E)} (hU : U ∈ (Ideal.map (pw q) V).minimalPrimes) :
     U.comap (pw q) = V := by
@@ -298,7 +298,7 @@ lemma comp_le_hilb (hq0 : 0 < q) (hq : (q : E) ≠ 0) (hx : X none ∉ V)
     _ ≤ ∑ j ∈ Finset.range q, Module.finrank E (N j) := hsum
     _ = q * hilb V m := by simp [hN]
 
-/-- mult.tex 117–126: a component `U` of `u⁻¹V` dominates `V`, `dim U = dim V`,
+/-- mult.tex 146–155: a component `U` of `u⁻¹V` dominates `V`, `dim U = dim V`,
 `deg U ≤ q deg V`. -/
 theorem comp_props (hq0 : 0 < q) (hq : (q : E) ≠ 0) (hx : X none ∉ V)
     {U : Ideal (MvPolynomial (Option (Fin t)) E)} (hU : U ∈ (Ideal.map (pw q) V).minimalPrimes) :

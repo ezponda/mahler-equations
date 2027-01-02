@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseMarkedA2
 import ArticleOne.I4DescensoFunctionalSpecialization
 
@@ -19,7 +20,7 @@ private theorem functionEval_eq_formalEval {I : Type} (f : I → Series) :
 
 /-- Recover the Article I functional degree from the marked independence
 of a class basis at infinitely many reciprocals. -/
-theorem functionalDegree {I : Type} [Fintype I] (f : I → Series)
+theorem functionalDegree [ExternalInput.Evertse] {I : Type} [Fintype I] (f : I → Series)
     (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
     R1.functionalDegree f = (classRank f : Cardinal) := by
   apply R1.functionalDegree_eq f
@@ -31,12 +32,12 @@ theorem functionalDegree {I : Type} [Fintype I] (f : I → Series)
     (D := 1) one_ne_zero P vanishes
 
 /-- Same signature as the printed varying-alphabet reciprocal theorem. -/
-theorem varyingReciprocal {I : Type} [Fintype I] {b : ℕ} (hb : 2 ≤ b) (f : I → Series)
+theorem varyingReciprocal [ExternalInput.Evertse] {I : Type} [Fintype I] {b : ℕ} (hb : 2 ≤ b) (f : I → Series)
     (sol : ∀ i, ∃ S, SolutionOn S (f i)) : I4Base.Conclusion f (1 / (b : K)) :=
   ⟨I4Base.PrintedMark.specializesReciprocal hb sol, functionalDegree f sol⟩
 
 /-- Theorem A(2), using only the arithmetic route for both conjuncts. -/
-theorem second : I4Base.A2 :=
+theorem second [ExternalInput.Evertse] : I4Base.A2 :=
   fun S _ _ hb _ _ f sol => varyingReciprocal hb f (fun i => ⟨S,sol i⟩)
 
 end

@@ -4,7 +4,7 @@ import CandidateI.Thin.FinalMain
 /-!
 # Corollary `steps` (Corollary 9.5) for symbols with entries `X^u / P`
 
-Article I, `paper/thin.tex`, proof of Corollary `steps`: the symbol of `(θ^j F_l)(z^n)` has the
+Article I, `papers/I/thin.tex`, proof of Corollary `steps`: the symbol of `(θ^j F_l)(z^n)` has the
 single entry `X^{ν(n)} / P_l^{(j)}`, `P_l^{(j)} = 1 − ∑_i a_{l,i} b_i^j X^{ν(b_i)}`, and
 "expanding the reciprocal geometrically, every supported dilation has the form `n ∏ b_i^{k_i}`".
 Here that step is proved for every list whose entries are `0` or `X^u Q` with

@@ -3,7 +3,7 @@ import CandidateI.Thin.Invariance
 /-!
 # Lemma `thininv`(b), second assertion: `Λ(PU) ⊂ Λ(U)`, equality for monomials
 
-Article I-R9, Lemma `thininv`(b) (`paper/thin.tex`), on the model of `CandidateI.Thin.Invariance`.
+Article I, Lemma `thininv`(b) (`papers/I/thin.tex`), on the model of `CandidateI.Thin.Invariance`.
 `P` is a power series with finitely many monomials (a polynomial), and `PU` is the image of `U`
 under entrywise multiplication by `P` (`mulVec P`).
 

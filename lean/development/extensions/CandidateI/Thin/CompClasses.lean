@@ -3,7 +3,7 @@ import CandidateI.Thin.ThinComp
 /-!
 # Lemma `thincomp`(i): the printed claim from the packets
 
-Article I-R9, proof of Lemma `thincomp`(i) (`paper/thin.tex`).
+Article I, proof of Lemma `thincomp`(i) (`papers/I/thin.tex`).
 
 * `claim_classes`: for classes `C c` of a set `𝒫` that are closed under `|a − a'| ≤ G`, of
   diameter `< D ≤ G`, observed (some element `≤ J₀`), covering the elements `≤ J₀`, and for shifts

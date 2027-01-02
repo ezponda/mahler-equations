@@ -5,7 +5,7 @@ import CandidateI.Scales
 /-!
 # Theorem `thin` of Article I: the scales of (b) and of (c)
 
-Article I, `paper/thin.tex`: "Proof of Theorem `thin`(a) and (b)" (the choice of `σ` and the
+Article I, `papers/I/thin.tex`: "Proof of Theorem `thin`(a) and (b)" (the choice of `σ` and the
 use of Lemma `thinnr`) and Section `thinnest`, "Proof of Theorem `thin`(c)" (the additional
 choices in the families and the selected scale).
 

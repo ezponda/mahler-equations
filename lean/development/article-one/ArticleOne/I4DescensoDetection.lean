@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoRank
 namespace I4Descenso
 open ArticleI ArticleI.Manuscript Finset Filter Real Mesh PowerSeries MvPolynomial
@@ -6,7 +7,7 @@ noncomputable section
 variable {S : Alphabet} {I : Type} [Fintype I] [Nonempty I] {D : ℕ} {ρ δ m η : ℝ}
   {N K₀ F : ℕ} [NeZero N] {L : Columns S I}
 
-theorem detection (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem detection [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (T : Typed L N K₀ F) :
     ∃ (J : ℕ) (cat : Catalogue S (L.poles D) (boxes S J)) (q₀ : ℕ),
       ∀ band : ℕ → Prop, (∀ Q, band Q → q₀ ≤ Q ∧ Q.primeFactors ⊆ S) → T.rank band →

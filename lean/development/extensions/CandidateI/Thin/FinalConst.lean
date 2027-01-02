@@ -4,7 +4,7 @@ import ArticleOne.I4ContactoFiniteTransport
 /-!
 # Theorem `thin` of Article I: the constant case (product formula)
 
-Article I, `paper/thin.tex`, "Proof of Theorem `thin`(a) and (b)": "If `R₀` is a nonzero
+Article I, `papers/I/thin.tex`, "Proof of Theorem `thin`(a) and (b)": "If `R₀` is a nonzero
 constant, in particular if the rank is zero, the product formula gives
 `log |R₀|_v ≥ -e ℓ(R₀)`". Here for a nonzero algebraic integer `x` of a number field
 `E ⊂ K` and any embedding `φ` of `K` at a place `v` of a number field `E₁`

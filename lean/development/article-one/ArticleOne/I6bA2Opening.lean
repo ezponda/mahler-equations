@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I6bA2Marked
 import ArticleOne.I4R4Final
 
@@ -21,16 +22,16 @@ def OpeningTheorem : Prop :=
     (SmallCase f ∨ MarkedCase a ∨ PolynomialCase f) → Conclusion f a
 
 /-- The external premise is used only with polynomial right-hand sides. -/
-theorem openingBranchwise {I : Type} [Fintype I] (f : I → Series) (a : K)
+theorem openingBranchwise [ExternalInput.Evertse] {I : Type} [Fintype I] (f : I → Series) (a : K)
     (ha : InDisc a) (sol : ∀ i, ∃ S, SolutionOn S (f i))
-    (casesA : SmallCase f ∨ MarkedCase a ∨ (PolynomialCase f ∧ MatveevRealQ)) :
+    (casesA : SmallCase f ∨ MarkedCase a ∨ (PolynomialCase f ∧ I4Base.AllPrimeLogs)) :
     Conclusion f a := by
   rcases casesA with ⟨S,hs,hsize,hf⟩ | he | ⟨hf,mat⟩
   · exact I4R4Final.first S hs hsize a ha I f hf
   · exact second I f a ha he sol
   · exact varyingPolynomial (I4R4Final.third mat) ha f hf
 
-theorem opening (mat : MatveevRealQ) : OpeningTheorem := by
+theorem opening [ExternalInput.Evertse] (mat : I4Base.AllPrimeLogs) : OpeningTheorem := by
   intro I _ f a ha sol casesA
   exact openingBranchwise f a ha sol (casesA.imp id (Or.imp id (fun hf => ⟨hf,mat⟩)))
 

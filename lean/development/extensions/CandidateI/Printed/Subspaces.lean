@@ -4,7 +4,7 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 /-!
 # Lemma 5.7 (`stab`): finite unions of subspaces
 
-Article I, Section 5 (`orders.tex`, lines 632 to 652).
+Article I, Section 5 (`orders.tex`).
 
 * `unions_stabilize`: a decreasing sequence of finite unions of linear subspaces of a
   finite-dimensional vector space stabilizes.

@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.BridgeGrid
 import CandidateI.PlaceCompositions
 import ArticleOne.I4BaseReduced
@@ -207,7 +208,7 @@ theorem grid_convex (hs : PrimeSet S) (u : MvPolynomial.constantCoeff D = 1)
       (Places.absolute hs (w.sol W) φ lt)
 
 /-- The second case, from the statement of Matveev's bound. See `grid_convex_iota`. -/
-theorem grid_convex_iotaOfRealQ (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem grid_convex_iotaOfRealQ (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     (u : MvPolynomial.constantCoeff D = 1)
     (num : ∀ j, ((D : MvPolynomial S K) : RowRing S) * B j = A j) (red : Reduced D A)
     (sat : Saturated C) (sub : U ⊆ C) (iota : ∀ j : L, j.val ≠ none → B j = 0)
@@ -226,7 +227,7 @@ theorem grid_convex_iotaOfRealQ (mat : I4ExternalInputs.MatveevRealQ) (hs : Prim
 
 /-- **Proposition 16.1, values at every contracting place, second case**: only the entry of `B` at
 `ι` is nonzero. Hypotheses and conclusion as in `grid_convex`. External input: (b) of the paper. -/
-theorem grid_convex_iota (hs : PrimeSet S) (u : MvPolynomial.constantCoeff D = 1)
+theorem grid_convex_iota [ExternalInput.Logarithms] (hs : PrimeSet S) (u : MvPolynomial.constantCoeff D = 1)
     (num : ∀ j, ((D : MvPolynomial S K) : RowRing S) * B j = A j) (red : Reduced D A)
     (sat : Saturated C) (sub : U ⊆ C) (iota : ∀ j : L, j.val ≠ none → B j = 0)
     (E : Type) [Field E] [NumberField E] (v : I4Descenso.Place E)
@@ -255,7 +256,7 @@ theorem complex_form {I : Type} [Fintype I] {g : I → Series} {α : K} (h : Spe
 /-- **Proposition 16.1, values under the Pisot-Salem condition**, in the given complex embedding
 (`printedMark α e` contains `0 < |α| < 1`). Hypotheses on `B`, `C`, `U` and conclusion as in
 `grid_convex`. External input: (a) of the paper. -/
-theorem grid_convex_marked (hs : PrimeSet S) (u : MvPolynomial.constantCoeff D = 1)
+theorem grid_convex_marked [ExternalInput.Evertse] (hs : PrimeSet S) (u : MvPolynomial.constantCoeff D = 1)
     (num : ∀ j, ((D : MvPolynomial S K) : RowRing S) * B j = A j) (red : Reduced D A)
     (sat : Saturated C) (sub : U ⊆ C) {α : K} {e : ℕ} (mark : printedMark α e) :
     Conclusion (action hs B) C U sub D embed α := by

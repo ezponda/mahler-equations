@@ -8,7 +8,7 @@ import Symbols
 /-!
 # Section 5.1 (`rotinv`): the rotation invariants, facts (F1), (F2), (F3), and Lemma 5.8 inside `𝒬_T / I_p`
 
-Article I, Section 5 (`orders.tex`, lines 64 to 133). `S` is a finite set of primes, `T ⊆ S` the set of
+Article I, Section 5 (`orders.tex`). `S` is a finite set of primes, `T ⊆ S` the set of
 variables allowed in the denominators; numerators and conductors of the seeds use all of `S`.
 `ClassesOn hs T` is `𝒬_T`: the classes `F_B + K(z)` of the vectors `B` of fractions `N/D`, `D(0) = 1`, `D` in the
 variables of `T`, with seeds of conductor supported on `S`. By Lemma 3.2 (`rational_iff_polynomial`,

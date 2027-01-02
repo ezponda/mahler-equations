@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4ContactoFiniteLocal
 open ArticleI ArticleI.Manuscript Real Finset NumberField
 open scoped Classical
@@ -8,7 +9,7 @@ variable {E I : Type} [Field E] [NumberField E] [Fintype I]
 
 namespace Effective
 
-theorem strictLocalAtPlace {ι : Type} [Fintype ι] {S : Alphabet} {α : K} {b : ι → S → ℝ}
+theorem strictLocalAtPlace [ExternalInput.Evertse] {ι : Type} [Fintype ι] {S : Alphabet} {α : K} {b : ι → S → ℝ}
     (a : Family S I) (pb : ∀ i p, 0 ≤ b i p) (le : ∀ i, mass (b i) ≤ 1)
     (strict : ∑ i, (1-mass (b i)) < 1) (cov : LimitCover (operatorSupport a) b)
     (v : I4Descenso.Place E) (φ : K →+* I4Descenso.evaluationField v)

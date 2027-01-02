@@ -3,9 +3,9 @@ import ArticleOne.I4ContactoDetected
 import ArticleOne.I4ContactoSections
 
 /-!
-# Principle 5.4 (`polecheck`): reading a rational increment
+# Lemma 5.4 (`polecheck`): reading a rational increment
 
-Article I, Section 5 (`orders.tex`, lines 276 to 311). The development has the existence form for a
+Article I, Section 5 (`orders.tex`). The development has the existence form for a
 rational function without polynomial part (`I4Contacto.poleCheck`). Here the printed statement is
 proved for a given finite seed expansion, with the terms of type `ι`.
 
@@ -104,7 +104,7 @@ theorem pole_expansion {R : RatFunc K} {f : Series} (rep : Represents R f)
   rw [same] at total
   exact rep.seriesEq total
 
-/-- **Principle 5.4 (`polecheck`).** Let `R(0) = 0` be rational with finite poles only at roots of
+/-- **Lemma 5.4 (`polecheck`).** Let `R(0) = 0` be rational with finite poles only at roots of
 unity, and let `(A_Θ)` be a finite seed expansion of `R` over an alphabet `S`. Then:
 
 * each nonzero term of a seed `Θ ≠ ι` with dilation `s` requires a pole of `R` whose order as a root of

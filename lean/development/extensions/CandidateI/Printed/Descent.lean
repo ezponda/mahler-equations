@@ -1,10 +1,11 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoScalarPoint
 
 /-!
 # Lemmas 11.2, 12.1 and 13.1: the coefficient window and the lowering of a relation
 
-Article I, Sections 11 to 13 (`filters.tex`, lines 101 to 110; `window.tex`, lines 11 to 24;
-`product.tex`, lines 9 to 26). The development states these lemmas for every multiplier
+Article I, Sections 11 to 13 (`filters.tex`; `window.tex`;
+`product.tex`). The development states these lemmas for every multiplier
 `0 < u ≤ 2 Q^ρ`, or without recording the lower bound for the multiplier it finds. Here the centre is
 an allowed `x = u Q`, with `u = 1` or `U ≤ u ≤ 2U`, `U = Q^ρ`, as in the paper.
 
@@ -68,7 +69,7 @@ variable [Fintype I] [Nonempty I]
 most `D` and every allowed `x = u Q`: `[z^{x-h}] 𝒥(z) P(F(z)) = 0` for `1 ≤ h ≤ w`, and
 `[z^{x+h}] 𝒥(z) P(F(z)) = 𝒥₋(0) [z^h] (T_x P)(F(z))` for `0 ≤ h ≤ w`. Also `[z^Q] 𝒥₊ = 0`.
 Uses: input (a), through Lemma 3.3. -/
-theorem signed_lemma (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η) (dp : 0 < D)
+theorem signed_lemma [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η) (dp : 0 < D)
     (L : Columns S I) :
     ∃ (J : ℕ) (cat : Catalogue S (L.poles D) (boxes S J)),
       ∀ᶠ Q : ℕ in atTop, Q.primeFactors ⊆ S →
@@ -106,7 +107,7 @@ variable {S : Alphabet} {I : Type} [Fintype I] [Nonempty I] {D : ℕ} {ρ δ m �
 window holds at every allowed `x = u Q` for every `P` of degree at most `D`, and for every `P` with an
 active row some allowed `x` gives `T_x P ≠ 0` and `deg T_x P = deg P - 1`.
 Uses: input (a), through Lemma 3.3. -/
-theorem detect_uniform (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem detect_uniform [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (T : Typed L N K₀ F) :
     ∃ (J : ℕ) (cat : Catalogue S (L.poles D) (boxes S J)) (q₀ : ℕ),
       ∀ (Q : ℕ), q₀ ≤ Q → Q.primeFactors ⊆ S →
@@ -179,7 +180,7 @@ sufficiently large and `∑_{i ∈ I} c_i(Q) ∂_i P_{d+1} ≠ 0`, then some all
 `deg T_x P = d`. The threshold `q₀` for `Q` is uniform in `P`. The window of Lemma 11.2 holds at the same
 `x`.
 Uses: input (a), through Lemma 3.3. -/
-theorem detect_row (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem detect_row [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (T : Typed L N K₀ F) :
     ∃ (J : ℕ) (cat : Catalogue S (L.poles D) (boxes S J)) (q₀ : ℕ),
       ∀ (Q : ℕ), q₀ ≤ Q → Q.primeFactors ⊆ S →
@@ -211,7 +212,7 @@ def Drops {J Q budget R : ℕ} (cat : Catalogue S budget R) (M : Mesh S J Q δ �
 
 /-- The clearing of denominators in `T_x P`, with the height of the result, at every allowed `x`
 that lowers the degree by one. Uses: input (a). -/
-theorem clear_step (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem clear_step [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p) :
     ∃ (J : ℕ) (cat : Catalogue S (A.columns.poles D) (boxes S J)) (C : ℕ),
       ∀ᶠ Q : ℕ in atTop, Q.primeFactors ⊆ S →
@@ -274,7 +275,7 @@ degree `deg P - 1` (Lemma 12.1); and at every allowed `x` with this property a p
 `H(P) ≤ ε₁ w` the bounds `|P(y_v)|_v ≤ |α|_v^{2x}` at all contracting places `v` imply
 `|P'(y_v)|_v ≤ |α|_v^{w/2}` at all of them.
 Uses: input (a), through Lemma 3.3. -/
-theorem every_step (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem every_step [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p)
     (ne : α ≠ 0) (ex : ∃ v : Place K, mag v α < 1) :
     ∃ (J : ℕ) (cat : Catalogue S (A.columns.poles D) (boxes S J)) (C : ℕ) (ε : ℝ), 0 < ε ∧
@@ -341,7 +342,7 @@ as is `Q₀`, such that for `H(P) ≤ ε₁ w` the bounds `|P(y_v)|_v ≤ |α|_v
 `v` imply `|P'(y_v)|_v ≤ |α|_v^{w/2}` at all of them. Here `mag v α = |α|_v` and
 `observed Y P α v = |P(y_v)|_v`.
 Uses: input (a), through Lemma 3.3. -/
-theorem one_step (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem one_step [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p)
     (ne : α ≠ 0) (ex : ∃ v : Place K, mag v α < 1) :
     ∃ (J : ℕ) (cat : Catalogue S (A.columns.poles D) (boxes S J)) (C : ℕ) (ε : ℝ), 0 < ε ∧

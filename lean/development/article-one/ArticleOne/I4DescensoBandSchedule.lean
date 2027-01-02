@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoSchedule
 import ArticleOne.I4DescensoBridge
 import ArticleOne.I4DescensoRationalBands
@@ -13,7 +14,7 @@ variable {S : Alphabet} {I : Type} [Fintype I] [Nonempty I]
 variable {D p : ℕ} {ρ δ m η : ℝ} {α : K}
 
 /-- The fixed height instance of the long band construction. -/
-theorem longSeparation (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem longSeparation [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p)
     (ne : α ≠ 0) (v₀ : InfinitePlace K) (lt : v₀ α < 1)
     {B : ℝ} (bp : 1 < B)
@@ -30,7 +31,7 @@ theorem longSeparation (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
   obtain ⟨v,hv,sep⟩ := step T U _ L ready P nz degree le_rfl
   exact ⟨v,hv,(pow_pos (mag_pos v ne) _).trans sep⟩
 
-theorem shortMeasure (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem shortMeasure [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p)
     (ne : α ≠ 0) (v₀ : InfinitePlace K) (lt : v₀ α < 1)
     {c : ℝ} (cp : 0 < c)
@@ -88,7 +89,7 @@ theorem observed_eq (Y : I → PS) (P : MvPolynomial I ℤ) (α : K) (v : Place 
     observed Y P α v = ‖MvPolynomial.aeval (completedValue Y α v) (ratPoly P)‖ := by
   cases v <;> rfl
 
-theorem bandIndependence (hs : PrimeSet S) (many : 2 ≤ S.card)
+theorem bandIndependence [ExternalInput.Evertse] (hs : PrimeSet S) (many : 2 ≤ S.card)
     (A : Data S I) (growth : A.WeightBound p) (ne : α ≠ 0)
     (v₀ : InfinitePlace K) (lt : v₀ α < 1)
     {B : ℝ} (bp : 1 < B)
@@ -121,7 +122,7 @@ theorem Data.rationalLongBandRank (A : Data S I) (hs : PrimeSet S)
     ∀ᶠ T : ℝ in atTop, A.bandRank (logBand S T (T^B)) :=
   RationalBands.typedLongRank S hs A.kind A.c weights bp
 
-theorem rationalBandIndependence (hs : PrimeSet S) (many : 2 ≤ S.card)
+theorem rationalBandIndependence [ExternalInput.Evertse] (hs : PrimeSet S) (many : 2 ≤ S.card)
     (A : Data S I) (growth : A.WeightBound p) (ne : α ≠ 0)
     (v₀ : InfinitePlace K) (lt : v₀ α < 1)
     (weights : RationalBands.representedWeights S hs A.kind A.c) :

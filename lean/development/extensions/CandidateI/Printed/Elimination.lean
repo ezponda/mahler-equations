@@ -1,9 +1,9 @@
 import ArticleOne.BSplitOrder
 
 /-!
-# Principle 5.9 (`simelim`): simultaneous elimination
+# Lemma 5.9 (`simelim`): simultaneous elimination
 
-Article I, Section 5 (`elimination.tex`, lines 1 to 41). Let `Y` have length `a`, let `X_1, …, X_k` be
+Article I, Section 5 (`elimination.tex`). Let `Y` have length `a`, let `X_1, …, X_k` be
 disjoint blocks of length `r > 0`, `k = 2(a + r)`. For polynomials `P_i ∈ K[z, Y, X_i]` of positive
 degree in `X_i`, of degree at most `d` in `(Y, X_i)` and at most `h` in `z`, there are nonzero `D(z, Y)`
 and `B(z, Z_2, …, Z_k)` with `D(z, Y) B(z, X_2 - X_1, …, X_k - X_1) ∈ (P_1, …, P_k)`. With
@@ -169,7 +169,7 @@ theorem length_le (hk : k = 2 * (a + r)) (hr : 0 < r) (hd : 0 < d) :
     ell r k d ≤ k * ell r k d * d :=
   (Nat.le_mul_of_pos_left _ (by omega)).trans (Nat.le_mul_of_pos_right _ hd)
 
-/-- **Principle 5.9 (`simelim`).** The block of index `first` is the printed `X_1`; `D` is a polynomial in
+/-- **Lemma 5.9 (`simelim`).** The block of index `first` is the printed `X_1`; `D` is a polynomial in
 `Y` over `K[z]`, `B` a polynomial in the differences over `K[z]`. Uses: none. -/
 theorem simultaneous_elimination (hr : 0 < r) (hk : k = 2 * (a + r)) (first : Fin k)
     (P : Fin k → MvPolynomial (Fin a ⊕ Fin r) (Polynomial K))

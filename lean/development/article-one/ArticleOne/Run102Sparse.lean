@@ -1,9 +1,9 @@
 import ArticleOne.I4DispersaR4Consumer
 import ArticleOne.I4R4Final
 
-/-! Run 102: Theorem 13.1 (rank and ideal, with offsets) at the complex place.
+/-! Theorem 14.1 (rank and ideal, with offsets) at the complex place.
 Copy of `I4Dispersa.R4.monomialSeed` and its private helpers from
-`Dispersa/I4DispersaR4Consumer.lean` (Lean-I-R4), with one change: A(3) is taken from
+`Dispersa/I4DispersaR4Consumer.lean` (an earlier version), with one change: A(3) is taken from
 `I4R4Final.third`, whose closure contains Matveev only, instead of from the bundled
 `theoremAOfMatveevQ`, which also carries the face proof of A(1). -/
 
@@ -63,7 +63,7 @@ private theorem pureValueOfSum (hs : PrimeSet S) (B : I → RowRing S) {α : K}
 
 /-- The rank and all affine generators in Theorem (sp:t), with any offsets
     and without an independence hypothesis on the list of classes. -/
-theorem monomialSeedOfRealQ (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem monomialSeedOfRealQ (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     (B : I → RowRing S) (reg : ∀ i, RegularOperator S (B i))
     {α : K} (ha : InDisc α) (β : I → K) :
     let ξ := Reduction.xi B embed α β

@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoCatalogue
 import ArticleOne.I4DescensoLow
 namespace I4Descenso
@@ -56,7 +57,7 @@ theorem Assigned.localData (h : Assigned cat L F Q u w cut ρ C) :
 def restored (L : Layout N B D) (F : Factors N) (extra : Fin N → PS) (k : Fin N) : PS :=
   if k ∈ L.boxes then PowerSeries.C (coeff 0 (F.f k)) else F.f k + extra k
 
-theorem signedlemma (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
+theorem signedlemma [ExternalInput.Evertse] (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
     (ρ C : ℝ) (hp : 0 < ρ) (hc : 1 ≤ C) (tiny : (2*(D:ℝ)+5)*ρ < 1/2)
     (cat : Catalogue S budget R) :
     ∀ᶠ Q : ℕ in atTop, ∀ {u w cut : ℕ} {J : Type} [Fintype J]

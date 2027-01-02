@@ -4,7 +4,7 @@ import CandidateI.Thin.CompMonoWord
 /-!
 # Series-level pieces for the instantiation of Lemma `thincomp`
 
-Article I-R9, Section `thinplan` (paragraph on tails) and Lemma `thincomp` (`paper/thin.tex`).
+Article I, Section `thinplan` (paragraph on tails) and Lemma `thincomp` (`papers/I/thin.tex`).
 
 * `suppOn_monoM`: a monomial in series with coefficients (below `R`) on `A` has its coefficients on
   the sums of `|s|` members of `A`.

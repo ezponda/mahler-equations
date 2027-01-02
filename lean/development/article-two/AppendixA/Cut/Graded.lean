@@ -1,15 +1,14 @@
 import AppendixA.HilbertUpper.Noether
 
 /-!
-# Run 192 · graded linear Noether normalization
+# Graded linear Noether normalization
 
-Round 173 (`A173.noether`) gives `k[y]_{≤m} ⊆ Σ_g g·k[z]_{≤m}`. The cut without Kollár
-(Corte.md, audited in round 188) needs the graded form
+`A173.noether` gives `k[y]_{≤m} ⊆ Σ_g g·k[z]_{≤m}`. The cut without Kollár needs the graded form
 
   `k[y]_{≤m} ⊆ Σ_{(g,δ)} g·k[z]_{≤m-δ}`   (the term is zero when `δ > m`),
 
 which is what makes the matrix of a linear form have weighted degrees (`A192.Weighted`).
-`greduce` is round 173's `reduce` keeping the shift; `rel_of_top` extracts the relation
+`greduce` is the earlier `reduce` keeping the shift; `rel_of_top` extracts the relation
 `u^D = Σ_{i<D} u^i a_i`, `a_i ∈ k[z]_{≤D-i}`, from a relation whose coefficient at the pure
 power `X_last^D` is nonzero; `gstep` and `gnoether_fin` follow `A173.step`, `A173.noether_fin`.
 -/

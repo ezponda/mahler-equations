@@ -74,7 +74,7 @@ structure World (C Ω E : Type) [Field C] [Field Ω] [Field E] where
   fix : ∀ a, σ (c a) = c a
 
 variable {Ω E : Type} [Field Ω] [Field E]
--- Only the K3 instances needed for U in norm.tex 688–705.
+-- Only the K3 instances needed for U in norm.tex.
 -- This includes the zero element and does not ask for a valuation on all of E.
 def World.tiny (w : World C Ω E) (f : Ω) :=
   ∃ y : PowerSeries C, PowerSeries.coeff 0 y = 0 ∧ w.inc f = w.ps y
@@ -82,7 +82,7 @@ def World.tiny (w : World C Ω E) (f : Ω) :=
 def weightAt (w : World C Ω E) (m : ℕ) (A : Polynomial ℚ) :=
   (red C A).eval₂ w.c (w.x^m)
 
--- local.tex 26–51, at the common model, with the three tests separated.
+-- local.tex, at the common model, with the three tests separated.
 def Local21 (t : Data l q I G) (w : World C Ω E) : Prop :=
   w.exponent = q ∧ (∀ i m, valid l q m → weightAt w m (t.A i) ≠ 0 ∧
     weightAt w m (t.B i) ≠ 0 ∧ weightAt w m (t.D i) ≠ 0) ∧

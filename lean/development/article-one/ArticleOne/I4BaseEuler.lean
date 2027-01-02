@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseLinear
 import ArticleOne.I4BaseDispersa
 noncomputable section
@@ -57,7 +58,7 @@ theorem eulerEquation (hs : PrimeSet S) {T : Finset S} {f : Series} (hf : Pascal
   simp only [coeffEuler,map_add,map_sum,a,mul_add,Finset.mul_sum]
   by_cases hn : n = 1 <;> simp [PowerSeries.coeff_X,hn,eulerLet]
 
-theorem jointEuler (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
+theorem jointEuler [ExternalInput.Evertse] (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
     (T : I → Finset S) (ne : ∀ i, (T i).Nonempty) (j : I → ℕ)
     (inj : Function.Injective fun i => (T i,j i))
     (f : I → Series) (hf : ∀ i, PascalOn (T i) (f i))

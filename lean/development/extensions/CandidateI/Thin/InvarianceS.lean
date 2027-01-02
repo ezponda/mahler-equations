@@ -3,7 +3,7 @@ import CandidateI.Thin.Invariance
 /-!
 # Lemma `thininv`(c): enlarging `S`
 
-Article I-R9, Lemma `thininv`(c) (`paper/thin.tex`). For `S ⊂ S'`, the elements of `U` are
+Article I, Lemma `thininv`(c) (`papers/I/thin.tex`). For `S ⊂ S'`, the elements of `U` are
 symbols over `S'` with the same coefficients (Lemma `seed`); in the model of
 `CandidateI.Thin.Invariance` an exponent `a ∈ ℕ^S` becomes `a ∈ ℕ^{S'}` with zero new entries
 (`Finsupp.embDomain`), and `dil_embDomain` shows that the dilation `s(a)` is unchanged, so the

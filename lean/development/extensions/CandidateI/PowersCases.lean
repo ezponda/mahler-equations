@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.Powers
 import CandidateI.TwoForms
 import ArticleOne.Transport104
@@ -21,9 +22,9 @@ proves the three conclusions from it, for any normed field (`degree_of`,
   the input is Theorem A(3) at the embedding. Here it is taken as the named
   premise `ThirdAtEmbeddingHypothesis` (`spec_iota`, `firstpowers_iota`). In the
   stable project it is `Transport104.thirdAtEmbedding`, whose proof uses
-  Matveev's bound (through `Port103.realQ`). That the stable theorem gives the
+  input (b) (through `Port103.realQ`). That the stable theorem gives the
   premise is checked at the end of this file by an `example`, which adds no
-  constant, so no theorem of this namespace reaches Matveev. Finite places are not
+  constant, so no theorem of this namespace uses input (b). Finite places are not
   covered in this case (no stable A(3) at finite places);
 * third case (`B` satisfies the hypothesis of Theorem `thin`): the input is the
   named interface `ThinDilatesInterface`, the conclusion of Theorem `thin` for
@@ -480,7 +481,7 @@ theorem firstpowers_thin {F : Type} [NormedField F]
 /-- The premise `ThirdAtEmbeddingHypothesis` is the stable Theorem A(3) at a complex
 embedding, `Transport104.thirdAtEmbedding` (proof through Matveev's bound, `Port103.realQ`).
 Checked by the kernel; no constant is added. -/
-example : ThirdAtEmbeddingHypothesis := by
+example [ExternalInput.Logarithms] : ThirdAtEmbeddingHypothesis := by
   intro T hT σ α hα lt J _ f sol
   exact (Transport104.thirdAtEmbedding hT σ hα lt f sol).2.1
 

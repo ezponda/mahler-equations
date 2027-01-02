@@ -3,7 +3,7 @@ import Mathlib
 /-!
 # Lemma `thincomp` (9.10)(i), (ii): the graded space and the commuting operators
 
-Article I-R9, Lemma `thincomp` (`paper/thin.tex`).
+Article I, Lemma `thincomp` (`papers/I/thin.tex`).
 
 Levels `V_l` (subspaces of a commutative `K`-algebra `S`, the printed series), an observation
 `ob : S → V` (the printed `ob`, `V = K^𝔆`), `X_l = ob(V_l)`, series `F_o` (the printed `F_i^μ`) and

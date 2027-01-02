@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoLambertBase
 
 /-!
@@ -37,7 +38,7 @@ def Growth (ω : Fib.mono S → ℤ) : Prop := ∃ C p : ℕ, ∀ n : Fib.mono S
 
 /-- The sum converges. Uses: input (a), only because the proof quotes `I4Descenso.Lambert.intBase`, which states the
 convergence and the irrationality together. -/
-theorem lambert_summable (hs : PrimeSet S) {b : ℤ} (hb : 2 ≤ |b|) {ω : Fib.mono S → ℤ} (growth : Growth ω) :
+theorem lambert_summable [ExternalInput.Evertse] (hs : PrimeSet S) {b : ℤ} (hb : 2 ≤ |b|) {ω : Fib.mono S → ℤ} (growth : Growth ω) :
     Summable fun n : Fib.mono S => (ω n : ℝ) / ((b : ℝ) ^ n.val - 1) := by
   by_cases inf : (Function.support ω).Infinite
   · exact (intBase hs b hb ω growth inf).1
@@ -70,7 +71,7 @@ theorem common_denominator (c : I → ℚ) : ∃ D : ℕ, D ≠ 0 ∧ ∃ e : I 
 
 /-- **After Theorem 13.4**: "collect each type in a rational linear combination before testing its support. A finitely supported
 vector gives a rational value, and otherwise Theorem 13.4 applies." Uses: input (a). -/
-theorem lambert_combination (hs : PrimeSet S) {b : ℤ} (hb : 2 ≤ |b|) {ω : I → Fib.mono S → ℤ}
+theorem lambert_combination [ExternalInput.Evertse] (hs : PrimeSet S) {b : ℤ} (hb : 2 ≤ |b|) {ω : I → Fib.mono S → ℤ}
     (growth : ∀ i, Growth (ω i)) (c : I → ℚ) :
     (∃ q : ℚ, (q : ℝ) = ∑ i, (c i : ℝ) * lambertSum b (ω i)) ↔
       (fun n => ∑ i, c i * (ω i n : ℚ)) ∈ finiteVectors (Fib.mono S) := by
@@ -124,7 +125,7 @@ on `M_S`, the dimension over `ℚ` spanned by `1` and the sums `∑_{s ∈ M_S} 
 `ω_i` over `ℚ` modulo finitely supported vectors. Uses: input (a), through Theorem 13.4.
 Difference: the list consists of the sums displayed in the theorem (the type `Θ_{0,1}`); lists with several types `Θ_i` are in
 `CandidateI.Opening.ScalarRank`. -/
-theorem lambert_linear_rank (hs : PrimeSet S) {b : ℤ} (hb : 2 ≤ |b|) {ω : I → Fib.mono S → ℤ}
+theorem lambert_linear_rank [ExternalInput.Evertse] (hs : PrimeSet S) {b : ℤ} (hb : 2 ≤ |b|) {ω : I → Fib.mono S → ℤ}
     (growth : ∀ i, Growth (ω i)) :
     Module.finrank ℚ (Submodule.span ℚ (insert (1 : ℝ) (Set.range fun i => lambertSum b (ω i)))) =
       1 + Module.finrank ℚ (Submodule.span ℚ

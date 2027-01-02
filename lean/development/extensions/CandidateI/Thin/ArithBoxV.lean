@@ -1,7 +1,7 @@
 import CandidateI.Thin.ArithBox
 
 /-!
-# The box of cofactors of Lemma `shortmultiple` (Article I-R9)
+# The box of cofactors of Lemma `shortmultiple` (Article I)
 
 Printed (construction step of the proof of Lemma `transfer`): `V` ranges over the polynomials of
 total degree `≤ D = 2d - deg R_0` whose coefficients have coordinates in `[0, b]` in an integral

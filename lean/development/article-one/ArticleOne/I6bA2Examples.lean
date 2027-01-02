@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I6bA2Marked
 
 namespace I6bA2
@@ -89,23 +90,23 @@ theorem existsReciprocalRoot {θ : ℝ} (int : IsIntegral ℤ θ) {n : ℕ} (hn 
 
 variable {I : Type} [Fintype I] (f : I → Series)
 
-theorem atPisotRoot {θ : ℝ} (h : IsPisot θ) {a : K} {n : ℕ} (hn : 0 < n)
+theorem atPisotRoot [ExternalInput.Evertse] {θ : ℝ} (h : IsPisot θ) {a : K} {n : ℕ} (hn : 0 < n)
     (root : (embed a)^n = (θ : ℂ)⁻¹) (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
     I4Base.Conclusion f a :=
   let mark := pisotRootMark h hn root
   atPowerCondition f mark.1 mark.2 sol
 
-theorem atSalemRoot {θ : ℝ} (h : IsSalem θ) {a : K} {n : ℕ} (hn : 0 < n)
+theorem atSalemRoot [ExternalInput.Evertse] {θ : ℝ} (h : IsSalem θ) {a : K} {n : ℕ} (hn : 0 < n)
     (root : (embed a)^n = (θ : ℂ)⁻¹) (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
     I4Base.Conclusion f a :=
   let mark := salemRootMark h hn root
   atPowerCondition f mark.1 mark.2 sol
 
-theorem atPisotReciprocal {θ : ℝ} (h : IsPisot θ) (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
+theorem atPisotReciprocal [ExternalInput.Evertse] {θ : ℝ} (h : IsPisot θ) (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
     I4Base.Conclusion f (realIntegralInK θ h.2.1)⁻¹ :=
   atPisotRoot f h Nat.one_pos (by rw [pow_one,map_inv₀]; rfl) sol
 
-theorem atSalemReciprocal {θ : ℝ} (h : IsSalem θ) (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
+theorem atSalemReciprocal [ExternalInput.Evertse] {θ : ℝ} (h : IsSalem θ) (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
     I4Base.Conclusion f (realIntegralInK θ h.2.1)⁻¹ :=
   atSalemRoot f h Nat.one_pos (by rw [pow_one,map_inv₀]; rfl) sol
 
@@ -118,7 +119,7 @@ theorem integerRootMark {b n : ℕ} (hb : 2 ≤ b) (hn : 0 < n)
     have hz' : IsConjRoot ℚ (algebraMap ℚ ℂ (b : ℚ)) z := by simpa using hz
     exact (hne (by simpa using hz'.eq_algebraMap)).elim
 
-theorem atIntegerReciprocal {b : ℕ} (hb : 2 ≤ b) (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
+theorem atIntegerReciprocal [ExternalInput.Evertse] {b : ℕ} (hb : 2 ≤ b) (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
     I4Base.Conclusion f (1 / (b : K)) := by
   have mark := integerRootMark hb Nat.one_pos (a := 1 / (b : K)) (by simp [one_div])
   exact atPowerCondition f mark.1 mark.2 sol
@@ -141,7 +142,7 @@ theorem sqrtTwoReciprocalMark : InDisc sqrtTwoReciprocal ∧ PowerCondition sqrt
   integerRootMark (by decide : 2 ≤ (2:ℕ)) (by decide : 0 < (2:ℕ))
     (by simpa only [embed_sqrtTwoReciprocal,Nat.cast_ofNat] using sqrtTwoInverseSquare)
 
-theorem atSqrtTwoReciprocal (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
+theorem atSqrtTwoReciprocal [ExternalInput.Evertse] (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
     I4Base.Conclusion f sqrtTwoReciprocal :=
   atPowerCondition f sqrtTwoReciprocalMark.1 sqrtTwoReciprocalMark.2 sol
 

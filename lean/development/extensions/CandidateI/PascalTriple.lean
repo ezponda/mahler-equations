@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.PascalMultinomial
 
 /-!
@@ -78,7 +79,7 @@ theorem pascal_two_thirds_triples :
 
 /-- **Theorem 14.1, the example as printed**: the sum
 `∑_{a,b,c ≥ 0} (a+b+c)!/(a! b! c!) (2/3)^{2^a 3^b 5^c}` is transcendental. -/
-theorem triples_transcendental :
+theorem triples_transcendental [ExternalInput.Logarithms] :
     Transcendental K (∑' t : ℕ × ℕ × ℕ,
       (((t.1 + t.2.1 + t.2.2).factorial / (t.1.factorial * t.2.1.factorial * t.2.2.factorial) : ℕ) : ℂ) *
         (2/3 : ℂ) ^ (2 ^ t.1 * 3 ^ t.2.1 * 5 ^ t.2.2)) := by

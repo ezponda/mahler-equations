@@ -3,7 +3,7 @@ import ArticleOne.I4BaseMain
 /-!
 # The Pisot-Salem condition (PS): the test after Theorem 2.1, and Remark 2.2 (`singleplace`)
 
-Article I, Section 2 (`operators.tex`, lines 164 to 193). Here `α ∈ K` with `0 < |α| < 1` in the
+Article I, Section 2 (`operators.tex`). Here `α ∈ K` with `0 < |α| < 1` in the
 given complex embedding, and the places are those of `ℚ(α) = ℚ⟮α⟯`.
 
 * `PisotSalem α e`: the display (PS) (`mark`) for the exponent `e`, as in

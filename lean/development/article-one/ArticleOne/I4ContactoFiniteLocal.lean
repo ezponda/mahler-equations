@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4ContactoFaceDependent
 import ArticleOne.I4ContactoStrictDependent
 import ArticleOne.I4ContactoFiniteTransport
@@ -25,7 +26,7 @@ theorem finiteStrictLocalBound (v : FinitePlace E) (φ : K →+* I4Descenso.eval
 
 namespace Effective
 
-theorem strictLocalFinite {ι : Type} [Fintype ι] {S : Alphabet} {α : K} {b : ι → S → ℝ}
+theorem strictLocalFinite [ExternalInput.Evertse] {ι : Type} [Fintype ι] {S : Alphabet} {α : K} {b : ι → S → ℝ}
     (a : Family S I) (pb : ∀ i p, 0 ≤ b i p) (le : ∀ i, mass (b i) ≤ 1)
     (strict : ∑ i, (1-mass (b i)) < 1) (cov : LimitCover (operatorSupport a) b)
     (v : FinitePlace E) (φ : K →+* I4Descenso.evaluationField (.inr v))

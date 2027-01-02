@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoPropagate
 namespace I4Descenso
 open ArticleI ArticleI.Manuscript NumberField Real Mesh Filter
@@ -23,7 +24,7 @@ theorem absorbFilter (K : Type*) [Field K] [NumberField K] (C Q d : ℕ) {b g T 
     (scale.trans ((le_mul_of_one_le_left qp.le (one_le_pow₀ q)).trans e)),
     (mul_le_mul dq bq bp (by positivity)).trans e⟩
 
-theorem onestep (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem onestep [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p)
     (ne : α ≠ 0) (ex : ∃ v : Place K, mag v α < 1) :
     ∃ (J : ℕ) (cat : Catalogue S (A.columns.poles D) (boxes S J)) (C : ℕ) (ε : ℝ), 0 < ε ∧

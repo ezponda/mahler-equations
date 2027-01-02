@@ -1,3 +1,6 @@
+import MahlerEquations.ArticleI.ExternalInputs
+import ArticleOne.I4BaseFaceFunctional
+import ArticleOne.I4BaseMarkedPoint
 import ArticleOne.I4Base
 noncomputable section
 namespace I4Base
@@ -20,11 +23,14 @@ def A3 := ∀ (T : Alphabet), PrimeSet T → ∀ x, InDisc x →
 def TheoremA := A1 ∧ A2 ∧ A3
 
 theorem first : A1 := fun _ h n _ a _ _ g s => R1.prescribedRankAndIdeal h n a g s
-theorem second : A2 := fun _ h _ b _ _ g s => R2D1.reciprocalRankAndIdeal h b g s
+/-- Theorem A(2) at the reciprocals of the integers `b ≥ 2`. -/
+theorem second [ExternalInput.Evertse] : A2 := fun S hs _ hb _ _ _ sol =>
+  ⟨PrintedMark.specializesReciprocal hb (fun i => ⟨S,sol i⟩),PrintedFace.functionalDegree hs sol⟩
 
+/-- The functional rank. No input is used. -/
 theorem functional (hs : PrimeSet S) (h : ∀ i, SolutionOn S (f i)) :
     R1.functionalDegree f = (classRank f : Cardinal) :=
-  (R2D1.reciprocalRankAndIdeal hs (b := 2) le_rfl f h).2
+  PrintedFace.functionalDegree hs h
 
 def IndependentSymbols (B : I → RowRing S) :=
   ∀ c : I → K, ∀ P : MvPolynomial S K, ∑ i, c i • B i = (P : RowRing S) → ∀ i, c i = 0
@@ -76,7 +82,7 @@ theorem thirdSpecializes (arith : SparseIndependence) {T : Alphabet} (ht : Prime
 theorem third (arith : SparseIndependence) : A3 :=
   fun _ ht _ hx _ _ _ h => ⟨thirdSpecializes arith ht hx h,functional ht (fun i => solution (h i))⟩
 
-theorem ofSparseIndependence (arith : SparseIndependence) : I4Base.TheoremA :=
+theorem ofSparseIndependence [ExternalInput.Evertse] (arith : SparseIndependence) : I4Base.TheoremA :=
   ⟨first,second,third arith⟩
 
 end I4Base

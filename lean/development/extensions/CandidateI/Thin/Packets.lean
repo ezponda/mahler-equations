@@ -3,7 +3,7 @@ import CandidateI.Thin.Moments
 /-!
 # Lemma `thinpack` (packets of shifts)
 
-Article I-R9, Section `thinpacksec` (`paper/thin.tex`). Notation of the paper:
+Article I, Section `thinpacksec` (`papers/I/thin.tex`). Notation of the paper:
 `0 < η < 1/10`, `L ≥ 1`, `N ≥ (400(4L+1)q/η)²`, `N₁ = ⌈200πq/η⌉`,
 `c₀ = 9/(672 q N₁)`; `θ₁, ..., θ_N` satisfy the conclusion of Lemma `thinphase`
 with `θ₀ = 1/(3qG) − 1/q`; `𝒩` is the set of integers with a witness and the

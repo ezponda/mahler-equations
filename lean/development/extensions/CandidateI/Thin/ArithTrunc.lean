@@ -2,7 +2,7 @@ import Mathlib.NumberTheory.NumberField.House
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
-# The truncation step of Lemma `transfer` (Article I-R9), for a general `d'`
+# The truncation step of Lemma `transfer` (Article I), for a general `d'`
 
 Printed (transfer.tex, step `transfertrunc`, used with `d' = d` in Lemma `transfer` and with
 `d' = 2d` in Lemma `thintransfer`): for a positive integer `a_α` with `a_α α` integral, a common

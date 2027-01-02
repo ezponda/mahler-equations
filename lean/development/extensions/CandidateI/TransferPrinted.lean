@@ -2,7 +2,7 @@ import ArticleOne.I4ContactoEffectiveTransfer
 import ArticleOne.I4ContactoTransfer51
 
 /-!
-# Lemma 6.2 (`transfer`) with the printed order of constants (round 388, LD)
+# Lemma 6.2 (`transfer`) with the printed order of constants
 
 `I4Contacto.Effective.transfer51` chooses the constant of the margin after `ρ`:
 `A = priceRate Z ρ = log Z + ρ`, where `Z ≥ 1` comes from

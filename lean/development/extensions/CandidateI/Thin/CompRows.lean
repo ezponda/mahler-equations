@@ -3,7 +3,7 @@ import CandidateI.Thin.CompIndep
 /-!
 # Lemma `thincomp`(iii): the polynomial `P_Φ` is nonzero
 
-Article I-R9, proof of Lemma `thincomp`(iii) (`paper/thin.tex`): "The polynomial `P_Φ` is nonzero:
+Article I, proof of Lemma `thincomp`(iii) (`papers/I/thin.tex`): "The polynomial `P_Φ` is nonzero:
 the coefficient of a monomial in the difference variables is `Σ_γ c_γ A_γ`, which is nonzero as a
 series when some `c_γ ≠ 0`, since its observation `Σ_γ c_γ x_γ` is nonzero."
 

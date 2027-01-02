@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4ContactoPowerRoom
 open ArticleI ArticleI.Manuscript Real Filter Topology Finset
 open scoped Classical
@@ -25,7 +26,7 @@ theorem shrink (le : ∀ i, mass (b i) ≤ 1) (strict : ∑ i, (1-mass (b i)) < 
   change 3*((1-g r)/4)+g r < 1
   linarith
 
-theorem strictSupply (a : Family S I) (arith : RationalPadicSubspaceTheorem)
+theorem strictSupply (a : Family S I) (arith : ExternalInput.MinimalTuples)
     (pb : ∀ i p, 0 ≤ b i p) (le : ∀ i, mass (b i) ≤ 1)
     (strict : ∑ i, (1-mass (b i)) < 1) (cov : LimitCover (operatorSupport a) b)
     (d J : ℕ) : PackingSupply (rows a) ι d J := by

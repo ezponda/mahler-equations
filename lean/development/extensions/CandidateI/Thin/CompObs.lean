@@ -3,7 +3,7 @@ import CandidateI.Thin.CompClasses
 /-!
 # `R_d` does not depend on repeated coordinates
 
-Article I-R9, Section `thinranksec` (`paper/thin.tex`): `ob(A) = (⟨A⟩_𝒞)_{𝒞 ∈ 𝔆}` is indexed by
+Article I, Section `thinranksec` (`papers/I/thin.tex`): `ob(A) = (⟨A⟩_𝒞)_{𝒞 ∈ 𝔆}` is indexed by
 the observed packets. The formal `ob (pk 𝒫 G J₀)` has one coordinate per element `m ≤ J₀` of
 `𝒫`, reading the packet `pk m` of `m`; several coordinates may read the same packet.
 `finrank_span_ob_comp`: if `C = C' ∘ π` with `π` surjective, the spans of the observations of

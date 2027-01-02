@@ -3,8 +3,8 @@ import CandidateI.Thin.ConsBase
 /-!
 # Lemma `thininv` (Lemma 9.1) for classes in `𝒬_S`
 
-Article I, `paper/thin.tex`, Lemma `thininv`, with `W` the span of the classes of a list in
-`𝒬_S = (⊕_Θ ℛ)/(⊕_Θ A)` (`paper/operators.tex`, Section `operatorspace`). The model of
+Article I, `papers/I/thin.tex`, Lemma `thininv`, with `W` the span of the classes of a list in
+`𝒬_S = (⊕_Θ ℛ)/(⊕_Θ A)` (`papers/I/operators.tex`, Section `operatorspace`). The model of
 `Thin/Invariance*.lean` works with vectors of power series and represents the image `W` of `U` by
 `U ⊔ polyVec`. Here:
 

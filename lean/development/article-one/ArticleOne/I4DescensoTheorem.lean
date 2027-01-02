@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoTable
 namespace I4Descenso
 open ArticleI ArticleI.Manuscript Finset PowerSeries Filter Mesh
@@ -42,7 +43,7 @@ theorem Mesh.zeroAt (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
 def Columns.poles (L : Columns S I) (D : ℕ) :=
   D * univ.sup (fun i => L.order i + 1)
 
-theorem printedWindow (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem printedWindow [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (L : Columns S I) :
     ∃ (J : ℕ) (cat : Catalogue S (L.poles D) (boxes S J)),
       ∀ᶠ Q : ℕ in atTop, Q.primeFactors ⊆ S →

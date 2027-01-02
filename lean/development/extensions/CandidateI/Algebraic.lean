@@ -1,7 +1,7 @@
 import CandidateI.Width
 
 /-!
-# A multiple in two monomials (Article I-R9, Proposition `twoforms`, (i) ⇒ (iii))
+# A multiple in two monomials (Article I, Proposition `twoforms`, (i) ⇒ (iii))
 
 Let `Δ ∈ k[X_σ]` be nonzero and suppose that the exponent vectors of `Δ` span a
 `ℚ`-space of dimension at most two. We construct a nonzero polynomial

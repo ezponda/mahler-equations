@@ -1,7 +1,7 @@
 import CandidateI.Thin.ArithCount2
 
 /-!
-# Lemma `thintransfer` (Article I-R9), arithmetic half, assembled up to the first count
+# Lemma `thintransfer` (Article I), arithmetic half, assembled up to the first count
 
 `thintransfer_count`: for every scale `H ≥ H_0` and every nonzero `R_0 ∈ E[Y]`, from
 * the packets of `𝒫` (`hpack`, Lemma `thinpack`(i), `D = ηG/50`), the range, `J₀ ≤ JH`;

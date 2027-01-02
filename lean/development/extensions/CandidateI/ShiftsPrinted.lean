@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.PairconesPrinted
 import ArticleOne.I4ContactoStrict
 import ArticleOne.I4ContactoWindows
@@ -27,7 +28,7 @@ contained in the stable `multipleSet` at `level M` (`printedN_subset`); and the 
 in `[0, ⌊exp M⌋₊]` (`Effective.centres` has its own range parameter), with
 `⌊exp M⌋₊ + 1 > exp M` giving `|ℰ| ≥ c₀ exp M / G`.
 
-Closure: through `Effective.strictSupply` with `I4Descenso.arithmetic` (subspace provider), as
+Closure: through `Effective.strictSupply` with `I4Descenso.arithmetic` (input (a)), as
 the stable Theorem 6.3.
 -/
 
@@ -167,9 +168,8 @@ theorem shifts_of_pack (hs : PrimeSet S) {L : Labels} (B : I → L → RowRing S
 `CandidateI.PairconesPrinted.paircones_printed`, for every `d, J`, for every sufficiently large
 integer `M`, (shifts) holds at the scale `H = exp M` with `G = M²` and
 `c₀ = (1 + 2·3^k)⁻¹` (`k` = number of regions), for the printed support of the symbols. The
-supply is `Effective.strictSupply` with `I4Descenso.arithmetic` (subspace provider); the
-version on Evertse's corollary is `CandidateTrust.PrintedInputs.shifts_of_evertse`. -/
-theorem shifts_printed (hs : PrimeSet S) {L : Labels} (B : I → L → RowRing S)
+supply is `Effective.strictSupply` with `I4Descenso.arithmetic` (input (a)). -/
+theorem shifts_printed [ExternalInput.Evertse] (hs : PrimeSet S) {L : Labels} (B : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (B i j))
     (sym : ∀ i, f i = I4Base.Operators.action hs (B i))
     (cnd : ∀ l : L, ∀ h : Label, l.val = some h → h.level.primeFactors ⊆ S)
@@ -195,7 +195,7 @@ printed strict cover of the limiting support of the symbols, (shifts) holds with
 `G = M²`, `c₀ = (1 + 2·3^k)⁻¹` for every sufficiently large integer `M` after `d, J` are fixed
 (`shifts_printed`), and the values at every `α` with `0 < |α| < 1` converge, with the value formula
 and the affine ideal of Theorem 2.1(b) (`Specializes f α`, `paircones_printed`). -/
-theorem paircones_full (hs : PrimeSet S) {L : Labels} (B : I → L → RowRing S)
+theorem paircones_full [ExternalInput.Evertse] (hs : PrimeSet S) {L : Labels} (B : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (B i j))
     (sym : ∀ i, f i = I4Base.Operators.action hs (B i))
     (cnd : ∀ l : L, ∀ h : Label, l.val = some h → h.level.primeFactors ⊆ S)

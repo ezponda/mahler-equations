@@ -4,7 +4,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 /-!
 # Lemma `thinphase` at the printed scales
 
-Article I-R9, Lemma `thinphase` (`paper/thin.tex`). For one family with moduli
+Article I, Lemma `thinphase` (`papers/I/thin.tex`). For one family with moduli
 `D_1, ..., D_m ≥ 1` and exponents `β_i ≤ 1`, `Σ_i (1 − β_i) ≤ 1`, `D_i ≤ H^{β_i}`,
 condition (NR) at `H` is
   no `x ∈ ℤ^m` has `D_i ∣ x_i`, `|x_i| ≤ H^{1+3σ}` and `0 < |x_1 + ... + x_m| ≤ H^{3σ}`.

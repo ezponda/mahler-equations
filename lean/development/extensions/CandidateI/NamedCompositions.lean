@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.Lifts
 import CandidateI.PowersCases
 import ArticleOne.I4R4Final
@@ -5,20 +6,20 @@ import ArticleOne.I4DispersaR4Consumer
 import ArticleOne.Endpoints
 
 /-!
-# Compositions of existing results under the printed names (round 388, LD)
+# Compositions of existing results under the printed names
 
 Each theorem here only combines declarations that already exist; nothing new is
 proved about series.
 
 * `thirdClosed`: the hypothesis `CandidateI.PowersCases.ThirdAtEmbeddingHypothesis`
   from `Transport104.thirdAtEmbedding` (Theorem A(3) at a complex embedding, closed
-  through the Matveev port). `firstpowers_iota_closed`: Corollary 16.2
+  through input (b)). `firstpowers_iota_closed`: Corollary 16.2
   (`firstpowers`), case iota, without that hypothesis.
 * `sublists_of_opening`: every finite sublist specializes under the stable opening
   cases (`I4Base.OpeningCases`: `|S| ≤ 2`, `α = 1/b`, polynomial right-hand sides,
   through `I4R4Final.opening Port103.realQ`) or under (mark) (`I4Base.markedAtPoint`).
   `sublists_of_theoremA`: the same for the three conditions of Theorem A as printed
-  in I-R9 (two directions, (mark), polynomial right-hand sides).
+  in Article I (two directions, (mark), polynomial right-hand sides).
 * `liftdegree_printed`, `homlift_printed`: Corollaries 2.5 and 2.6 for every point
   that satisfies a hypothesis of Theorem A, or `SublistsSpecialize f α` (the
   conclusion of Theorem `thin` used by the printed proofs; not derived here).
@@ -34,14 +35,14 @@ open scoped Classical Polynomial
 namespace CandidateI.NamedCompositions
 
 /-- Theorem A(3) at a complex embedding (`Transport104.thirdAtEmbedding`, closed through
-the Matveev port) gives `ThirdAtEmbeddingHypothesis`. -/
-theorem thirdClosed : CandidateI.PowersCases.ThirdAtEmbeddingHypothesis := by
+input (b)) gives `ThirdAtEmbeddingHypothesis`. -/
+theorem thirdClosed [ExternalInput.Logarithms] : CandidateI.PowersCases.ThirdAtEmbeddingHypothesis := by
   intro T hT σ α hα lt J _ f sol
   exact (Transport104.thirdAtEmbedding hT σ hα lt f sol).2.1
 
 /-- **Corollary 16.2 (`firstpowers`), case iota**: `CandidateI.PowersCases.firstpowers_iota`
 with its hypothesis `third` supplied by `thirdClosed`. -/
-theorem firstpowers_iota_closed {S : Alphabet} {Λ : Labels} :
+theorem firstpowers_iota_closed [ExternalInput.Logarithms] {S : Alphabet} {Λ : Labels} :
     type_of% (@CandidateI.PowersCases.firstpowers_iota S Λ thirdClosed) :=
   @CandidateI.PowersCases.firstpowers_iota S Λ thirdClosed
 
@@ -62,7 +63,7 @@ theorem common (f : I → Series) [Fintype I] (hf : ∀ i, ∃ S, SolutionOn S (
 omit [Fintype I] in
 /-- Under a stable opening case or under (mark), every finite sublist specializes at `a`
 (`I4R4Final.opening Port103.realQ`, `I4Base.markedAtPoint`). -/
-theorem sublists_of_opening (f : I → Series) [Fintype I] (hf : ∀ i, ∃ S, SolutionOn S (f i))
+theorem sublists_of_opening [ExternalInput.Evertse] [ExternalInput.Logarithms] (f : I → Series) [Fintype I] (hf : ∀ i, ∃ S, SolutionOn S (f i))
     {a : K} (ha : InDisc a) (h : OpeningCases f a ∨ ∃ e, printedMark a e) :
     CandidateI.Lifts.SublistsSpecialize f a := by
   intro J _ b
@@ -79,7 +80,7 @@ omit [Fintype I] in
 /-- **The three conditions of Theorem A as printed** (two exponent directions, in the form
 `CandidateI.Lifts.TwoDirections`; (mark); polynomial right-hand sides): every finite sublist
 specializes at `a`. -/
-theorem sublists_of_theoremA (f : I → Series) [Fintype I] (hf : ∀ i, ∃ S, SolutionOn S (f i))
+theorem sublists_of_theoremA [ExternalInput.Evertse] [ExternalInput.Logarithms] (f : I → Series) [Fintype I] (hf : ∀ i, ∃ S, SolutionOn S (f i))
     {a : K} (ha : InDisc a)
     (h : CandidateI.Lifts.TwoDirections f ∨ (∃ e, printedMark a e) ∨
       ∀ i, ∃ S, PolynomialSolution S (f i)) :
@@ -93,7 +94,7 @@ theorem sublists_of_theoremA (f : I → Series) [Fintype I] (hf : ∀ i, ∃ S, 
 Theorem `thin` on sublists (`SublistsSpecialize`, not derived here). One presentation, chosen
 before the point, lifts every relation at every such `α` (`B.LiftsAt`: the lift
 `P(X + r(α) - r(z))`). -/
-theorem liftdegree_printed (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i)) :
+theorem liftdegree_printed [ExternalInput.Evertse] [ExternalInput.Logarithms] (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i)) :
     ∃ (J : Type) (fin : Fintype J) (B : @Disc.Presentation K _ embed rational I f J fin),
       ∀ a (ha : InDisc a), (CandidateI.Lifts.TwoDirections f ∨ (∃ e, printedMark a e) ∨
         (∀ i, ∃ S, PolynomialSolution S (f i)) ∨ CandidateI.Lifts.SublistsSpecialize f a) →
@@ -107,7 +108,7 @@ theorem liftdegree_printed (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (
   · exact sub
 
 /-- **Corollary 2.6 (`homlift`)**, same hypotheses as `liftdegree_printed`. -/
-theorem homlift_printed (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i))
+theorem homlift_printed [ExternalInput.Evertse] [ExternalInput.Logarithms] (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i))
     (a : K) (ha : InDisc a)
     (hyp : CandidateI.Lifts.TwoDirections f ∨ (∃ e, printedMark a e) ∨
       (∀ i, ∃ S, PolynomialSolution S (f i)) ∨ CandidateI.Lifts.SublistsSpecialize f a)
@@ -127,7 +128,7 @@ theorem homlift_printed (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i
 /-- **`G_{2,3,5}(2/3)` is transcendental** (the germ of the three-prime Pascal series
 `I4Dispersa.sparsePascalSeries threePrimes`, `G(z) = z + G(z^2) + G(z^3) + G(z^5)`, at `2/3`
 in the given complex embedding): `I4Dispersa.R4.sparsePascalAtTwoThirds Port103.realQ`. -/
-theorem pascalTwoThirds :
+theorem pascalTwoThirds [ExternalInput.Logarithms] :
     Transcendental K (germ (I4Dispersa.sparsePascalSeries I4Dispersa.threePrimes) (embed (2/3))) :=
   I4Dispersa.R4.sparsePascalAtTwoThirds Port103.realQ
 

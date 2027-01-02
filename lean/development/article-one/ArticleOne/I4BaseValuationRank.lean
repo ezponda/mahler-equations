@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseValuationSymbol
 
 noncomputable section
@@ -122,7 +123,7 @@ theorem valuationRankOfSpecializes (hs : PrimeSet S) (P : I → MvPolynomial S K
   simpa only [Function.comp_apply,e] using values i
 
 /-- §1.1: transcendence degree for the series at a reciprocal integer. -/
-theorem valuationRankReciprocal (hs : PrimeSet S) (b : ℕ) (hb : 2 ≤ b) (P : I → MvPolynomial S K) :
+theorem valuationRankReciprocal [ExternalInput.Evertse] (hs : PrimeSet S) (b : ℕ) (hb : 2 ≤ b) (P : I → MvPolynomial S K) :
     Algebra.trdeg K (IntermediateField.adjoin K (Set.range
       (fun i => reciprocalValue (P i) b))) = (weightRank P : Cardinal) := by
   have spec := (second S hs b hb I (valuationSeries ∘ P) (fun i => valuationSolution hs (P i))).1
@@ -130,7 +131,7 @@ theorem valuationRankReciprocal (hs : PrimeSet S) (b : ℕ) (hb : 2 ≤ b) (P : 
   rw [show embed (1/(b:K)) = 1/(b:ℂ) by simp] at rank
   exact rank
 
-theorem valuationRankMarked (hs : PrimeSet S) (P : I → MvPolynomial S K) {x : K} {e : ℕ}
+theorem valuationRankMarked [ExternalInput.Evertse] (hs : PrimeSet S) (P : I → MvPolynomial S K) {x : K} {e : ℕ}
     (mark : printedMark x e) :
     Algebra.trdeg K (IntermediateField.adjoin K (Set.range
       (fun i => valuationValue (P i) (embed x)))) = (weightRank P : Cardinal) :=
@@ -161,7 +162,7 @@ theorem monomialClasses (hs : PrimeSet S) (a : I → S →₀ ℕ) (inj : Functi
   simp only [coeff,Finset.sum_ite_eq,mem_univ,ite_true,coeff_C,ite_eq_right (Ne.symm (nz i))] at read
   exact read.symm
 
-theorem valuationMonomialsReciprocal (hs : PrimeSet S) (b : ℕ) (hb : 2 ≤ b)
+theorem valuationMonomialsReciprocal [ExternalInput.Evertse] (hs : PrimeSet S) (b : ℕ) (hb : 2 ≤ b)
     (a : I → S →₀ ℕ) (inj : Function.Injective a) (nz : ∀ i, a i ≠ 0) :
     AlgebraicIndependent K (fun i => reciprocalValue (monomial (a i) (1 : K)) b) := by
   let P i := monomial (a i) (1 : K)

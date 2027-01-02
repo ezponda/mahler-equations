@@ -1,3 +1,4 @@
+import StableI.Face.Chain
 import ArticleOne.I4ContactoAffineField
 import ArticleOne.I4ContactoAffineLoss
 import ArticleOne.I4ContactoAffineRank
@@ -31,7 +32,7 @@ theorem faceLocalDependent {F : Type} [NormedField F] [CompleteSpace F]
     rintro t ⟨j,hj⟩
     exact cover t ⟨j.val,hj⟩
   have li : LinearIndependent K (cl ∘ g) := A.independent
-  obtain ⟨s,h⟩ := faceLocalHouse hs (fun j : ↥B => sol j.val) li φ nz lt I4Descenso.arithmetic
+  obtain ⟨s,h⟩ := StableI.Face.faceLocalHouse hs (fun j : ↥B => sol j.val) li φ nz lt StableI.Face.elementaryRayMultipliers
     base pos hp hq ne pc aB covered
   refine ⟨insert α (s ∪ A.constants),?_⟩
   intro L field contains η kind ext

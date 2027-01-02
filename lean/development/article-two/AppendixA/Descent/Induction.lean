@@ -1,9 +1,9 @@
 /-
 Modified copy of `MahlerII/Mult/Descent.lean` and of the structure `DescentData` of
-`MahlerII/Assumptions.lean` (Lean-II-R6, round 096; clean copy of round 101).
-Change (run 163): the field `Var` lives in an arbitrary universe `u` instead of `Type`,
+`MahlerII/Assumptions.lean` (an earlier version).
+Change: the field `Var` lives in an arbitrary universe `u` instead of `Type`,
 so that the descent applies to fields in any universe; namespace `A163`.
-Proofs unchanged. Numbering in the comments is that of Lean-II-R6 (A.3 cut, A.5 separation).
+Proofs unchanged. Numbering in the comments is that of an earlier version (A.3 cut, A.5 separation).
 -/
 import Mathlib.Data.Nat.Factorial.Basic
 import Mathlib.Tactic.Ring
@@ -15,24 +15,24 @@ universe u
 
 /-- Hypothesis structure: conclusions of Lemmas A.2, A.3, A.5 (and the ambient case of A.3)
 for one fixed test polynomial `P` with `ν(P) = nuP`, in the form used by the descent.
-Constants: `n = t+1`, `L = qΔⁿ`, `Kstar = K*`, `C0 = C₀`, `D` the degree bound (mult.tex 42–46). -/
+Constants: `n = t+1`, `L = qΔⁿ`, `Kstar = K*`, `C0 = C₀`, `D` the degree bound (mult.tex 63–67). -/
 structure DescentData (n D L Kstar C0 : ℕ) : Type (u + 1) where
   /-- irreducible closed subsets of `𝔸ⁿ_C` met by the descent -/
   Var : Type u
   codim : Var → ℕ
   deg : Var → ℕ
-  /-- `μ(V) = min_{Q ∈ I(V)} ord_x Q(x, y(x))` (mult.tex 70–74) -/
+  /-- `μ(V) = min_{Q ∈ I(V)} ord_x Q(x, y(x))` (mult.tex 98–102) -/
   mu : Var → ℕ
   /-- `ν(P) = ord_x P(x, y(x))` for the fixed nonzero test polynomial `P` of degree `≤ D` -/
   nuP : ℕ
   deg_pos : ∀ V, 1 ≤ deg V
   codim_le : ∀ V, codim V ≤ n
-  /-- ambient case of Lemma A.3 (mult.tex 186–188, 398–400): a hypersurface of degree `≤ D`
+  /-- ambient case of Lemma A.3 (mult.tex 260–271, 496–498): a hypersurface of degree `≤ D`
   and contact `≥ ν(P)/D` -/
   start : 0 < nuP → ∃ V, codim V = 1 ∧ deg V ≤ D ∧ nuP ≤ D * mu V
-  /-- dominance over the parameter (mult.tex 75–78, 404): `μ(V) > 1` forces `codim V < n` -/
+  /-- dominance over the parameter (mult.tex 104–107, 505): `μ(V) > 1` forces `codim V < n` -/
   codim_lt : ∀ V, 1 < mu V → codim V < n
-  /-- one step of the descent (Lemmas A.2, A.5, A.3; mult.tex 404–427), `T_r = C0^(2r)` -/
+  /-- one step of the descent (Lemmas A.2, A.5, A.3; mult.tex 505–528), `T_r = C0^(2r)` -/
   step : ∀ V, 1 < mu V →
     (∃ V', codim V' = codim V + 1 ∧ deg V' ≤ L * deg V * C0 ^ (2 * codim V) ∧
         mu V ≤ n * (L * deg V * C0 ^ (2 * codim V)) * mu V') ∨
@@ -44,7 +44,7 @@ section Descent
 
 variable {n D L Kstar C0 : ℕ}
 
-/-- Exponent identity used for the enlargement branch (mult.tex 420–424):
+/-- Exponent identity used for the enlargement branch (mult.tex 521–525):
 `r² - s² - 2 r f = -f²` with `r = s + f`. -/
 lemma enlarge_exp (s f : ℕ) : 2 * s ^ 2 + 2 * (s + f) * f * 2 = 2 * (s + f) ^ 2 + 2 * f ^ 2 := by
   ring
@@ -69,7 +69,7 @@ lemma steps_le {H j r : ℕ} (hC : 2 ≤ C0) (hH : 1 ≤ H) (hr : r ≤ n)
   exact (Nat.pow_le_pow_iff_right (by omega)).1 h1
 
 /-- One step of the descent preserves both invariants with `j ↦ j + 1`
-(mult.tex 404–431). -/
+(mult.tex 505–533). -/
 lemma descent_step (S : DescentData n D L Kstar C0) (hL : L ^ 2 ≤ C0) (hK : Kstar ^ 2 ≤ C0)
     (hC : 2 ≤ C0) (V : S.Var) (j : ℕ) (hμ : 1 < S.mu V)
     (hinv : S.deg V ^ 2 * C0 ^ j ≤ C0 ^ (2 * S.codim V ^ 2))
@@ -128,7 +128,7 @@ lemma descent_step (S : DescentData n D L Kstar C0) (hL : L ^ 2 ≤ C0) (hK : Ks
         _ ≤ D * (n * C0 ^ (n ^ 2)) ^ (j + 1) * S.mu E := by
             gcongr <;> first | omega | exact h1
 
-/-- The descent (mult.tex 397–440), abstract form: `ν(P) ≤ D (n B_n)^{2n²}`, `B_n = C0^{n²}`.
+/-- The descent (mult.tex 495–542), abstract form: `ν(P) ≤ D (n B_n)^{2n²}`, `B_n = C0^{n²}`.
 Proved modulo `DescentData` (Lemmas A.2, A.3, A.5). -/
 theorem descent_bound (S : DescentData n D L Kstar C0) (hn : 1 ≤ n) (hD : 1 ≤ D)
     (hL1 : 1 ≤ L) (hK1 : 1 ≤ Kstar) (hC0 : C0 = D * L ^ 2 * Kstar ^ 2) (hC : 2 ≤ C0) :
@@ -185,7 +185,7 @@ theorem descent_bound (S : DescentData n D L Kstar C0) (hn : 1 ≤ n) (hD : 1 �
 
 end Descent
 
-/-! ## The explicit constants of Theorem A.1 (mult.tex 42–46) -/
+/-! ## The explicit constants of Theorem A.1 (mult.tex 63–67) -/
 
 /-- `c = 8 n²` -/
 def cst (n : ℕ) : ℕ := 8 * n ^ 2
@@ -204,7 +204,7 @@ lemma Kst_pos (n : ℕ) (hn : 1 ≤ n) : 1 ≤ Kst n := by
   nlinarith
 
 /-- `C₀` is an integer multiple of `c^{n+1}`, so every `T_r = C₀^{2r}`, `r ≥ 1`, is admissible
-in Lemma A.5 (mult.tex 407). -/
+in Lemma A.5 (mult.tex 508). -/
 lemma cst_pow_dvd_C0 (n q Δ D : ℕ) (hn : 1 ≤ n) : cst n ^ (n + 1) ∣ C0c n q Δ D := by
   have h1 : cst n ^ (n + 1) ∣ cst n ^ (n * (n + 1)) := pow_dvd_pow _ (by nlinarith)
   have h2 : cst n ^ (n * (n + 1)) ∣ Kst n := Dvd.intro_left (2 * n.factorial) (by unfold Kst; ring)

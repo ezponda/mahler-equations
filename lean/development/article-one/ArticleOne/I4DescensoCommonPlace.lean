@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoOperatorRows
 import Exact.AuxiliarySpan
 import PrimitiveReduction
@@ -96,7 +97,7 @@ section Marked
 variable {K₀ : Type} [Field K₀] [NumberField K₀]
 
 /-- The diagonal argument when every contracting place is infinite. -/
-theorem commonInfinitePlace (j : K₀ →+* ArticleI.K) (α : K₀)
+theorem commonInfinitePlace [ExternalInput.Evertse] (j : K₀ →+* ArticleI.K) (α : K₀)
     (ne : α ≠ 0) (v₀ : InfinitePlace K₀) (initial : v₀ α < 1)
     (noFinite : ∀ v : FinitePlace K₀, 1 ≤ v α)
     (σ : InfinitePlace K₀ → ArticleI.K →+* ℂ)
@@ -157,7 +158,7 @@ theorem commonInfinitePlace (j : K₀ →+* ArticleI.K) (α : K₀)
       rw [read,← equiv] at good
       exact good
 
-theorem commonMarkedPlace (j : K₀ →+* ArticleI.K) (α : K₀) (e : ℕ)
+theorem commonMarkedPlace [ExternalInput.Evertse] (j : K₀ →+* ArticleI.K) (α : K₀) (e : ℕ)
     (ι : ArticleI.K →+* ℂ) (mark : Mark.Condition (ι.comp j) α e)
     (σ : InfinitePlace K₀ → ArticleI.K →+* ℂ)
     (restriction : ∀ v, (σ v).comp j = v.embedding)
@@ -167,7 +168,7 @@ theorem commonMarkedPlace (j : K₀ →+* ArticleI.K) (α : K₀) (e : ℕ)
   commonInfinitePlace j α mark.ne_zero (InfinitePlace.mk (ι.comp j)) mark.inside.2
     mark.finite σ restriction models
 
-theorem independenceAtMarked (j : K₀ →+* ArticleI.K) (α : K₀) (e : ℕ)
+theorem independenceAtMarked [ExternalInput.Evertse] (j : K₀ →+* ArticleI.K) (α : K₀) (e : ℕ)
     (ι : ArticleI.K →+* ℂ) (mark : Mark.Condition (ι.comp j) α e)
     (σ : InfinitePlace K₀ → ArticleI.K →+* ℂ)
     (restriction : ∀ v, (σ v).comp j = v.embedding)
@@ -187,7 +188,7 @@ theorem extendComplexEmbedding (j : K₀ →+* ArticleI.K) (φ : K₀ →+* ℂ)
   let σ : ArticleI.K →ₐ[K₀] ℂ := IsAlgClosed.lift
   exact ⟨σ.toRingHom,RingHom.ext fun x => σ.commutes x⟩
 
-theorem independenceAtMarkedOfModels (j : K₀ →+* ArticleI.K) (α : K₀) (e : ℕ)
+theorem independenceAtMarkedOfModels [ExternalInput.Evertse] (j : K₀ →+* ArticleI.K) (α : K₀) (e : ℕ)
     (ι : ArticleI.K →+* ℂ) (mark : Mark.Condition (ι.comp j) α e)
     (models : AuxiliarySupply) (I : Type) [Fintype I] :
     Rotation.IndependenceFor (I := I) operatorSeries ι (ι (j α)) := by

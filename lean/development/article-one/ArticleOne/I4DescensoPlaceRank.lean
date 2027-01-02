@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoAllPlaces
 import Exact.Bridge
 
@@ -141,7 +142,7 @@ noncomputable section
 variable {K₀ : Type} [Field K₀] [NumberField K₀]
 
 /-- Part 3 of Rank, with coefficient embeddings given before the choice of place. -/
-theorem rankAtCommonPlace (r : PlaceRealization K₀) (j : K₀ →+* ArticleI.K) (α : K₀)
+theorem rankAtCommonPlace [ExternalInput.Evertse] (r : PlaceRealization K₀) (j : K₀ →+* ArticleI.K) (α : K₀)
     (ne : α ≠ 0) (v₀ : InfinitePlace K₀) (initial : v₀ α < 1)
     (σ : (v : Place K₀) → ArticleI.K →+* evaluationField v)
     (restriction : ∀ v, (σ v).comp j = (r.inclusion v).comp (completionEmbedding v)) :

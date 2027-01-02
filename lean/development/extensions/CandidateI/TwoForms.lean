@@ -2,7 +2,7 @@ import CandidateI.Forms
 import CandidateI.Algebraic
 
 /-!
-# Proposition `twoforms` of Article I-R9, part (iii), at the level of operators
+# Proposition `twoforms` of Article I, part (iii), at the level of operators
 
 Condition (iii) of Proposition `twoforms` asks for integers `b, b' ≥ 2` and
 `Q ∈ K[Y, Y']` such that the operator `Q(V_b, V_{b'})` is nonzero and takes every

@@ -4,8 +4,8 @@ import CandidateI.Thin.Packets
 /-!
 # Lemma `thincomp`(iii): supports and independence from the order bound
 
-Article I-R9, Section `thinplan` (paragraph on tails) and proof of Lemma `thincomp`(iii)
-(`paper/thin.tex`).
+Article I, Section `thinplan` (paragraph on tails) and proof of Lemma `thincomp`(iii)
+(`papers/I/thin.tex`).
 
 * `SuppOn R S F`: through degree `< R` the coefficients of `F` lie on `S`; `suppSub R S` is the
   subspace of such series; `suppOn_mul` (on `S₁ + S₂`), `suppOn_pow` and `suppOn_prod` (on the

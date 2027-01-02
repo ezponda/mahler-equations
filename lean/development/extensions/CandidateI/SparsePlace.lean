@@ -4,7 +4,7 @@ import CandidateI.Thin.FinalClose
 /-!
 # Corollary `sp:finite` of Article I: the values at a contracting place
 
-Article I, `paper/sparse.tex`, Corollary `sp:finite`. The stable proof of Theorem `sp:t`
+Article I, `papers/I/sparse.tex`, Corollary `sp:finite`. The stable proof of Theorem `sp:t`
 (`I4Base.First.scaleFree`, `I4Base.First.noRelation`, `I4Base.First.measure`) is written for a
 complex embedding `τ : E →+* ℂ`. The contact step (`Model.degreeContact`) and the counting step
 (`Boxes.eventualExact`) do not contain `τ`. These modules prove the remaining steps for a ring

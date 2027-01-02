@@ -3,7 +3,7 @@ import CandidateI.Thin.CompRankPk
 /-!
 # The packet inputs of `thinrank_packets` from the pairwise form of Lemma `thinpack`
 
-Article I-R9, Lemma `thinpack` and the proof of Lemma `thincomp` (`paper/thin.tex`). The conclusion
+Article I, Lemma `thinpack` and the proof of Lemma `thincomp` (`papers/I/thin.tex`). The conclusion
 of `phases_packets_fam` is the pairwise form: for `j, j' ∈ 𝓔` and `n, n' ∈ 𝒯_L` with
 `|(j+n) − (j'+n')| ≤ G`, the distance is `< D`, `q ∣ n − n'`, and `j + n = j' + n'` when both
 sums are clean. Here `𝒫 = (𝓔 + 𝒯_L) ∩ [0,R)` (`pfSet`).

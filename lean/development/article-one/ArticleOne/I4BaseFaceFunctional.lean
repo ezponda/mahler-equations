@@ -1,5 +1,5 @@
 import ArticleOne.I4ContactoFixedOrderByGrlex
-import ArticleOne.I4BaseRank
+import ArticleOne.I4Base
 import ArticleOne.I4ContactoOrder
 
 noncomputable section

@@ -3,7 +3,7 @@ module
 /-
 Modified copy of `OAI/NumberTheory/Transcendence/PeriodRelations/Groebner/ImageDegree.lean`
 from openai/math, revision 0364b3e06d1c3b91010358658966a9ae79491f15, Apache License 2.0.
-Changes (run 152/158, Mahler project): every `private` removed (23), universe-0 binders
+Changes (Mahler project): every `private` removed (23), universe-0 binders
 `Type` generalized to `Type*` (four places), outer namespace renamed to `A158.Vendor`.
 Removed: `cascade`, `bezout` and the section on `E` (`tower_lo` … `sparse`), which use the
 universe-0 predicate `Generated`; imports made public. Proofs of the kept lemmas unchanged.

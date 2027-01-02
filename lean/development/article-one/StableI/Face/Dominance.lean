@@ -9,7 +9,7 @@ import Mathlib.Algebra.BigOperators.Fin
 # Valuation dominance for determinants of ray matrices
 
 This file proves the elementary determinant criterion behind Lemma 7.4
-(`rayminors`) of Article I-R8, in a form that uses only Mathlib.
+(`rayminors`) of an earlier edition of Article I, in a form that uses only Mathlib.
 
 The matrix has entries `A u i = c u i * β i ^ k u i`: column `i` belongs to an
 integer base `β i ≥ 1` (the base `1` is the constant column), row `u` sits at a

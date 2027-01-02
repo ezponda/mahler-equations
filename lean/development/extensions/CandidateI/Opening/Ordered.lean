@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.Opening.PascalPlaces
 import CandidateI.SparsePlaceCorollary
 
@@ -194,7 +195,7 @@ prime sets `S_1, …, S_t`, every algebraic `α ≠ 0` and every contracting pla
 independent. Uses: input (b) (Theorem A(3) at a contracting place).
 Difference: the place may belong to any number field. The sentence of the text on the limiting support for
 `|S_i| ≥ 3` is `ordered_limiting` in `CandidateI/Opening/Grid.lean`. -/
-theorem ordered_independent (S : I → Finset ℕ) (prime : ∀ i, ∀ p ∈ S i, p.Prime)
+theorem ordered_independent [ExternalInput.Logarithms] (S : I → Finset ℕ) (prime : ∀ i, ∀ p ∈ S i, p.Prime)
     (ne : ∀ i, (S i).Nonempty) (inj : Function.Injective S) {α : K} (nz : α ≠ 0) {E : Type} [Field E]
     [NumberField E] (v : Place E) (φ : K →+* evaluationField v) (lt : ‖φ α‖ < 1) :
     let _ := φ.toAlgebra

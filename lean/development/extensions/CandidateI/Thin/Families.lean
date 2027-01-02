@@ -3,7 +3,7 @@ import Mathlib
 /-!
 # Lemma `thinfam` (families of regions)
 
-Article I-R9, Sections `thindef` and `thinfamsec` (`paper/thin.tex`).
+Article I, Sections `thindef` and `thinfamsec` (`papers/I/thin.tex`).
 
 ## Objects (as printed)
 * `S` is a finite set of primes, `p ∈ S` is given as `pS : S`; coordinates are indexed by `S`.

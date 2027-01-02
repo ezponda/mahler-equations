@@ -1,5 +1,5 @@
 /-
-Theorem A.1 (`mult:estimate`, `mult:explicit`), mult.tex 27–60 and 397–440:
+Theorem A.1 (`mult:estimate`, `mult:explicit`), mult.tex 49–81 and 495–542:
 the descent, proved modulo `Assumptions.DescentData` (conclusions of Lemmas A.2, A.3, A.5).
 -/
 import MahlerII.Assumptions
@@ -15,7 +15,7 @@ section Descent
 
 variable {n D L Kstar C0 : ℕ}
 
-/-- Exponent identity used for the enlargement branch (mult.tex 420–424):
+/-- Exponent identity used for the enlargement branch (mult.tex 521–525):
 `r² - s² - 2 r f = -f²` with `r = s + f`. -/
 lemma enlarge_exp (s f : ℕ) : 2 * s ^ 2 + 2 * (s + f) * f * 2 = 2 * (s + f) ^ 2 + 2 * f ^ 2 := by
   ring
@@ -40,7 +40,7 @@ lemma steps_le {H j r : ℕ} (hC : 2 ≤ C0) (hH : 1 ≤ H) (hr : r ≤ n)
   exact (Nat.pow_le_pow_iff_right (by omega)).1 h1
 
 /-- One step of the descent preserves both invariants with `j ↦ j + 1`
-(mult.tex 404–431). -/
+(mult.tex 505–533). -/
 lemma descent_step (S : DescentData n D L Kstar C0) (hL : L ^ 2 ≤ C0) (hK : Kstar ^ 2 ≤ C0)
     (hC : 2 ≤ C0) (V : S.Var) (j : ℕ) (hμ : 1 < S.mu V)
     (hinv : S.deg V ^ 2 * C0 ^ j ≤ C0 ^ (2 * S.codim V ^ 2))
@@ -99,7 +99,7 @@ lemma descent_step (S : DescentData n D L Kstar C0) (hL : L ^ 2 ≤ C0) (hK : Ks
         _ ≤ D * (n * C0 ^ (n ^ 2)) ^ (j + 1) * S.mu E := by
             gcongr <;> first | omega | exact h1
 
-/-- The descent (mult.tex 397–440), abstract form: `ν(P) ≤ D (n B_n)^{2n²}`, `B_n = C0^{n²}`.
+/-- The descent (mult.tex 495–542), abstract form: `ν(P) ≤ D (n B_n)^{2n²}`, `B_n = C0^{n²}`.
 Proved modulo `DescentData` (Lemmas A.2, A.3, A.5). -/
 theorem descent_bound (S : DescentData n D L Kstar C0) (hn : 1 ≤ n) (hD : 1 ≤ D)
     (hL1 : 1 ≤ L) (hK1 : 1 ≤ Kstar) (hC0 : C0 = D * L ^ 2 * Kstar ^ 2) (hC : 2 ≤ C0) :
@@ -156,7 +156,7 @@ theorem descent_bound (S : DescentData n D L Kstar C0) (hn : 1 ≤ n) (hD : 1 �
 
 end Descent
 
-/-! ## The explicit constants of Theorem A.1 (mult.tex 42–46) -/
+/-! ## The explicit constants of Theorem A.1 (mult.tex 63–67) -/
 
 /-- `c = 8 n²` -/
 def cst (n : ℕ) : ℕ := 8 * n ^ 2
@@ -175,7 +175,7 @@ lemma Kst_pos (n : ℕ) (hn : 1 ≤ n) : 1 ≤ Kst n := by
   nlinarith
 
 /-- `C₀` is an integer multiple of `c^{n+1}`, so every `T_r = C₀^{2r}`, `r ≥ 1`, is admissible
-in Lemma A.5 (mult.tex 407). -/
+in Lemma A.5 (mult.tex 508). -/
 lemma cst_pow_dvd_C0 (n q Δ D : ℕ) (hn : 1 ≤ n) : cst n ^ (n + 1) ∣ C0c n q Δ D := by
   have h1 : cst n ^ (n + 1) ∣ cst n ^ (n * (n + 1)) := pow_dvd_pow _ (by nlinarith)
   have h2 : cst n ^ (n * (n + 1)) ∣ Kst n := Dvd.intro_left (2 * n.factorial) (by unfold Kst; ring)

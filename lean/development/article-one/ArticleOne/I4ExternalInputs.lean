@@ -1,10 +1,10 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseArticleR4
 import Mathlib.NumberTheory.Height.NumberField
 import ArticleOne.I4DescensoEv
 
 /-!
-Paper I, R4, Part III, gap estimate. The only new input below is a hypothesis.
-This file does not import the external Matveev project. See DependenciasExternas.md.
+The gap estimate of Section 14, from a lower bound for linear forms in logarithms, which is a hypothesis here.
 -/
 noncomputable section
 namespace I4ExternalInputs
@@ -91,7 +91,7 @@ theorem matveevQ_of_realQ (m : MatveevRealQ) : I4Dispersa.External.MatveevQ := b
     (show 1 + log |(d j:ℝ)| ≤ 1 + log ((s.card:ℝ)*B) by linarith only [mono]) hc)) aux.le
 
 /-- Conditional only on the indicated external input. -/
-theorem openingOfRealQ (m : MatveevRealQ) : I4Base.OpeningTheorem ∧ I4Base.FunctionalPart :=
-  I4Base.articleOfMatveevQ (matveevQ_of_realQ m)
+theorem openingOfRealQ [ExternalInput.Evertse] (m : I4Base.AllPrimeLogs) : I4Base.OpeningTheorem ∧ I4Base.FunctionalPart :=
+  I4Base.articleOfLogs m
 
 end I4ExternalInputs

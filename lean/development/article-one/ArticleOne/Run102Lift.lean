@@ -1,6 +1,7 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.Run102
 
-/-! Run 102: Corollary 2.6 (homogeneous lifting) of Article I-R8, from the
+/-! Corollary 2.6 (homogeneous lifting) of an earlier edition of Article I, from the
 presentation and common denominator of Corollary 2.5. -/
 
 open ArticleI MvPolynomial
@@ -15,7 +16,7 @@ def dehomogenize {I R : Type} [CommSemiring R] (P : MvPolynomial (Option I) R) :
 /-- Corollary 2.6. Under a hypothesis of Theorem A at `a`, every homogeneous `P` with
 `P(1, f(a)) = 0` has a lift `Q` with polynomial coefficients in `z`, homogeneous of the
 same degree, with `Q(z,1,f(z)) = 0` and `Q(a, X) = P`. -/
-theorem homogeneousLifting {I : Type} [Fintype I] (opening : OpeningTheorem)
+theorem homogeneousLifting [ExternalInput.Evertse] {I : Type} [Fintype I] (opening : OpeningTheorem)
     (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i))
     (a : K) (ha : InDisc a) (allowed : OpeningCases f a ∨ ∃ e, printedMark a e)
     (P : MvPolynomial (Option I) K) (d : ℕ) (hom : P.IsHomogeneous d)

@@ -7,11 +7,11 @@ import CandidateI.Printed.FourConditions
 /-!
 # Remark 8.7 (`fourconditions`): the implications, the first example and the closing sentences
 
-Article I, Section 8 (`local.tex`, lines 347 to 367). For a list `F_{A i}` with entries `num / den` in lowest
+Article I, Section 8 (`local.tex`). For a list `F_{A i}` with entries `num / den` in lowest
 terms, `Δ` is the normalized least common multiple of the denominators, and `P_i(V) F_{A i} ∈ K(z)`,
 `P_i ≠ 0`. The conditions are
 (a) `FourExamples.AtMostTwo P`; (b) `dim FourExamples.spanSupp P ≤ 2`; (c) `dim Width.diffSpace P ≤ 2`, that
-is condition (1) of Theorem A; (d) `BetaI.Bridge.dim Δ.support ≤ 2`, the hypothesis of Corollary 8.5.
+is condition (1) of Theorem A; (d) `BetaI.Bridge.dim Δ.support ≤ 2`, the hypothesis of Corollary 8.3.
 
 * `chain`: (a) ⇒ (b) ⇒ (c) ⇒ (d);
 * `first_example`: `1 - X_p - X_q X_r` satisfies (b) but not (a); the other two examples, which show that the

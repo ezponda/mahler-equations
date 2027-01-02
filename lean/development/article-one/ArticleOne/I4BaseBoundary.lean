@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseBox
 import ArticleOne.I4BaseDispersa
 noncomputable section
@@ -40,7 +41,7 @@ theorem boundarySymbols {N : S → ℕ} {w : S → K} (nz : ∀ p, w p ≠ 0)
     (fun j _ ne => by simp [coeff_monomial,inj.ne ne])] at r
   simpa [coeff_monomial] using r
 
-theorem boundaryValues (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
+theorem boundaryValues [ExternalInput.Evertse] (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
     {N : S → ℕ} {w : S → K} (nz : ∀ p, w p ≠ 0)
     (a : I → S →₀ ℕ) (inj : Function.Injective a) (box : ∀ i p, a i p < N p)
     (edge : ∀ i, ∃ p, a i p + 1 = N p)

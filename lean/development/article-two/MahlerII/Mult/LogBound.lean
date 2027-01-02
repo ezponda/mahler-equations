@@ -1,7 +1,7 @@
 /-
-Theorem A.1, last two sentences (mult.tex 52–59): the bound is polynomial after taking
+Theorem A.1, last two sentences (mult.tex 73–80): the bound is polynomial after taking
 logarithms, uniformly in the dimension, with an explicit absolute constant (here 42).
-This is exactly the form required by Corollary 3.8 `norm:return` (norm.tex 781–790).
+This is exactly the form required by Corollary 3.8 `norm:return` (norm.tex).
 -/
 import MahlerII.Mult.Descent
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
@@ -113,7 +113,7 @@ theorem thmA1_poly (t q Δ D : ℕ) (ht : 1 ≤ t) (hq : 2 ≤ q) (hΔ : 2 ≤ �
     S.nuP + 2 ≤ Lam (t + 1) q Δ D ^ (42 * (t + 1) ^ 4) :=
   poly_of_explicit (t + 1) q Δ D S.nuP (by omega) hq hΔ hD (thmA1_explicit t q Δ D ht hq hΔ hD S)
 
-/-- **Theorem A.1, uniform logarithmic bound** (mult.tex 53–57), modulo `DescentData`:
+/-- **Theorem A.1, uniform logarithmic bound** (mult.tex 74–78), modulo `DescentData`:
 `log(2 + ord) ≤ 42 n⁴ (log D + log q + n log Δ + n² log(2n))`, `n = t+1`. -/
 theorem thmA1_log (t q Δ D : ℕ) (ht : 1 ≤ t) (hq : 2 ≤ q) (hΔ : 2 ≤ Δ) (hD : 2 ≤ D)
     (S : Assumptions.DescentData (t + 1) D (Lc (t + 1) q Δ) (Kst (t + 1)) (C0c (t + 1) q Δ D)) :

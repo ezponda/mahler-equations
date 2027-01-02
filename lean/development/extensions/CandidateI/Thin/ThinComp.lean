@@ -4,7 +4,7 @@ import CandidateI.Thin.Graded
 /-!
 # Lemma `thincomp` (9.10)(i), assembled
 
-Article I-R9, Lemma `thincomp`(i) (`paper/thin.tex`). For levels `V_l ⊂ K⟦z⟧` (`l ≤ k`), series
+Article I, Lemma `thincomp`(i) (`papers/I/thin.tex`). For levels `V_l ⊂ K⟦z⟧` (`l ≤ k`), series
 `F_o` (the printed `F_i^μ`, `|μ| ≤ d`) with `F_o V_l ⊂ V_{l+1}`, and the printed claim on supports
 and packets (hypotheses `hτ`, `hτR`, see `CandidateI.Thin.Comp.ob_mul`), the observation
 `ob(F_o A)` depends only on `ob(A)` through the level-free map `T̃_o = Tmap α F_o R τ_o`, and the

@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoLambertEval
 
 namespace I4Descenso.Lambert
@@ -139,7 +140,7 @@ theorem term_eq_denominatorTerm {b : ℤ} (nz : b ≠ 0) (ω : ℕ → ℤ) (n :
 
 /-- The arithmetic Lambert example in scalarcells, stated for a weight
 extended by zero outside the positive smooth monoid. -/
-theorem intBaseZeroExtended {S : Finset ℕ} (hs : PrimeSet S) (b : ℤ) (hb : 2 ≤ |b|)
+theorem intBaseZeroExtended [ExternalInput.Evertse] {S : Finset ℕ} (hs : PrimeSet S) (b : ℤ) (hb : 2 ≤ |b|)
     (ω : ℕ → ℤ) (support : ∀ n, ω n ≠ 0 → n ∈ Fib.mono S)
     (growth : PolynomialGrowth ω) (infinite : (Function.support ω).Infinite) :
     Summable (denominatorTerm b ω) ∧ Transcendental ℚ (∑' n, denominatorTerm b ω n) := by
@@ -161,7 +162,7 @@ def extendWeights {S : Finset ℕ} (ω : Fib.mono S → ℤ) (n : ℕ) : ℤ :=
   if h : n ∈ Fib.mono S then ω ⟨n,h⟩ else 0
 
 /-- The arithmetic example of scalarcells with weights on M_S itself. -/
-theorem intBase {S : Finset ℕ} (hs : PrimeSet S) (b : ℤ) (hb : 2 ≤ |b|)
+theorem intBase [ExternalInput.Evertse] {S : Finset ℕ} (hs : PrimeSet S) (b : ℤ) (hb : 2 ≤ |b|)
     (ω : Fib.mono S → ℤ) (growth : ∃ C p : ℕ, ∀ n : Fib.mono S,
       (ω n).natAbs ≤ C*(n.val+2)^p) (infinite : (Function.support ω).Infinite) :
     Summable (fun n : Fib.mono S => (ω n:ℝ) / ((b : ℝ)^n.val - 1)) ∧

@@ -2,7 +2,7 @@ import AppendixA.HilbertLower.Fiber
 import AppendixA.HilbertUpper.Algebra
 
 /-!
-# Descent of the interpolation from `F ⊇ Frac C[t]` to `C[z]` (mult.tex 352–354, in the form used here)
+# Descent of the interpolation from `F ⊇ Frac C[t]` to `C[z]` (mult.tex 450–452, in the form used here)
 
 A `K`-linear retraction `π : F → K`, applied to coefficients, maps `I_F = I_K·F[x]` into `I_K`. Clearing
 denominators and substituting `t ↦ ẑ` then gives: if `ρ(f₀) ≡ g mod I_F` with `deg g ≤ c`, there are
@@ -111,7 +111,7 @@ variable {k : Type*} [Field k] {σ : Type*} [Fintype σ] {e : ℕ}
   {K : Type*} [Field K] [Algebra (MvPolynomial (Fin e) k) K] [IsFractionRing (MvPolynomial (Fin e) k) K]
   {F : Type*} [Field F] [Algebra K F]
 
-/-- mult.tex 352–354 (in the form used here): descent of `F[x] = F[x]_{≤c} + I_F` to `C[z]`. -/
+/-- mult.tex 450–452 (in the form used here): descent of `F[x] = F[x]_{≤c} + I_F` to `C[z]`. -/
 theorem descent (zh : Fin e → MvPolynomial σ k) (I : Ideal (MvPolynomial σ k)) {c : ℕ}
     (f₀ : MvPolynomial σ k)
     (hF : ∃ g : MvPolynomial σ F, g.totalDegree ≤ c ∧

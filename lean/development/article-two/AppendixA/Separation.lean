@@ -2,7 +2,7 @@ import AppendixA.Descent.Glue
 import MahlerII.Mult.Separation
 
 /-!
-# Run 165 · Lemma A.6 (separation) from Lemma A.5 (mult.tex 358–404)
+# Lemma A.6 (separation) from Lemma A.5 (mult.tex 456–505)
 
 `A165.separation : HilbertUpperStatement C σ → HilbertLowerStatement C σ →
 SeparationStatement C σ`.
@@ -190,7 +190,7 @@ lemma dimN_of_dim {V : Ideal (MvPolynomial σ C)} (hV : V.IsPrime) {k : ℕ}
     (h : dim V = ((k : ℕ) : WithBot ℕ∞)) : dimN V = k := by
   rw [dim_eq_dimN hV] at h; exact_mod_cast h
 
-/-- **Lemma A.6 (`mult:separation`, mult.tex 358–404)** from both halves of Lemma A.5. -/
+/-- **Lemma A.6 (`mult:separation`, mult.tex 456–505)** from both halves of Lemma A.5. -/
 theorem separation (hU : HilbertUpperStatement C σ) (hL : HilbertLowerStatement C σ) :
     SeparationStatement C σ := by
   classical
@@ -243,7 +243,7 @@ theorem separation (hU : HilbertUpperStatement C σ) (hL : HilbertLowerStatement
   have hUV : (hilb V m : ℚ) ≤ deg V * ((m + (n - r)).choose (n - r)) :=
     hU V (n - r) hV (by rw [dim_eq_dimN hV, hdVn]) m
   rcases Nat.lt_or_ge (n - r) d with hlt | hge
-  · -- `s = n − d < r`: the enlargement (mult.tex 384–392)
+  · -- `s = n − d < r`: the enlargement (mult.tex 482–490)
     obtain ⟨hEp, hEV⟩ : E.IsPrime ∧ (E ≤ V ∨ E ≤ W) := ⟨hE.1.1.1, hE.2⟩
     set s := n - d with hs_def
     have hsr : s < r := by omega
@@ -274,7 +274,7 @@ theorem separation (hU : HilbertUpperStatement C σ) (hL : HilbertLowerStatement
     refine ⟨E, s, hEp, hEV, hsr, by rw [dim_eq_dimN hEp, hEd, ← hds], ?_⟩
     rw [deg_eq_degN hEp, deg_eq_degN hV]
     exact_mod_cast hres
-  · -- `d = n − r`: `V` and `W` are components at `b` (mult.tex 378–383)
+  · -- `d = n − r`: `V` and `W` are components at `b` (mult.tex 476–481)
     have hVb : V ∈ (trunc V b).minimalPrimes :=
       mem_minimalPrimes_of_delta hV (Or.inl le_rfl) (trunc_le V b)
         (by rw [← hst', hdVn]; exact hge)

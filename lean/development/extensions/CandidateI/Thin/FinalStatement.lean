@@ -6,7 +6,7 @@ import Mathlib.NumberTheory.Height.NumberField
 /-!
 # Theorem `thin` (finite trace) of Article I: the statement
 
-Article I, Theorem 9.2 (`paper/thin.tex`, label `thin`). This file contains the definitions that
+Article I, Theorem 9.2 (`papers/I/thin.tex`, label `thin`). This file contains the definitions that
 occur in the statement and the statement itself, `Theorem92`, in the setting of the formal
 Theorem 2.1 (`I4Base.Operators`) and of the formal Theorem A(1) (`CandidateI.Places`):
 

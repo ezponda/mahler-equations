@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4ContactoStrictHouse
 import ArticleOne.I4ContactoAffineField
 import ArticleOne.I4ContactoAffineRank
@@ -95,7 +96,7 @@ theorem packingLocalDependent {F I ι : Type} [NormedField F] [CompleteSpace F]
   exact shiftedLinearBound pC pV hj h₁
     (z.trans (mul_le_mul_of_nonneg_right (le_max_right _ _) (norm_nonneg _)))
 
-theorem strictLocalDependent {F I ι : Type} [NormedField F] [CompleteSpace F]
+theorem strictLocalDependent [ExternalInput.Evertse] {F I ι : Type} [NormedField F] [CompleteSpace F]
     [Fintype I] [Fintype ι] {S : Alphabet} {α : K} {b : ι → S → ℝ} (a : Family S I)
     (pb : ∀ i p, 0 ≤ b i p) (le : ∀ i, mass (b i) ≤ 1)
     (strict : ∑ i, (1-mass (b i)) < 1) (cov : LimitCover (operatorSupport a) b)

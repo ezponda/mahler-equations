@@ -2,13 +2,13 @@ import AppendixA.Statements
 import MahlerII.Mult.LogBound
 
 /-!
-# Run 152 · the logarithmic form of Theorem A.1 follows from the explicit bound
+# The logarithmic form of Theorem A.1 follows from the explicit bound
 
-mult.tex 56–59 states, uniformly in the dimension,
+mult.tex 77–80 states, uniformly in the dimension,
 `log(2 + ord) ≪ n⁴ (log D + log q + n log Δ + n² log(2n))` with an absolute constant.
-Here it is derived from `MultiplicityEstimate` (mult.tex 50–55) by arithmetic only, with the
+Here it is derived from `MultiplicityEstimate` (mult.tex 71–76) by arithmetic only, with the
 absolute constant `42`, through the inherited `MahlerII.Mult.poly_of_explicit`
-(Lean-II-R6, run 096; clean copy of run 101). No geometric input is used.
+(an earlier version). No geometric input is used.
 -/
 
 namespace A152
@@ -25,7 +25,7 @@ theorem bound_eq (t q Δ D : ℕ) :
       D * ((t + 1) * MahlerII.Mult.C0c (t + 1) q Δ D ^ ((t + 1) ^ 2)) ^ (2 * (t + 1) ^ 2) := by
   simp only [MahlerII.Mult.C0c, MahlerII.Mult.Lc, MahlerII.Mult.Kst, MahlerII.Mult.cst]
 
-/-- **mult.tex 56–59 from mult.tex 50–55.** The explicit bound for all algebraically closed
+/-- **mult.tex 77–80 from mult.tex 71–76.** The explicit bound for all algebraically closed
 fields of one universe gives the logarithmic bound with the absolute constant `42`. -/
 theorem log_of_explicit
     (h : ∀ (E : Type u) [Field E] [IsAlgClosed E], @MultiplicityEstimate E _ _) :

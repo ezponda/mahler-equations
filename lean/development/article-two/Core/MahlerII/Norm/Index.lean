@@ -1,5 +1,5 @@
 /-
-Lemma 3.7 `norm:index` (norm.tex 447–461): bounded index under projection.
+Lemma 3.7 `norm:index` (norm.tex): bounded index under projection.
 
 Faithfulness: the paper's `G` is an irreducible algebraic group over an algebraically closed
 field with its Zariski topology. Only two properties are used, and they are the hypotheses

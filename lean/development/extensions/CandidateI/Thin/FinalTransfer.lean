@@ -6,7 +6,7 @@ import CandidateI.Thin.FinalBasis
 # Theorem `thin` of Article I: the input from Lemma `thintransfer` and the bounds for the
 adapted list
 
-Article I, `paper/thin.tex`, Lemma `thintransfer` (Lemma 9.13) and "Proof of Theorem `thin`".
+Article I, `papers/I/thin.tex`, Lemma `thintransfer` (Lemma 9.13) and "Proof of Theorem `thin`".
 
 * `TransferBound` is the conclusion of Lemma `thintransfer` for one adapted list, one point and
   place, one degree `u` and one field `E` (with `c` the constant of the paragraph "The share of

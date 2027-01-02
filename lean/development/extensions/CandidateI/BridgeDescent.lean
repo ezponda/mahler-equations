@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoScalarCells
 import ArticleOne.I4DescensoLambertBase
 
@@ -18,8 +19,8 @@ enlarged alphabet `insert 3 (insert 2 S)` (`Parameters` with its cardinality), n
 `CandidateI.DescentMeasure` (`shortMeasure_printed`).
 Difference (Theorem 10.1): in this file the integral basis of the seeds of each conductor is the one
 fixed by `chosenSeeds` (a choice), while the article allows any `K`-basis with integral entries, and
-the band condition depends on the basis. The statements for every choice of the bases are proved in
-`trust/DescentBases.lean`, from the proofs of this file.
+the band condition depends on the basis. The statements for every choice of the bases
+are in `CandidateI.AnyBasis.Descent`, from the proofs of this file.
 Difference: independence is over the number field `K ∋ α`, not over `ℚ̄` (equivalent, since `ℚ̄/K` is
 algebraic); `scalarcells_any` assumes only that some place contracts `α` (weaker than printed).
 The values are `tsum`s; their absolute convergence is `summable_input` in `CandidateI.DescentMeasure`.
@@ -123,7 +124,7 @@ variable {K : Type} [Field K] [NumberField K] {α : K}
 
 /-- **Theorem 10.1 (`descent`), independence**, for every set of primes and the chosen integral
 bases (see the header). -/
-theorem bandIndependence_any [Fintype I] [Nonempty I] {p : ℕ} (hs : PrimeSet S)
+theorem bandIndependence_any [ExternalInput.Evertse] [Fintype I] [Nonempty I] {p : ℕ} (hs : PrimeSet S)
     (A : Data S I) (growth : A.WeightBound p) (ne : α ≠ 0)
     (v₀ : InfinitePlace K) (lt : v₀ α < 1) {B : ℝ} (bp : 1 < B)
     (rank : ∀ᶠ t : ℝ in atTop, A.bandRank (logBand S t (t ^ B))) :
@@ -138,7 +139,7 @@ theorem bandIndependence_any [Fintype I] [Nonempty I] {p : ℕ} (hs : PrimeSet S
 
 /-- **Theorem 10.1 (`descent`), measure**, for every set of primes, with the parameters of the
 enlarged alphabet and the chosen integral bases (see the header). -/
-theorem shortMeasure_any [Fintype I] [Nonempty I] {p D : ℕ} (hs : PrimeSet S) (dp : 0 < D)
+theorem shortMeasure_any [ExternalInput.Evertse] [Fintype I] [Nonempty I] {p D : ℕ} (hs : PrimeSet S) (dp : 0 < D)
     (A : Data S I) (growth : A.WeightBound p) (ne : α ≠ 0)
     (v₀ : InfinitePlace K) (lt : v₀ α < 1) {c : ℝ} (cp : 0 < c)
     (rank : ∀ᶠ t : ℝ in atTop, A.bandRank (logBand S t (t + c))) :
@@ -154,7 +155,7 @@ theorem shortMeasure_any [Fintype I] [Nonempty I] {p D : ℕ} (hs : PrimeSet S) 
   rwa [input_widen] at this
 
 /-- **Theorem 13.4 (`scalarcells`)**, for every set of primes. -/
-theorem scalarcells_any [Fintype I] {p : ℕ} (hs : PrimeSet S)
+theorem scalarcells_any [ExternalInput.Evertse] [Fintype I] {p : ℕ} (hs : PrimeSet S)
     (A : Data S I) (growth : A.WeightBound p) (distinct : Function.Injective A.kind)
     (someInfinite : ∃ i, (Scalar.supportedWeights A i).Infinite)
     (ne : α ≠ 0) (ex : ∃ v : Place K, mag v α < 1) :
@@ -168,7 +169,7 @@ theorem scalarcells_any [Fintype I] {p : ℕ} (hs : PrimeSet S)
   simpa only [Scalar.scalarValue, input_widen] using this
 
 /-- **Theorem 13.4 (`scalarcells`), case (mark) with `e = 1`**, for every set of primes. -/
-theorem scalarcells_markOne_any [Fintype I] {p : ℕ} (hs : PrimeSet S)
+theorem scalarcells_markOne_any [ExternalInput.Evertse] [Fintype I] {p : ℕ} (hs : PrimeSet S)
     (A : Data S I) (growth : A.WeightBound p) (distinct : Function.Injective A.kind)
     (someInfinite : ∃ i, (Scalar.supportedWeights A i).Infinite)
     (ι : K →+* ℂ) (mark : Mark.Condition ι α 1) (gen : IntermediateField.adjoin ℚ {α} = ⊤) :
@@ -184,7 +185,7 @@ theorem scalarcells_markOne_any [Fintype I] {p : ℕ} (hs : PrimeSet S)
 /-- **Theorem 13.4, enlargement of `S`**: the data over `S` and over any larger set of primes
 `S'` give the same series, the same weight bounds and the same supports, so the conclusion is the
 same for `A` and for `widen A S'`. -/
-theorem scalarcells_widen [Fintype I] {p : ℕ} (hs' : PrimeSet S') (sub : S ⊆ S')
+theorem scalarcells_widen [ExternalInput.Evertse] [Fintype I] {p : ℕ} (hs' : PrimeSet S') (sub : S ⊆ S')
     (A : Data S I) (growth : A.WeightBound p) (distinct : Function.Injective A.kind)
     (someInfinite : ∃ i, (Scalar.supportedWeights A i).Infinite)
     (ne : α ≠ 0) (ex : ∃ v : Place K, mag v α < 1) :

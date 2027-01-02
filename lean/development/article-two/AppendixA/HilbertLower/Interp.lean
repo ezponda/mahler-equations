@@ -2,7 +2,7 @@ import AppendixA.HilbertLower.Koszul
 import AppendixA.HilbertLower.Bezout
 
 /-!
-# Interpolation in degree `n(b−1)` at isolated points (mult.tex 310–354)
+# Interpolation in degree `n(b−1)` at isolated points (mult.tex 403–452)
 
 Over an algebraically closed field `F`, let `P : Fin n → F[Y]` have degrees `≤ b` and lie in an ideal
 `I`. Suppose that at every zero `a` of `I` some `s` with `s(a) ≠ 0` and some `N ≥ 1` give
@@ -200,7 +200,7 @@ def GamSet (P : Fin n → Pn) : Set Pn :=
 lemma mem_GamSet (P : Fin n → Pn) {f : Pn} : f ∈ GamSet P ↔
     ∃ ℓ : Pn →ₗ[F] F, (∀ w ∈ Ideal.span (Set.range P), ℓ w = 0) ∧ f - Lf ℓ (bezMat P).det ∈ Ideal.span (Set.range P) := Iff.rfl
 
-/-- `Γ` is an ideal (mult.tex 349–350, in the form used here). -/
+/-- `Γ` is an ideal (mult.tex 447–448, in the form used here). -/
 def Gam (P : Fin n → Pn) : Ideal Pn where
   carrier := GamSet P
   add_mem' := by
@@ -290,7 +290,7 @@ lemma reg_y (a : Fin n → F) (k : Fin n) (f : Pn)
   simpa [Finsupp.single_apply, hik.symm] using hmi
 
 /-- The class of `det M(a, Y)` modulo `(P)` is nonzero at an isolated zero `a`
-(mult.tex 313–347). -/
+(mult.tex 406–443). -/
 theorem det_notMem (P : Fin n → Pn) (a : Fin n → F) (hPa : ∀ i, eval a (P i) = 0) (s : Pn) (hs : eval a s ≠ 0)
     (N : ℕ) (hN : 1 ≤ N) (hsN : ∀ i, s * (X i - C (a i)) ^ N ∈ Ideal.span (Set.range P)) :
     evZ a (bezMat P).det ∉ Ideal.span (Set.range P) := by
@@ -398,7 +398,7 @@ theorem det_notMem (P : Fin n → Pn) (a : Fin n → F) (hPa : ∀ i, eval a (P 
   rw [hmi, Finsupp.single_eq_same] at this
   omega
 
-/-- **Interpolation** (mult.tex 348–352, in the form used here): if every zero of `I` is an isolated
+/-- **Interpolation** (mult.tex 446–450, in the form used here): if every zero of `I` is an isolated
 zero of `P` in the multiplier form, every polynomial is congruent modulo `I` to one of degree
 `≤ n(b−1)`. -/
 theorem interp [IsAlgClosed F] (P : Fin n → Pn) {b : ℕ} (hP : ∀ i, (P i).totalDegree ≤ b)

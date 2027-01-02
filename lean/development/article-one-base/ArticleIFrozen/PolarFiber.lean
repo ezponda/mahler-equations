@@ -2,7 +2,7 @@ import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.RingTheory.PowerSeries.Basic
 
-/-! The descending comparison of polar coefficients on a common fibre in Lemma 4.3. -/
+/-! The descending comparison of polar coefficients on a common fibre in the proof of Lemma 5.5. -/
 
 namespace ArticleI.R2D1
 

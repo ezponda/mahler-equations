@@ -1,0 +1,576 @@
+PUBLIC MahlerEquations.ArticleII.abstract_statement | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.affine_elimination | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.algebraic_value_criterion | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.bounded_index | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.composite_labels | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.composite_labels_all_powers | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.composite_labels_several_indices | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.composite_labels_values | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.constant_family_values | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.constant_system_generic | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.constant_weight_equation | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.contact_in_characteristic_zero | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.corollary_1_1 | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.corollary_1_2 | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.corollary_5_1 | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.corollary_5_1_finite | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.corollary_5_2 | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.corollary_5_2_hypertranscendental | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.cutting | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.cycle_example_H2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.cycle_example_H3 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.cycle_example_not_distinct | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.cycle_example_residual_hypotheses | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.cycle_tests | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.cycles_and_poles | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.divided_differences | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.divisor_class_nonvanishing | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.divisor_class_nonzero | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.divisor_test | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.equation_1_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.equation_of_W | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.example_1_6 | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.example_1_6_ranks | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.exceptional_points | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.fibre_isomorphism | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.finite_map | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.finite_projection | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.finite_test_R2a | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.finite_test_R2b | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.finite_test_R3 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.first_dependence | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.functions_algebraicIndependent | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.heights_under_transport | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.hilbert_lower | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.hilbert_upper | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.holomorphic_solution_exists | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.holomorphic_solution_iff | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.holomorphic_solution_iff_at_fixed_parameters | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.holomorphic_solution_unique | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.hypertranscendental | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.hypotheses_1_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.independence_for_holomorphic_solutions | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.independence_with_pivot | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.independent_polynomials | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.joint_coordinates | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.kernels_dense | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.lifting_of_relations | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.lifting_of_relations_at_finite_place | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.local_criterion | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.locus_translate | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.longer_test_complex | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.longer_test_finite | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.main_theorem_at_finite_place | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.main_theorem_independence | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.main_theorem_rank | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.map_size | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.mixed_example_algebraicIndependent | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.mixed_example_ranks | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.mixed_weights | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.mixed_weights_at_finite_place | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.multiplicity_estimate | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.multiplicity_estimate_logarithmic | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.no_one_base_equation | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.nonperiodic_example_independence | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.nonperiodic_example_residual_hypotheses | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.nonperiodic_example_root | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.one_letter_per_label | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.opening_series_algebraicIndependent | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.orbits_of_one_base | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.pair_example_H1 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.pair_example_H3 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.pair_example_residual_hypotheses | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.pair_example_solvable | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.parameter_polynomials | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.pivot_1_3 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.pivot_iff | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.power_map_comparison | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.proposition_2_4 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.rank_and_ideal_without_pivot | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.rank_for_holomorphic_solutions | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.reg_def | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.regular_value_iff | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.remark_4_5_finite | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.residual_hypotheses_iff | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.rigidity | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.scalar_coordinates | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.separation | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.separation_fails | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.short_multiple | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.solution_as_sum_over_words | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.solution_unique_at_fixed_parameters | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.solves_iff | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.specialization_common_disc | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.specialization_criterion | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.specialization_to_characteristic_zero | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.specialization_under_cycle_tests | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.stable_extensions | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.tests_iff_distinct | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.theorem_5_6_finite | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.theorem_5_6_infinite | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.theorem_A_1 | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.theorem_A_1_logarithmic | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.theorem_Z | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.third_equation | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.total_loss | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.total_loss_of_rank | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.transport | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.transport_at_finite_place | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.two_zero_sets | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.uniform_depth | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.uniform_depth_printed | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.unique_solution | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.universal_example_algebraicIndependent | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.universal_example_euler_derivatives | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.value_at_place_iff | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.value_def | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.value_def_place | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.value_iff | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.value_of_holomorphic_solution | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.vertex_def | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.vertex_iff | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.weighted_example_algebraicIndependent | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.weighted_example_euler_derivatives | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.witt_addition_integral | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.witt_coordinates | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.witt_subgroups | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.word_dilations_face_condition | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.word_terms_bound | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.worked_determinant | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.worked_example | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.zero_test | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.zero_test_finite | propext, Classical.choice, Quot.sound | none | OpenAI
+PUBLIC MahlerEquations.ArticleII.zero_test_necessary | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.zero_test_solution | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.zero_test_solution_unique | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleII.zero_test_sufficient | propext, Classical.choice, Quot.sound | none | none
+COVERED A158.deg_bot | theorem | AppendixA.Order.Basic | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED A158.deg_eq | theorem | AppendixA.Order.Basic | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED A158.dim_eq | theorem | AppendixA.Order.Basic | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED A158.exists_isHilbPoly | theorem | AppendixA.Order.Basic | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED A160.bezoutStatement | theorem | AppendixA.Hilbert.Additivity | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED A163.mu_le_one_of_dimN_zero | theorem | AppendixA.Descent.Glue | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED A163.mu_ne_top | theorem | AppendixA.Descent.Glue | propext, Classical.choice, Quot.sound | none | none
+COVERED A167.compareStatement | theorem | AppendixA.Compare.Statement | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED A167.sub_notMem_of_mu | theorem | AppendixA.Compare.Image | propext, Classical.choice, Quot.sound | none | none
+COVERED A173.hilbertUpper | theorem | AppendixA.HilbertUpper.Upper | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED A186.hilbertLower | theorem | AppendixA.HilbertLower.Lower | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED A192.estimate | theorem | AppendixA.Main | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED A192.estimateLog | theorem | AppendixA.Main | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED AffineElimination.affine_elimination | theorem | Common.Degree | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.HolomorphicSolution.of_pointwise | theorem | CandidateII.Bridge.HolomorphicMain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.abstract_exists | theorem | CandidateII.Bridge.Corollaries | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.abstract_holomorphic | theorem | CandidateII.Bridge.Corollaries | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.comparison_same_index | theorem | CandidateII.Bridge.LocNonzero | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.cor11_euler | theorem | CandidateII.Bridge.Corollaries | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.cor11_holomorphic | theorem | CandidateII.Bridge.Corollaries | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.cor11_ordinary | theorem | CandidateII.Bridge.Corollaries | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.cor12_euler | theorem | CandidateII.Bridge.Corollaries | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.cor12_holomorphic | theorem | CandidateII.Bridge.Corollaries | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.cor12_ordinary | theorem | CandidateII.Bridge.Corollaries | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.cor12_values | theorem | CandidateII.Bridge.Corollaries | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.d_ne_zero_of_longer | theorem | CandidateII.Bridge.LocNonzero | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.d_ne_zero_of_pair | theorem | CandidateII.Bridge.LocNonzero | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.derivatives_iff | theorem | CandidateII.Bridge.Derivatives | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.derivatives_iff_with | theorem | CandidateII.Bridge.Derivatives | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.euler_value | theorem | CandidateII.Bridge.Derivatives | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.exists_holomorphicSolution | theorem | CandidateII.Bridge.HolomorphicExists | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.family_integer | theorem | CandidateII.Bridge.IntegerCoefficients | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.hypertranscendental | theorem | CandidateII.Bridge.Hyper | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.log_solution | theorem | CandidateII.Bridge.LocNonzero | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.main_holomorphic | theorem | CandidateII.Bridge.ParameterTaylor | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.main_holomorphic_rank | theorem | CandidateII.Bridge.HolomorphicMain | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.main_ordinary | theorem | CandidateII.Bridge.Corollaries | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.mixed_family | theorem | CandidateII.Bridge.Twin | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.mixed_family_universal | theorem | CandidateII.Bridge.Twin | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.no_differential_equation | theorem | CandidateII.Bridge.Hyper | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.nonzero_i | theorem | CandidateII.Bridge.LocNonzero | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.nonzero_ii | theorem | CandidateII.Bridge.LocNonzero | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.nonzero_last | theorem | CandidateII.Bridge.LocNonzero | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.r1_iff_distinct | theorem | CandidateII.Bridge.LocNonzero | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.r1_of_single | theorem | CandidateII.Bridge.LocNonzero | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.taylor_eq_fn | theorem | CandidateII.Bridge.ParameterTaylor | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.tests_iff | theorem | CandidateII.Bridge.LocNonzero | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.twin_example | theorem | CandidateII.Bridge.Twin | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.twin_value | theorem | CandidateII.Bridge.Twin | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.unique_at_parameters | theorem | CandidateII.Bridge.HolomorphicMain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.universal_integer | theorem | CandidateII.Bridge.IntegerCoefficients | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.word_bound | theorem | CandidateII.Bridge.Words | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.word_expansion | theorem | CandidateII.Bridge.Words | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Bridge.worked_adjoin | theorem | CandidateII.Bridge.Twin | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.worked_adjoin_numbers | theorem | CandidateII.Bridge.Twin | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Bridge.worked_holomorphic | theorem | CandidateII.Bridge.Twin | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.Cut.const_cut_actual | theorem | CandidateII.Joint.FiniteLevels | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Example13.example_1_3 | theorem | CandidateII.Joint.LetterPerLabel | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.Example13.long_eval | theorem | CandidateII.Joint.LetterPerLabel | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Example13.pivot_at_endpoint | theorem | CandidateII.Joint.LetterPerLabel | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Example13.pivot_fails | theorem | CandidateII.Joint.LetterPerLabel | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Example13.short_eval | theorem | CandidateII.Joint.LetterPerLabel | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Example13.vertex_at_each_label | theorem | CandidateII.Joint.LetterPerLabel | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Failing.base_complex | theorem | CandidateII.Joint.FailingTestsTools | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.Failing.base_tests | theorem | CandidateII.Joint.FailingTests | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Failing.dependent_solution | theorem | CandidateII.Joint.FailingTestsValues | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Failing.independence_when_R1_fails | theorem | CandidateII.Joint.FailingTestsValues | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.Failing.independence_when_R2_fails | theorem | CandidateII.Joint.FailingTestsValues | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.Failing.independence_when_R3_fails | theorem | CandidateII.Joint.FailingTestsValues | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.Failing.odd_levels | theorem | CandidateII.Joint.FailingTestsValues | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.Failing.only_R1_fails | theorem | CandidateII.Joint.FailingTests | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Failing.only_R2_fails | theorem | CandidateII.Joint.FailingTests | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Failing.only_R3_fails | theorem | CandidateII.Joint.FailingTests | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Fixed.fixed_second_parameter_complex | theorem | CandidateII.Joint.FixedSecondParameter | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.Fixed.fixed_second_parameter_finite | theorem | CandidateII.Joint.FixedSecondParameter | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.Labels.rank_at_all_positive_powers | theorem | CandidateII.Joint.CompositeLabels | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.Long.II166.shape | theorem | CandidateII.Joint.LongScalar | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Long.ThirdEquation.example_5_14 | theorem | CandidateII.Joint.ThirdEquationValues | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.Long.ThirdEquation.third_equation | theorem | CandidateII.Joint.ThirdEquation | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Long.ThirdEquation.third_equation_tests | theorem | CandidateII.Joint.ThirdEquation | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Long.corollary_5_13_complex | theorem | CandidateII.Joint.LongMain | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.Operators.V_twenty_five | theorem | CandidateII.Joint.WeightOperators | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Operators.act_faithful | theorem | CandidateII.Joint.WeightOperators | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Operators.polynomialEquiv_V | theorem | CandidateII.Joint.WeightOperators | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Operators.polynomialEquiv_prime | theorem | CandidateII.Joint.WeightOperators | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Operators.polynomials_distinct | theorem | CandidateII.Joint.EquationOperators | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Operators.series_equation | theorem | CandidateII.Joint.EquationOperators | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Operators.weightOperators_distinct | theorem | CandidateII.Joint.EquationOperators | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.Worked.functions_independent | theorem | CandidateII.Joint.WorkedFunctions | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.constant_weight_class | theorem | CandidateII.Joint.OrbitsAndFailures | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.constant_weight_log | theorem | CandidateII.Joint.OrbitsAndFailures | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.contact_in_characteristic_zero | theorem | CandidateII.Joint.PrintedLocal | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.expand_eq_pow_iff | theorem | CandidateII.Joint.ReductionPowers | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.finite_actual_dependence | theorem | CandidateII.Joint.FiniteDependence | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.ghost_example | theorem | CandidateII.Joint.PrintedLocal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.joint_coordinates_independent | theorem | CandidateII.Joint.PrintedJoint | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.larger_residue_field | theorem | CandidateII.Joint.ReductionPowers | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.local_separation_fails | theorem | CandidateII.Joint.OrbitsAndFailures | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.no_one_base_equation | theorem | CandidateII.Joint.OrbitsAndFailures | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.order_empty | theorem | CandidateII.Joint.PrintedLocal | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Joint.reduction_at_label | theorem | CandidateII.Joint.ReductionPowers | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.scalar_coordinates_independent | theorem | CandidateII.Joint.PrintedLocal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.separation_fails | theorem | CandidateII.Joint.OrbitsAndFailures | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Joint.witt_coordinates_independent | theorem | CandidateII.Joint.PrintedLocal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.Residual.R2a_finite | theorem | CandidateII.Local.ResidualTests | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.Residual.R2b_finite | theorem | CandidateII.Local.ResidualTests | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.Residual.R3_matrix | theorem | CandidateII.Local.ResidualMatrix | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.Residual.affine_finite | theorem | CandidateII.Local.ResidualTests | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.Residual.bound_R3 | theorem | CandidateII.Local.ResidualTests | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.Residual.bound_affine | theorem | CandidateII.Local.ResidualTests | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.Residual.cleared_exists | theorem | CandidateII.Local.ResidualMatrix | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.Residual.frobenius_rank | theorem | CandidateII.Local.ResidualMatrix | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.Residual.second_side_range | theorem | CandidateII.Local.ResidualTests | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.Residual.space_R3 | theorem | CandidateII.Local.ResidualTests | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.Residual.space_affine | theorem | CandidateII.Local.ResidualTests | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.bounded_index_dense | theorem | CandidateII.Local.BoundedIndex | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.change_inverse | theorem | CandidateII.Local.MooreAutomorphism | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.common_disc | theorem | CandidateII.Local.Criterion | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.corollary_1_1_pole | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.corollary_1_1_root | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.corollary_1_2_minus_one | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.corollary_1_2_multiplicity | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.corollary_1_2_pole | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.corollary_1_2_root | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.corollary_1_2_simple_roots | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.covered_iff_prime | theorem | CandidateII.Local.Remarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.covered_of_prime | theorem | CandidateII.Local.Remarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.cubic_root | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.cubic_simple | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.eventually_small | theorem | CandidateII.Local.Criterion | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.example_2_11_H2 | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.example_2_11_H3 | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.example_2_11_cycle_functions | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.example_2_11_not_distinct | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.example_2_5_H1 | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.example_2_5_H3 | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.example_2_7_pivot | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.example_2_7_vertex | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.example_2_7_weight | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.example_5_4_cycle | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.example_5_4_free | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.fibre_isomorphism_changed | theorem | CandidateII.Local.MooreAutomorphism | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.fibre_points_each_block | theorem | CandidateII.Local.FiniteEachBlock | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.finitely_many_levels | theorem | CandidateII.Local.Remarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.finitely_many_levels_permitted | theorem | CandidateII.Local.Remarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.gcd_ne_zero | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.greatest_order | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.height_of_jets | theorem | CandidateII.Local.JetHeights | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.kernels_dense_each_block | theorem | CandidateII.Local.EachBlock | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.lemma22_iterate | theorem | CandidateII.Local.Iterate | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.log_bound_seventh | theorem | CandidateII.Local.Multiplicity | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Local.long_is_vertex | theorem | CandidateII.Local.Remarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.map_size_each_block | theorem | CandidateII.Local.SizeEachBlock | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.maps_finite_changed | theorem | CandidateII.Local.MooreAutomorphism | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.maps_surjective_each_block | theorem | CandidateII.Local.FiniteEachBlock | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.no_zero_at_deep_levels | theorem | CandidateII.Local.Remarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.observation_eq | theorem | CandidateII.Local.Remarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.one_is_vertex | theorem | CandidateII.Local.Remarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.only_word | theorem | CandidateII.Local.ExampleClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.polynomial_bound | theorem | CandidateII.Local.Multiplicity | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Local.positive_row_polynomial | theorem | CandidateII.Local.MooreAutomorphism | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.rigidity_of_fractions | theorem | CandidateII.Local.Rigidity | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.roots_bounded_below | theorem | CandidateII.Local.Remarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.scalar_row_polynomial | theorem | CandidateII.Local.MooreAutomorphism | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.specialization_criterion | theorem | CandidateII.Local.Criterion | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Local.translate_each_block | theorem | CandidateII.Local.EachBlock | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.two_not_covered | theorem | CandidateII.Local.Remarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.vertices_at_permitted_node | theorem | CandidateII.Local.Remarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.wittChange_bijective | theorem | CandidateII.Local.Moore | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.wittChange_plus | theorem | CandidateII.Local.MooreAutomorphism | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.wittChange_sigma | theorem | CandidateII.Local.MooreAutomorphism | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Local.words_face_condition | theorem | CandidateII.Local.Words | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.Label | definition | CandidateII.Mixed.Independence | none | none | none
+COVERED CandidateII.Mixed.PolyBounded.summable | theorem | CandidateII.Mixed.Dirichlet | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.Ser_chain | theorem | CandidateII.Mixed.ConstActual | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.Theorem56 | definition | CandidateII.Mixed.Statement | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.U | definition | CandidateII.Mixed.Tower | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.U_chain | theorem | CandidateII.Mixed.Tower | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.algebraicIndependent_of_rows | theorem | CandidateII.Mixed.Rows | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.back | theorem | CandidateII.Mixed.Tower | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.constTuple_eq | theorem | CandidateII.Mixed.ConstActual | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.const_actual_generic | theorem | CandidateII.Mixed.ConstActual | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.const_full | theorem | CandidateII.Mixed.ConstTower | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.const_reduction | theorem | CandidateII.Mixed.ConstLevels | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.const_witt_generic | theorem | CandidateII.Mixed.ConstLevels | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.const_zero_generic | theorem | CandidateII.Mixed.ConstZeroGeneric | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.constants_complex | theorem | CandidateII.Mixed.Constants56 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Mixed.constants_finite | theorem | CandidateII.Mixed.Constants56 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Mixed.constants_padic | theorem | CandidateII.Mixed.Constants56 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Mixed.eq_sol | theorem | CandidateII.Mixed.Tower | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.ev_W_expand | theorem | CandidateII.Mixed.Values | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.independent_W | theorem | CandidateII.Mixed.Independence | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.integral_divided_differences | theorem | CandidateII.Mixed.Integrality | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.integral_sol | theorem | CandidateII.Mixed.Integrality | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.label_mul | theorem | CandidateII.Mixed.Independence | propext, Quot.sound | none | none
+COVERED CandidateII.Mixed.letters_newton | theorem | CandidateII.Mixed.Values | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.mixed_weights_complex | theorem | CandidateII.Mixed.Main56 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Mixed.mixed_weights_finite | theorem | CandidateII.Mixed.Main56 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Mixed.newton_diag_ne_zero | theorem | CandidateII.Mixed.Values | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.polyBounded_W | theorem | CandidateII.Mixed.Tower | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.terminal_column | theorem | CandidateII.Mixed.Rows | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.tower_closed | theorem | CandidateII.Mixed.Tower | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.transport_complex | theorem | CandidateII.Mixed.Main56 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Mixed.transport_finite | theorem | CandidateII.Mixed.Main56 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Mixed.wImage | definition | CandidateII.Mixed.Independence | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Mixed.wImage_independent | theorem | CandidateII.Mixed.Independence | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Opening.cube_determinant | theorem | CandidateII.Opening.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Opening.dilates_mem | theorem | CandidateII.Opening.Solution | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Opening.etale_example | theorem | CandidateII.Opening.EtaleExample | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Opening.euler_congruence | theorem | CandidateII.Opening.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Opening.general_equation | theorem | CandidateII.Opening.Solution | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Opening.line_dimension | theorem | CandidateII.Opening.EtaleExample | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Opening.worked_determinant | theorem | CandidateII.Opening.Worked | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Opening.worked_functions_and_values | theorem | CandidateII.Opening.Worked | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Opening.worked_recover | theorem | CandidateII.Opening.Worked | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Opening.worked_two_steps | theorem | CandidateII.Opening.Worked | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Principal.main_theorem_rank | theorem | CandidateII.Principal | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Zeros.ForbiddenPair.bound | theorem | CandidateII.Zeros.Stopping | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.both_transcendental | theorem | CandidateII.Zeros.Regression | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Zeros.candidate | theorem | CandidateII.Zeros.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.corollary_6_3 | theorem | CandidateII.Zeros.LossSeries | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.corollary_6_4 | theorem | CandidateII.Zeros.Stopping | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.deep_independence | theorem | CandidateII.Zeros.DeepIndependence | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Zeros.exA_good | theorem | CandidateII.Zeros.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.exA_red | theorem | CandidateII.Zeros.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.exB_good | theorem | CandidateII.Zeros.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.exB_red | theorem | CandidateII.Zeros.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.exB_zero_iff | theorem | CandidateII.Zeros.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.exceptional_jets | theorem | CandidateII.Zeros.Centres | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Zeros.exceptional_points_locallyFinite | theorem | CandidateII.Zeros.Centres | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.exceptional_values | theorem | CandidateII.Zeros.Centres | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Zeros.exists_bound | theorem | CandidateII.Zeros.Ratios | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.exists_formula_6_1 | theorem | CandidateII.Zeros.JetRanks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.exists_solution | theorem | CandidateII.Zeros.Opening | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.extra_cases | theorem | CandidateII.Zeros.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.extra_letters_independent | theorem | CandidateII.Zeros.Examples | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Zeros.failure_at_zero | theorem | CandidateII.Zeros.Opening | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Zeros.forbidden_iff | theorem | CandidateII.Zeros.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.formula_6_1 | theorem | CandidateII.Zeros.JetRanks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.hasSum_loss | theorem | CandidateII.Zeros.LossSeries | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.independent_iff | theorem | CandidateII.Zeros.Examples | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Zeros.jet_rank_after_depth | theorem | CandidateII.Zeros.JetDepth | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.main_in_setting | theorem | CandidateII.Zeros.MainSetting | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Zeros.mem_exceptional_iff_rank | theorem | CandidateII.Zeros.Centres | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.openingData_tests | theorem | CandidateII.Zeros.Opening | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.order_example | theorem | CandidateII.Zeros.OrderExample | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Zeros.pairsToTest_finite | theorem | CandidateII.Zeros.Stopping | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.pivot_iff_even | theorem | CandidateII.Zeros.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.printedDepth_exists | theorem | CandidateII.Zeros.UniformDepth | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.proposition_6_5 | theorem | CandidateII.Zeros.Centres | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Zeros.rank_after_depth | theorem | CandidateII.Zeros.RankDepth | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.ratioDen_eq | theorem | CandidateII.Zeros.Ratios | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.ratio_unique | theorem | CandidateII.Zeros.Ratios | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.recursive_bound | theorem | CandidateII.Zeros.LossSeries | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.solution_eq_fn | theorem | CandidateII.Zeros.Opening | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.solution_unique | theorem | CandidateII.Zeros.Opening | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.uniform_depth | theorem | CandidateII.Zeros.UniformDepth | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateII.Zeros.zero_test | theorem | CandidateII.Zeros.Opening | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED CandidateII.Zeros.zero_test_finite | theorem | CandidateII.Zeros.Stopping | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II105.independentOfPivot | theorem | Core.JetRows | propext, Classical.choice, Quot.sound | none | none
+COVERED II105.jetCoeffDiagonal | theorem | Core.JetRows | propext, Classical.choice, Quot.sound | none | none
+COVERED II105.jetCoeffSupport | theorem | Core.JetRows | propext, Classical.choice, Quot.sound | none | none
+COVERED II105.leibnizRows | theorem | Core.JetRows | propext, Classical.choice, Quot.sound | none | none
+COVERED II106.Data | structure | Core.Frozen | propext, Classical.choice, Quot.sound | none | none
+COVERED II106.cob | definition | Core.Frozen | propext, Classical.choice, Quot.sound | none | none
+COVERED II106.divA | definition | Core.Frozen | propext, Classical.choice, Quot.sound | none | none
+COVERED II106.sig | definition | Core.Frozen | propext, Classical.choice, Quot.sound | none | none
+COVERED II106.solves | definition | Core.Frozen | propext, Classical.choice, Quot.sound | none | none
+COVERED II106.tests | definition | Core.Frozen | propext, Classical.choice, Quot.sound | none | none
+COVERED II106.valAt | definition | Core.Frozen | propext, Classical.choice, Quot.sound | none | none
+COVERED II106.vertex | definition | Core.Frozen | propext, Classical.choice, Quot.sound | none | none
+COVERED II106.weight | definition | Core.Frozen | propext, Classical.choice, Quot.sound | none | none
+COVERED II107.converges | theorem | Core.Jets | propext, Classical.choice, Quot.sound | none | none
+COVERED II107.eventual | theorem | Core.Pivot | propext, Classical.choice, Quot.sound | none | none
+COVERED II107.rowIdentity | theorem | Core.Rows | propext, Classical.choice, Quot.sound | none | none
+COVERED II107.wittSubgroup | theorem | Core.WittConcrete | propext, Classical.choice, Quot.sound | none | none
+COVERED II108.arithmetic43 | theorem | Core.Printed | propext, Classical.choice, Quot.sound | none | none
+COVERED II108.buildPrinted | theorem | Core.Printed | propext, Classical.choice, Quot.sound | none | none
+COVERED II108.certify | theorem | Core.Certificate | propext, Classical.choice, Quot.sound | none | none
+COVERED II108.coefficients | theorem | Core.Bounds | propext, Classical.choice, Quot.sound | none | none
+COVERED II108.contactTower | theorem | Core.Transfer | propext, Classical.choice, Quot.sound | none | none
+COVERED II108.fullRank | theorem | Core.Rank | propext, Classical.choice, Quot.sound | none | none
+COVERED II108.logPoly | theorem | Core.Paths | propext, Classical.choice, Quot.sound | none | none
+COVERED II108.model | theorem | Core.Field | propext, Classical.choice, Quot.sound | none | none
+COVERED II108.paths | theorem | Core.Growth | propext, Classical.choice, Quot.sound | none | none
+COVERED II108.sizePoly | theorem | Core.Paths | propext, Classical.choice, Quot.sound | none | none
+COVERED II109.height | theorem | Core.Height | propext, Classical.choice, Quot.sound | none | none
+COVERED II117.arithmetic | theorem | Core.Main117 | propext, Classical.choice, Quot.sound | none | none
+COVERED II118.ghost | theorem | Core.Ghost118 | propext, Classical.choice, Quot.sound | none | none
+COVERED II118.lift | definition | Core.Ghost118 | propext, Classical.choice, Quot.sound | none | none
+COVERED II118.reducedShift | theorem | Core.Ghost118 | propext, Classical.choice, Quot.sound | none | none
+COVERED II118.seriesGhost | theorem | Core.Ghost118 | propext, Classical.choice, Quot.sound | none | none
+COVERED II118.seriesLift | theorem | Core.Ghost118 | propext, Classical.choice, Quot.sound | none | none
+COVERED II118.truncCoeff | theorem | Core.Ghost118 | propext, Classical.choice, Quot.sound | none | none
+COVERED II119.ker | theorem | Core.Place119 | propext, Classical.choice, Quot.sound | none | none
+COVERED II119.onto | theorem | Core.Place119 | propext, Classical.choice, Quot.sound | none | none
+COVERED II120.lemma31 | theorem | Core.Nodes120 | propext, Classical.choice, Quot.sound | none | none
+COVERED II121.add | theorem | Core.Tri121 | propext, Classical.choice, Quot.sound | none | none
+COVERED II121.polyAdd | theorem | Core.Tri121 | propext, Classical.choice, Quot.sound | none | none
+COVERED II121.polyRow | theorem | Core.Tri121 | propext, Classical.choice, Quot.sound | none | none
+COVERED II121.reduced | theorem | Core.Tri121 | propext, Classical.choice, Quot.sound | none | none
+COVERED II121.row | theorem | Core.Tri121 | propext, Classical.choice, Quot.sound | none | none
+COVERED II121.shift | theorem | Core.Tri121 | propext, Classical.choice, Quot.sound | none | none
+COVERED II129.decomposition | theorem | Core.Powers129 | propext, Classical.choice, Quot.sound | none | none
+COVERED II130.linear | theorem | Core.Linear130 | propext, Classical.choice, Quot.sound | none | none
+COVERED II150.batchContact | theorem | Core.Skeleton150 | propext, Classical.choice, Quot.sound | none | none
+COVERED II150.returnOrder | theorem | Core.Skeleton150 | propext, Classical.choice, Quot.sound | none | none
+COVERED II151.budget | theorem | Core.Return151 | propext, Classical.choice, Quot.sound | none | none
+COVERED II151.logBound | theorem | Core.Return151 | propext, Classical.choice, Quot.sound | none | none
+COVERED II151.normalize | theorem | Core.Return151 | propext, Classical.choice, Quot.sound | none | none
+COVERED II151.primitive | theorem | Core.Return151 | propext, Classical.choice, Quot.sound | none | none
+COVERED II153.Grid.dimension | theorem | Core.Labels153 | propext, Classical.choice, Quot.sound | none | none
+COVERED II153.Grid.lengthBound | theorem | Core.Labels153 | propext, Classical.choice, Quot.sound | none | none
+COVERED II153.child | theorem | Core.Labels153 | propext, Classical.choice, Quot.sound | none | none
+COVERED II153.countSites | theorem | Core.Labels153 | propext, Classical.choice, Quot.sound | none | none
+COVERED II153.logPull | theorem | Core.Degree153 | propext, Classical.choice, Quot.sound | none | none
+COVERED II153.reach | theorem | Core.Labels153 | propext, Classical.choice, Quot.sound | none | none
+COVERED II154.crt | theorem | Core.CRT154 | propext, Classical.choice, Quot.sound | none | none
+COVERED II154.euler | theorem | Core.Euler154 | propext, Classical.choice, Quot.sound | none | none
+COVERED II154.rank | theorem | Core.Rank154 | propext, Classical.choice, Quot.sound | none | none
+COVERED II155.Action.fixed | theorem | Core.Ambient155 | propext, Classical.choice, Quot.sound | none | none
+COVERED II155.Setup.fixed | theorem | Core.World155 | propext, Classical.choice, Quot.sound | none | none
+COVERED II155.setup | theorem | Core.World155 | propext, Classical.choice, Quot.sound | none | none
+COVERED II157.column | theorem | Core.Column157 | propext, Classical.choice, Quot.sound | none | none
+COVERED II157.invertibleX | theorem | Core.MatrixMore157 | propext, Classical.choice, Quot.sound | none | none
+COVERED II157.recover | theorem | Core.Return157 | propext, Classical.choice, Quot.sound | none | none
+COVERED II157.reduction | theorem | Core.MatrixMore157 | propext, Classical.choice, Quot.sound | none | none
+COVERED II159.chain | theorem | Core.Chain159 | propext, Classical.choice, Quot.sound | none | none
+COVERED II159.coeff_diff | theorem | Core.Diff159 | propext, Classical.choice, Quot.sound | none | none
+COVERED II159.diag | theorem | Core.Chain159 | propext, Classical.choice, Quot.sound | none | none
+COVERED II159.diff_expand | theorem | Core.Law159 | propext, Classical.choice, Quot.sound | none | none
+COVERED II159.equations | theorem | Core.Main159 | propext, Classical.choice, Quot.sound | none | none
+COVERED II159.expanded | theorem | Core.Law159 | propext, Classical.choice, Quot.sound | none | none
+COVERED II161.systemFinite | theorem | Core.Solve161 | propext, Classical.choice, Quot.sound | none | none
+COVERED II164.advance_add | theorem | Core.Group164 | propext, Classical.choice, Quot.sound | none | none
+COVERED II164.liftBottom | theorem | Core.Project164 | propext, Classical.choice, Quot.sound | none | none
+COVERED II164.liftDensity | theorem | Core.Project164 | propext, Classical.choice, Quot.sound | none | none
+COVERED II164.liftKernel | theorem | Core.Fiber164 | none | none | none
+COVERED II164.moore | theorem | Core.Moore164 | propext, Classical.choice, Quot.sound | none | none
+COVERED II164.rootBasis | theorem | Core.Moore164 | propext, Classical.choice, Quot.sound | none | none
+COVERED II166.shape | theorem | Core.Coeff166 | propext, Classical.choice, Quot.sound | none | none
+COVERED II166.subC | theorem | Core.Coeff166 | propext, Classical.choice, Quot.sound | none | none
+COVERED II168.addRel | theorem | Core.AddRel168 | propext, Classical.choice, Quot.sound | none | none
+COVERED II168.mixSol | theorem | Core.ScalarPoint168 | propext, Classical.choice, Quot.sound | none | none
+COVERED II168.nested | theorem | Core.Count168 | propext, Quot.sound | none | none
+COVERED II169.generic | theorem | Core.Return169 | propext, Classical.choice, Quot.sound | none | none
+COVERED II172.prop25 | theorem | Core.Return172 | propext, Classical.choice, Quot.sound | none | none
+COVERED II174.Orbit.curve | theorem | Core.Curve174 | propext, Classical.choice, Quot.sound | none | none
+COVERED II174.fullK3 | theorem | Core.Full174 | propext, Classical.choice, Quot.sound | none | none
+COVERED II174.lemma22 | theorem | Core.Printed174 | propext, Classical.choice, Quot.sound | none | none
+COVERED II174.printed21 | theorem | Core.Printed174 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.Distinct | definition | Core.Defs175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.Free | definition | Core.Defs175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.H1 | definition | Core.Defs175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.H2 | definition | Core.Defs175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.H3 | definition | Core.Defs175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.Level | definition | Core.Defs175 | propext, Quot.sound | none | none
+COVERED II175.Pattern | definition | Core.Defs175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.Period | definition | Core.Defs175 | propext, Quot.sound | none | none
+COVERED II175.Periodic | definition | Core.Defs175 | propext, Quot.sound | none | none
+COVERED II175.Tower | definition | Core.Defs175 | propext, Quot.sound | none | none
+COVERED II175.aboveLevel | theorem | Core.Level175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.cor29204 | theorem | Core.Apps204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II175.cyc | definition | Core.Defs175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.cycleOrder | theorem | Core.CycleLift175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.finiteCycles | theorem | Core.Cycle175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.h1 | theorem | Core.HOne175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.h2 | theorem | Core.Free175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.h3 | theorem | Core.LevelPole175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.levelDown | theorem | Core.Level175 | propext, Quot.sound | none | none
+COVERED II175.levelUp | theorem | Core.Level175 | propext, Quot.sound | none | none
+COVERED II175.periodicLift | theorem | Core.CycleLift175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.prop28 | theorem | Core.Return175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II175.singleCycles | theorem | Core.Cycle175 | propext, Classical.choice, Quot.sound | none | none
+COVERED II176.prop23 | theorem | Core.Return176 | propext, Classical.choice, Quot.sound | none | none
+COVERED II177.cor11204 | theorem | Core.Apps204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II177.cor12204 | theorem | Core.Apps204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II177.easyMany | theorem | Core.Easy177 | propext, Classical.choice, Quot.sound | none | none
+COVERED II177.easyOne | theorem | Core.Easy177 | propext, Classical.choice, Quot.sound | none | none
+COVERED II177.evaluated204 | theorem | Core.Apps204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II178.allowed | theorem | Core.Disc178 | propext, Classical.choice, Quot.sound | none | none
+COVERED II178.collision204 | theorem | Core.Apps204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II178.coordinates204 | theorem | Core.Apps204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II178.easy | theorem | Core.Disc178 | propext, Classical.choice, Quot.sound | none | none
+COVERED II178.easy13 | theorem | Core.Collision178 | propext, Classical.choice, Quot.sound | none | none
+COVERED II178.identities | theorem | Core.Collision178 | propext, Classical.choice, Quot.sound | none | none
+COVERED II178.numbers204 | theorem | Core.Apps204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II178.printedIdeal204 | theorem | Core.Apps204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II180.compare_at_scale | theorem | Core.Place180 | propext, Classical.choice, Quot.sound | none | none
+COVERED II180.criterion | theorem | Core.Return180 | propext, Classical.choice, Quot.sound | none | none
+COVERED II180.finiteGap | theorem | Core.Gap180 | propext, Classical.choice, Quot.sound | none | none
+COVERED II180.leading | theorem | Core.Lead180 | propext, Classical.choice, Quot.sound | none | none
+COVERED II181.build | theorem | Core.Return181 | propext, Classical.choice, Quot.sound | none | none
+COVERED II181.rowIdentity | theorem | Core.Rows181 | propext, Classical.choice, Quot.sound | none | none
+COVERED II183.cor51204 | theorem | Core.Apps204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II183.finiteLift204 | theorem | Core.Apps204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II184.scalarCase204 | theorem | Core.Apps204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II185.cor52204 | theorem | Core.Apps204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II187.separation | theorem | Core.Apps187 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II193.enough | theorem | Core.Criterion193 | propext, Classical.choice, Quot.sound | none | none
+COVERED II198.example54 | theorem | Core.Failure198 | propext, Classical.choice, Quot.sound | none | none
+COVERED II204.finite204 | theorem | Core.Main204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II204.main204 | theorem | Core.Main204 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II208.lemma43 | theorem | Core.Clearing208 | propext, Classical.choice, Quot.sound | none | none
+COVERED II211.lemma42 | theorem | Core.Scale211 | propext, Classical.choice, Quot.sound | none | none
+COVERED II216.example210 | theorem | Core.Example216 | propext, Classical.choice, Quot.sound | none | none
+COVERED II218.control26 | theorem | Core.Example218 | propext, Classical.choice, Quot.sound | none | none
+COVERED II218.example26 | theorem | Core.Example218 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II218.soluble | theorem | Core.Degree218 | propext, Classical.choice, Quot.sound | none | none
+COVERED II218.tests24 | theorem | Core.Soluble218 | propext, Classical.choice, Quot.sound | none | none
+COVERED II218.tests26 | theorem | Core.Nonperiod218 | propext, Classical.choice, Quot.sound | none | none
+COVERED II221.remark56 | theorem | Core.Support56 | propext, Classical.choice, Quot.sound | none | none
+COVERED II222.necessary | theorem | Core.Return222 | propext, Classical.choice, Quot.sound | none | none
+COVERED II222.sufficient | theorem | Core.Return222 | propext, Classical.choice, Quot.sound | none | none
+COVERED II226.loss | theorem | Core.Total226 | propext, Classical.choice, Quot.sound | none | none
+COVERED II226.safe | theorem | Core.Total226 | propext, Classical.choice, Quot.sound | none | none
+COVERED II229.minimum | theorem | Core.Merged229 | propext, Classical.choice, Quot.sound | none | none
+COVERED II230.direct | theorem | Core.Direct230 | propext, Classical.choice, Quot.sound | none | none
+COVERED II230.valueOnly | theorem | Core.Value231 | propext, Classical.choice, Quot.sound | none | none
+COVERED II246.torsion | theorem | Core.Character246 | propext, Classical.choice, Quot.sound | none | none
+COVERED II252.notPer | theorem | Core.Orbit252 | propext, Quot.sound | none | none
+COVERED II252.perPow | theorem | Core.Orbit252 | propext, Quot.sound | none | none
+COVERED II258.tests53 | theorem | Core.Parts258 | propext, Classical.choice, Quot.sound | none | none
+COVERED II261.germs | theorem | Core.Independent261 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II261.values | theorem | Core.Independent261 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED II271.orbit | theorem | Core.Dichotomy271 | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED StableII.cutHT | theorem | StableII.Cut | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED StableII.cutHTReal | theorem | StableII.Cut | propext, Classical.choice, Quot.sound | none | OpenAI
+COVERED StableII.projection | theorem | StableII.Projection | propext, Classical.choice, Quot.sound | none | OpenAI
+TOTAL 146 public theorems, 429 declarations cited in the coverage table, 93278 constants in their closure

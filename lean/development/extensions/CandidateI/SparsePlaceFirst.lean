@@ -3,7 +3,7 @@ import CandidateI.SparsePlace
 /-!
 # Corollary `sp:finite` of Article I: the first coefficient at a contracting place
 
-Article I, `paper/sparse.tex`, proof of Corollary `sp:finite` ("apply Lemma `gaplemma` with
+Article I, `papers/I/sparse.tex`, proof of Corollary `sp:finite` ("apply Lemma `gaplemma` with
 `Σ = {v}`, `k = w` and gap `m`"). For the auxiliary series `Z(z) = P(z, g(z))` with integer
 coefficients of size at most `e^{εm}` and exponents in `mℤ`, the first nonzero coefficient `z_w`
 has `w ≤ N/2` by the contact estimate, and it determines the size of `Z(α)` at the place:

@@ -4,7 +4,7 @@ import CandidateI.Thin.Rank
 /-!
 # Lemma `thincomp`: levels of `𝒲` and the input `hii` of `rank_chain`
 
-Article I-R9, Lemma `thincomp` and Proposition `thinrank` (`paper/thin.tex`). In
+Article I, Lemma `thincomp` and Proposition `thinrank` (`papers/I/thin.tex`). In
 `𝒲 = X_0 ⊕ ⋯ ⊕ X_k` (`Wsub`), `emb l` puts `X_l` at level `l`, `ev l` reads level `l`, and
 `Lev l` is the subspace of elements concentrated at level `l`.
 

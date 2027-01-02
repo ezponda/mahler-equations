@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4ContactoBlockCost
 open ArticleI ArticleI.Manuscript Finset Real Filter
 open scoped Classical
@@ -5,7 +6,7 @@ namespace I4Contacto.Effective
 noncomputable section
 variable {ι : Type} [Fintype ι] {S : Alphabet} {ε : ℝ} {β : ι → ℝ}
 
-theorem exclude (hs : PrimeSet S) (arith : RationalPadicSubspaceTheorem)
+theorem exclude (hs : PrimeSet S) (arith : ExternalInput.MinimalTuples)
     (le : ∀ i, β i ≤ 1) (ep : 0 < ε) (room : 3*ε+∑ i, (1-β i) < 1) :
     ∃ L₀ : ℝ, ∀ (D : ι → ℕ) (d J H G : ℕ),
       (∀ i, 0 < D i) → (∀ i, (D i).primeFactors ⊆ S) →
@@ -15,7 +16,7 @@ theorem exclude (hs : PrimeSet S) (arith : RationalPadicSubspaceTheorem)
   let γ := ε+∑ i, (1-β i)
   have gp : 0 < γ := add_pos_of_pos_of_nonneg ep (sum_nonneg fun i _ => sub_nonneg.mpr (le i))
   obtain ⟨L,h⟩ := eventually_atTop.1 (windowUniformBlockRatios S (Fintype.card (Option ι))
-    (fun n _ => primitiveBandFinitenessOfSubspace arith S hs n) γ ε gp ep)
+    (fun n _ => arith S hs n) γ ε gp ep)
   refine ⟨max 2 L,?_⟩
   intro D d J H G p sm bounds v cap small
   by_contra ne

@@ -29,7 +29,7 @@ theorem activeDerivativeRow {ι J : Type*} [Fintype ι] (column : ι → J)
     LinearMap.mem_ker.mp (h (by rw [span]; exact Submodule.mem_top))
   exact hi (by simpa [evalRow, Pi.single_apply, Finset.sum_ite_eq'] using v)
 
-/-- In the displaced term of Lemma 10.1 the seed is read at `b*u-c`.
+/-- In the displaced terms in the proof of Lemma 12.1 the seed is read at `b*u-c`.
 If `p` divides the conductor and `b`, the affine argument seen modulo the
 conductor depends only on `u` modulo `f/p`. The value function may include
 the extension by zero outside the units. -/

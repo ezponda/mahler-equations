@@ -5,7 +5,7 @@ import ArticleOne.I4DescensoPrintedRotClasses
 /-!
 # Theorem `thin` of Article I: the adapted basis
 
-Article I, `paper/thin.tex`, Section `thinplan`, "The adapted basis": the span `W` of the
+Article I, `papers/I/thin.tex`, Section `thinplan`, "The adapted basis": the span `W` of the
 classes of a class basis `f_1, …, f_t` has a basis consisting of a basis of `W ∩ I_p`
 (functions `𝐲`) completed by functions `𝐟`; the new functions are `K`-combinations of the
 given ones, so their symbols are combinations of the given symbols.

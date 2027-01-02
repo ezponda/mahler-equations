@@ -1,9 +1,9 @@
 import AppendixA.HilbertUpper.Rank
 
 /-!
-# Run 173 · linear Noether normalization with degree control
+# Linear Noether normalization with degree control
 
-For mult.tex 243–262 (II-R10-rc2), "choose `d` general linear coordinates": over an infinite
+For mult.tex 328–354, "choose `d` general linear coordinates": over an infinite
 field `k`, for generators `y` of a `k`-algebra `B` there are algebraically independent linear
 combinations `z` of the `y` and finitely many `g ∈ B` with
 

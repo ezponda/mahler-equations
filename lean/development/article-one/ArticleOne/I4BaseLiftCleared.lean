@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseMain
 
 noncomputable section
@@ -140,7 +141,7 @@ open scoped Polynomial
 
 /-- The denominator of the polynomial lift is chosen once for the list,
 before the relation and the specialization point. -/
-theorem uniformClearedLiftingAtOpeningOrMark {I : Type} [Fintype I] (opening : OpeningTheorem)
+theorem uniformClearedLiftingAtOpeningOrMark [ExternalInput.Evertse] {I : Type} [Fintype I] (opening : OpeningTheorem)
     (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i)) :
     ∃ (r : I → Disc.Regular embed) (D : Disc.denominators embed) (n : I → K[X]),
       (∀ i, algebraMap K[X] (Disc.Regular embed) (D : K[X]) * r i =

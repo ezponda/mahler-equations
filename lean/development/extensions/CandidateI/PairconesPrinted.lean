@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.FacePrinted
 import ArticleOne.Run102
 
@@ -110,7 +111,7 @@ relation ideal is generated as in (ideal) (`Specializes f α`; class rank as in
 `CandidateI.FacePrinted.classRank_symbols`). The hypothesis `cnd` (seeds with conductors supported
 on `S`) is the printed convention of Section 2, required by the interface `Family`. The sentence
 on (shifts) is `CandidateI.ShiftsPrinted.shifts_printed`. -/
-theorem paircones_printed (hs : PrimeSet S) {α : K} (hx : InDisc α)
+theorem paircones_printed [ExternalInput.Evertse] (hs : PrimeSet S) {α : K} (hx : InDisc α)
     {L : Labels} (B : I → L → RowRing S) (reg : ∀ i j, RegularOperator S (B i j))
     (sym : ∀ i, f i = I4Base.Operators.action hs (B i))
     (cnd : ∀ l : L, ∀ h : Label, l.val = some h → h.level.primeFactors ⊆ S)
@@ -134,7 +135,7 @@ large (`Effective.StrictLocalBound`, the conclusion of `Effective.strictLocalAtP
 values: every series converges absolutely at `φ α` with sum `values51 φ α f i`
 (`I4Contacto.Absolute`, as `CandidateI.Places.atPlaceValues`). The hypothesis `cnd` (seeds with
 conductors supported on `S`) is the printed convention of Section 2. -/
-theorem strictLocal_printed {E : Type} [Field E] [NumberField E] (hs : PrimeSet S)
+theorem strictLocal_printed [ExternalInput.Evertse] {E : Type} [Field E] [NumberField E] (hs : PrimeSet S)
     {L : Labels} (B : I → L → RowRing S) (reg : ∀ i j, RegularOperator S (B i j))
     (sym : ∀ i, f i = I4Base.Operators.action hs (B i))
     (cnd : ∀ l : L, ∀ h : Label, l.val = some h → h.level.primeFactors ⊆ S)

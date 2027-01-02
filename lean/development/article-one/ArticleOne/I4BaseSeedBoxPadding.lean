@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseSeedBoxJets
 
 noncomputable section
@@ -74,7 +75,7 @@ theorem equationOfWidened (hs : PrimeSet S) (hu : PrimeSet U) (sub : S ⊆ U)
 
 /-- Two active primes suffice even when the equation is presented in a
 larger alphabet that accommodates the conductor. -/
-theorem ordinaryAtPairFromWidened (hs : PrimeSet S) (hu : PrimeSet U) (sub : S ⊆ U)
+theorem ordinaryAtPairFromWidened [ExternalInput.Evertse] (hs : PrimeSet S) (hu : PrimeSet U) (sub : S ⊆ U)
     (sn : S.Nonempty) (two : S.card ≤ 2) (hz : PowerSeries.constantCoeff f = 0)
     (eq : applyOp U (den U (extendedWeight S U 0)) f = basisSeed h)
     (N : S → ℕ) (m : ℕ) {x : K} (ha : InDisc x) :

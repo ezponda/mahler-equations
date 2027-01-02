@@ -5,7 +5,7 @@ import CandidateI.Thin.CompLin
 /-!
 # Lemma `thincomp`(iii), second inequality, abstract form
 
-Article I-R9, proof of Lemma `thincomp`(iii) (`paper/thin.tex`). For `X ⊂ X₀'` (the level-`0`
+Article I, proof of Lemma `thincomp`(iii) (`papers/I/thin.tex`). For `X ⊂ X₀'` (the level-`0`
 copy of `X_0` in `𝒲`), `dim 𝒪^k X ≥ dim X · |Λ|`, where `Λ` indexes series `D_λ` that are
 combinations of products of `k` series `F_o` (printed: `D_λ = ∏_{i ≥ 2}(F_i − F_1)^{λ_i}`,
 `Σ|λ_i| ≤ d`, expanded by `diff_prod_mem`), under the order bound for the monomials

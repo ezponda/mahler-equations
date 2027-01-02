@@ -3,7 +3,7 @@ import CandidateI.Sections.InfiniteTrace
 /-!
 # Article I, Section 1: the inequality in Conjecture C and its two consequences
 
-Printed text (`opening.tex`, lines 57 to 70), after Conjecture C: "The inequality `≤` always holds. Indeed, a linear
+Printed text (`opening.tex`), after Conjecture C: "The inequality `≤` always holds. Indeed, a linear
 dependence of classes gives an identity `∑ c_i f_i = r(z)` for a rational function `r` regular at `α`. It remains to
 show that the values of a basis of classes are algebraically independent. This also determines the entire ideal of
 relations, by Lemma 2.4."
@@ -213,7 +213,7 @@ theorem dependence_identity_complex (hf : ∀ i, ∃ S, SolutionOn S (f i)) (lt 
   rw [val, mul_div_cancel_right₀ _ Da]
   exact sum
 
-/-- **The inequality `≤` of Conjecture C** (`opening.tex`, line 66): for `f_1, …, f_t ∈ 𝓕` and `α ∈ K`, `|α| < 1`,
+/-- **The inequality `≤` of Conjecture C** (`opening.tex`): for `f_1, …, f_t ∈ 𝓕` and `α ∈ K`, `|α| < 1`,
 `trdeg_K K(f_1(α), …, f_t(α)) ≤ dim_K span {[f_1], …, [f_t]}`. The two numbers are those of
 `CandidateI.Sections.RankEquality`.
 Uses: none. Difference: none (`α = 0` is allowed; classes are taken in `K[[z]]` modulo rational functions, which gives

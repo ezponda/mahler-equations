@@ -14,7 +14,7 @@ the evaluation field, and its sum is the number used in the conclusion
 analytic hypothesis is added.
 
 It then proves the value part of Corollary `scalar` in the new case
-`dim_ℚ L(P) ≤ 2` of Article I-R9, at every contracting place of every nonzero
+`dim_ℚ L(P) ≤ 2` of Article I, at every contracting place of every nonzero
 algebraic `α` (`scalarAtPlace`) and in the given complex embedding
 (`scalarComplex`): `F(α) ∈ K ⇔ F ∈ K(z) ⇔ P ∣ A_Θ` for all `Θ`, and
 transcendence of `F(α)` when divisibility fails. The route is the one of the
@@ -39,7 +39,7 @@ theorem absolute {F : Type} [NormedField F] [CompleteSpace F] (hs : PrimeSet S)
     Absolute φ (φ α) (f i) (values51 φ α f i) :=
   ⟨hasValues51 hs sol φ lt i, I4Descenso.Specialization.converges φ (sol i) (φ α) lt⟩
 
-/-- **Theorem A(1) of I-R9 at a contracting place, with the values.** The
+/-- **Theorem A(1) of Article I at a contracting place, with the values.** The
 hypotheses of `CandidateI.A1.atPlace`. The conclusion adds that every series
 converges absolutely at `φ α`, with sum `values51 φ α f i`, the numbers of the
 rank and ideal statement. -/
@@ -55,7 +55,7 @@ theorem atPlaceValues {E : Type} [Field E] [NumberField E] (hs : PrimeSet S)
   ⟨absolute hs (fun i => ⟨hs, hz i, P i, hP i, hr i⟩) φ lt,
     A1.atPlace hs P hP hz hr hd v φ nz lt⟩
 
-/-- **Theorem A(1) of I-R9 as printed, at a contracting place, with the
+/-- **Theorem A(1) of Article I as printed, at a contracting place, with the
 values**: one alphabet `Sᵢ` per function (the hypotheses of
 `CandidateI.A1.atPlaceVarying`); absolute convergence at `φ α` with sum
 `values51 φ α f i`, rank and ideal of these values, functional degree. -/
@@ -87,7 +87,7 @@ theorem diffSpace_unit (P : MvPolynomial S K) :
     Width.diffSpace (fun _ : Unit => P) = Width.diffSpan P := by
   simp [Width.diffSpace]
 
-/-- **Corollary `scalar` of I-R9, values, in the case `dim_ℚ L(P) ≤ 2`, at every
+/-- **Corollary `scalar` of Article I, values, in the case `dim_ℚ L(P) ≤ 2`, at every
 contracting place.** Let `P ≠ 0`, let `g(0) = 0` satisfy `P(V) g = R` with
 `R = Σ_Θ A_Θ(V) Θ` (`expression S L A`), and suppose that the exponent
 differences of `P` span at most two dimensions. Then at every place `v` of a
@@ -133,7 +133,7 @@ theorem scalarAtPlace {E : Type} [Field E] [NumberField E] {L : Labels} {g : Ser
     obtain ⟨k, hk⟩ := I4Descenso.Specialization.regularAt φ hg (abs ()).1 (abs ()).2
     exact ⟨k, I4Descenso.Specialization.regularSum φ hk (abs ()).1 (abs ()).2⟩
 
-/-- **Corollary `scalar` of I-R9, values, in the case `dim_ℚ L(P) ≤ 2`, in the
+/-- **Corollary `scalar` of Article I, values, in the case `dim_ℚ L(P) ≤ 2`, in the
 given complex embedding** (every `α` with `0 < |α| < 1`), in the form of the
 stable `I4Base.Run102.scalarValueTwoPrimes`, from the new Theorem A(1)
 `CandidateI.A1.complex`. -/

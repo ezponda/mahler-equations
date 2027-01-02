@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoScalarDescent
 import ArticleOne.I4DescensoScalarLocalNorm
 
@@ -105,7 +106,7 @@ theorem localLowerOfAlgebraic (A : Data S I) (α : K) (ne : α ≠ 0)
   linarith
 
 /-- Scalar descent for the supported integral-basis types of Data. -/
-theorem scalarcells {p : ℕ} (hs : PrimeSet S) (many : 2 ≤ S.card)
+theorem scalarcells [ExternalInput.Evertse] {p : ℕ} (hs : PrimeSet S) (many : 2 ≤ S.card)
     (A : Data S I) (growth : A.WeightBound p) (distinct : Function.Injective A.kind)
     (someInfinite : ∃ i, (supportedWeights A i).Infinite)
     (ne : α ≠ 0) (ex : ∃ v : Place K, mag v α < 1) :
@@ -113,7 +114,7 @@ theorem scalarcells {p : ℕ} (hs : PrimeSet S) (many : 2 ≤ S.card)
   scalarDescentOfLower hs many A growth distinct someInfinite ne ex
     (fun alg D => localLowerOfAlgebraic (trimmed A) α ne ex alg D)
 
-theorem scalarcells_markOne {p : ℕ} (hs : PrimeSet S) (many : 2 ≤ S.card)
+theorem scalarcells_markOne [ExternalInput.Evertse] {p : ℕ} (hs : PrimeSet S) (many : 2 ≤ S.card)
     (A : Data S I) (growth : A.WeightBound p) (distinct : Function.Injective A.kind)
     (someInfinite : ∃ i, (supportedWeights A i).Infinite)
     (ι : K →+* ℂ) (mark : Mark.Condition ι α 1) (gen : ℚ⟮α⟯ = ⊤) :

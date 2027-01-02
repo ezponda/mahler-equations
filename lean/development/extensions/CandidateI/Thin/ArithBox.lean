@@ -1,7 +1,7 @@
 import CandidateI.Thin.ArithCount2
 
 /-!
-# The box count of the first condition of Lemma `shortmultiple` (Article I-R9)
+# The box count of the first condition of Lemma `shortmultiple` (Article I)
 
 Printed (construction step of the proof of Lemma `transfer`, used in Lemma `thintransfer`):
 the values `Ψ(P) - R_0 V` are polynomials of total degree `≤ 2d` in `t` variables with

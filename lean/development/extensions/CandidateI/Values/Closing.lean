@@ -1,6 +1,6 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.Values.Contracting
 import CandidateI.Values.DensityConstant
-import trust.CutLib
 
 /-!
 # Article I: the density of the strict covers, and the two contracting places of `2/3`
@@ -28,8 +28,8 @@ noncomputable section
 
 /-- **Section 6, "a positive constant independent of `d, J`"**, for the construction of Theorem 6.3: under its hypotheses
 (shifts) holds at arbitrarily large scales with the density `(1 + 2·3^k)⁻¹`, `k` the number of regions, for all `d, J`.
-Uses: input (a), proved from the imported subspace theorem. Difference: none. -/
-theorem strict_cover_density {S : Alphabet} {L : Labels} {I : Type} [Fintype I] (hS : PrimeSet S)
+Uses: input (a). Difference: none. -/
+theorem strict_cover_density [ExternalInput.Evertse] {S : Alphabet} {L : Labels} {I : Type} [Fintype I] (hS : PrimeSet S)
     (B : I → L → RowRing S) (reg : ∀ i j, RegularOperator S (B i j))
     (cnd : ∀ l : L, ∀ h : ArticleI.Label, l.val = some h → h.level.primeFactors ⊆ S)
     {ι : Type} [Fintype ι] {b : ι → S → ℝ} (pb : ∀ i p, 0 ≤ b i p) (le : ∀ i, ∑ p, b i p ≤ 1)
@@ -111,11 +111,3 @@ theorem twoThirds_not_exchanged {v v' : Place ℚ} (hv : mag v (2 / 3) < 1) (hv'
 
 end
 end CandidateI.Values
-
-open Lean Meta Elab Command CandidateTrust.CutLib in
-run_meta do
-  let size ← checkUnion #[``CandidateI.Values.twoThirds_not_exchanged]
-    [`w546447.w765667, `Check103.rational, `Check103.published, `I4Descenso.arithmetic,
-      `Matveev.matveev_real, `Matveev.matveev, `Port103.provider, `Port103.realQ]
-    [`P, `Q, `Statements.EffectiveSubspaceProved, `Matveev]
-  logInfo m!"The places of 2/3: closure free of the provider and of Matveev (union {size})"

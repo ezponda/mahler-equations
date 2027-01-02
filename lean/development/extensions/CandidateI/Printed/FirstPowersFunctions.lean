@@ -4,7 +4,7 @@ import CandidateI.GridFunctions
 /-!
 # Corollary 16.2 (`firstpowers`) for functions
 
-Article I, Section 16 (`grids.tex`, lines 78 to 80): the assertions of Corollary 16.2 on transcendence
+Article I, Section 16 (`grids.tex`): the assertions of Corollary 16.2 on transcendence
 degree, basis and ideal hold for the functions `F_B(z^n)`, `1 ≤ n ≤ N`, over `ℂ(z)`. Here `ℂ` may be any
 extension `k` of `K = ℚ̄`; the series are read in `k((z))`, and `R_Δ(z^m)`, `R_Δ = Δ(V) F_B`, is a rational
 function. No external input.

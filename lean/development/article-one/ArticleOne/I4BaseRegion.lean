@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseConvex
 import ArticleOne.I4BaseDispersa
 noncomputable section
@@ -56,7 +57,7 @@ theorem regionRank (hs : PrimeSet S) (sat : Saturated C) (u : constantCoeff D = 
   unfold classRank
   omega
 
-theorem regionValues (arith : I4Dispersa.PureTarget) (hs : PrimeSet S) (sat : Saturated C)
+theorem regionValues [ExternalInput.Evertse] (arith : I4Dispersa.PureTarget) (hs : PrimeSet S) (sat : Saturated C)
     (u : constantCoeff D = 1) (z : PowerSeries.constantCoeff f = 0)
     (e : applyOp S D f = PowerSeries.X) (x : K) (hx : InDisc x) :
     Conclusion (translates C f) x ∧ classRank (translates C f) = C.card - (Erode C D).card := by

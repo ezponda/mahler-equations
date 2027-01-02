@@ -4,7 +4,7 @@ import Exact.Translate
 /-!
 # The order bound of Lemma `thincomp`(iii) from Theorem `fixedorder`
 
-Article I-R9, proof of Lemma `thincomp`(iii) (`paper/thin.tex`): a nontrivial combination `Φ`
+Article I, proof of Lemma `thincomp`(iii) (`papers/I/thin.tex`): a nontrivial combination `Φ`
 of the series `z^j ∏_{i ∈ u} g°_i` (tails `g° = g − τ` of a tuple `g`) is `P(z, g°)` for a
 nonzero polynomial `P` of `z`-degree `≤ H` and degree `≤ d'` in the other variables. Clearing the
 common denominator `D` of the prefixes `τ = N/D` gives `Q` with `Q(z, g) = D^{d'} Φ`, `Q ≠ 0`,

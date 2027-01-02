@@ -4,7 +4,7 @@ import CandidateI.Thin.ArithLiouville
 import CandidateI.Thin.ArithTrunc
 
 /-!
-# Lemma `thintransfer` (Article I-R9), arithmetic half at a complex embedding
+# Lemma `thintransfer` (Article I), arithmetic half at a complex embedding
 
 Assembles Lemma `gaplemma`(1) (`gaplemma_one`), the product formula for algebraic integers
 (`liouville_embedding`) and the final comparison (`thintransfer_arith`) at the fixed complex

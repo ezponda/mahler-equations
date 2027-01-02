@@ -3,7 +3,7 @@ import CandidateI.Thin.ConsBase
 /-!
 # Corollary `steps` (Corollary 9.5, "Several bases"): the trace computation
 
-Article I, `paper/thin.tex`, Corollary `steps` and its proof. Let `b_1, …, b_m ≥ 2` and `p` a
+Article I, `papers/I/thin.tex`, Corollary `steps` and its proof. Let `b_1, …, b_m ≥ 2` and `p` a
 prime such that the `b_i` not divisible by `p` are powers of one integer `c`. If every supported
 dilation of a list has the form `f ∏ b_i^{k_i}` with `f` in a finite set of positive integers
 (in the printed corollary, `f = n`, the index of the dilate `(θ^j F_l)(z^n)`), then the trace at

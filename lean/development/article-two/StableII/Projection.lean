@@ -1,7 +1,7 @@
 import AppendixA.Cut.Core
 
 /-!
-# Lemma A.3 of Article II-R10 (`mult:projection`): finite projection of a graph
+# Lemma A.3 of Article II (`mult:projection`): finite projection of a graph
 
 Printed statement. Let `X ⊆ 𝔸ⁿ_C` be irreducible of dimension `d` and degree `H`
 over an algebraically closed field `C`, and let `D = X ∩ {Q = 0}` be nonempty and

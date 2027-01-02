@@ -1,6 +1,6 @@
 # Glossary: the objects of the articles in Lean
 
-Taken from the headers of `MahlerEquations/ArticleI/Main.lean` and `MahlerEquations/ArticleII/Main.lean`. Paths are relative to `development/`; the number after a file is the line of the definition.
+Taken from the headers of `MahlerEquations/ArticleI/Main.lean` and `MahlerEquations/ArticleII/Main.lean`.
 
 ## Article I: how to read the statements
 
@@ -12,6 +12,7 @@ Taken from the headers of `MahlerEquations/ArticleI/Main.lean` and `MahlerEquati
 * `let _ := φ.toAlgebra` makes the target of `φ` a `K`-algebra through `φ`; after it, the two items
   above are read in that target.
 * `Submodule.span K (Set.range v)` is the span of `v_1, …, v_t`, `Module.finrank` its dimension.
+* `∀ᶠ T in Filter.atTop, P T`: `P T` holds for every sufficiently large `T`.
 * `s.factorization p` is `ν_p(s)`. `Real.posLog` is `log⁺`. `(n : Cardinal)` is the number `n`.
 * `(∑ i, C (c i) * X i) - C k` is the affine form `∑ c_i Y_i - k`.
 * `Transcendental K x`, `AlgebraicIndependent K x`: `x` is transcendental over `K`; the family `x`
@@ -61,13 +62,14 @@ Places and values.
 * `Place E`: an infinite or finite place of the number field `E`
   (`article-one/ArticleOne/I4DescensoChart.lean` 8).
 * `evaluationField v`: `ℂ`, or the completion of the algebraic closure of `E_v`. At a finite place
-  the absolute value is Mathlib's, a fixed positive power of the one of the paper; `|α|_v < 1` and
-  the bounds below, whose constants depend on `v`, have the same meaning for both
-  (`article-one/ArticleOne/I4DescensoAllPlaces.lean` 11).
+  the absolute value is Mathlib's, the one of the paper to a fixed power, at least 1. So `|α|_v < 1`
+  means the same for both, and a lower bound below implies the one of the paper with the same
+  constants (`finite_place_normalization`)
+  (`article-one/ArticleOne/I4DescensoAllPlaces.lean` 12).
 * `Absolute φ (φ α) f y`: `∑ φ([z^n] f) φ(α)^n` converges absolutely and its sum is `y`; that is,
   `y = f(α)` in the embedding `φ` (`article-one/ArticleOne/I4ContactoEval.lean` 9).
 * `PlaceRealization F`: for each place `v` of `F` an isometric embedding `inclusion v` of the
-  completion `F_v` in `evaluationField v` (`article-one/ArticleOne/I4DescensoAllPlaces.lean` 50).
+  completion `F_v` in `evaluationField v` (`article-one/ArticleOne/I4DescensoAllPlaces.lean` 51).
 * `completionEmbedding v`: `F → F_v`; at an infinite place the target is `ℂ`
   (`article-one/ArticleOne/I4DescensoCompletion.lean` 16).
 * `haff R`: `h_aff(R)`, the absolute logarithmic height of the coefficients of `R` and `1`
@@ -101,9 +103,33 @@ Symbols (Section 2).
   (`extensions/CandidateI/Thin/FinalStatement.lean` 53).
 * `sumsAtMost N d`: the sums of at most `d` elements of `N`, with repetitions
   (`article-one/ArticleOne/I4ContactoDense.lean` 11).
-* `Functional.formalMap`: `K[[z]] → E((z))` (`article-one/ArticleOne/I4BaseCoeffExtension.lean` 206).
-* `CoeffExtension.rationalLaurent`: `E(z) → E((z))` (`article-one/ArticleOne/I4BaseCoeffExtension.lean` 139).
-* `Functional.constMap`: `K → E(z)`, the constants (`article-one/ArticleOne/I4BaseCoeffExtension.lean` 195).
+* `Functional.formalMap`: `K[[z]] → E((z))` (`article-one/ArticleOne/I4BaseCoeffExtension.lean` 200).
+* `CoeffExtension.rationalLaurent`: `E(z) → E((z))` (`article-one/ArticleOne/I4BaseCoeffExtension.lean` 137).
+* `Functional.constMap`: `K → E(z)`, the constants (`article-one/ArticleOne/I4BaseCoeffExtension.lean` 189).
+
+Band condition (Section 10), `extensions/CandidateI/AnyBasis/Descent.lean`.
+* `AnyBasis.Bases`: an integral basis of the functions on the units modulo each conductor, as in the article (61). One exists for every
+  conductor: `nonempty_integralBasis` (54).
+* `AnyBasis.Data bases S I`: for each `i` a type and rational weights `c_i(s)`; the primes of the conductors are in `S` (82).
+* `Data.series A i`: `F_i(z) = ∑_{s ∈ M_S} c_i(s) Θ_i(z^s)` (90).
+* `Data.Bounded A p`: for `s ≤ X` the weights and a common denominator are at most `(X + 2)^p` (98).
+* `Data.Spans A T U`: for each type, the rows `(c_i(s))_i` with `s ∈ M_S`, `T ≤ log s ≤ U`, span the whole space (104).
+
+Infinite sets of primes (Corollary 1.3), `extensions/CandidateI/InfinitePrimes/`.
+* `Large P`: `P` is a set of primes, `∑_{p ∈ P} 1/p = ∞`, and its upper density relative to the primes is one
+  (`extensions/CandidateI/InfinitePrimes/Reserve.lean` 15).
+* `Index P`: the nonempty sets `S` of primes, finite or infinite, with `S \ P` finite
+  (`extensions/CandidateI/InfinitePrimes/Selection.lean` 21).
+* `count b S n`: the coefficient of `z^n` in `G_S` (`b = false`) or in `T_S` (`b = true`)
+  (`extensions/CandidateI/InfinitePrimes/Counts.lean` 14).
+* `value z b S`: the sum of `count b S n · z^n`, that is, `G_S(z)` or `T_S(z)`
+  (`extensions/CandidateI/InfinitePrimes/Counts.lean` 127).
+* `Separate P φ z b`, `Joint P φ z`: the values of one family, or of the two together, are algebraically independent over `K`
+  (`extensions/CandidateI/InfinitePrimes/Places.lean` 55).
+* `Smooth S d`: `d ∈ M_S`, that is, `d ≥ 1` and all its prime divisors are in `S`
+  (`extensions/CandidateI/InfinitePrimes/Lambert.lean` 10).
+* `PisotSalem α e`: the condition (PS) of the article at `α` for the exponent `e`
+  (`extensions/CandidateI/Printed/Mark.lean` 28).
 
 Valuation weights (Section 1).
 * `I6B.Bases S`: the elements of `S` are pairwise coprime integers `≥ 2` (`article-one/ArticleOne/BWeights.lean`
@@ -141,7 +167,7 @@ The equations (Section 1.1).
 * `solves t c (v,w) g F` (`article-two/Core/Frozen.lean` 68): `F` is the solution of (1.2), as a series in `z` and in the
   increments `u`, `η` of `v`, `w`. Spelled out in `solves_iff`.
 * `constP K p`, `subst d F` (`article-two/Core/Frozen.lean` 55, 66): the polynomial `p(z)` as such a series; `F(z^d)`.
-* `hassePair r s F` (`article-two/Core/Euler.lean` 66): the coefficient `F^{[r,s]} = [u^r η^s] F`, a series in `z`.
+* `hassePair r s F` (`article-two/Core/Euler.lean` 63): the coefficient `F^{[r,s]} = [u^r η^s] F`, a series in `z`.
 * `theta` (`article-two/Core/Euler.lean` 11): `θ = z d/dz`; `theta^[j]` is its `j`-th iterate.
 
 The hypotheses (Sections 1.2 and 1.3).
@@ -175,3 +201,35 @@ The constant equations (Section 5.3).
   `constant_weight_equation`, with `toSeries`, `dilate` (`extensions/CandidateII/Mixed/Dirichlet.lean` 255, 269).
 * `ev f β` (`extensions/CandidateII/Mixed/Dirichlet.lean` 306): the sum `∑' k, f_k β^k`.
 * `Qbar` (`extensions/CandidateII/Bridge/Corollaries.lean` 230): the field `K = ℚ̄ ⊂ ℂ` of the article.
+
+## Names inside `development/`
+
+The names come from the history of the work and say nothing about the state of a file: everything in this project is compiled and audited alike. The public names of `MahlerEquations/` are the stable ones.
+
+| Name | Meaning |
+|---|---|
+| `CandidateI.*`, `CandidateII.*` | the theorems written last, closest to the printed statements. `Candidate` is the name of the layer |
+| `StableI.*`, `StableII.*` | a few theorems that assemble an earlier version |
+| `ArticleI.*`, `ArticleIFrozen`, files of `development/article-one-base` | the oldest layer of Article I |
+| `I4Base`, `I4Contacto`, `I4Descenso`, `I4Dispersa`, `I6B`, `Port103`, … (Article I); `II106`, `II241`, `A192`, … (Article II) | namespaces named after the step of the work that produced them; `A…` is Appendix A |
+
+| Section of Article I | Where most of its theorems are |
+|---|---|
+| 1, 2 | `CandidateI.Direct`, `CandidateI.Opening`, `CandidateI.A1`, `CandidateI.Lifts`, `I4Base`, `I6bA2` |
+| 3 to 5 | `ArticleI.*`, `I4Contacto`, `CandidateI.Printed` |
+| 6 to 8 | `CandidateI.Printed`, `StableI.Face`, `CandidateI.Width`, `CandidateI.TwoForms`, `CandidateI.Forms` |
+| 9 | `CandidateI.Direct`, `CandidateI.Thin`, `CandidateI.Trace`, `CandidateI.Scales`, `CandidateI.Timing` |
+| 10 to 13 | `CandidateI.Direct`, `CandidateI.AnyBasis`, `I4Descenso` |
+| 14 | `I4Dispersa`, `Port103`, `CandidateI.Sections` |
+| 15 | `I6B`, `CandidateI.ValuePlace` |
+| 16, 17 | `CandidateI.GridConvex`, `CandidateI.Orbits`, `CandidateI.Weights`, `CandidateI.Values`, `CandidateI.Sections` |
+
+| Section of Article II | Where most of its theorems are |
+|---|---|
+| 1 | `II106`, `CandidateII.Bridge`, `CandidateII.Opening`, `CandidateII.Zeros` |
+| 2 | `II174`, `II175`, `CandidateII.Local` |
+| 3 | `II118` to `II169`, `CandidateII.Local` |
+| 4 | `II105` to `II108`, `II180`, `II193`, `II204` |
+| 5 | `CandidateII.Mixed`, `CandidateII.Joint`, `II258`, `II261` |
+| 6 | `CandidateII.Zeros`, `II222`, `II226`, `II230` |
+| Appendix A | `A160` to `A192`, `StableII` |

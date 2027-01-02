@@ -1,7 +1,7 @@
 import PowerBasis
 
 /-!
-# The first `N` powers: transcendence basis and ideal (Article I-R9, Corollary `firstpowers`)
+# The first `N` powers: transcendence basis and ideal (Article I, Corollary `firstpowers`)
 
 The beta module `BetaI.PowerBasis.atPlace` gives the transcendence degree
 `N - ⌊N/D⌋` of the values `F_B(α^n)`, `1 ≤ n ≤ N`, at every contracting place,

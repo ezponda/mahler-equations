@@ -3,7 +3,7 @@ import CandidateI.Thin.CompFinal2
 /-!
 # The adapted basis as combinations of the list; `thinrank_list`
 
-Article I-R9, Section `thinplan`, paragraph "The adapted basis" (`paper/thin.tex`): the functions
+Article I, Section `thinplan`, paragraph "The adapted basis" (`papers/I/thin.tex`): the functions
 `𝐲`, `𝐟` lie in the `K`-span of the list. Dilation expansions pass to `K`-linear combinations with
 the same support set (`DilExp.comb`), the tail of a combination is the combination of the tails
 (`tailB_comb`), and an expansion over `T` is one over its own support `supp E ⊆ T`

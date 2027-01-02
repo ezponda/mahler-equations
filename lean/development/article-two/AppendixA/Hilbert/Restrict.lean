@@ -1,7 +1,7 @@
 import AppendixA.Order.Cut
 
 /-!
-# Run 160 · Hilbert functions of intersections
+# Hilbert functions of intersections
 
 Affine route to additivity of the degree, without homogenization:
 

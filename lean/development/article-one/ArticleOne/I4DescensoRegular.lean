@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoTrace
 namespace I4Descenso
 open ArticleI ArticleI.Manuscript Finset Filter Real Mesh PowerSeries MvPolynomial
@@ -5,7 +6,7 @@ open scoped Classical
 noncomputable section
 variable {S : Alphabet} {I : Type} [Fintype I] [Nonempty I] {D : ℕ} {ρ δ m η : ℝ}
 
-theorem regularWindow (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem regularWindow [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (L : Columns S I) (N K₀ F : ℕ) [NeZero N] :
     ∃ (J : ℕ) (cat : Catalogue S (L.poles D) (boxes S J)),
       ∀ᶠ Q : ℕ in atTop, Q.primeFactors ⊆ S →

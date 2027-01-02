@@ -2,7 +2,7 @@ import CandidateI.Directions
 import ArticleOne.Run102Lift
 
 /-!
-# Corollaries `liftdegree` and `homlift` of Article I-R9 under the new Theorem A(1)
+# Corollaries `liftdegree` and `homlift` of Article I under the new Theorem A(1)
 
 The stable proofs (`Port103.lift`, `Port103.homogeneous`) supply Theorem A
 through `I4Base.OpeningTheorem` and the marked points; their closures reach
@@ -75,7 +75,7 @@ theorem specializes {f : I → Series} (h : TwoDirections f) {α : K} (hx : InDi
   obtain ⟨S, hs, P, hP, hz, hr, hd⟩ := h
   exact (A1.complex hs P hP hz hr hd hx).1
 
-/-- **Corollary `liftdegree` of I-R9 in case A(1).** One presentation of the
+/-- **Corollary `liftdegree` of Article I in case A(1).** One presentation of the
 family, chosen before the point, lifts every relation at every `α` with
 `0 < |α| < 1` when the family satisfies the hypothesis of Theorem A(1). -/
 theorem liftdegree (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i)) :
@@ -214,7 +214,7 @@ theorem homogeneousOfLifts (f : I → Series) {J : Type} [Fintype J]
     rw [map_mul, eval₂_comp_left, kcoeffs, kvars, eval₂_scale hom, ← pval, lifted,
       mul_zero, mul_zero]
 
-/-- **Corollary `homlift` of I-R9 in case A(1).** Let `f₀ = 1` and let the
+/-- **Corollary `homlift` of Article I in case A(1).** Let `f₀ = 1` and let the
 family `f₁, …, f_t` satisfy the hypothesis of Theorem A(1), and `0 < |α| < 1`.
 Every nonzero homogeneous `P` of degree `d` with `P(1, f(α)) = 0` has a lift
 `Q ∈ K[z][X₀, …, X_t]`, homogeneous of degree `d`, with `Q(z, 1, f(z)) = 0` and

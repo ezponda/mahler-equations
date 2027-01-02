@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoEv
 namespace I4Descenso
 open ArticleI ArticleI.Manuscript Finset Filter
@@ -8,7 +9,7 @@ noncomputable section
 def quota (B D : ℕ) (j : Fin 3) : ℕ := if j = 0 then B else if j = 1 then D else 2
 def exponent (ρ : ℝ) (j : Fin 3) : ℝ := if j = 0 then 0 else if j = 1 then 2*ρ else ρ
 
-theorem boxExpansion (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
+theorem boxExpansion [ExternalInput.Evertse] (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
     (ρ C : ℝ) (hp : 0 < ρ) (hc : 1 ≤ C) (tiny : (2*(D:ℝ)+5)*ρ < 1/2) :
     ∀ᶠ Q : ℝ in atTop, ∀ {x w n i : ℕ} (s p : Finset (Fin N)) (y : Fin N → ℤ)
       (d : Fin N) (cut : ℤ) (m r : Fin N → ℕ) (g : Fin N → Fin 3),

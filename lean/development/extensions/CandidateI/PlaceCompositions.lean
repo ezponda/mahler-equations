@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.SparsePlaceRank
 import CandidateI.PowersCases
 import ArticleOne.I4BaseSeedBoxJets
@@ -24,7 +25,7 @@ specialization theorem: Theorem A(3) at places for `ι`, Theorem A(1) at places
 A place is a place `v` of a number field `E` with an embedding `φ` of `ℚ̄` into its evaluation field;
 contracting means `0 < ‖φ α‖ < 1`. External input: none for `rectangle_small`, (a) of the paper for
 `scalar_marked`, and for the others (b), through
-`Port103.realQ : I4ExternalInputs.MatveevRealQ`, as in `CandidateI.SparsePlaceRank`. The theorems
+`Port103.realQ : I4Base.AllPrimeLogs`, as in `CandidateI.SparsePlaceRank`. The theorems
 `...OfRealQ` take that statement as an argument; the closed theorems apply them to `Port103.realQ`.
 -/
 
@@ -44,7 +45,7 @@ variable {E : Type} [Field E] [NumberField E] {S : Alphabet} {Λ : Labels} {α :
 
 /-- The dilates of `F_B` specialize at every contracting place, if only the `ι`-entry of `B` is
 nonzero. -/
-theorem spec_iota (mat : I4ExternalInputs.MatveevRealQ)
+theorem spec_iota (mat : I4Base.AllPrimeLogs)
     (hs : PrimeSet S) (B : Λ → RowRing S) (P : PowerBasis.Pol S) (hP : P ≠ 0)
     (clear : ∀ j, ∃ b : PowerBasis.Pol S, (P : RowRing S) * B j = b)
     (iota : ∀ j : Λ, j.val ≠ none → B j = 0) (v : I4Descenso.Place E)
@@ -74,7 +75,7 @@ theorem spec_iota (mat : I4ExternalInputs.MatveevRealQ)
 
 /-- **Corollary `firstpowers`, only the `ι`-entry of `B` nonzero, at every contracting place**, from
 (b). See `firstpowers_iota`. -/
-theorem firstpowers_iotaOfRealQ (mat : I4ExternalInputs.MatveevRealQ)
+theorem firstpowers_iotaOfRealQ (mat : I4Base.AllPrimeLogs)
     (hs : PrimeSet S) (B : Λ → RowRing S) (den num : Λ → PowerBasis.Pol S)
     (eq : ∀ j, (den j : RowRing S) * B j = num j) (red : ∀ j, IsRelPrime (den j) (num j))
     (P : PowerBasis.Pol S) (lcm : ∀ C : PowerBasis.Pol S, (∀ j, den j ∣ C) ↔ P ∣ C)
@@ -113,7 +114,7 @@ denominators with `P(0) = 1`, `B j = 0` at every seed other than `ι`, `a` the e
 largest index `D = s(a)`, and let `S` contain the primes up to `N`. At every place with
 `0 < ‖φ α‖ < 1` the values `F_B(α ^ n)`, `1 ≤ n ≤ N`, have transcendence degree `N - ⌊N / D⌋` over `K`,
 those with `D ∤ n` form a transcendence basis, and the rows `m ≤ N / D` generate the ideal of relations. -/
-theorem firstpowers_iota
+theorem firstpowers_iota [ExternalInput.Logarithms]
     (hs : PrimeSet S) (B : Λ → RowRing S) (den num : Λ → PowerBasis.Pol S)
     (eq : ∀ j, (den j : RowRing S) * B j = num j) (red : ∀ j, IsRelPrime (den j) (num j))
     (P : PowerBasis.Pol S) (lcm : ∀ C : PowerBasis.Pol S, (∀ j, den j ∣ C) ↔ P ∣ C)
@@ -147,7 +148,7 @@ variable {E : Type} [Field E] [NumberField E] {S : Alphabet} {L : Labels} {g : S
 
 /-- **Corollary `scalar`, values, for a polynomial right-hand side, at every contracting place**, from
 (b). See `scalar_polynomial`. -/
-theorem scalar_polynomialOfRealQ (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem scalar_polynomialOfRealQ (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     {P : MvPolynomial S K} (hp : P ≠ 0) (A : L → MvPolynomial S K)
     (z : PowerSeries.constantCoeff g = 0) (eq : applyOp S P g = expression S L A)
     (R : Polynomial K) (poly : applyOp S P g = (R : Series)) (v : I4Descenso.Place E)
@@ -185,7 +186,7 @@ theorem scalar_polynomialOfRealQ (mat : I4ExternalInputs.MatveevRealQ) (hs : Pri
 `P ≠ 0`, `g(0) = 0` and `P(V) g = R = ∑_Θ A_Θ(V) Θ` with `R` a polynomial. At every place with
 `0 < ‖φ α‖ < 1` the series converges absolutely at `φ α` to `g(α)`; `g(α) ∈ K` iff `g ∈ K(z)` iff
 `P ∣ A_Θ` for every `Θ`; and if divisibility fails, `g(α)` is transcendental over `K`. -/
-theorem scalar_polynomial (hs : PrimeSet S)
+theorem scalar_polynomial [ExternalInput.Logarithms] (hs : PrimeSet S)
     {P : MvPolynomial S K} (hp : P ≠ 0) (A : L → MvPolynomial S K)
     (z : PowerSeries.constantCoeff g = 0) (eq : applyOp S P g = expression S L A)
     (R : Polynomial K) (poly : applyOp S P g = (R : Series)) (v : I4Descenso.Place E)
@@ -200,7 +201,7 @@ theorem scalar_polynomial (hs : PrimeSet S)
 embedding.** `P`, `A`, `g` as in `scalar_polynomial`, with any right-hand side; `printedMark α e`
 (`ArticleOne/I4BaseMain.lean`) is (PS) with the exponent `e`; it contains `0 < |α| < 1`.
 External input: (a) of the paper. -/
-theorem scalar_marked (hs : PrimeSet S) {P : MvPolynomial S K} (hp : P ≠ 0)
+theorem scalar_marked [ExternalInput.Evertse] (hs : PrimeSet S) {P : MvPolynomial S K} (hp : P ≠ 0)
     (A : L → MvPolynomial S K) (z : PowerSeries.constantCoeff g = 0)
     (eq : applyOp S P g = expression S L A) {e : ℕ} (mark : printedMark α e) :
     ((∃ k : K, germ g (embed α) = embed k) ↔ g ∈ rational) ∧
@@ -584,7 +585,7 @@ theorem equation_of_seed {h : Option Label} (zero : PowerSeries.constantCoeff f 
 
 /-- **Corollary `rectangle`, seed `ι`, Euler derivatives, at every contracting place**, from (b). See
 `rectangle_iota_euler`. -/
-theorem rectangle_iota_eulerOfRealQ (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem rectangle_iota_eulerOfRealQ (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     (sn : S.Nonempty) (zero : PowerSeries.constantCoeff f = 0)
     (eq : f - ∑ p : S, V p.val f = PowerSeries.X) (N : S → ℕ) (m : ℕ) (v : I4Descenso.Place E)
     (φ : K →+* I4Descenso.evaluationField v) (nz : α ≠ 0) (lt : ‖φ α‖ < 1) :
@@ -607,7 +608,7 @@ theorem rectangle_iota_eulerOfRealQ (mat : I4ExternalInputs.MatveevRealQ) (hs : 
 
 /-- **Corollary `rectangle`, seed `ι`, at every contracting place**, from (b). See
 `rectangle_iota`. -/
-theorem rectangle_iotaOfRealQ (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem rectangle_iotaOfRealQ (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     (sn : S.Nonempty) (zero : PowerSeries.constantCoeff f = 0)
     (eq : f - ∑ p : S, V p.val f = PowerSeries.X) (N : S → ℕ) (v : I4Descenso.Place E)
     (φ : K →+* I4Descenso.evaluationField v) (nz : α ≠ 0) (lt : ‖φ α‖ < 1) :
@@ -645,7 +646,7 @@ printed `T`) be a nonempty finite set of primes, `f(0) = 0` and `f - ∑_{p ∈ 
 with `0 < ‖φ α‖ < 1` their values with some `a_p = N_p - 1` (`Rim N`) are algebraically independent and
 generate the field of all the values, the transcendence degree is `(∏ N_p - ∏ (N_p - 1)) m`, and the
 equations at the other indices generate the ideal of relations. -/
-theorem rectangle_iota_euler (hs : PrimeSet S)
+theorem rectangle_iota_euler [ExternalInput.Logarithms] (hs : PrimeSet S)
     (sn : S.Nonempty) (zero : PowerSeries.constantCoeff f = 0)
     (eq : f - ∑ p : S, V p.val f = PowerSeries.X) (N : S → ℕ) (m : ℕ) (v : I4Descenso.Place E)
     (φ : K →+* I4Descenso.evaluationField v) (nz : α ≠ 0) (lt : ‖φ α‖ < 1) :
@@ -673,7 +674,7 @@ every place with `0 < ‖φ α‖ < 1`:
 * with the ordinary derivatives of the translates through order `l` the degree is multiplied by `l + 1`,
   and the entries over the same boundary still form a basis. The value of a derivative at the place is
   the sum of the formally derived series. -/
-theorem rectangle_iota (hs : PrimeSet S)
+theorem rectangle_iota [ExternalInput.Logarithms] (hs : PrimeSet S)
     (sn : S.Nonempty) (zero : PowerSeries.constantCoeff f = 0)
     (eq : f - ∑ p : S, V p.val f = PowerSeries.X) (N : S → ℕ) (v : I4Descenso.Place E)
     (φ : K →+* I4Descenso.evaluationField v) (nz : α ≠ 0) (lt : ‖φ α‖ < 1) :

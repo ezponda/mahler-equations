@@ -30,8 +30,7 @@ Route (alternative to the printed one in the scale only):
   `h_aff` (`CandidateI.Thin.Final.PartB`).
 * `commonPrime_printed`: the statement with symbols `B i` and the printed support.
 
-The closure check of the main theorems (no subspace provider, no Matveev library, no module of
-Lemma `ev` or of the phases, standard foundations only) is in `trust/CommonPrimeCheck.lean`.
+The main theorems use neither input of the article.
 -/
 
 noncomputable section

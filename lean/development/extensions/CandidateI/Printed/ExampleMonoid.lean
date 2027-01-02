@@ -3,7 +3,7 @@ import CandidateI.Printed.TwistExample
 /-!
 # Remark 8.8 (`twobases`): the indecomposable elements of the monoid
 
-Article I, Section 8 (`local.tex`, lines 377 to 380): the exponent vectors `(2,0,1)`, `(1,1,1)`, `(0,2,1)` "span a
+Article I, Section 8 (`local.tex`): the exponent vectors `(2,0,1)`, `(1,1,1)`, `(0,2,1)` "span a
 plane, since `30² = 20·45`, and they are the three indecomposable elements of the monoid of lattice points
 of that plane in `ℕ³`". The monoid is `{e | toInt e ∈ planeLattice (ray p r) (ray q r)}`: the exponents, with
 entries in `ℕ`, that lie in the plane. Here `p, q, r` are distinct variables of any alphabet; the other

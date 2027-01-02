@@ -4,7 +4,7 @@ import CandidateI.Thin.CompDim
 /-!
 # Proposition `thinrank` from the inputs of Lemma `thincomp`
 
-Article I-R9, Lemma `thincomp` and Proposition `thinrank` (`paper/thin.tex`). `thinrank_abstract`
+Article I, Lemma `thincomp` and Proposition `thinrank` (`papers/I/thin.tex`). `thinrank_abstract`
 feeds `rank_chain` with: `commB` from `graded_commute`, `hdim` from `finrank_X0copy` and `dim_X0`,
 `hii` from `act_X0copy_le` and `thincomp_ii`, `hiii` from `thincomp_iii_abstract`. The hypotheses
 are the series-level data of the printed proof in abstract form:

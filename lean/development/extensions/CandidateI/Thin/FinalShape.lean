@@ -5,7 +5,7 @@ import CandidateI.Thin.ArithPrinted3
 /-!
 # Theorem `thin` of Article I: the interfaces for the proof of Lemma `thintransfer`
 
-Article I, `paper/thin.tex`, Section `thinplan` (Tails, Order of choices) and Lemma
+Article I, `papers/I/thin.tex`, Section `thinplan` (Tails, Order of choices) and Lemma
 `thintransfer`. This module contains definitions, and the shared dilation expansion.
 
 * `symExp hs B`: the expansion of `F_B = Σ_Θ u_Θ · seed_Θ` into complete terms of dilation `s`:

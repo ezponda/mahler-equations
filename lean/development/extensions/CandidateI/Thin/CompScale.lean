@@ -4,7 +4,7 @@ import CandidateI.Thin.ThinPhase
 /-!
 # `thinrank_scale`: Proposition `thinrank` at the scale `H`
 
-Article I-R9, Section `thinranksec` and Proposition `thinrank` (`paper/thin.tex`): the pairwise
+Article I, Section `thinranksec` and Proposition `thinrank` (`papers/I/thin.tex`): the pairwise
 conclusion of `Fam.phases_packets_fam` (Lemmas `thinfam`, `thinphase`, `thinpack`) is fed into
 `thinrank_printed`, with `𝓐 = 𝒩 = wit`, `𝓐^cl = 𝒩^cl = clean`, `G = ⌊(log H)²⌋`,
 `D = ηG/50`, `J₀ = JH`, `R = ⌊2JH⌋ + 1`, `L = (k + 1)d`.

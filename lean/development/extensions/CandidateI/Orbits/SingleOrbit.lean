@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.OnePlaceFinite
 import CandidateI.Orbits.LocalFields
 
@@ -61,7 +62,7 @@ theorem exists_comparison {L : Type} [Field L] [NumberField L] (v : Place L) :
     exact ⟨.inr w, ι, c, cp, cont, h⟩
 
 /-- **Corollary 17.3**, second assertion, for the independence of the values. Uses: input (a). -/
-theorem orbit_independence (α : K) (nz : α ≠ 0)
+theorem orbit_independence [ExternalInput.Evertse] (α : K) (nz : α ≠ 0)
     (one : ∀ (w w' : Place ℚ) (σ : K →+* evaluationField w) (σ' : K →+* evaluationField w'),
       ‖σ α‖ < 1 → ‖σ' α‖ < 1 → w = w')
     (related : ∀ (w : Place ℚ) (σ σ' : K →+* evaluationField w), ‖σ α‖ < 1 → ‖σ' α‖ < 1 →
@@ -103,7 +104,7 @@ Theorem 2.1 at every contracting image, for every finite set of primes and every
 Difference: the relation in `related` is asked for a continuous ring endomorphism, which includes the
 continuous automorphisms; if `α` has no contracting image the statement is empty.
 Uses: input (a). -/
-theorem singleorbit_transfer (α : K) (nz : α ≠ 0)
+theorem singleorbit_transfer [ExternalInput.Evertse] (α : K) (nz : α ≠ 0)
     (one : ∀ (w w' : Place ℚ) (σ : K →+* evaluationField w) (σ' : K →+* evaluationField w'),
       ‖σ α‖ < 1 → ‖σ' α‖ < 1 → w = w')
     (related : ∀ (w : Place ℚ) (σ σ' : K →+* evaluationField w), ‖σ α‖ < 1 → ‖σ' α‖ < 1 →
@@ -141,7 +142,7 @@ theorem place_eq {p : ℕ} (hp : p.Prime) (w w' : FinitePlace ℚ) (h : w (p : �
 
 /-- The printed example: `3/2` contracts only at `3`, and there the rank and the ideal are as in Theorem 2.1
 for every finite set of primes and every finite list of symbols. Uses: input (a). -/
-theorem threeHalves (w : FinitePlace ℚ) (h3 : w 3 < 1) (σ : K →+* evaluationField (.inr w : Place ℚ))
+theorem threeHalves [ExternalInput.Evertse] (w : FinitePlace ℚ) (h3 : w 3 < 1) (σ : K →+* evaluationField (.inr w : Place ℚ))
     (S : Alphabet) (hS : PrimeSet S) (L : Labels) (I : Type) [Fintype I] (B : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (B i j)) :
     let _ := σ.toAlgebra

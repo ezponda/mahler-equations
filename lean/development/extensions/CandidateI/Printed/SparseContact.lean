@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DispersaPrintedRatioBasis
 import ArticleOne.I4DispersaLogInput
 import ArticleOne.Endpoints
@@ -5,7 +6,7 @@ import ArticleOne.Endpoints
 /-!
 # Lemma 14.3 (`sp:contact`): contact for sections of a sparse series
 
-Article I, Section 14 (`sparse.tex`, lines 268 to 275). The development keeps the auxiliary prime,
+Article I, Section 14 (`sparse.tex`). The development keeps the auxiliary prime,
 the residue field and the reduced minor in the statement (`I4Dispersa.ContactFor`). Here the lemma is
 stated for the truncated section columns `g` alone, and for a polynomial `P(z, Y)`.
 
@@ -59,7 +60,7 @@ theorem substitute_eq {R H : ℕ} (P : MvPolynomial (Fin R) (Polynomial ℂ))
   ring
 
 /-- Lemma 14.3, with the lower bound (b) for linear forms in logarithms as an argument. -/
-theorem sparse_contactOfRealQ (mat : I4ExternalInputs.MatveevRealQ) (hS : PrimeSet S) {p₀ : ℕ}
+theorem sparse_contactOfRealQ (mat : I4Base.AllPrimeLogs) (hS : PrimeSet S) {p₀ : ℕ}
     (D : MvPolynomial S E) (hD : D.coeff 0 = 1)
     (clear : ∀ i, ∃ N : MvPolynomial S E, (D : MvPowerSeries S E) * B i = N)
     (ind : IndependentClasses B) :
@@ -71,7 +72,7 @@ theorem sparse_contactOfRealQ (mat : I4ExternalInputs.MatveevRealQ) (hS : PrimeS
             (substitute P (sectionSeries C (lowerCut H (s.m H)) τ)).order ≤
               ((⌊Real.exp (upperCut H (s.m H) δ)⌋₊ / 2 : ℕ) : ℕ∞) := by
   obtain ⟨w⟩ := model D hD B clear
-  obtain ⟨A, X, ha, logs⟩ := logInput_fromMatveevQ (I4ExternalInputs.matveevQ_of_realQ mat) hS
+  obtain ⟨A, X, ha, logs⟩ := mat _ hS
   let c := ⌈2 * A⌉₊
   obtain ⟨M, hM⟩ := (Set.finite_range fun i : S => Real.log (primes S i)).bddAbove
   refine ⟨1 / 5 / ((c : ℝ) + 2), w.d, by positivity, ?_⟩
@@ -108,7 +109,7 @@ small in terms of `S`, let `m = m(H)` be the moduli of Lemma 14.2 and let `d = m
 sufficiently large `H`, with the chosen section columns, every nonzero `P ∈ ℂ[z, Y_1, …, Y_R]` with
 `deg_z P ≤ H` and total `Y`-degree at most `d` satisfies `ord_0 P(z, g(z)) ≤ N/2`.
 Uses: (b), through the gap (sp:gap). -/
-theorem sparse_contact (hS : PrimeSet S) {p₀ : ℕ}
+theorem sparse_contact [ExternalInput.Logarithms] (hS : PrimeSet S) {p₀ : ℕ}
     (D : MvPolynomial S E) (hD : D.coeff 0 = 1)
     (clear : ∀ i, ∃ N : MvPolynomial S E, (D : MvPowerSeries S E) * B i = N)
     (ind : IndependentClasses B) :

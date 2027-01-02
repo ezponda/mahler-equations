@@ -1,5 +1,5 @@
 /-
-Lemma 4.4 `main:affine` (specialization.tex 180–196), core part.
+Lemma 4.4 `main:affine` (specialization.tex), core part.
 
 Formalized: if `ξ` is algebraically independent over `E` and `M` has full row rank, then the
 affine images `u = b + M ξ` are algebraically independent over `E`; and every `λ` with

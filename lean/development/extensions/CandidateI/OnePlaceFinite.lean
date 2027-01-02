@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseMainPlace
 import CandidateI.PrincipalNotation
 
@@ -115,7 +116,7 @@ theorem log_le_heightZ (c : ℤ) (nz : c ≠ 0) :
   exact_mod_cast (show c.natAbs ≤ sizeZ (MvPolynomial.C c : MvPolynomial I ℤ) from le)
 
 /-- `I4Descenso.schedule` with any contracting place `v₀`, for polynomials of degree less than `D`. -/
-theorem schedule (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem schedule [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p)
     (ne : α ≠ 0) (v₀ : Place K) (lt : mag v₀ α < 1) :
     ∃ (C : ℕ) (ε T₀ : ℝ), 0 < ε ∧
@@ -219,7 +220,7 @@ theorem schedule (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
   exact Real.rpow_le_rpow_of_exponent_ge (mag_pos _ ne) w.property.le exitSize
 
 /-- `I4Descenso.longSeparation` with any contracting place `v₀`. -/
-theorem longSeparation (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem longSeparation [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p)
     (ne : α ≠ 0) (v₀ : Place K) (lt : mag v₀ α < 1)
     {B : ℝ} (bp : 1 < B)
@@ -237,7 +238,7 @@ theorem longSeparation (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
   exact ⟨v,hv,(pow_pos (mag_pos v ne) _).trans sep⟩
 
 /-- `I4Descenso.rationalBandIndependence` with any contracting place `v₀`. -/
-theorem rationalBandIndependence (hs : PrimeSet S) (many : 2 ≤ S.card)
+theorem rationalBandIndependence [ExternalInput.Evertse] (hs : PrimeSet S) (many : 2 ≤ S.card)
     (A : Data S I) (growth : A.WeightBound p) (ne : α ≠ 0)
     (v₀ : Place K) (lt : mag v₀ α < 1)
     (weights : RationalBands.representedWeights S hs A.kind A.c) :
@@ -263,7 +264,7 @@ section Rank
 variable {K₀ : Type} [Field K₀] [NumberField K₀]
 
 /-- `I4Descenso.commonPlace` with any contracting place `v₀`. -/
-theorem commonPlace (r : PlaceRealization K₀) (j : K₀ →+* ArticleI.K) (α : K₀)
+theorem commonPlace [ExternalInput.Evertse] (r : PlaceRealization K₀) (j : K₀ →+* ArticleI.K) (α : K₀)
     (ne : α ≠ 0) (v₀ : Place K₀) (initial : mag v₀ α < 1)
     (σ : (v : Place K₀) → ArticleI.K →+* evaluationField v)
     (restriction : ∀ v, (σ v).comp j = (r.inclusion v).comp (completionEmbedding v))
@@ -304,7 +305,7 @@ theorem commonPlace (r : PlaceRealization K₀) (j : K₀ →+* ArticleI.K) (α 
     exact contradict v lt (rationalIndependenceInEvaluationField r A (restriction v) α lt ind)
 
 /-- `I4Base.Operators.onePlace` with any contracting place `v₀`. -/
-theorem onePlace (r : PlaceRealization K₀) (j : K₀ →+* ArticleI.K) (α : K₀) (nz : α ≠ 0)
+theorem onePlace [ExternalInput.Evertse] (r : PlaceRealization K₀) (j : K₀ →+* ArticleI.K) (α : K₀) (nz : α ≠ 0)
     (v₀ : Place K₀) (initial : mag v₀ α < 1)
     (σ : (v : Place K₀) → ArticleI.K →+* evaluationField v)
     (restrict : ∀ v, (σ v).comp j = (r.inclusion v).comp (completionEmbedding v)) :
@@ -329,7 +330,7 @@ ideal are as in Theorem 2.1 for every finite list of symbols. `r` is the realiza
 place, and `σ v` is the embedding of `K` at `v` that extends it. The place `v` is chosen before `S` and the
 list. The contracting place `v₀` of the hypothesis can be finite, and no condition is made on the
 complex conjugates of `α`. -/
-theorem onePlace_printed (α : ArticleI.K) (nz : α ≠ 0)
+theorem onePlace_printed [ExternalInput.Evertse] (α : ArticleI.K) (nz : α ≠ 0)
     (r : PlaceRealization (IntermediateField.adjoin ℚ {α}))
     (σ : (v : Place (IntermediateField.adjoin ℚ {α})) → ArticleI.K →+* evaluationField v)
     (extends_r : ∀ v (x : IntermediateField.adjoin ℚ {α}),

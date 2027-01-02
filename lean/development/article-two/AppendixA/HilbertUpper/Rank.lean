@@ -1,9 +1,9 @@
 import AppendixA.Compare.Tools
 
 /-!
-# Run 173 · rank and degree from two-sided Hilbert bounds
+# Rank and degree from two-sided Hilbert bounds
 
-Used for Lemma A.5 (upper bound), mult.tex 243–267 (II-R10-rc2).
+Used for Lemma A.5 (upper bound), mult.tex 328–359.
 
 * `dim_deg_of_bounds`: `r₁ C(n+e, e) ≤ h_Q(n+c)` for all `n` and `h_Q(m) ≤ r₂ C(m+c+e, e)` for
   all `m` give `dim Q = e` and `r₁ ≤ deg Q ≤ r₂`;
@@ -210,7 +210,7 @@ section RankDeg
 
 variable {F : Type u} [Field F] {σ : Type v} [Fintype σ]
 
-/-- mult.tex 243–267 (degree of a generic section): elements of `F[σ]/Q` that are independent over
+/-- mult.tex 328–359 (degree of a generic section): elements of `F[σ]/Q` that are independent over
 `F[z]` and span it up to a common denominator determine `dim Q = #z` and `deg Q = #S`. -/
 theorem rank_deg {Q : Ideal (MvPolynomial σ F)} (hQ : Q.IsPrime) {τ : Type w} [Fintype τ]
     {ι : Type*} (z : τ → MvPolynomial σ F ⧸ Q) (hz : ∀ i, z i ∈ productsLe F (coord Q) 1)

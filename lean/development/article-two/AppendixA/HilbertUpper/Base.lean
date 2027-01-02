@@ -60,7 +60,7 @@ lemma span_coord_le (X : Ideal (MvPolynomial σ k)) :
   rw [productsLe_eq, pow_one]
   exact Submodule.span_mono (Set.subset_insert _ _)
 
-/-- mult.tex 243–267, the data behind the upper bound. -/
+/-- mult.tex 328–359, the data behind the upper bound. -/
 theorem base (X : Ideal (MvPolynomial σ k)) (hX : X.IsPrime) {d : ℕ} (hd : dim X = d) :
     ∃ (τ : Fin d → MvPolynomial σ k ⧸ X) (S : Finset (MvPolynomial σ k ⧸ X))
       (Δ : MvPolynomial σ k ⧸ X) (c : ℕ),

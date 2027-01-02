@@ -1,13 +1,12 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleIFrozen
 import ArticleOne.I4DescensoMinimal
 namespace I4Descenso
 open ArticleI ArticleI.Manuscript Finset Filter
 
-theorem arithmetic : RationalPadicSubspaceTheorem :=
-  rationalPadicSubspaceOfBoundedPrimitiveNormals
-    (boundedNormalsOfNormalizedRationalSubspace
-      (normalizedOfEffectiveRationalPrimePlaces (overRationalsOfPublishedEffectiveSubspace
-        (show PublishedEffectiveSubspaceTheorem from w546447.w765667))))
+/-- Input (a) in the form that the proofs use. -/
+theorem arithmetic [ExternalInput.Evertse] : ExternalInput.MinimalTuples :=
+  ExternalInput.minimalTuples
 
 theorem withCenter {I : Type} [DecidableEq I] (y : I → ℤ) (b : Finset I)
     (d : I) (hd : d ∉ b) (x : ℕ) (yd : y d = -(x:ℤ))
@@ -36,7 +35,7 @@ theorem ratioSize (a b : ℤ) (hb : b ≠ 0) :
     _ ≤ _ := Nat.mul_le_mul (le_max_left _ _)
       (Nat.le_of_dvd (Int.natAbs_pos.mpr hb) (Nat.gcd_dvd_right _ _))
 
-theorem fromSubspace (S : Alphabet) (hs : PrimeSet S) (M : ℕ)
+theorem fromSubspace [ExternalInput.Evertse] (S : Alphabet) (hs : PrimeSet S) (M : ℕ)
     (γ ε : ℝ) (hg : 0 < γ) (he : 0 < ε) :
     ∀ᶠ L : ℝ in atTop, ∀ {N x w n i : ℕ} (s p : Finset (Fin N)) (y : Fin N → ℤ)
       (d : Fin N) (cut : ℤ), d ∉ s → y d = -(x:ℤ) →
@@ -47,7 +46,7 @@ theorem fromSubspace (S : Alphabet) (hs : PrimeSet S) (M : ℕ)
       (∀ k ∈ p, (w:ℤ) < y k) → (∀ k ∈ s, k ∉ p → |y k| ≤ cut) →
       Nonempty (Expansion x w n i) := by
   filter_upwards [windowUniformBlockRatios S M
-    (fun m _ => primitiveBandFinitenessOfSubspace arithmetic S hs m) γ ε hg he,
+    (fun m _ => arithmetic S hs m) γ ε hg he,
     eventually_ge_atTop (0:ℝ)] with L ratios hl
   intro N x w n i s p y d cut hd yd card nz mass room eq plus big small
   refine ⟨⟨N,s,p,y,cut,eq,plus,big,small,?_⟩⟩

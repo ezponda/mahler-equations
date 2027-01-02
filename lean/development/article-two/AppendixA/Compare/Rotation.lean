@@ -1,7 +1,7 @@
 import AppendixA.Compare.Power
 
 /-!
-# Run 167 · Lemma A.2: orders along the lifted arc (mult.tex 148–157)
+# Lemma A.2: orders along the lifted arc (mult.tex 188–197)
 
 On the source of `u` the arc is `β(s) = (s, y(s^q))`, so `F(u(β)) = F(γ)(s^q)` (`aeval_arcS_pw`).
 For `Q` in a component `U` of `u⁻¹V`, the product of the rotations `Q(ζ^i s, Y)` (`ζ` a primitive
@@ -151,7 +151,7 @@ lemma aeval_arcS_rot {q : ℕ} (hq : q ≠ 0) (y : Fin t → PowerSeries E) {ω 
       · simp [rot, arcS, rescale_expand hq hω]
   exact RingHom.congr_fun h Q
 
-/-- mult.tex 148–157: `ord Q(β) ≥ μ(V)` for `Q` in a component of `u⁻¹V`. -/
+/-- mult.tex 188–197: `ord Q(β) ≥ μ(V)` for `Q` in a component of `u⁻¹V`. -/
 theorem mu_le_order [IsAlgClosed E] {q : ℕ} (hq0 : 0 < q) (hq : (q : E) ≠ 0)
     (y : Fin t → PowerSeries E) {V : Ideal (MvPolynomial (Option (Fin t)) E)} [V.IsPrime]
     (hx : X none ∉ V) {U : Ideal (MvPolynomial (Option (Fin t)) E)}

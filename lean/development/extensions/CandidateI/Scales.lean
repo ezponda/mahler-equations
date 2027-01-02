@@ -4,7 +4,7 @@ import CandidateI.Nested
 /-!
 # Lemma `thintiming`(i) for `m ≥ 2` (nested scales)
 
-Article I-R9, Section 9 (`thinnest`), Lemma `thintiming`(i) for `m = n + 1 ≥ 2`,
+Article I, Section 9 (`thinnest`), Lemma `thintiming`(i) for `m = n + 1 ≥ 2`,
 with the printed constants `ℓ₀ = min(ω/2, τ/(8m), 1/4)`, `ϑ = 1/(8m)` and
 `γ = ℓ₀ϑ^{m-2}/(64m)` and an explicit threshold `T₀(m, τ, ω, C₀)` (`threshold`).
 Parts (ii) and (i) for `m = 1` are `CandidateI.Nested.persist` and

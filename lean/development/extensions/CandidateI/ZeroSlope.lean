@@ -2,9 +2,9 @@ import ArticleOne.I4BaseOperators
 import Exact.Increment
 
 /-!
-# The zero-slope step of the one-step lemma (Article I-R9, Section 5)
+# The zero-slope step of the one-step lemma (Article I, Section 5)
 
-The proof of the one-step principle `onestepfixed` of I-R9 ends, at slope zero,
+The proof of the one-step principle `onestepfixed` of Article I ends, at slope zero,
 with the following argument. Suppose that for a primitive `N`-th root of unity
 `ξ` (in the paper `N = p^n`) there are polynomials `a ≠ 0`, `a_i` (not all zero)
 and `b` of degree at most `h < N` such that, with `A_i = a_i/a`, `c = b/a`,

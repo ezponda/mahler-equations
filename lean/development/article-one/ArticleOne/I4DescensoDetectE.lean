@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoIsolate
 namespace I4Descenso
 open ArticleI ArticleI.Manuscript Real Filter Finset PowerSeries Mesh
@@ -23,7 +24,7 @@ theorem eCoeff (L : Columns S I) (M : Mesh S J Q δ ρ m) (i : I) (e : L.f i = 0
   simp only [inputSeed,e,ite_true,coeff_monomial,Finset.sum_ite_eq]
   simp [Mesh.pos,e]
 
-theorem readE (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem readE [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (cat : Catalogue S budget (boxes S J)) (L : Columns S I) :
     ∀ᶠ Q : ℕ in atTop, Q.primeFactors ⊆ S → ∀ M : Mesh S J Q δ ρ m, ∀ i, L.f i = 0 →
       coeff Q (M.filterSide cat true * M.plus L i) = coeff 0 (M.filterSide cat true)*L.psi i Q 1 := by
@@ -46,7 +47,7 @@ theorem readE (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
 
 variable [Fintype I] [Nonempty I]
 open MvPolynomial in
-theorem detectE (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem detectE [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (cat : Catalogue S budget (boxes S J)) (L : Columns S I) :
     ∀ᶠ Q : ℕ in atTop, Q.primeFactors ⊆ S → ∀ M : Mesh S J Q δ ρ m,
       ∀ (P : MP I) (d : ℕ), P.totalDegree = d+1 →

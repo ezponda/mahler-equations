@@ -4,8 +4,8 @@ import CandidateI.Thin.CompOrderT
 /-!
 # `thinrank_order`: Proposition `thinrank` with the order bound from Theorem `fixedorder`
 
-Article I-R9, Proposition `thinrank` and the order of choices of Section `thinplan`
-(`paper/thin.tex`). `thinrank_scale` with `hord0`, `hord` discharged by `order_tails`
+Article I, Proposition `thinrank` and the order of choices of Section `thinplan`
+(`papers/I/thin.tex`). `thinrank_scale` with `hord0`, `hord` discharged by `order_tails`
 (Theorem `fixedorder` for the tuple `gT y f ζ`, degree `2d`):
 
 * List stage: `S`, `T`, `p`, the trace points, `ζ`, `q = p^e`, `c`; the actual functions `𝐲`,

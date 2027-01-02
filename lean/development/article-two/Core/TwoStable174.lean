@@ -5,7 +5,7 @@ namespace II174
 open II155
 variable {C : Type} [Field C] {q : ℕ}
 
-/-- The stable-extension conclusion of II-R10-rc2, Lemma 2.2, for one base.
+/-- The stable-extension conclusion of an earlier form of Lemma 2.2, for one base.
 The two memberships encode equality of the fields. The root-of-unity
 identity follows from the power and substitution identities. -/
 def StableTwo (w : Setup C q) (m : ℕ) (hm : 0 < m) : Prop :=

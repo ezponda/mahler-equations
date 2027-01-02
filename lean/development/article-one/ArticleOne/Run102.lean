@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4ContactoTwoPrimeLocal
 import ArticleOne.I4ContactoTwoPrimeSupport
 import ArticleOne.I4ContactoLocalAtPlace
@@ -8,7 +9,7 @@ import ArticleOne.I4BasePrimitiveScalar
 import ArticleOne.I4BaseLiftCleared
 import ArticleOne.I4R4Final
 
-/-! Run 102: deductions for Article I-R8 from the inherited Lean-I-R4 code.
+/-! Deductions for an earlier edition of Article I from the code of an earlier version.
 Only inherited declarations are used; nothing here adds a hypothesis. -/
 
 open ArticleI ArticleI.Manuscript I4Contacto Finset
@@ -58,7 +59,7 @@ theorem firstAtPlace (hs : PrimeSet S) (size : S.card ≤ 2) (sol : ∀ i, Solut
     I4Base.PrintedFace.functionalDegree hs sol⟩
 
 /-- Theorem 6.3 at the complex place, in the form of Theorem A. -/
-theorem pairconesComplex {ι : Type} [Fintype ι] {b : ι → S → ℝ} (a : Family S I)
+theorem pairconesComplex [ExternalInput.Evertse] {ι : Type} [Fintype ι] {b : ι → S → ℝ} (a : Family S I)
     (pb : ∀ i p, 0 ≤ b i p) (le : ∀ i, Effective.mass (b i) ≤ 1)
     (strict : ∑ i, (1 - Effective.mass (b i)) < 1)
     (cov : Effective.LimitCover (operatorSupport a) b) (hx : InDisc α) :
@@ -155,7 +156,7 @@ theorem scalarValueTwoPrimes (hs : PrimeSet S) {P : MvPolynomial S K} (hp : P �
 
 /-- Corollary 2.3 for a polynomial right-hand side, at every point of the disc, with
 A(3) from `I4R4Final.third` (Matveev only). Same proof as `scalarValue`, polynomial branch. -/
-theorem scalarValuePolynomial (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem scalarValuePolynomial (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     {P : MvPolynomial S K} (hp : P ≠ 0)
     (A : L → MvPolynomial S K) (z : PowerSeries.constantCoeff g = 0)
     (eq : applyOp S P g = expression S L A) (hx : InDisc α)

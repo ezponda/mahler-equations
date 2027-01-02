@@ -3,7 +3,7 @@ import CandidateI.Thin.ThinPhase
 /-!
 # Lemma `thinphase` as printed (standalone), for the families of Lemma `thinfam`
 
-Article I-R9, Lemma `thinphase` (`paper/thin.tex`).
+Article I, Lemma `thinphase` (`papers/I/thin.tex`).
 
 `phases`: for all large `H`, for families `D_{j,i}` with exponents `β_{j,i}` (`β ≤ 1`,
 `Σ(1 − β) ≤ 1`, `H^β/c_S ≤ D ≤ H^β`) satisfying (NR) at `H`, and every `θ₀`, there are

@@ -1,7 +1,7 @@
 import CandidateI.FourExamples
 
 /-!
-# Remark `fourconditions` of Article I-R9: condition (c) and monomial factors
+# Remark `fourconditions` of Article I: condition (c) and monomial factors
 
 "Condition (c) does not change when an equation is multiplied by a monomial": the exponent
 difference space is unchanged, `L(c X^s P) = L(P)` for `c ≠ 0` (`diffSpan_monomial_mul`), and

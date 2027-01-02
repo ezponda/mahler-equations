@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseRank
 
 noncomputable section
@@ -38,7 +39,7 @@ theorem pureIff : PureSpecialization ↔ A3 := by
   · intro a T ht x hx J inst g h
     exact (a T ht x hx J g (fun j => purePolynomial ht (h j))).1
 
-theorem ofPure (step : PureSpecialization) : I4Base.TheoremA :=
+theorem ofPure [ExternalInput.Evertse] (step : PureSpecialization) : I4Base.TheoremA :=
   ⟨first,second,pureIff.mp step⟩
 
 theorem unionPrime (S : I → Alphabet) (h : ∀ i, PrimeSet (S i)) :
@@ -57,7 +58,7 @@ theorem commonAlphabet (g : I → Series) (h : ∀ i, ∃ T, SolutionOn T (g i))
   have sub : T i ⊆ S := Finset.subset_biUnion_of_mem T (Finset.mem_univ i)
   exact ⟨ht,z,_,widenNe sub hp,by rw [widenAction hi ht sub P z]; exact a⟩
 
-theorem varyingReciprocal {b : ℕ} (hb : 2 ≤ b) (g : I → Series)
+theorem varyingReciprocal [ExternalInput.Evertse] {b : ℕ} (hb : 2 ≤ b) (g : I → Series)
     (h : ∀ i, ∃ T, SolutionOn T (g i)) : Conclusion g (1 / (b : K)) := by
   obtain ⟨S,hs,sol⟩ := commonAlphabet g h
   exact second S hs b hb I g sol

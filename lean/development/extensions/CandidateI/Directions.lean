@@ -4,9 +4,9 @@ import Symbols
 import ArticleOne.I4BaseFaceFunctional
 
 /-!
-# Theorem A(1) of Article I-R9: two exponent directions
+# Theorem A(1) of Article I: two exponent directions
 
-Printed statement (I-R9-rc1, Theorem A(1) and the last sentence of Theorem A):
+Printed statement (Article I, Theorem A(1) and the last sentence of Theorem A):
 the vectors `a - b`, where `X^a` and `X^b` are monomials of one and the same
 operator `Pᵢ`, together span over `ℚ` a space of dimension at most two. Then the
 rank and affine-ideal conclusions hold in the given complex embedding and, for
@@ -126,7 +126,7 @@ theorem dim_le (P : I → MvPolynomial S K) (hP : ∀ i, P i ≠ 0)
     (fun i => (dvd i).trans (Finset.dvd_prod_of_mem (fun i => widen sub (P i)) (mem_univ i)))
     (fun i => (a i).unit)
 
-/-- **Theorem A(1) of I-R9 at a prescribed contracting place.** Let `fᵢ` be
+/-- **Theorem A(1) of Article I at a prescribed contracting place.** Let `fᵢ` be
 normalized solutions of `Pᵢ(V) fᵢ = Rᵢ` over one alphabet of primes, with no
 condition on the operators (`Pᵢ(0) = 0`, common factors and monomial factors are
 allowed) other than that the exponent differences of the `Pᵢ` span at most two
@@ -193,7 +193,7 @@ theorem localComplex (hs : PrimeSet S) (sol : ∀ i, SolutionOn S (f i)) (hx : I
     (fun i b hb => h b (mem_biUnion.mpr ⟨i, mem_univ i, hb⟩))
   exact coneComplex hs sol hx hp hq hC a hcone
 
-/-- **Theorem A(1) of I-R9 in the given complex embedding**, in the form of the
+/-- **Theorem A(1) of Article I in the given complex embedding**, in the form of the
 historical statement `I4Base.A1` (`Conclusion`: convergence, values, rank and
 ideal at `α`, functional degree). -/
 theorem complex (hs : PrimeSet S)
@@ -210,7 +210,7 @@ theorem complex (hs : PrimeSet S)
   exact ⟨localComplex ht sol hx a ((dim_le P hP sub a dvdT).trans hd),
     I4Base.PrintedFace.functionalDegree hs fun i => ⟨hs, hz i, P i, hP i, hr i⟩⟩
 
-/-- Proposition `diffspan` of I-R9, with the reduced denominators of the symbol
+/-- Proposition `diffspan` of Article I, with the reduced denominators of the symbol
 entries. For the normal-form data built on the operators: (i) the denominator of
 every reduced presentation of an entry of a symbol divides the operator (Lemma
 `seed`); (ii) every polynomial with nonzero constant term that divides `∏ᵢ Pᵢ`,
@@ -236,7 +236,7 @@ theorem diffspan (hs : PrimeSet S) (P : I → MvPolynomial S K) (hP : ∀ i, P i
   · have h := dim_le_of_dvd P hP sub (fun _ : Unit => Δ) (fun _ => hΔ) (fun _ => h0)
     simpa only [Finset.univ_unique, Finset.singleton_biUnion] using h
 
-/-- Theorem A(1) of I-R9 with one alphabet per function, as printed
+/-- Theorem A(1) of Article I with one alphabet per function, as printed
 (`Pᵢ ∈ K[X_p : p ∈ Sᵢ]`). Exponent vectors are read in `ℚ^S` for the union `S`
 of the alphabets, after widening each operator. -/
 theorem atPlaceVarying {E : Type} [Field E] [NumberField E] (A : I → Alphabet)
@@ -257,7 +257,7 @@ theorem atPlaceVarying {E : Type} [Field E] [NumberField E] (A : I → Alphabet)
   rw [widenAction (hs i) hS _ _ (hz i)]
   exact hr i
 
-/-- **Theorem A(1) of I-R9 as printed**: one alphabet `Sᵢ` per function, the
+/-- **Theorem A(1) of Article I as printed**: one alphabet `Sᵢ` per function, the
 exponent differences read in `ℚ^S` with `S = ⋃ Sᵢ`, conclusion in the given
 complex embedding. -/
 theorem complexVarying (A : I → Alphabet) (hs : ∀ i, PrimeSet (A i))
@@ -276,7 +276,7 @@ theorem complexVarying (A : I → Alphabet) (hs : ∀ i, PrimeSet (A i))
   rw [widenAction (hs i) hS _ _ (hz i)]
   exact hr i
 
-/-- The original two-prime theorem, Theorem A(1) of I-R8, as a special case:
+/-- The original two-prime theorem, Theorem A(1) of an earlier edition of Article I, as a special case:
 over an alphabet of at most two primes the difference space has dimension at
 most two. Same type as `I4R4Final.first`. -/
 theorem twoPrimes : I4Base.A1 := by
@@ -340,7 +340,7 @@ theorem twoMonomials (P : I → MvPolynomial S K) (β β' : Expn S)
     _ ≤ Fintype.card (Fin 2) := finrank_range_le_card (R := ℚ) _
     _ = 2 := Fintype.card_fin 2
 
-/-- Corollary `twodirections` of I-R9 in the form (ii) of Proposition
+/-- Corollary `twodirections` of Article I in the form (ii) of Proposition
 `twoforms`: the hypothesis is on the sum of the spans of the supports of the
 given denominators (each with nonzero constant term, not necessarily reduced),
 and no least common multiple is formed. -/

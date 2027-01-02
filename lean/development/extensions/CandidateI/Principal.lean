@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.PrincipalNotation
 import CandidateI.PrincipalFamily
 import CandidateI.OnePlaceFinite
@@ -20,7 +21,7 @@ import StableI.Closures
 /-!
 # The principal theorems of Article I, in one file
 
-Each theorem below restates a result of the article (I-R9), with its number, name and label, in the
+Each theorem below restates a result of the article, with its number, name and label, in the
 order of the article: abstract, introduction, then by number. The proofs only call the development.
 To check a statement, compare it with the PDF; the proofs need not be read. In the comments of each
 theorem:
@@ -29,18 +30,13 @@ theorem:
   theorem, or input (b), linear forms in logarithms (both in Section 3), or none.
 * "Difference:" marks each point where the formal statement is not literally the printed one.
 
-**External inputs.** In place of (a) the Lean proofs use an imported proof of a subspace theorem
-(`I4Descenso.arithmetic`), and in place of (b) a proof of Matveev's bound (`Port103.realQ`). So
-neither is a hypothesis here, except in `theorem_9_2_b`. The authors have not reviewed the imported
-proof of the subspace theorem. It is used in `theorem_A` (2), `theorem_2_1_b`, `theorem_2_1_c`,
-`theorem_6_3`, `theorem_8_1_cover` and `corollary_17_3`. The first lines of
-`trust/PrincipalInputs.lean` list the theorems of this file that have there a version with (a) or
-(b) as a hypothesis.
+**External inputs.** Input (a) is the instance argument `[ExternalInput.Evertse]`, and input (b) is `[ExternalInput.Logarithms]`
+(`MahlerEquations/ArticleI/ExternalInputs.lean`: two classes whose only field is the published statement). A theorem without these
+arguments uses neither. `PublishedInputs.lean`, in the same folder, gives the same theorems with the published statement as an ordinary
+hypothesis.
 
-**Theorem 9.2 (b)** is stated here from Lemma 3.3, which is a hypothesis. In `trust/Thin92.lean` it
-is proved from input (a), and in `trust/Thin92Provider.lean` without hypotheses, through the same
-imported subspace theorem. They cannot be quoted here: the modules in `trust/` import the ones of
-this directory, and not conversely.
+**Theorem 9.2 (b)** is stated here from Lemma 3.3, which is a hypothesis. From input (a) it is `finite_trace_theorem` in `Results.lean`, which has
+the three assertions of the theorem, and `finite_trace_linear_bound_of_evertse` in `PublishedInputs.lean`.
 
 **Not restated in this file:** Theorems 10.1 (`descent`) and 13.4 (`scalarcells`), Corollary 8.3
 (`twodirections`), the results of Section 16, and the second assertion of Corollary 17.3
@@ -254,7 +250,7 @@ end Opening
 
 /-! ## Theorem A -/
 
-/-- **Theorem A** (Rank preservation in three cases; label `toc:rank`).
+/-- **Theorem A** (Rank preservation at algebraic points; label `toc:rank`).
 `P_i((V_p)_{p ∈ S_i}) f_i = R_i` with `f_i ∈ 𝓕`, `S = S_1 ∪ ⋯ ∪ S_t`. The space in (1) is
 `L(P_1) + ⋯ + L(P_t) ⊂ ℚ^S`. The two equalities of the first part and the ideal are the last three
 clauses; the first clause says that `y_i = f_i(α)`. In the second part nothing is assumed about `β`
@@ -263,7 +259,7 @@ Uses: (1) none; (2) input (a); (3) input (b).
 Difference: classes are taken in `K[[z]]` modulo rational functions, not in `K((z))/K(z)`, which
 gives the same dimension for power series.
 Difference: the contracting place may belong to any number field `E`; the paper has `E = ℚ(β)`. -/
-theorem theorem_A {I : Type} [Fintype I]
+theorem theorem_A [ExternalInput.Evertse] [ExternalInput.Logarithms] {I : Type} [Fintype I]
     (S : I → Alphabet) (hS : ∀ i, PrimeSet (S i))
     (f R : I → Series) (P : ∀ i, MvPolynomial (S i) K) (hP : ∀ i, P i ≠ 0)
     (hf : ∀ i, PowerSeries.constantCoeff (f i) = 0)
@@ -402,8 +398,8 @@ end Valuations
 section Operators
 variable {S : Alphabet} {L : Labels} {I : Type} [Fintype I]
 
-/-- **From `𝓕` to symbols** (existence part of Lemma 3.1, label `seed`, for a list and over a common
-alphabet): every finite list in `𝓕`, given by equations as in `theorem_A`, is a list `F_{B_i}` with
+/-- **Lemma 3.1, existence** (Uniqueness of the seed expansion; label `seed`), for a list and over a
+common alphabet: every finite list in `𝓕`, given by equations as in `theorem_A`, is a list `F_{B_i}` with
 regular symbols over one finite set of primes `T`, which contains the primes of all the conductors. The rank of the
 list is the rank of the classes of the symbols. So the theorems below on `F_{B_i}` apply to every
 list in `𝓕`.
@@ -424,8 +420,8 @@ theorem symbols_of_list
   rw [funext act]
   exact Operators.actionRank hT B reg
 
-/-- **Theorem 2.1 (a)** (Rank of a list of rational operators, functions; label `main`), with the
-ideal of relations. The base field is `E(z)` for any field `E ⊇ K`: `E = K` and `E = ℂ` are the two
+/-- **Theorem 2.1 (a)** (Rank of a list of rational operators; label `main`). Functions, with
+the ideal of relations. The base field is `E(z)` for any field `E ⊇ K`: `E = K` and `E = ℂ` are the two
 cases of the paper. `F i` is `F_{B_i}` in `E((z))`, `A` is the polynomial vector `C` of the paper,
 and `r` is the rational function `F_C`.
 Uses: none. -/
@@ -444,10 +440,10 @@ theorem theorem_2_1_a (hS : PrimeSet S) (B : I → L → RowRing S)
         P = (∑ i, C (Functional.constMap (c i)) * X i) - C r} :=
   functionForms hS B reg E
 
-/-- **Theorem 2.1 (b)** (Rank of a list of rational operators, Pisot-Salem condition (PS); label
-`main`), with the ideal of relations. `(embed α)⁻¹ ^ e` is `β_e`.
+/-- **Theorem 2.1 (b)** (Rank of a list of rational operators; label `main`). Pisot-Salem
+condition (PS), with the ideal of relations. `(embed α)⁻¹ ^ e` is `β_e`.
 Uses: input (a). -/
-theorem theorem_2_1_b (hS : PrimeSet S) (B : I → L → RowRing S)
+theorem theorem_2_1_b [ExternalInput.Evertse] (hS : PrimeSet S) (B : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (B i j))
     (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1) (e : ℕ) (he : 1 ≤ e)
     (integral : IsIntegral ℤ ((embed α)⁻¹ ^ e))
@@ -461,13 +457,13 @@ theorem theorem_2_1_b (hS : PrimeSet S) (B : I → L → RowRing S)
   complexForm hS B reg lt (markedAtPoint α e ⟨⟨nz, lt⟩, he, integral, conjugates⟩ S I _
     (Operators.solutions hS B reg))
 
-/-- **Theorem 2.1 (c)** (Rank of a list of rational operators, one place for all lists; label
-`main`), with the ideal of relations. `r` is the realization of `ℚ(α)` at every place, and `σ v` is
+/-- **Theorem 2.1 (c)** (Rank of a list of rational operators; label `main`). One place for
+all lists, with the ideal of relations. `r` is the realization of `ℚ(α)` at every place, and `σ v` is
 the embedding of `K` at `v` that extends it. The place `v` is chosen before `S` and the list.
 Uses: input (a).
 Difference: `r` and `σ` are arbitrary at every place; the paper takes the given complex
 realization at the initial place. -/
-theorem theorem_2_1_c (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1)
+theorem theorem_2_1_c [ExternalInput.Evertse] (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1)
     (r : PlaceRealization ℚ⟮α⟯) (σ : (v : Place ℚ⟮α⟯) → K →+* evaluationField v)
     (extends_r : ∀ v (x : ℚ⟮α⟯), σ v (x : K) = r.inclusion v (completionEmbedding v x)) :
     ∃ v : Place ℚ⟮α⟯, ‖σ v α‖ < 1 ∧
@@ -560,7 +556,7 @@ Uses: input (a).
 Difference: `conductors` states as a hypothesis the convention of Section 2 of the paper, which
 enlarges `S` to contain the primes dividing every conductor used. By `symbols_of_list` every list in
 `𝓕` has symbols that satisfy it. -/
-theorem theorem_6_3 (hS : PrimeSet S) (B : I → L → RowRing S)
+theorem theorem_6_3 [ExternalInput.Evertse] (hS : PrimeSet S) (B : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (B i j))
     (conductors : ∀ h : Label, some h ∈ L → h.level.primeFactors ⊆ S)
     {ι : Type} [Fintype ι] (b : ι → S → ℝ) (hb : ∀ i p, 0 ≤ b i p) (hb₁ : ∀ i, ∑ p, b i p ≤ 1)
@@ -600,7 +596,7 @@ label `localbound`).
 Uses: input (a).
 Difference: the contracting place may belong to any number field `E`; the paper has `E = ℚ(α)`.
 Difference: `conductors` is a hypothesis, as in `theorem_6_3`. -/
-theorem theorem_8_1_cover (hS : PrimeSet S) (B : I → L → RowRing S)
+theorem theorem_8_1_cover [ExternalInput.Evertse] (hS : PrimeSet S) (B : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (B i j))
     (conductors : ∀ h : Label, some h ∈ L → h.level.primeFactors ⊆ S)
     {ι : Type} [Fintype ι] (b : ι → S → ℝ) (hb : ∀ i p, 0 ≤ b i p) (hb₁ : ∀ i, ∑ p, b i p ≤ 1)
@@ -703,8 +699,8 @@ end Supports
 section FiniteTrace
 variable {S : Alphabet} {L : Labels} {I : Type} [Fintype I]
 
-/-- **Theorem 9.2 as stated in the introduction** (Finite trace): the conclusions of Theorem A for
-`f_i ∈ 𝓕`, given by equations as in `theorem_A`. The limiting support of the list is defined by
+/-- **Theorem 9.2 as stated in the introduction** (Finite trace of the limiting support): the
+conclusions of Theorem A for `f_i ∈ 𝓕`, given by equations as in `theorem_A`. The limiting support of the list is defined by
 symbols `B_i` with `f_i = F_{B_i}`. The first clause says that such symbols exist. The second holds
 for any choice of them, so it does not need Lemma 9.1, by which the trace does not depend on the
 choice.
@@ -743,7 +739,7 @@ theorem theorem_9_2_introduction
       exact PrincipalFamily.finiteTrace hT B reg p hp finite_trace α nz v φ lt
     exact ⟨_, main.1, main.2.1.trans rank.symm, rank, main.2.2⟩
 
-/-- **Theorem 9.2 (a), (c)** (Finite trace; label `thin`), for a list of symbols.
+/-- **Theorem 9.2 (a), (c)** (Finite trace of the limiting support; label `thin`), for a list of symbols.
 Uses: none.
 Difference: the contracting place may belong to any number field `E`; the paper has `E = ℚ(α)`.
 Difference: `R(y) ≠ 0` is a separate clause, because `0⁻¹ = 0` in Lean. -/
@@ -769,11 +765,11 @@ theorem theorem_9_2_ac (hS : PrimeSet S) (B : I → L → RowRing S)
     Thin.Final.thin_ac_proved S hS L I B reg p hp finite_trace E v φ α nz lt _
       (Thin.Final.values_exist hS B reg φ lt)⟩
 
-/-- **Theorem 9.2 (b)** (Finite trace; label `thin`), from Lemma 3.3 (Minimal sums; label `ev`).
+/-- **Theorem 9.2 (b)** (Finite trace of the limiting support; label `thin`), from Lemma 3.3
+(Minimal sums; label `ev`).
 Uses: input (a), only through the hypothesis `lemma_ev`.
 Difference: Lemma 3.3 is a hypothesis of this theorem; the paper proves it from input (a). The theorem
-without this hypothesis is `CandidateTrust.Thin92Provider.thin_provider`
-(`trust/Thin92Provider.lean`); see the header of this file.
+from input (a) is `MahlerEquations.ArticleI.finite_trace_linear_bound_of_evertse`.
 Difference: the place and the clause `R(y) ≠ 0` are as in `theorem_9_2_ac`. -/
 theorem theorem_9_2_b
     -- Lemma 3.3 (Minimal sums), as printed, for every finite set of primes
@@ -809,7 +805,7 @@ variable {S : Alphabet} {I : Type} [Fintype I]
 /-- **Theorem 14.1** (Values for polynomial right-hand sides; label `sp:t`), rank and relations.
 `ξ i = β_i + F_{B_i}(α)`, and `u i` is the series of `F_{B_i}(α)`.
 Uses: input (b). -/
-theorem theorem_14_1 (hS : PrimeSet S) (B : I → RowRing S) (reg : ∀ i, RegularOperator S (B i))
+theorem theorem_14_1 [ExternalInput.Logarithms] (hS : PrimeSet S) (B : I → RowRing S) (reg : ∀ i, RegularOperator S (B i))
     (β : I → K) (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1) :
     let u : I → (S →₀ ℕ) → ℂ := fun i a =>
       embed (MvPowerSeries.coeff a (B i)) * embed α ^ index S a
@@ -831,7 +827,7 @@ independent over `E`.
 Uses: input (b).
 Difference: `A(ξ) ≠ 0` is a separate clause, because `log 0 = 0` in Lean.
 Difference: `E` is a number field with any embedding `τ` in `ℂ`, not only the given one. -/
-theorem theorem_14_1_measure (hS : PrimeSet S) (E : Type) [Field E] [NumberField E]
+theorem theorem_14_1_measure [ExternalInput.Logarithms] (hS : PrimeSet S) (E : Type) [Field E] [NumberField E]
     (τ : E →+* ℂ) (B : I → MvPowerSeries S E)
     (reg : ∀ i, ∃ N D : MvPolynomial S E, D.coeff 0 = 1 ∧ (D : MvPowerSeries S E) * B i = N)
     (independent : ∀ (c : I → E) (Q : MvPolynomial S E), ∑ i, c i • B i = Q → ∀ i, c i = 0)
@@ -855,7 +851,7 @@ theorem theorem_14_1_measure (hS : PrimeSet S) (E : Type) [Field E] [NumberField
 `G(z) = z + G(z²) + G(z³) + G(z⁵)`: its sum is transcendental. The quotient of factorials is an
 integer. That the sum is this value is `CandidateI.PascalTriple.pascal_two_thirds_triples`.
 Uses: input (b). -/
-theorem series_after_14_1 :
+theorem series_after_14_1 [ExternalInput.Logarithms] :
     Summable (fun t : ℕ × ℕ × ℕ =>
       (((t.1 + t.2.1 + t.2.2).factorial /
         (t.1.factorial * t.2.1.factorial * t.2.2.factorial) : ℕ) : ℂ) *
@@ -870,7 +866,7 @@ theorem series_after_14_1 :
 rank and relations.
 Uses: input (b).
 Difference: the contracting place may belong to any number field `E`; the paper has `E = ℚ(α)`. -/
-theorem corollary_14_4 (hS : PrimeSet S) (B : I → RowRing S) (reg : ∀ i, RegularOperator S (B i))
+theorem corollary_14_4 [ExternalInput.Logarithms] (hS : PrimeSet S) (B : I → RowRing S) (reg : ∀ i, RegularOperator S (B i))
     (β : I → K) (α : K) (nz : α ≠ 0) (E : Type) [Field E] [NumberField E] (v : Place E)
     (φ : K →+* evaluationField v) (lt : ‖φ α‖ < 1) :
     let _ := φ.toAlgebra
@@ -892,7 +888,7 @@ The data lie in the number field `E ⊂ K`.
 Uses: input (b).
 Difference: `A(ξ) ≠ 0` is a separate clause, because `log 0 = 0` in Lean.
 Difference: the contracting place may belong to any number field `E₁`; the paper has `ℚ(α)`. -/
-theorem corollary_14_4_measure (hS : PrimeSet S) (E : IntermediateField ℚ K) [NumberField E]
+theorem corollary_14_4_measure [ExternalInput.Logarithms] (hS : PrimeSet S) (E : IntermediateField ℚ K) [NumberField E]
     (B : I → MvPowerSeries S E)
     (reg : ∀ i, ∃ N D : MvPolynomial S E, D.coeff 0 = 1 ∧ (D : MvPowerSeries S E) * B i = N)
     (independent : ∀ (c : I → E) (Q : MvPolynomial S E), ∑ i, c i • B i = Q → ∀ i, c i = 0)
@@ -946,7 +942,7 @@ is chosen before `S` and the list. With the rank in `functional_rank` and `symbo
 the sentence of the abstract on one place for all lists.
 Uses: input (a).
 Difference: `r` and `σ` are arbitrary at every place, as in `theorem_2_1_c`. -/
-theorem corollary_17_3 (α : K) (nz : α ≠ 0)
+theorem corollary_17_3 [ExternalInput.Evertse] (α : K) (nz : α ≠ 0)
     (r : PlaceRealization ℚ⟮α⟯) (σ : (v : Place ℚ⟮α⟯) → K →+* evaluationField v)
     (extends_r : ∀ v (x : ℚ⟮α⟯), σ v (x : K) = r.inclusion v (completionEmbedding v x))
     (v₀ : Place ℚ⟮α⟯) (lt : ‖σ v₀ α‖ < 1) :

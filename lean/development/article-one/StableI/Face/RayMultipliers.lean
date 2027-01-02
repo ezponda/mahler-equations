@@ -4,7 +4,7 @@ import ArticleOne.I4ContactoAngleR4Rays
 /-!
 # The ray-multiplier interface and its two providers
 
-The proof of Theorem 2.8 of Article I-R8 (`face`) needs one arithmetic input
+The proof of Theorem 2.8 of an earlier edition of Article I (`face`) needs one arithmetic input
 about the additional rays: a common scale at which most admissible angles avoid
 every resonance with the rounded ray powers and admit a short multiplier (the
 paragraph "One good scale per angle" of subsection `rayscale`). In the

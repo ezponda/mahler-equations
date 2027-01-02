@@ -1,6 +1,5 @@
 import ArticleOne.I4BaseSeedBoxFormalOrdinary
 import ArticleOne.I4BaseFaceFunctional
-import trust.CutLib
 
 /-!
 # Corollary 16.4, the functions: a proof without external input
@@ -11,7 +10,7 @@ the algebraic numbers: independence of the rim functions, the field that they ge
 degree and the ideal of relations.
 
 The proof of `ordinaryFunctional` takes the independence of the rim functions from the values at the points
-`1/b` (`functionIndependentReciprocal`), and these from the imported subspace theorem. Here the independence
+`1/b` (`functionIndependentReciprocal`), and these from input (a). Here the independence
 comes from the functional argument, `I4Base.PrintedFace.functionEval_injective` (the independence of solutions with
 independent classes, the one used for Theorem 2.1 (a) through `I4Base.functionalRelations`), applied to the classes of
 `I4Base.SeedBox.boundaryClasses`. Uses: none.
@@ -359,14 +358,3 @@ end CandidateI.Printed
 example : type_of% @CandidateI.Printed.rectangle_functions = type_of% @I4Base.SeedBox.ordinaryFunctional := rfl
 
 end
-
-open Lean Meta Elab Command CandidateTrust.CutLib in
-run_meta do
-  let provider : Name := ``ArticleI.Manuscript.reciprocalWithReleasedProvider
-  let bad : List Name := [provider, `w546447.w765667, `Check103.rational, `Check103.published, `I4Descenso.arithmetic,
-    `Matveev.matveev_real, `Matveev.matveev, `Port103.provider, `Port103.realQ]
-  let mods : List Name := [`P, `Q, `Statements.EffectiveSubspaceProved, `Matveev]
-  let size ← checkUnion #[``CandidateI.Printed.rectangle_functions, ``CandidateI.Printed.jets_functional] bad mods
-  unless (unionClosure (← getEnv) #[``I4Base.SeedBox.ordinaryFunctional]).contains provider do
-    throwError "the control failed: the old theorem does not reach the provider"
-  logInfo m!"rectangle_functions: closure free of the provider and of Matveev (union {size})"

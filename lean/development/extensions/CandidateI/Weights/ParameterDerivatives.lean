@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.Weights.SeedValues
 import CandidateI.Weights.DerivativeWeights
 import CandidateI.Principal
@@ -181,7 +182,7 @@ theorem mixed_seed (hS : PrimeSet S) {t : ℂ} (ht : ‖t‖ < 1) (Θ : Bool) (l
   mixed_eq (seedCoeff_rapid hS ht Θ) l
 
 /-- The first assertion of Corollary 16.11, from the statement of Theorem 14.1. -/
-theorem first_of_theorem_14_1 (theorem_14_1 : type_of% @Principal.theorem_14_1) (hS : PrimeSet S)
+theorem first_of_theorem_14_1 [ExternalInput.Logarithms] (theorem_14_1 : type_of% @Principal.theorem_14_1) (hS : PrimeSet S)
     (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1) (w : (S → ℕ) → List S)
     (hw : ∀ j p, (w j).count p = j p) :
     let E : (S → ℂ) → ℂ := fun x => ∑' u : S →₀ ℕ, embed α ^ index S u * ∏ p, x p ^ u p
@@ -202,7 +203,7 @@ theorem first_of_theorem_14_1 (theorem_14_1 : type_of% @Principal.theorem_14_1) 
 `(w j).foldr partialDeriv E` is `∂_x^j E`.
 Uses: input (b).
 Difference: `S` may be empty; the family is then empty. -/
-theorem corollary_16_11_first (hS : PrimeSet S) (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1)
+theorem corollary_16_11_first [ExternalInput.Logarithms] (hS : PrimeSet S) (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1)
     (w : (S → ℕ) → List S) (hw : ∀ j p, (w j).count p = j p) :
     let E : (S → ℂ) → ℂ := fun x => ∑' u : S →₀ ℕ, embed α ^ index S u * ∏ p, x p ^ u p
     AlgebraicIndependent K fun i : (S → ℕ) × {l : S → K // l ≠ 0} =>
@@ -232,7 +233,7 @@ theorem corollary_16_11_second (hS : PrimeSet S) (α : K) (nz : α ≠ 0) (lt : 
 
 /-- **Corollary 16.11** (Parameter derivatives; label `app:weightder`), both assertions.
 Uses: input (b), in the first assertion only (see `corollary_16_11_second`). -/
-theorem corollary_16_11 (hS : PrimeSet S) (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1)
+theorem corollary_16_11 [ExternalInput.Logarithms] (hS : PrimeSet S) (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1)
     (w : (S → ℕ) → List S) (hw : ∀ j p, (w j).count p = j p) :
     let E₀ : (S → ℂ) → ℂ := fun x => ∑' u : S →₀ ℕ, embed α ^ index S u * ∏ p, x p ^ u p
     let E₁ : (S → ℂ) → ℂ := fun x =>

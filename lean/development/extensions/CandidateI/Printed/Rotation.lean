@@ -3,14 +3,14 @@ import CandidateI.Printed.Elimination
 /-!
 # Lemma 5.10 (`rotatedelim`): elimination after rotation
 
-Article I, Section 5 (`elimination.tex`, lines 43 to 71). Let `y, x` be tuples of power series of lengths
+Article I, Section 5 (`elimination.tex`). Let `y, x` be tuples of power series of lengths
 `a, r`, let `ξ_1 = 1, …, ξ_k` be roots of unity with `y(ξ_i z) - y(z) = A_i(z)/Q_i(z)`, `Q_i(0) ≠ 0`, the
 entries of `A_i` and `Q_i` of degree at most `b₀`, and put `u_i = x(ξ_i z) - x(z)`. For `U ∈ K[z, Y, X]` of
 positive `X`-degree, `z`-degree at most `h` and tuple degree at most `d` there are nonzero `D, B` of
 `z`-degree at most `kl(h + d b₀)` and tuple degree at most `kld` with
 `ord₀ U(z, y, x) ≤ ord₀ D(z, y) + ord₀ B(z, u_2, …, u_k)`.
 
-The proof is the printed one: Principle 5.9 is applied to
+The proof is the printed one: Lemma 5.9 is applied to
 `P_i(z, Y, X_i) = Q_i(z)^d U(ξ_i z, Y + A_i(z)/Q_i(z), X_i)`.
 -/
 

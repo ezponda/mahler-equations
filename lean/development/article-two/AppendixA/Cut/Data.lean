@@ -3,11 +3,11 @@ import AppendixA.Cut.Points
 import AppendixA.Order.Cut
 
 /-!
-# Run 192 · the projections of the cut
+# The projections of the cut
 
 For `X` prime, `Q ∉ X` and `J = X + (Q) ≠ (1)`: linear forms `U₁, …, U_e` and `u` with
 `dim X = e + 1`, every coordinate monic over `C[U]` modulo `J` (so `U` is finite on the cut),
-and `(U, u)` a graded Noether normalization of `C[x]/X` (Corte.md, steps (1)–(2) of round 188).
+and `(U, u)` a graded Noether normalization of `C[x]/X`.
 -/
 
 noncomputable section

@@ -4,7 +4,7 @@ import Mathlib.RingTheory.MvPowerSeries.Trunc
 /-!
 # Lemma 5.3 (`edgedetection`): detection near an extreme ray
 
-Article I, Section 5 (`orders.tex`, lines 219 to 227). Fix `p`, write an operator index as `(a, 𝐛)` with
+Article I, Section 5 (`orders.tex`). Fix `p`, write an operator index as `(a, 𝐛)` with
 first variable `X_p`, and `L(𝐛) = ∑_{j ≠ p} b_j log j`. Let `σ` be the largest slope `L(𝐛)/a` of the
 denominators of the list, attained at `(a₀, 𝐛₀)`, and `𝐯 = 𝐛₀/a₀`. If every nonzero combination of the list
 has slope `σ`, there are integers `J, n₀ ≥ 1` such that for `n ≥ n₀` every nonzero combination has a nonzero

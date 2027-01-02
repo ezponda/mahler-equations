@@ -3,7 +3,7 @@ import CandidateI.Thin.CompLevels
 /-!
 # Lemma `thincomp`(iii): words of operators
 
-Article I-R9, proof of Lemma `thincomp`(iii) (`paper/thin.tex`): "applying (i) `k` times, their
+Article I, proof of Lemma `thincomp`(iii) (`papers/I/thin.tex`): "applying (i) `k` times, their
 observations lie in `𝒪^k X`".
 
 * `word_mem_iter`: for a word `o_1 ⋯ o_m`, `B_{o_1} ⋯ B_{o_m} u ∈ 𝒪^m U` for `u ∈ U`.

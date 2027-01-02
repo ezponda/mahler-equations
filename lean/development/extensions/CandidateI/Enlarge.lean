@@ -1,7 +1,7 @@
 import CandidateI.TwoForms
 
 /-!
-# Proposition `twoforms` of Article I-R9, (iii) ⇒ (i) for arbitrary bases
+# Proposition `twoforms` of Article I, (iii) ⇒ (i) for arbitrary bases
 
 The printed proof of (iii) ⇒ (i) enlarges the alphabet `S` by the prime factors
 of `bb'`. This file does that step and proves (iii) ⇒ (i) for any integers

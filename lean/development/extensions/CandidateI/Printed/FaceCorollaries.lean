@@ -5,7 +5,7 @@ import ArticleOne.I4BaseJetsR4
 /-!
 # Corollaries 2.5, 2.6 and 2.7 under the condition of Theorem 2.8 (`face`)
 
-Article I, Section 2 (`operators.tex`, lines 353 to 355): "Corollaries 2.5 and 2.7 apply, since passing
+Article I, Section 2 (`operators.tex`): "Corollaries 2.5 and 2.7 apply, since passing
 to Euler derivatives preserves the support restriction."
 
 * `FaceCondition B`: the hypothesis of Theorem 2.8 on the support of a list of symbols.

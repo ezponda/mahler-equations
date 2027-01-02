@@ -1,14 +1,12 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.Sections.SparseExamples
-import MahlerEquations.ArticleI.PublishedInputs
-import trust.CutLib
+import MahlerEquations.ArticleI.Main
 
 /-!
 # Article I, the example after Theorem 14.1: transcendence, from input (b)
 
 * `pascal_value_of_logarithmBound`: for every nonempty finite set `S` of primes and `α ∈ K` with `0 < |α| < 1` the value
-  `G_S(α) = ∑_a (∑ a)!/∏ a_p! α^{s(a)}` is transcendental, with the public statement of input (b), `LogarithmBound` of
-  `MahlerEquations/ArticleI/PublishedInputs.lean`, as its only hypothesis.
-The `run_meta` block fails unless its closure avoids the Matveev development and the subspace provider.
+  `G_S(α) = ∑_a (∑ a)!/∏ a_p! α^{s(a)}` is transcendental, from input (b).
 -/
 
 set_option autoImplicit false
@@ -21,15 +19,15 @@ namespace CandidateI.Sections
 variable {S : Alphabet}
 
 /-- **After Theorem 14.1**: "Thus the theorem gives the transcendence of `G_{2,3,5}(2/3)`", for every nonempty `S` and
-every `α ∈ K` with `0 < |α| < 1`. Uses: input (b), as the hypothesis `b`. Difference: more general than the print. -/
-theorem pascal_value_of_logarithmBound (b : MahlerEquations.ArticleI.LogarithmBound) (hs : PrimeSet S)
+every `α ∈ K` with `0 < |α| < 1`. Uses: input (b), as the instance argument. Difference: more general than the print. -/
+theorem pascal_value_of_logarithmBound [ExternalInput.Logarithms] (hs : PrimeSet S)
     (ne : S.Nonempty) (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1) :
     (Summable fun a : S →₀ ℕ => ‖(Nat.multinomial univ a : ℂ) * embed α ^ index S a‖) ∧
     Transcendental K (∑' a : S →₀ ℕ, (Nat.multinomial univ a : ℂ) * embed α ^ index S a) := by
   have den1 : ((1 - ∑ p : S, (MvPolynomial.X p : MvPolynomial S K) : MvPolynomial S K) : RowRing S) *
       multinomialSeries S = 1 := by rw [← den_eq, den_mul_multinomial]
   obtain ⟨reg, cl⟩ := pascal_class ne den1
-  obtain ⟨sum, rank, -⟩ := MahlerEquations.ArticleI.polynomial_seed_values_of_logarithms b hs
+  obtain ⟨sum, rank, -⟩ := MahlerEquations.ArticleI.polynomial_seed_values hs
     (fun _ : Unit => multinomialSeries S) (fun _ => reg) (fun _ => 0) α nz lt
   have co (a : S →₀ ℕ) : embed (MvPowerSeries.coeff a (multinomialSeries S)) * embed α ^ index S a =
       (Nat.multinomial univ a : ℂ) * embed α ^ index S a := by
@@ -50,11 +48,3 @@ theorem pascal_value_of_logarithmBound (b : MahlerEquations.ArticleI.LogarithmBo
   norm_num at this
 
 end CandidateI.Sections
-
-open Lean Meta Elab Command CandidateTrust.CutLib in
-run_meta do
-  let provider : List Name := [`w546447.w765667, `Check103.rational, `Check103.published, `I4Descenso.arithmetic]
-  let mods : List Name := [`P, `Q, `Statements.EffectiveSubspaceProved]
-  let size ← checkUnion #[``CandidateI.Sections.pascal_value_of_logarithmBound]
-    (provider ++ [`Matveev.matveev_real, `Matveev.matveev, `Port103.provider, `Port103.realQ]) (mods ++ [`Matveev])
-  logInfo m!"After Theorem 14.1: closure free of the provider and of Matveev (union {size})"

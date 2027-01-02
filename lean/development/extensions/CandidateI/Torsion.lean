@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# Elementary part of Corollary `movedpoints` of Article I-R9
+# Elementary part of Corollary `movedpoints` of Article I
 
 The printed proof of Corollary `movedpoints` (points moved by a local
 automorphism) has three ingredients:
@@ -19,10 +19,8 @@ transcendental", for an arbitrary topological field, together with the complex
 case of part (3) (`σ` = complex conjugation). Ingredient 1 is in
 `CandidateI.RotDiff` (Lemma `rotdiff`(1)) and `CandidateI.Moved` (the step
 through Theorem A(1), assuming that `f(ηz) - f(z)` is not rational, which is
-Lemma `rotdiff`(2) and is not formalized). Ingredient 3 is not formalized: it
-needs the extension of automorphisms of finite extensions of `ℚ₂` to
-continuous automorphisms of `ℂ₂` and the Galois groups of `ℚ₂(μ_n)`, which
-Mathlib does not provide.
+Lemma `rotdiff`(2), in `CandidateI.Orbits.RotDiffSeveral`). Ingredient 3 and part (2)
+are in `CandidateI.Orbits.MovedTwoAdic`.
 -/
 
 set_option autoImplicit false

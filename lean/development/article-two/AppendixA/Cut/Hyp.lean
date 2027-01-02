@@ -4,9 +4,9 @@ import AppendixA.HilbertLower.Dim
 import AppendixA.HilbertUpper.Upper
 
 /-!
-# Run 192 · the eliminant `R` of `X` under `(U, L, Q)` and `deg R ≤ HT`
+# The eliminant `R` of `X` under `(U, L, Q)` and `deg R ≤ HT`
 
-Corte.md (round 188): the image of `X` under `(U, L, Q)` is a hypersurface `V(R)` with
+The image of `X` under `(U, L, Q)` is a hypersurface `V(R)` with
 `deg R ≤ HT`. Here:
 
 * `tele`: with `q = Q mod X ∈ A_{≤T}`, `dim span{xᵅ qʲ : |α| + j ≤ m} ≤ T · h_X(m)`, because

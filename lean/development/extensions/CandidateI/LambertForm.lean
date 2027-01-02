@@ -3,7 +3,7 @@ import Mathlib.NumberTheory.TsumDivisorsAntidiagonal
 import Mathlib.NumberTheory.SmoothNumbers
 
 /-!
-# Corollary `smoothlambert` of Article I-R9 in its printed (Lambert) form
+# Corollary `smoothlambert` of Article I in its printed (Lambert) form
 
 `T_S(z) = Σ_{d ∈ M_S} z^d/(1-z^d)` with `M_S = Nat.factoredNumbers S` (the positive integers
 with all prime factors in `S`). This module proves the printed identity with the weighted series

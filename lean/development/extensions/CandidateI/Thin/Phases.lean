@@ -4,7 +4,7 @@ import ArticleOne.I4ContactoAngleFejerMass
 /-!
 # Simultaneous phases (the Fejér step of Lemma `thinphase`)
 
-Article I-R9, Section `thinphasesec`. The printed proof integrates over `ℝ/ℤ` the product
+Article I, Section `thinphasesec`. The printed proof integrates over `ℝ/ℤ` the product
 `Φ_{Q₀}(t − θ₀) ∏_i Φ_{Q_i}(D_i t)` of normalized powers of Fejér kernels, uses (NR) to
 see that only the constant Fourier term survives, and concludes that the box
 `‖t − θ₀‖ ≤ H^{-σ}`, `‖D_i t‖ ≤ H^{β_i − 1 − σ}` has positive measure.

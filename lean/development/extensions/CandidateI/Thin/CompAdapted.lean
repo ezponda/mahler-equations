@@ -7,7 +7,7 @@ import Exact.DropPrime
 /-!
 # Proposition `thinrank` for an adapted list
 
-Article I, `paper/thin.tex`, Section `thinplan` (paragraphs "Rotations", "The share of `p` in
+Article I, `papers/I/thin.tex`, Section `thinplan` (paragraphs "Rotations", "The share of `p` in
 `𝐲`", "Tails") and Proposition `thinrank`.
 
 * `tupleInput_adapted`: the input of Theorem `fixedorder` for (`thintuple`), from `Adapted`:

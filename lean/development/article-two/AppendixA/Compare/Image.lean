@@ -1,7 +1,7 @@
 import AppendixA.Compare.Rotation
 
 /-!
-# Run 167 · Lemma A.2: the image `W` of a component `U` (mult.tex 128–159)
+# Lemma A.2: the image `W` of a component `U` (mult.tex 157–199)
 
 `W` is the kernel of `v^* : C[x, Y] → Frac(C[U])`, `x ↦ s̄`, `Y ↦ num(s̄, Ȳ)/d(s̄)` (`Wc`); it is
 the ideal of the closure of `v(U ∩ {d ≠ 0})`. For `deg G ≤ m`, `liftQ m G` is the polynomial
@@ -52,7 +52,7 @@ lemma sub_notMem_of_mu {y : Fin t → PowerSeries E} {V : Ideal (MvPolynomial (O
     simpa [nu] using h2
   exact absurd h3 (not_le.mpr hμ)
 
-/-- `d(s̄) ≠ 0` on every component: otherwise `x` is constant on `V` (mult.tex 75–77, 129). -/
+/-- `d(s̄) ≠ 0` on every component: otherwise `x` is constant on `V` (mult.tex 104–106, 158). -/
 lemma dS_notMem [IsAlgClosed E] {q : ℕ} (hq0 : 0 < q) (hq : (q : E) ≠ 0)
     {y : Fin t → PowerSeries E} {V : Ideal (MvPolynomial (Option (Fin t)) E)} [V.IsPrime]
     (hμ : 1 < mu (arcOf y) V) {U : Ideal (MvPolynomial (Option (Fin t)) E)}
@@ -197,7 +197,7 @@ lemma liftQ_arc {q : ℕ} (hq : q ≠ 0) (y : Fin t → PowerSeries E)
   simp only [arcS, arcOf, Option.elim]
   ring
 
-/-- mult.tex 140–146: `h_W(m) ≤ h_U(Δ m)`. -/
+/-- mult.tex 170–186: `h_W(m) ≤ h_U(Δ m)`. -/
 theorem hilb_W_le {Δ : ℕ} (hnum : ∀ j, (num j).totalDegree ≤ Δ) (hdΔ : d.natDegree + 1 ≤ Δ)
     (hD : dS d ∉ U) (m : ℕ) : hilb (Wc U d num) m ≤ hilb U (Δ * m) := by
   have hD' : ι U (dS d) ≠ 0 := by rwa [Ne, ι_eq_zero]
@@ -225,7 +225,7 @@ theorem hilb_W_le {Δ : ℕ} (hnum : ∀ j, (num j).totalDegree ≤ Δ) (hdΔ : 
 
 end Image
 
-/-- mult.tex 148–159: `μ(W) ≥ μ(V)`. -/
+/-- mult.tex 188–199: `μ(W) ≥ μ(V)`. -/
 theorem mu_le_mu_W [IsAlgClosed E] {q : ℕ} (hq0 : 0 < q) (hq : (q : E) ≠ 0)
     {y : Fin t → PowerSeries E} {V : Ideal (MvPolynomial (Option (Fin t)) E)} [V.IsPrime]
     (hμ : 1 < mu (arcOf y) V) {U : Ideal (MvPolynomial (Option (Fin t)) E)}

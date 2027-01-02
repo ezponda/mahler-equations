@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseRows
 import ArticleOne.I4BaseEuler
 noncomputable section
@@ -46,7 +47,7 @@ theorem evalRows (hs : PrimeSet S) {f : Series} (hf : PascalOn (S := S) univ f)
   unfold term
   simpa only [one_smul,Polynomial.eval_pow,Polynomial.eval_X,term,map_add,add_mul] using l
 
-theorem pascalBox (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
+theorem pascalBox [ExternalInput.Evertse] (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
     (N : S → ℕ) {f : Series} (hf : PascalOn (S := S) univ f) (x : K) (hx : InDisc x) :
     ∃ y : Grid N → ℂ, Values (shifts N f) x y ∧
       AlgebraicIndependent K (y ∘ (Subtype.val : Rim N → Grid N)) ∧

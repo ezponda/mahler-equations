@@ -3,7 +3,7 @@ import CandidateI.Petridis
 /-!
 # Proposition `thinrank` (rank after compression), from Lemmas `thincomp` and `thinpet`
 
-Article I-R9, Section `thinranksec` (`paper/thin.tex`).
+Article I, Section `thinranksec` (`papers/I/thin.tex`).
 
 Printed statement: for `H ≥ H₀` with (NR) for every family,
 `R_d ≥ (1/k)|ℰ| C(t−r+d, d) C((k−1)r+d, d)^{1/k} ≥ c₁ (H/G) d^{t−r/k}`.

@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.Printed.Geometric
 import CandidateI.Printed.Cover
 import Mathlib.Analysis.Convex.KreinMilman
@@ -6,7 +7,7 @@ import Mathlib.Order.Partition.Finpartition
 /-!
 # Remark 6.4 (`covercost`): covers from partitions of the denominator
 
-Article I, Section 6.4 (`cover.tex`, lines 25 to 62). The entries of a list are written over the
+Article I, Section 6.4 (`cover.tex`). The entries of a list are written over the
 denominator `D = ∏_ℓ f_ℓ^{m_ℓ}`, with `f_ℓ(0) = 1` and numerators `N_ij`. For a block `Q` of factors,
 `D_Q = ∏_{ℓ ∈ Q} f_ℓ^{m_ℓ}` and
 
@@ -260,7 +261,7 @@ theorem partition_cover [Finite I] (hS : PrimeSet S) (B : I → L → RowRing S)
 `w(Q) = 1 - ∑_p b_p(Q)`. The data are those of `partition_cover`; the conclusion is that of
 Theorem 6.3 for values and ideal.
 Uses: input (a), as Theorem 6.3. -/
-theorem partition_values [Fintype I] (hS : PrimeSet S) (B : I → L → RowRing S)
+theorem partition_values [ExternalInput.Evertse] [Fintype I] (hS : PrimeSet S) (B : I → L → RowRing S)
     (conductors : ∀ h : Label, some h ∈ L → h.level.primeFactors ⊆ S)
     (f : κ → MvPolynomial S K) (unit : ∀ ℓ, constantCoeff (f ℓ) = 1) (m : κ → ℕ)
     (N : I → L → MvPolynomial S K)

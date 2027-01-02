@@ -3,7 +3,7 @@ import CandidateI.Orbits.Criterion
 /-!
 # Article I, Remark 16.6 (One base; label `one`)
 
-Printed text (`applications.tex`, lines 181 to 191): "Let `b ≥ 2` be an integer, enlarge `S` to contain its primes and
+Printed text (`applications.tex`): "Let `b ≥ 2` be an integer, enlarge `S` to contain its primes and
 put `Z = X^{ν(b)}`. For `𝓜 = {b^j : j ∈ ℕ}` we have `A_𝓜 = K[Z]`. A linear `b`-Mahler equation over `ℂ(z)` for `F_B`,
 even inhomogeneous, implies `Δ ∣ D(Z)` for some `0 ≠ D ∈ K[T]` by Proposition 16.5 and its proof. Conversely such a `D`
 makes `D(V_b) F_B` rational. For instance, `b = 4` and `Δ = (1 - X_2)²` give the multiple `(1 - X_2²)²`. For `G` in (pas)

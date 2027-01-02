@@ -2,7 +2,7 @@ import CandidateI.Thin.ArithEvalPlace
 import CandidateI.Thin.ArithCount
 
 /-!
-# Lemma `thintransfer` (Article I-R9): the auxiliary polynomial, concretely
+# Lemma `thintransfer` (Article I): the auxiliary polynomial, concretely
 
 Printed (proof of Lemma `thintransfer`, "The auxiliary polynomial"): `P(z, Y)` ranges over the
 polynomials supported on `R_d` columns with independent observations, with integer coefficients

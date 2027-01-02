@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoTheorem
 import ArticleOne.I4DescensoGradient
 namespace I4Descenso
@@ -9,7 +10,7 @@ theorem unitMass {S : Alphabet} {n : ℕ} (p : 0 < n) (sm : n.primeFactors ⊆ S
     outsideBandMass S n = 1 := by
   simpa [outsideBandMass] using windowOutsideMassMultiply S (by decide : 0 < 1) p sm
 
-theorem positiveBlock (S : Alphabet) (hs : PrimeSet S) (B C : ℕ)
+theorem positiveBlock [ExternalInput.Evertse] (S : Alphabet) (hs : PrimeSet S) (B C : ℕ)
     (cp : 1 ≤ C) (δ : ℝ) (dp : 0 < δ) :
     ∀ᶠ Q : ℕ in atTop, Q.primeFactors ⊆ S →
       ∀ {I : Type} (A : Finset I) (y : I → ℕ), A.card ≤ B →
@@ -17,7 +18,7 @@ theorem positiveBlock (S : Alphabet) (hs : PrimeSet S) (B C : ℕ)
       ∑ i ∈ A, y i = Q → ∀ i ∈ A, (Q:ℝ) ≤ (Q:ℝ)^(δ/2)*y i := by
   have g : 0 < δ/4 := by positivity
   have ev := windowUniformBlockRatios S (B+1)
-    (fun n _ => primitiveBandFinitenessOfSubspace arithmetic S hs n) (δ/4) (δ/4) g g
+    (fun n _ => arithmetic S hs n) (δ/4) (δ/4) g g
   filter_upwards [tendsto_natCast_atTop_atTop.eventually ev,
     tendsto_natCast_atTop_atTop.eventually ((tendsto_rpow_atTop g).eventually_ge_atTop
       ((C^(B+1):ℕ):ℝ)),eventually_gt_atTop (0:ℕ)] with Q rat big qp

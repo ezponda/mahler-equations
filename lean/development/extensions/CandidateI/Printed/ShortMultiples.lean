@@ -5,7 +5,7 @@ import Mathlib.NumberTheory.NumberField.Basic
 /-!
 # Lemma 6.1 (`shortmultiple`): short multiples
 
-Article I, Section 6.1 (`transfer.tex`, lines 46 to 73). The development proves an abstract
+Article I, Section 6.1 (`transfer.tex`). The development proves an abstract
 pigeonhole statement (`I4Contacto.shortMultiple`). Here it is applied to the printed count: the
 cofactor `V` runs over polynomials of degree at most `d - u` over a number field `E`, with integer
 coordinates in a fixed basis of `E` over `ℚ`.

@@ -2,7 +2,7 @@ import AppendixA.HilbertLower.Descent
 import AppendixA.HilbertUpper.Base
 
 /-!
-# The count for a radical ideal (mult.tex 352–354, in the form used here)
+# The count for a radical ideal (mult.tex 450–452, in the form used here)
 
 * `deg_le_of_bounds`: `A173.dim_deg_of_bounds` for an ideal `≠ ⊤` (no primality), degree part;
 * `hilbert_upper'`: `A173.hilbert_upper` with an injective multiplication instead of a domain;
@@ -216,7 +216,7 @@ section Base
 
 variable {k : Type*} [Field k] {σ : Type*} [Fintype σ]
 
-/-- The count for `I = ⨅ S` (mult.tex 352–354, in the form used here). -/
+/-- The count for `I = ⨅ S` (mult.tex 450–452, in the form used here). -/
 theorem base_lower (I : Ideal (MvPolynomial σ k)) (hI : I ≠ ⊤) {e : ℕ}
     (z : Fin e → MvPolynomial σ k ⧸ I) (hzs : ∀ i, z i ∈ Submodule.span k (Set.range (coord I)))
     (G : Finset (MvPolynomial σ k ⧸ I))

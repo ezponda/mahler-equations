@@ -2,11 +2,11 @@ import AppendixA.Statements
 import AppendixA.Order.ImageDegree
 
 /-!
-# Run 158 · basic API for the notions of `A152.Statements`
+# Basic API for the notions of `A152.Statements`
 
 `hilb`, `deg`, `dim` against openai/math (`hilbert`, `IsHilbertPoly`, `projectiveDegree`);
 integrality of degrees (`DegreeNatStatement`); sanity values on affine space; the
-single-component Bézout bound (mult.tex 84–95, one component) through the vendored
+single-component Bézout bound (mult.tex 113–124, one component) through the vendored
 `section_degree`.
 -/
 
@@ -141,7 +141,7 @@ lemma map_mem_minimalPrimes {X X' : Ideal (MvPolynomial σ C)} {Q : MvPolynomial
   rw [e]
   exact ⟨X', hX', rfl⟩
 
-/-! ## One component of a hypersurface cut (mult.tex 84–95, one component) -/
+/-! ## One component of a hypersurface cut (mult.tex 113–124, one component) -/
 
 /-- A component `X'` of `X ∩ {Q = 0}` has dimension `dim X − 1` and degree at most
 `e · deg X`, for `X` irreducible, `Q ∉ I(X)`, `deg Q ≤ e`. Any field. -/

@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoPositive
 namespace I4Descenso
 open ArticleI ArticleI.Manuscript Real Filter Finset PowerSeries Mesh
@@ -5,7 +6,7 @@ open scoped Classical
 noncomputable section
 variable {S : Alphabet} {D J budget : ℕ} {ρ δ m η : ℝ}
 
-theorem lowerTerm (hs : PrimeSet S) (B C : ℕ) (cp : 1 ≤ C) (dp : 0 < δ) :
+theorem lowerTerm [ExternalInput.Evertse] (hs : PrimeSet S) (B C : ℕ) (cp : 1 ≤ C) (dp : 0 < δ) :
     ∀ᶠ Q : ℕ in atTop, Q.primeFactors ⊆ S →
       ∀ {I : Type} (A : Finset I) (y : I → ℕ) (s : ℕ), 0 < s → s.primeFactors ⊆ S →
       A.card ≤ B → (∀ i ∈ A, outsideBandMass S (y i) ≤ C) →
@@ -38,7 +39,7 @@ theorem lowerTerm (hs : PrimeSet S) (B C : ℕ) (cp : 1 ≤ C) (dp : 0 < δ) :
       by_contra h
       exact no (mem_filter.mpr ⟨hk,h⟩)),eq]
 
-theorem isolate (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem isolate [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (cat : Catalogue S budget (boxes S J)) :
     ∀ᶠ Q : ℕ in atTop, Q.primeFactors ⊆ S → ∀ M : Mesh S J Q δ ρ m,
       ∀ n s : ℕ, n+s = Q → 0 < s → s.primeFactors ⊆ S →

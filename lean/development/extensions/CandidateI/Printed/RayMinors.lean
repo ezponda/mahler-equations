@@ -4,7 +4,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 /-!
 # Lemma 7.4 (`rayminors`): minors for the additional rays
 
-Article I, Section 7.4 (`phases.tex`, lines 512 to 602). The bases are integers `b_1, …, b_f > 1`, no
+Article I, Section 7.4 (`phases.tex`). The bases are integers `b_1, …, b_f > 1`, no
 two of them with a common power (the printed reduction to one primitive base for each direction). The
 weights are `w_{iℓ} = ν_ℓ(b_i) log ℓ / log b_i`, `w_{0ℓ} = 0`, and `ω` is a positive lower bound for
 the nonzero differences within a coordinate. The scales are

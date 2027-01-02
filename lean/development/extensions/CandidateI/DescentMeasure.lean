@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.BridgeDescent
 import ArticleOne.I4DescensoCompare
 
@@ -26,7 +27,7 @@ variable {S S' : Alphabet} {I : Type} {K : Type} [Field K] [NumberField K] {α :
 
 /-- **Theorem 10.1, measure, with the displayed exponent**, over any set of at least two primes
 `S' ⊇ S`. -/
-theorem shortMeasure_printed [Fintype I] [Nonempty I] {p D : ℕ} (hs : PrimeSet S') (sub : S ⊆ S')
+theorem shortMeasure_printed [ExternalInput.Evertse] [Fintype I] [Nonempty I] {p D : ℕ} (hs : PrimeSet S') (sub : S ⊆ S')
     {ρ κ m η : ℝ} (h : Parameters S'.card D ρ κ m η) (dp : 0 < D)
     (A : Data S I) (growth : A.WeightBound p) (ne : α ≠ 0)
     (v₀ : InfinitePlace K) (lt : v₀ α < 1) {c : ℝ} (cp : 0 < c)

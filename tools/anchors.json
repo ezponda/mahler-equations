@@ -145,6 +145,41 @@
       "line": 166,
       "anchor": "\\begin{orbitcor}[A single orbit]\\label{singleorbit}"
     },
+    "MahlerEquations.ArticleI.rank_preservation_case_one": {
+      "file": "opening.tex",
+      "line": 97,
+      "anchor": "\\phantomsection\\label{toc:rank}\\begin{introthm}[Rank preservation at algebraic points]"
+    },
+    "MahlerEquations.ArticleI.rank_preservation_case_two": {
+      "file": "opening.tex",
+      "line": 97,
+      "anchor": "\\phantomsection\\label{toc:rank}\\begin{introthm}[Rank preservation at algebraic points]"
+    },
+    "MahlerEquations.ArticleI.rank_preservation_case_three": {
+      "file": "opening.tex",
+      "line": 97,
+      "anchor": "\\phantomsection\\label{toc:rank}\\begin{introthm}[Rank preservation at algebraic points]"
+    },
+    "MahlerEquations.ArticleI.infinite_prime_sets": {
+      "file": "opening.tex",
+      "line": 479,
+      "anchor": "\\begin{cor}[Infinite prime sets]\\label{infiniteprimes}"
+    },
+    "MahlerEquations.ArticleI.infinite_lambert_subsums": {
+      "file": "main.tex",
+      "line": 101,
+      "anchor": "This extends to all nonempty subsets of a suitable set of primes of"
+    },
+    "MahlerEquations.ArticleI.finite_trace_three_assertions": {
+      "file": "thin.tex",
+      "line": 107,
+      "anchor": "\\begin{thm}[Finite trace of the limiting support]\\label{thin}"
+    },
+    "MahlerEquations.ArticleI.band_independence_at_place": {
+      "file": "band.tex",
+      "line": 40,
+      "anchor": "\\begin{thm}[Degree descent under the band condition]\\label{descent}"
+    },
     "MahlerEquations.ArticleII.opening_series_algebraicIndependent": {
       "file": "opening.tex",
       "line": 5,
@@ -269,18 +304,43 @@
       "file": "mult.tex",
       "line": 48,
       "anchor": "\\begin{theorem}[Multiplicity estimate]\\label{mult:estimate}"
+    },
+    "MahlerEquations.ArticleII.zero_test": {
+      "file": "opening.tex",
+      "line": 58,
+      "anchor": "\\begin{zerothm}[A test on zeros]"
+    },
+    "MahlerEquations.ArticleII.holomorphic_solution_iff": {
+      "file": "opening.tex",
+      "line": 235,
+      "anchor": "since $g(z)=O(z)$ there. Hence the solution is jointly holomorphic in"
+    },
+    "MahlerEquations.ArticleII.holomorphic_solution_iff_at_fixed_parameters": {
+      "file": "opening.tex",
+      "line": 235,
+      "anchor": "since $g(z)=O(z)$ there. Hence the solution is jointly holomorphic in"
+    },
+    "MahlerEquations.ArticleII.rank_for_holomorphic_solutions": {
+      "file": "opening.tex",
+      "line": 331,
+      "anchor": "\\leavevmode\\phantomsection\\label{main:rank}%"
+    },
+    "MahlerEquations.ArticleII.independence_for_holomorphic_solutions": {
+      "file": "opening.tex",
+      "line": 314,
+      "anchor": "\\leavevmode\\phantomsection\\label{main:independence}%"
     }
   },
   "I": {
     "title": "Rank and Algebraic Relations among Values",
     "pdf": "Mahler-I.pdf",
-    "summary": "[Theorem 2.1(c)](operators.tex#L68) gives one contracting place for all lists. For a prescribed place, compare the criteria in [Theorem A](opening.tex#L97) with [Theorem 9.2](thin.tex#L107) on finite trace. Theorem B treats polynomials in the prime valuations. For the first N powers, see [Corollary 16.2](grids.tex#L67).",
-    "note": "Input (a) is Evertse’s corollary and input (b) is Matveev’s bound. “None” refers only to these inputs. For Theorem 9.2(b), the linked statement assumes Lemma 3.3. See [PublishedInputs.lean](../../lean/MahlerEquations/ArticleI/PublishedInputs.lean) for the deduction from (a) and the version using the bundled proof. The Lean sources here do not cover Corollary 1.3."
+    "summary": "[Theorem 2.1(c)](operators.tex#L68) gives one contracting place for all lists. For a prescribed place, compare the criteria in [Theorem A](opening.tex#L97) with [Theorem 9.2](thin.tex#L107) on finite trace. Theorem B treats polynomials in the prime valuations. For the first N powers, see [Corollary 16.2](grids.tex#L67).\n\nIn Lean, [the three cases of Theorem A](lean:MahlerEquations.ArticleI.rank_preservation_case_one) are also stated one by one, each with the published input that it needs, and [Theorem 9.2](lean:MahlerEquations.ArticleI.finite_trace_three_assertions) with its three assertions. [Corollary 1.3](lean:MahlerEquations.ArticleI.infinite_prime_sets) is formalized in this version, which is later than the note at the end of the paper.",
+    "note": "The input column comes from the audit of the compiled proofs. Input (a) is Evertse and input (b) is the logarithmic lower bound from Matveev. “none” means that the theorem has neither as an argument. [PublishedInputs.lean](../../lean/MahlerEquations/ArticleI/PublishedInputs.lean) gives the same theorems with the published statement as an ordinary hypothesis, and [Supplement.lean](../../lean/MahlerEquations/ArticleI/Supplement.lean) proves both inputs from two libraries by other authors. See [what the results rest on](../../lean/TRUST.md)."
   },
   "II": {
     "title": "Algebraic Independence via Witt Vectors",
     "pdf": "Mahler-II.pdf",
-    "summary": "Start with the test on zeros in [Theorem Z](opening.tex#L58). Compare its [proof in Section 6.3](profiles.tex#L269) with the [Lean statement](../../lean/MahlerEquations/ArticleII/Results.lean#L75) and [proof](../../lean/development/extensions/CandidateII/Zeros/Opening.lean#L326).\n\nRead the two parts of the Main Theorem together. The pivot gives independence. Without a pivot the rank and the ideal of relations are determined by transport. Theorem 5.6 combines constant and variable weights.",
-    "note": "The input column follows the source annotations. The OpenAI library supplies formalized commutative algebra used in Appendix A. A dash indicates that the declaration has no separate input annotation. See the [dependency notes](../../lean/DEPENDENCIES.md)."
+    "summary": "Start with the test on zeros in [Theorem Z](opening.tex#L58). Compare its [proof in Section 6.3](profiles.tex#L269) with the [Lean statement](lean:MahlerEquations.ArticleII.zero_test) and [proof](../../lean/development/extensions/CandidateII/Zeros/Opening.lean#L326).\n\nRead the two parts of the Main Theorem together. The pivot gives independence. Without a pivot the rank and the ideal of relations are determined by transport. Theorem 5.6 combines constant and variable weights.",
+    "note": "The input column comes from the audit of the compiled proofs. “OpenAI library” means that the proof uses the formalized commutative algebra of that library, through the multiplicity estimate of Appendix A or the coefficients of Section 5; “none” means that it does not. No theorem has a published result as a hypothesis. See [what the results rest on](../../lean/TRUST.md)."
   }
 }

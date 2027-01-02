@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.Orbits.SingleOrbit
 
 /-!
@@ -20,7 +21,7 @@ A place of `ℚ` is `v : Place ℚ`, infinite (`.inl`) or finite (`.inr`), and `
 
 The last clause of the printed text, that the two places of `2/3` cannot be exchanged, is `twoThirds_not_exchanged` in
 `CandidateI/Values/Closing.lean`. `twoThirds_two_places` records that the hypothesis of Corollary 17.3 fails for `2/3`.
-The assertions on places use no external input; `threeHalves_rank` uses the subspace theorem through
+The assertions on places use no external input; `threeHalves_rank` uses input (a) through
 `CandidateI.Orbits.SingleOrbit.threeHalves`.
 -/
 
@@ -212,7 +213,7 @@ theorem twoThirds_two_places : ∃ (v v' : Place ℚ) (σ : K →+* evaluationFi
 place, and then all its images contract; there the rank and the ideal are those of Theorem 2.1, for every finite set of
 primes and every finite list of symbols.
 Uses: input (a), through `SingleOrbit.threeHalves`. Difference: none. -/
-theorem threeHalves_rank (v : Place ℚ) (σ : K →+* evaluationField v) :
+theorem threeHalves_rank [ExternalInput.Evertse] (v : Place ℚ) (σ : K →+* evaluationField v) :
     (‖σ (3 / 2)‖ < 1 ↔ ∃ w : FinitePlace ℚ, v = .inr w ∧ w 3 < 1) ∧
     (‖σ (3 / 2)‖ < 1 → ∀ (S : Alphabet) (hS : PrimeSet S) (L : Labels) (I : Type) [Fintype I]
       (B : I → L → RowRing S), (∀ i j, RegularOperator S (B i j)) →

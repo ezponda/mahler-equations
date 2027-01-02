@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.NamedCompositions
 import ArticleOne.I4DescensoRotationAction
 
@@ -219,7 +220,7 @@ theorem pascal_two_thirds_series :
 /-- **Theorem 14.1, the example as printed**: the sum of the displayed series,
 `∑_{a,b,c} (a+b+c)!/(a! b! c!) (2/3)^{2^a 3^b 5^c}`, is transcendental. Matveev's bound is
 supplied by `Port103.realQ` (through `CandidateI.NamedCompositions.pascalTwoThirds`). -/
-theorem pascal_two_thirds_printed :
+theorem pascal_two_thirds_printed [ExternalInput.Logarithms] :
     Transcendental K (∑' e : I4Dispersa.threePrimes.val →₀ ℕ,
       (Nat.multinomial univ e : ℂ) * (2/3 : ℂ) ^ index I4Dispersa.threePrimes.val e) := by
   rw [pascal_two_thirds_series.tsum_eq]

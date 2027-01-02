@@ -3,7 +3,7 @@ import CandidateI.Thin.FinalStatement
 /-!
 # Proposition 9.3 (`thintest`) of Article I: recognizing a finite trace
 
-Article I, `paper/thin.tex`, Proposition `thintest` and its proof (Section "Proof of
+Article I, `papers/I/thin.tex`, Proposition `thintest` and its proof (Section "Proof of
 Proposition `thintest`"). The definitions are those of the statement of Theorem 9.2
 (`CandidateI.Thin.Final.trace`, `limitingSupport`, `listSupport`, and `CandidateI.Thin.Fam.xvec`
 for `x(s)`).

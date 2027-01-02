@@ -5,7 +5,7 @@ import ArticleOne.I4ContactoAngleAreaThreshold
 /-!
 # Lemma 7.2 (`area`): uncovered area for disjoint triangles
 
-Article I, Section 7.2 (`phases.tex`, lines 169 to 178). A positive triangle is
+Article I, Section 7.2 (`phases.tex`). A positive triangle is
 `{(x, y) : x ≤ a, y ≤ b, x + y ≥ c}`, with leg `a + b - c > 0`. The development proves an explicit
 inequality for triangles inside a window with closed disjointness
 (`I4Contacto.Angles.packingNormalize`). Here the printed statement is deduced from it: the triangles

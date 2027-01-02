@@ -4,7 +4,7 @@ import CandidateI.Lifts
 /-!
 # Corollaries `liftdegree` and `homlift` (Corollaries 2.5, 2.6), case of Theorem `thin`
 
-Article I, `paper/operators.tex`, Corollaries `liftdegree` and `homlift`, under the hypothesis of
+Article I, `papers/I/operators.tex`, Corollaries `liftdegree` and `homlift`, under the hypothesis of
 Theorem `thin` (finite trace at a prime). The premise `SublistsSpecialize` of
 `CandidateI.Lifts.liftdegree_of_sublists` and `homlift_of_sublists` (every finite sublist of the
 family specializes at `α` in the given complex embedding) is derived here from `Theorem92AC`:

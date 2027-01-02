@@ -4,7 +4,7 @@ import ArticleOne.I4BaseOperators
 /-!
 # Remark 8.7 (`fourconditions`): the solutions in the examples
 
-Article I, Section 8 (`local.tex`, lines 347 to 367). `CandidateI.FourExamples` proves the statements
+Article I, Section 8 (`local.tex`). `CandidateI.FourExamples` proves the statements
 on the operators. This file adds the right-hand sides: the symbol of the solution and its `Δ`, the
 normalized least common multiple of the reduced denominators, given by its universal property
 (`C B` is a polynomial exactly when `Δ ∣ C`).

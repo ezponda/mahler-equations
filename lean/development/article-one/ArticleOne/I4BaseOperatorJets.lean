@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseMain
 import ArticleOne.I4BaseAnalytic
 import Mathlib.RingTheory.MvPowerSeries.Substitution
@@ -163,7 +164,7 @@ theorem eulerSolutions (hs : PrimeSet S) (A : I → L → RowRing S)
   rw [actionEuler]
   exact solutions hs _ (transformedRows_regular A reg s) i
 
-theorem eulerMarked (hs : PrimeSet S) (A : I → L → RowRing S)
+theorem eulerMarked [ExternalInput.Evertse] (hs : PrimeSet S) (A : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (A i j)) (s : I → ℕ) {α : K} {e : ℕ}
     (mark : printedMark α e) :
     (∀ i, Converges (euler (s i) (action hs (A i)))) ∧ ∃ y : I → ℂ,

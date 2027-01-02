@@ -7,11 +7,11 @@ import Mathlib.Algebra.MvPolynomial.Nilpotent
 
 * `privfactors`: if no irreducible factor of a reduced denominator in one group divides a reduced
   denominator in another, the rank of the classes in `ℛ/A` is the sum of the ranks of the groups
-  (`applications.tex`, lines 21 to 28).
+  (`applications.tex`).
 * `coprime_independent`: fractions with nonconstant, pairwise coprime reduced denominators have
   independent classes.
 * `inverse_class_ne_zero`: `(1 - ∑_i X_i)⁻¹` has nonzero class when `S ≠ ∅`
-  (`sparse.tex`, line 47).
+  (`sparse.tex`).
 
 `ℛ` is the ring of fractions regular at the operator origin and `A = K[X_S]`; the classes are taken
 in the quotient of all power series in `X_S` by `A`, which contains `ℛ/A`.

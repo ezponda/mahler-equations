@@ -5,7 +5,7 @@ import Mathlib.FieldTheory.RatFunc.AsPolynomial
 /-!
 # Lemmas 3.1 (`seed`) and 3.2 (`ratcriterion`) as printed
 
-Article I, Section 3 (`normal.tex`, lines 21 to 113). The right-hand sides are here elements `R` of
+Article I, Section 3 (`normal.tex`). The right-hand sides are here elements `R` of
 `K(z)`, with the printed hypotheses on their poles, and equalities with power series are read in
 `K((z))`. "The reduced fraction `A/P` is regular at the operator origin" says that the reduced
 denominator of `A/P` in the fraction field of `K[X_p : p ∈ S]` does not vanish at the origin.

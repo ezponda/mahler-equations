@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseMarkedA2
 import ArticleOne.I4DescensoIndependentRoutes
 import Mathlib.FieldTheory.Minpoly.IsConjRoot
@@ -70,13 +71,13 @@ theorem markedPoint_iff {a : K} {e : ℕ} (ha : InDisc a) :
 
 /-- Full A(2) at the marked point, for the printed scalar equations with
 one alphabet per row. The conclusion includes the affine ideal. -/
-theorem varyingMarked {I : Type} [Fintype I] (f : I → Series) {a : K} {e : ℕ}
+theorem varyingMarked [ExternalInput.Evertse] {I : Type} [Fintype I] (f : I → Series) {a : K} {e : ℕ}
     (mark : MarkedPoint a e) (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
     I4Base.Conclusion f a :=
   ⟨I4Base.PrintedMark.specializes (pointInclusion a) (pointGenerator a) e mark sol,
     IndependentRoutes.functionalDegree f sol⟩
 
-theorem atPowerCondition {I : Type} [Fintype I] (f : I → Series) {a : K} {e : ℕ}
+theorem atPowerCondition [ExternalInput.Evertse] {I : Type} [Fintype I] (f : I → Series) {a : K} {e : ℕ}
     (ha : InDisc a) (h : PowerCondition a e) (sol : ∀ i, ∃ S, SolutionOn S (f i)) :
     I4Base.Conclusion f a :=
   varyingMarked f (markedPoint_of_powerCondition ha h) sol
@@ -86,7 +87,7 @@ def A2 : Prop :=
     (∃ e : ℕ, PowerCondition a e) → (∀ i, ∃ S, SolutionOn S (f i)) →
     I4Base.Conclusion f a
 
-theorem second : A2 := by
+theorem second [ExternalInput.Evertse] : A2 := by
   intro I _ f a ha mark sol
   obtain ⟨e,he⟩ := mark
   exact atPowerCondition f ha he sol

@@ -3,7 +3,7 @@ import CandidateI.Thin.CompRank
 /-!
 # Proposition `thinrank` with the packets built from `𝒫`
 
-Article I-R9, Proposition `thinrank` (`paper/thin.tex`). `thinrank_packets` composes
+Article I, Proposition `thinrank` (`papers/I/thin.tex`). `thinrank_packets` composes
 `thincomp_i_packets` (which gives `ob(F_o A) = T̃_o ob(A)` from the packets) with
 `thinrank_abstract`, for the observed packets `pk` of a finite `𝒫` with the property of Lemma
 `thinpack`(i) and, for the clean set `𝒬^cl`, the property of Lemma `thinpack`(iii) in pairwise

@@ -4,7 +4,7 @@ import ArticleOne.I4BaseOperators
 /-!
 # Lemma 5.8 (`rotcopies`) for the printed quotient `𝒬_T / I_p`
 
-Article I, Section 5 (`orders.tex`, lines 64 to 76 and 656 to 660). `S` is the alphabet of the numerators
+Article I, Section 5 (`orders.tex`). `S` is the alphabet of the numerators
 and `T` the set of primes allowed in the reduced denominators.
 
 * `Symbols S T`: the vectors `B = (B_Θ)` with finitely many nonzero entries, each of them a fraction

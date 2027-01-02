@@ -190,7 +190,7 @@ theorem jointFunctional (hs : PrimeSet S) (l : Fin m → Option Label) (distinct
   let _ : Algebra (Functional.Rat L) (LaurentSeries L) := CoeffExtension.rationalLaurent.toAlgebra
   let y := fun i : Grid N × Fin m => Functional.formalMap (K := K) (L := L) (jointShifts f i)
   have ind : Function.Injective (functionEval (jointShifts f ∘ rimInclusion (N := N))) :=
-    functionIndependentReciprocal (reciprocalWithReleasedProvider S hs)
+    PrintedFace.functionEval_injective hs
       (fun i => jointSolutions hs l f eq (rimInclusion i)) (jointBoundary hs l distinct f eq)
   have ai0 : AlgebraicIndependent K[X] (jointShifts f ∘ rimInclusion (N := N)) :=
     (algebraicIndependent_iff_injective_aeval).mpr ind

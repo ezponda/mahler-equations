@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# The Bezoutian matrix (mult.tex 305–309)
+# The Bezoutian matrix (mult.tex 398–401)
 
 For `h ∈ R[Y]` the successive differences give `h(Z) − h(Y) = ∑ₖ bezₖ(h) (Zₖ − Yₖ)` with
 `deg bezₖ(h) ≤ deg h − 1`. For `P : Fin n → R[Y]` the matrix `M i j = bez_j(P i)` satisfies

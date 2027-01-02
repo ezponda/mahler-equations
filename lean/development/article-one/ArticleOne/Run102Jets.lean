@@ -1,7 +1,7 @@
 import ArticleOne.I4BaseJetsR4
 import ArticleOne.I4R4Final
 
-/-! Run 102: Corollary 2.7 when only the ι-coordinate occurs, at every point of the disc.
+/-! Corollary 2.7 when only the ι-coordinate occurs, at every point of the disc.
 Same proofs as `eulerRankIdeal`, `ordinaryRankIdeal` and `ordinaryRankGenerators`
 (Base/I4BaseJetsR4.lean), with the regime fixed to the impulse branch and A(3) taken
 from `I4R4Final.third`, so that the marked branch does not enter the proof term. -/
@@ -12,7 +12,7 @@ open ArticleI ArticleI.Manuscript MvPolynomial I4Base.Operators
 open scoped Classical
 variable {S : Alphabet} {L : Labels} {I : Type} [Fintype I]
 
-theorem eulerJetsOfRealQ (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
+theorem eulerJetsOfRealQ (mat : I4Base.AllPrimeLogs) (hs : PrimeSet S)
     (A : I → L → RowRing S) (reg : ∀ i j, RegularOperator S (A i j))
     (impulse : ∀ i j, j.val ≠ none → A i j = 0) (s : I → ℕ) {x : K} (hx : InDisc x) :
     Algebra.trdeg K (IntermediateField.adjoin K (Set.range (eulerGerm hs A s x))) =
@@ -24,7 +24,7 @@ theorem eulerJetsOfRealQ (mat : I4ExternalInputs.MatveevRealQ) (hs : PrimeSet S)
   exact yEq ▸ ⟨rank,ideal⟩
 
 open JetTransport in
-theorem ordinaryJetsOfRealQ {J : Type} [Fintype J] (mat : I4ExternalInputs.MatveevRealQ)
+theorem ordinaryJetsOfRealQ {J : Type} [Fintype J] (mat : I4Base.AllPrimeLogs)
     (hs : PrimeSet S) (A : J → L → RowRing S) (reg : ∀ i j, RegularOperator S (A i j))
     (impulse : ∀ i j, j.val ≠ none → A i j = 0) (m : J → ℕ) {x : K} (hx : InDisc x) :
     let A' := fun u : Initial m => A u.1

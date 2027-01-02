@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseMain
 import ArticleOne.I4DescensoPrintedRotClasses
 import CandidateI.Orbits.NormProduct
@@ -93,7 +94,7 @@ theorem exists_affine {J : Type} [Fintype J] {G : Series} {g : J → Series} (Gm
 /-- Theorem 10.1 for the auxiliary list when no finite place contracts `α`: at some contracting complex embedding
 the value of an integer polynomial `P` of degree at most `D` is at least `exp(-H^E)`, `log ‖P‖ ≤ H`.
 Uses: input (a). -/
-theorem exists_measure {I : Type} {F : I → Series} (A : AuxiliaryModel F) {α : K₀} (ne : α ≠ 0)
+theorem exists_measure [ExternalInput.Evertse] {I : Type} {F : I → Series} (A : AuxiliaryModel F) {α : K₀} (ne : α ≠ 0)
     (noFinite : ∀ v : FinitePlace K₀, 1 ≤ v α) (v₀ : InfinitePlace K₀) (lt₀ : v₀ α < 1) (D : ℕ) :
     ∃ E : ℝ, 1 ≤ E ∧ ∃ H₁ : ℝ, ∀ H, H₁ ≤ H → ∀ P : MvPolynomial A.J ℤ, P ≠ 0 → P.totalDegree ≤ D →
       heightZ P ≤ H → ∃ v : InfinitePlace K₀, v α < 1 ∧
@@ -126,7 +127,7 @@ theorem exists_measure {I : Type} {F : I → Series} (A : AuxiliaryModel F) {α 
 /-- **Corollary 13.3 for a list of operator series.** `ι` is the given embedding, `mark` is (PS) with the
 exponent `e`, and `R(y) ≠ 0` replaces the condition on the affine ideal. The bound holds with `C = C_D + 1`,
 where `C_D` is the exponent of Theorem 10.1 for the auxiliary list. Uses: input (a). -/
-theorem bound_of_values (j : K₀ →+* ArticleI.K) (α : K₀) (e : ℕ) (ι : ArticleI.K →+* ℂ)
+theorem bound_of_values [ExternalInput.Evertse] (j : K₀ →+* ArticleI.K) (α : K₀) (e : ℕ) (ι : ArticleI.K →+* ℂ)
     (mark : Mark.Condition (ι.comp j) α e) {I : Type} [Fintype I] (f : I → Series)
     (mem : ∀ i, f i ∈ operatorSeries) (u : ℕ) :
     ∃ C H₀ : ℝ, ∀ R : MvPolynomial I ℤ, R.totalDegree ≤ u →
@@ -235,7 +236,7 @@ and let `y` be the values of the series `F_{B_i}` at `a` in the given complex em
 affine forms of Theorem 2.1 evaluated at `a`.
 Uses: input (a), through Theorem 10.1 and Theorem 2.1(b).
 Difference: `u = 0` is allowed. The printed remark that the threshold is ineffective is not a formal claim. -/
-theorem markedbound {S : Alphabet} {L : Labels} {I : Type} [Fintype I] (hS : PrimeSet S)
+theorem markedbound [ExternalInput.Evertse] {S : Alphabet} {L : Labels} {I : Type} [Fintype I] (hS : PrimeSet S)
     (B : I → L → RowRing S) (reg : ∀ i j, Manuscript.RegularOperator S (B i j)) {a : ArticleI.K} {e : ℕ}
     (mark : I4Base.printedMark a e) :
     ∃ y : I → ℂ, (∀ i, I4Contacto.Absolute embed (embed a) (I4Base.Operators.action hS (B i)) (y i)) ∧

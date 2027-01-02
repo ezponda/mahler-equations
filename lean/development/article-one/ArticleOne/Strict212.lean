@@ -1,8 +1,9 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4ContactoStrictDependent
 import Common
 open ArticleI ArticleI.Manuscript I4Contacto I4Contacto.Effective Filter Real
 namespace II212
-theorem single {I : Type} [Fintype I] {S : Alphabet} {α : K}
+theorem single [ExternalInput.Evertse] {I : Type} [Fintype I] {S : Alphabet} {α : K}
     (a : Family S I) (p : S) (L : ℕ) (hp : 1 < p.val) (hl : p.val ≤ L)
     (words : ∀ e : Expn S, operatorSupport a (index S e) → 1 < index S e →
       ∃ k : ℕ, k ≤ e p ∧ index S e ≤ L^k)

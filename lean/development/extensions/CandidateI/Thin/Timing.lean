@@ -4,7 +4,7 @@ import CandidateI.Nested
 /-!
 # From the nested scales to (NR)
 
-Article I-R9, proof of Theorem `thin`(c) (`paper/thin.tex`, Section `thinnest`). A bad row of
+Article I, proof of Theorem `thin`(c) (`papers/I/thin.tex`, Section `thinnest`). A bad row of
 `CandidateI.Nested.BadRow` with parameter `3σ` at time `t` is exactly a violation of (NR) at
 `H = e^t` in the form used by `CandidateI.Thin.box`. So the times without bad rows produced by
 `CandidateI.Scales.timing` (Lemma `thintiming`(i)) and `CandidateI.Nested.persist`

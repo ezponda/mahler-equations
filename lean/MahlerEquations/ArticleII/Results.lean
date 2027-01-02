@@ -2,7 +2,11 @@ import AppendixA.Compare.Statement
 import AppendixA.HilbertLower.Lower
 import AppendixA.HilbertUpper.Upper
 import CandidateII.Bridge.Corollaries
+import CandidateII.Bridge.HolomorphicExists
+import CandidateII.Bridge.HolomorphicMain
 import CandidateII.Bridge.LocNonzero
+import CandidateII.Bridge.ParameterTaylor
+import CandidateII.Bridge.Words
 import CandidateII.Joint.CompositeLabels
 import CandidateII.Joint.FiniteDependence
 import CandidateII.Joint.LetterPerLabel
@@ -12,12 +16,15 @@ import CandidateII.Joint.PrintedJoint
 import CandidateII.Joint.PrintedLocal
 import CandidateII.Joint.ThirdEquationValues
 import CandidateII.Local.BoundedIndex
+import CandidateII.Local.Criterion
 import CandidateII.Local.EachBlock
+import CandidateII.Local.ExampleClauses
 import CandidateII.Local.MooreAutomorphism
 import CandidateII.Local.ResidualMatrix
 import CandidateII.Local.ResidualTests
 import CandidateII.Local.Rigidity
 import CandidateII.Local.SizeEachBlock
+import CandidateII.Local.Words
 import CandidateII.Mixed.ConstLevels
 import CandidateII.Mixed.Constants56
 import CandidateII.Mixed.Integrality
@@ -34,17 +41,22 @@ import Core.Apps187
 import Core.Apps204
 import Core.Clearing208
 import Core.Cycle175
+import Core.Degree218
 import Core.Depth228
 import Core.Dichotomy271
 import Core.Direct230
+import Core.Example216
+import Core.Example218
 import Core.Independent261
 import Core.Nodes120
+import Core.Nonperiod218
 import Core.Printed174
 import Core.Return172
 import Core.Return175
 import Core.Return176
 import Core.Return222
 import Core.Scale211
+import Core.Soluble218
 import Core.Total226
 import Core.Tri121
 import Core.WittConcrete
@@ -71,9 +83,6 @@ alias universal_example_euler_derivatives := CandidateII.Bridge.cor11_euler
 /-- **Corollary 1.2** (`ext:example`): the same for the family `G_{c,e}`, with `θ^j`. -/
 alias weighted_example_euler_derivatives := CandidateII.Bridge.cor12_euler
 
-/-- **Text, p. 2** (`main:zerotest`): independence at every algebraic point is equivalent to the absence of a forbidden pair of zeros. -/
-alias zero_test := CandidateII.Zeros.zero_test
-
 /-- **Text, p. 2** (`main:zerotest`): the test is finite, with an explicit bound for k. -/
 alias zero_test_finite := CandidateII.Zeros.zero_test_finite
 
@@ -83,17 +92,38 @@ alias zero_test_solution := CandidateII.Zeros.exists_solution
 /-- **Text, p. 2** (`main:zerotest`): the solution is unique among holomorphic functions. -/
 alias zero_test_solution_unique := CandidateII.Zeros.solution_unique
 
+/-- **Text, p. 2** (`main:zerotest`): Theorem Z, the statement of `zero_test` in `Main.lean`. -/
+alias theorem_Z := CandidateII.Zeros.zero_test
+
 /-- **Text, p. 2** (`Section 1`): the equation has one solution in zK[[z]], holomorphic on the disc. -/
 alias unique_solution := CandidateII.Opening.general_equation
 
-/-- **Text, p. 3** (`Section 1`): the determinant of the worked example. -/
+/-- **Text, p. 6** (`Section 1`): the determinant of the worked example. -/
 alias worked_determinant := CandidateII.Opening.worked_determinant
 
-/-- **Text, p. 3** (`Section 1`): independent functions and an affine relation at -1/2. -/
+/-- **Text, p. 7** (`Section 1`): independent functions and an affine relation at -1/2. -/
 alias worked_example := CandidateII.Opening.worked_functions_and_values
 
 /-- **Example 1.3** (`ex:paths`): one letter for each label is not enough. -/
 alias one_letter_per_label := CandidateII.Joint.Example13.example_1_3
+
+/-- **Text, p. 4** (`Equation (1.2)`): the solution of (1.2) that is holomorphic in `z` and in the parameters together exists, for all complex parameters. -/
+alias holomorphic_solution_exists := CandidateII.Bridge.exists_holomorphicSolution
+
+/-- **Text, p. 4** (`Equation (1.2)`): that solution is unique among the jointly holomorphic ones around the same node. -/
+alias holomorphic_solution_unique := CandidateII.Bridge.HolomorphicSolution.unique
+
+/-- **Text, p. 4** (`Equation (1.2)`): the solution is the sum of the absolutely convergent series over the words in the substitutions. -/
+alias solution_as_sum_over_words := CandidateII.Bridge.word_expansion
+
+/-- **Text, p. 4** (`Equation (1.2)`): the terms of length `k` have absolute sum at most `C₀^(k+1) r₀^(q^k)`, uniformly on compact sets of parameters. -/
+alias word_terms_bound := CandidateII.Bridge.word_bound
+
+/-- **Text, p. 4** (`Equation (1.2)`): for fixed `v, w` the solution is unique among the functions that are holomorphic in `z`. -/
+alias solution_unique_at_fixed_parameters := CandidateII.Bridge.unique_at_parameters
+
+/-- **Text, p. 4** (`Equation (1.2)`): the numbers of the Main Theorem are the values of the Euler derivatives of its Taylor coefficients `F^{[r,s]}` in the parameters. -/
+alias value_of_holomorphic_solution := CandidateII.Bridge.valAt_eq
 
 /-! ### Section 2 -/
 
@@ -135,6 +165,39 @@ alias finite_test_R2b := CandidateII.Local.Residual.R2b_finite
 
 /-- **Text, p. 13** (`Section 2.3`): the matrix criterion for the residual test (R3). -/
 alias finite_test_R3 := CandidateII.Local.Residual.R3_matrix
+
+/-- **Example 2.5** (`loc:pair`): the datum `q = 3`, `ℓ = 2`, `A = 1 - X`, `D = A (X³ - X)` satisfies the hypotheses of Section 1.2. -/
+alias pair_example_residual_hypotheses := II218.tests24
+
+/-- **Example 2.5** (`loc:pair`): the first equation of (R2)(a) has the solution `u = X`. -/
+alias pair_example_solvable := II218.soluble
+
+/-- **Example 2.5** (`loc:pair`): (H1) holds. -/
+alias pair_example_H1 := CandidateII.Local.example_2_5_H1
+
+/-- **Example 2.5** (`loc:pair`): (H3) holds. -/
+alias pair_example_H3 := CandidateII.Local.example_2_5_H3
+
+/-- **Example 2.7** (`loc:nonperiod`): the datum `q = 4`, `ℓ = 5`, `A = X - 2`, `B = D = 1` satisfies the hypotheses of Section 1.2. -/
+alias nonperiodic_example_residual_hypotheses := II218.tests26
+
+/-- **Example 2.7** (`loc:nonperiod`): the root `2` is not periodic, and the input `X` is the exception. -/
+alias nonperiodic_example_root := II218.control26
+
+/-- **Example 2.7** (`loc:nonperiod`): the values of the derivatives are algebraically independent at every point, without a condition on it. -/
+alias nonperiodic_example_independence := II218.example26
+
+/-- **Example 2.11** (`loc:example`): the two cubics satisfy the hypotheses of Section 1.2 and not (H1). -/
+alias cycle_example_residual_hypotheses := II216.example210
+
+/-- **Example 2.11** (`loc:example`): (H1) fails at the sites `m = m' = 1`. -/
+alias cycle_example_not_distinct := CandidateII.Local.example_2_11_not_distinct
+
+/-- **Example 2.11** (`loc:example`): (H2) holds. -/
+alias cycle_example_H2 := CandidateII.Local.example_2_11_H2
+
+/-- **Example 2.11** (`loc:example`): (H3) holds. -/
+alias cycle_example_H3 := CandidateII.Local.example_2_11_H3
 
 /-! ### Section 3 -/
 
@@ -188,6 +251,12 @@ alias heights_under_transport := II208.lemma43
 /-- **Lemma 4.4** (`main:affine`): affine elimination. -/
 alias affine_elimination := AffineElimination.affine_elimination
 
+/-- **Proposition 4.1** (`core:criterion`): specialization for a growing family. -/
+alias specialization_criterion := CandidateII.Local.specialization_criterion
+
+/-- **Proposition 4.1** (`core:criterion`): the series converge on a common disc. -/
+alias specialization_common_disc := CandidateII.Local.common_disc
+
 /-! ### Section 5 -/
 
 /-- **Proposition 5.3** (`core:labels`): labels for a composite base, values. -/
@@ -240,6 +309,9 @@ alias longer_test_finite := CandidateII.Joint.Long.corollary_5_13_finite
 
 /-- **Example 5.14** (`ext:third-test`): the example for the third equation. -/
 alias third_equation := CandidateII.Joint.Long.ThirdEquation.example_5_14
+
+/-- **Remark 5.7** (`mixed:scope`): the sentences on the words in the substitutions and the condition on their dilations. -/
+alias word_dilations_face_condition := CandidateII.Local.words_face_condition
 
 /-! ### Section 6 -/
 

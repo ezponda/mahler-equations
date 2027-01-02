@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoDetectE
 namespace I4Descenso
 open ArticleI ArticleI.Manuscript Finset PowerSeries Filter Mesh
@@ -7,7 +8,7 @@ variable {S : Alphabet} {I : Type} [Fintype I] [Nonempty I]
   {D : ℕ} {ρ δ m η : ℝ}
 
 open MvPolynomial in
-theorem stepE (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem stepE [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (L : Columns S I) :
     ∃ (J : ℕ) (cat : Catalogue S (L.poles D) (boxes S J)),
       ∀ᶠ Q : ℕ in atTop, Q.primeFactors ⊆ S →

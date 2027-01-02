@@ -4,7 +4,7 @@ import Mathlib.Algebra.MvPolynomial.Division
 /-!
 # Lemma `incrementtests` for every sufficiently large `n`
 
-`CandidateI.Increments.incrementtests` (agent LB) gives the printed conclusion of
+`CandidateI.Increments.incrementtests` gives the printed conclusion of
 Lemma `incrementtests` only for the orders `p^n` with `u_p ∣ n` (`n = k u_p`), where
 `u_p = v_0` is the `X_p`-exponent of the extreme exponent. The printed lemma claims
 every large `n`; the printed proof handles `n ∉ v_0 ℤ` inside Lemma `edgedetection`.

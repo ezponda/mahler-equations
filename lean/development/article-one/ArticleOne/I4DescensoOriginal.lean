@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoAssign
 namespace I4Descenso.Plan
 open ArticleI Finset PowerSeries Layout Filter
@@ -46,7 +47,7 @@ theorem sideEq {U : ℕ} {s : Slots N} {b : Bool} (hs : s ⊆ p.seeds)
   · exact prod_congr rfl fun k hk => by simp [factors,(mem_filter.mp hk).1]
   · exact prod_congr rfl fun k hk => by simp [factors,p.notBox (hs hk),ev k hk]
 
-theorem combined (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
+theorem combined [ExternalInput.Evertse] (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
     (ρ C : ℝ) (hp : 0 < ρ) (hc : 1 ≤ C) (tiny : (2*(D:ℝ)+5)*ρ < 1/2)
     (cat : Catalogue S budget R) :
     ∀ᶠ Q : ℕ in atTop, ∀ {u w cut : ℕ} (p : Plan N B D),

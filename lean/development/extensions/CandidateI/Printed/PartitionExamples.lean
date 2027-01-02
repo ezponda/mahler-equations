@@ -5,7 +5,7 @@ import Mathlib.Algebra.MvPolynomial.PDeriv
 /-!
 # The example after Remark 6.4 (`covercost`)
 
-Article I, Section 6.4 (`cover.tex`, lines 51 to 62). For distinct primes `p, q, r` with `r < min(p, q)`
+Article I, Section 6.4 (`cover.tex`). For distinct primes `p, q, r` with `r < min(p, q)`
 let `X = X_p`, `Y = X_q`, `Z = X_r`, `U = 1 - X(1 + Z)` and `V = 1 - Y(1 + Z)`.
 
 * `wing_width`: the widths `w({U})`, `w({V})` are below `1/2`;

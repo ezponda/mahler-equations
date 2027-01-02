@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseAlgValues
 import ArticleOne.I4BaseFaceA1
 import ArticleOne.I4BaseMarkedA2
@@ -72,10 +73,10 @@ theorem thirdOfLogs (logs : AllPrimeLogs) : A3 :=
     ⟨thirdSpecializes (sparseOfLogs logs) hs hx sol,
       PrintedFace.functionalDegree hs (fun i => solution (sol i))⟩
 
-theorem theoremAOfLogs (logs : AllPrimeLogs) : I4Base.TheoremA :=
+theorem theoremAOfLogs [ExternalInput.Evertse] (logs : AllPrimeLogs) : I4Base.TheoremA :=
   ⟨PrintedFace.first,PrintedMark.second,thirdOfLogs logs⟩
 
-theorem theoremAOfMatveevQ (mat : External.MatveevQ) : I4Base.TheoremA :=
+theorem theoremAOfMatveevQ [ExternalInput.Evertse] (mat : External.MatveevQ) : I4Base.TheoremA :=
   theoremAOfLogs (fun _ hs => logInput_fromMatveevQ mat hs)
 
 theorem pureOfLogs (logs : AllPrimeLogs) : PureSpecialization :=
@@ -90,7 +91,7 @@ def OpeningTheorem : Prop :=
       (∃ b : ℕ, 2 ≤ b ∧ α = 1 / (b : K)) ∨
       (∀ i, ∃ S, PolynomialSolution S (f i))) → Conclusion f α
 
-theorem openingOfLogs (logs : AllPrimeLogs) : OpeningTheorem := by
+theorem openingOfLogs [ExternalInput.Evertse] (logs : AllPrimeLogs) : OpeningTheorem := by
   intro I inst f α hα sol casesA
   rcases casesA with ⟨S,hs,sz,h⟩ | ⟨b,hb,rfl⟩ | polynomial
   · exact PrintedFace.first S hs sz α hα I f h
@@ -189,10 +190,10 @@ theorem functionalPart : FunctionalPart := by
   intro S hs I inst f sol
   exact ⟨PrintedFace.functionalDegree hs sol,functionalRelations hs f sol⟩
 
-theorem articleOfLogs (logs : AllPrimeLogs) : OpeningTheorem ∧ FunctionalPart :=
+theorem articleOfLogs [ExternalInput.Evertse] (logs : AllPrimeLogs) : OpeningTheorem ∧ FunctionalPart :=
   ⟨openingOfLogs logs,functionalPart⟩
 
-theorem articleOfMatveevQ (mat : External.MatveevQ) : OpeningTheorem ∧ FunctionalPart :=
+theorem articleOfMatveevQ [ExternalInput.Evertse] (mat : External.MatveevQ) : OpeningTheorem ∧ FunctionalPart :=
   articleOfLogs (fun _ hs => logInput_fromMatveevQ mat hs)
 
 end I4Base

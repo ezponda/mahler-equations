@@ -54,7 +54,7 @@ theorem functionalJets (hs : PrimeSet S) (sn : S.Nonempty)
   constructor
   · rw [functional (f := fullW (m := m) N f r) hs (fun i => solution (purePolynomial hs (weightedPure hs hf i.1 i.2.val r))),
       weightedRank hs sn hf]
-  · exact functionIndependentReciprocal (f := rimW (m := m) N f r) (Manuscript.reciprocalWithReleasedProvider S hs)
+  · exact PrintedFace.functionEval_injective (f := rimW (m := m) N f r) hs
       (fun i => solution (purePolynomial hs (weightedPure hs hf i.1.val i.2.val r)))
       (rimWeightedIndependent hs sn hf N m r)
 end I4Base

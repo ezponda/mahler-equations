@@ -1,16 +1,16 @@
 /-
-Lemma A.5 `mult:separation` (mult.tex 347–393): all numerical steps.
+Lemma A.5 `mult:separation` (mult.tex 446–491): all numerical steps.
 
 Formalized without assumptions:
 * `stable_scale`: among `n+2` scales a nonincreasing dimension with values `≤ n` is constant at
-  two consecutive scales (mult.tex 361–364);
+  two consecutive scales (mult.tex 459–462);
 * `choose_ratio_lower`: `4 C(m − n b + d, d) ≥ 3 C(m + d, d)` for `m = 8n² b`, `d ≤ n`
-  (the `(1 − n/c)^n ≥ 3/4` step, mult.tex 370–376);
-* `choose_ratio_upper`: `C(m + a, a) m^{d−a} ≤ n! C(m + d, d)` for `a ≤ d ≤ n` (mult.tex 389–390).
+  (the `(1 − n/c)^n ≥ 3/4` step, mult.tex 468–474);
+* `choose_ratio_upper`: `C(m + a, a) m^{d−a} ≤ n! C(m + d, d)` for `a ≤ d ≤ n` (mult.tex 487–488).
 Proved modulo the Hilbert-function inequalities of Lemma A.4 (`HilbertComparison`,
 `UnionComparison` in Assumptions.lean):
-* `union_impossible`: the case `d = n − r` is impossible (mult.tex 378–383);
-* `separation_degree`: `deg E · T^{r−s} ≤ K* deg V` (mult.tex 384–392).
+* `union_impossible`: the case `d = n − r` is impossible (mult.tex 476–481);
+* `separation_degree`: `deg E · T^{r−s} ≤ K* deg V` (mult.tex 482–490).
 Not formalized: the geometry producing the components and Hilbert-function identities.
 -/
 import MahlerII.Mult.Descent
@@ -24,7 +24,7 @@ namespace MahlerII.Mult
 
 open MahlerII.Assumptions
 
-/-- Pigeonhole on scales (mult.tex 361–364). -/
+/-- Pigeonhole on scales (mult.tex 459–462). -/
 lemma stable_scale (n : ℕ) (dim : ℕ → ℕ) (hanti : ∀ k, dim (k + 1) ≤ dim k) (h0 : dim 0 ≤ n) :
     ∃ k, k ≤ n ∧ dim (k + 1) = dim k := by
   by_contra h
@@ -141,7 +141,7 @@ lemma choose_ratio_upper (m a d : ℕ) (had : a ≤ d) :
           nlinarith [Nat.zero_le (Nat.choose (m + d) d * d.factorial * m.factorial)]
   exact Nat.le_of_mul_le_mul_right this (by positivity)
 
-/-- **Lemma A.5, the case `d = n − r` is impossible** (mult.tex 378–383), modulo the Hilbert
+/-- **Lemma A.5, the case `d = n − r` is impossible** (mult.tex 476–481), modulo the Hilbert
 inequalities `UnionComparison`. -/
 theorem union_impossible (n d b degV degW : ℕ) (hn : 1 ≤ n) (hd : d ≤ n)
     (hV : 1 ≤ degV) (hW : 1 ≤ degW)
@@ -162,7 +162,7 @@ theorem union_impossible (n d b degV degW : ℕ) (hn : 1 ≤ n) (hd : d ≤ n)
   have : 3 * (degV + degW) ≤ 2 * (degV + degW) := Nat.le_of_mul_le_mul_right this hB
   omega
 
-/-- **Lemma A.5, degree of the enlargement** (mult.tex 384–392), modulo `HilbertComparison`:
+/-- **Lemma A.5, degree of the enlargement** (mult.tex 482–490), modulo `HilbertComparison`:
 with `c = 8n²`, `m = c b`, `T ≤ m c^n` (the stable scale is one of `T/c^{n+1},…,T`),
 `s < r ≤ n`: `deg E · T^{r−s} ≤ K* · deg V`. -/
 theorem separation_degree (n r s b T degV degE : ℕ) (hn : 1 ≤ n) (hsr : s < r) (hr : r ≤ n)

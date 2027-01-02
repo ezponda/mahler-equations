@@ -1,18 +1,18 @@
 import Mathlib
 
 /-!
-# Width along a linear weight and exponent differences (Article I-R9, Section 8)
+# Width along a linear weight and exponent differences (Article I, Section 8)
 
 For a weight `ℓ : σ → ℚ`, the largest and the smallest weight on the support of
 a nonzero polynomial add under multiplication over a domain (Lemma `width` of
-I-R9: `w_ℓ(fg) = w_ℓ(f) + w_ℓ(g)`). We prove the two consequences used for
+Article I: `w_ℓ(fg) = w_ℓ(f) + w_ℓ(g)`). We prove the two consequences used for
 Theorem A(1):
 
 * `const_of_dvd`: a divisor of a polynomial whose support has a single weight has
   a single weight on its support;
 * `mem_diffSpace_of_dvd`: if `Q` divides `∏ᵢ Pᵢ` and `Q(0) ≠ 0`, every exponent
   vector of `Q` lies in `L = Σᵢ span_ℚ {a - b : a, b ∈ supp Pᵢ}`
-  (Proposition `diffspan` of I-R9).
+  (Proposition `diffspan` of Article I).
 
 The width is not given its own definition: the statements below use the
 maximal and minimal weights directly. The file depends on Mathlib only.
@@ -82,7 +82,7 @@ theorem weight_neg (ℓ : σ → ℚ) (x : σ →₀ ℕ) :
   simp only [Finsupp.weight_apply, Finsupp.sum, Pi.neg_apply, smul_neg,
     Finset.sum_neg_distrib]
 
-/-- Lemma `width` of I-R9, in the form used for Theorem A(1). If the support of
+/-- Lemma `width` of Article I, in the form used for Theorem A(1). If the support of
 `P ≠ 0` has a single weight, so does the support of every divisor of `P`. -/
 theorem const_of_dvd [IsDomain R] (ℓ : σ → ℚ) {P Q : MvPolynomial σ R} (hP : P ≠ 0) (hQ : Q ∣ P)
     (hom : ∀ x ∈ P.support, ∀ y ∈ P.support, Finsupp.weight ℓ x = Finsupp.weight ℓ y) :
@@ -189,7 +189,7 @@ theorem minW_mul [IsDomain R] (ℓ : σ → ℚ) {f g : MvPolynomial σ R} (hf :
     · rw [Finset.inf'_le_iff]
       exact ⟨y, hy, le_rfl⟩
 
-/-- **Lemma `width` of I-R9**, first assertion: `w_ℓ(fg) = w_ℓ(f) + w_ℓ(g)`. -/
+/-- **Lemma `width` of Article I**, first assertion: `w_ℓ(fg) = w_ℓ(f) + w_ℓ(g)`. -/
 theorem width_mul [IsDomain R] (ℓ : σ → ℚ) {f g : MvPolynomial σ R} (hf : f ≠ 0) (hg : g ≠ 0) :
     width ℓ (f * g) (mul_ne_zero hf hg) = width ℓ f hf + width ℓ g hg := by
   unfold width
@@ -225,7 +225,7 @@ theorem dual_vec [Fintype σ] [DecidableEq σ] (φ : Module.Dual ℚ (σ → ℚ
   rw [vec_eq_sum, map_sum, Finsupp.weight_apply, Finsupp.sum_fintype _ _ (fun i => by simp)]
   simp only [map_smul, smul_eq_mul, nsmul_eq_mul]
 
-/-- Proposition `diffspan` of I-R9. Let `Q` divide `∏ᵢ Pᵢ` with every `Pᵢ ≠ 0`
+/-- Proposition `diffspan` of Article I. Let `Q` divide `∏ᵢ Pᵢ` with every `Pᵢ ≠ 0`
 and `Q(0) ≠ 0`. Then every exponent vector of `Q` lies in `L = Σᵢ L(Pᵢ)`. -/
 theorem mem_diffSpace_of_dvd [Fintype σ] {I : Type*} [Fintype I]
     (P : I → MvPolynomial σ K) (hP : ∀ i, P i ≠ 0) {Q : MvPolynomial σ K}
@@ -277,7 +277,7 @@ theorem finrank_diffSpace_le_card [Fintype σ] {I : Type*} (P : I → MvPolynomi
     Module.finrank ℚ (diffSpace P) ≤ Fintype.card σ :=
   (Submodule.finrank_le _).trans (Module.finrank_fintype_fun_eq_card ℚ).le
 
-/-- **Lemma `width` of I-R9**, second assertion: if `D` divides `P ≠ 0` and
+/-- **Lemma `width` of Article I**, second assertion: if `D` divides `P ≠ 0` and
 `D(0) ≠ 0`, then `supp D ⊂ L(P)`. -/
 theorem mem_diffSpan_of_dvd [Fintype σ] {P D : MvPolynomial σ K} (hP : P ≠ 0) (hD : D ∣ P)
     (h0 : constantCoeff D ≠ 0) {b : σ →₀ ℕ} (hb : b ∈ D.support) : vec b ∈ diffSpan P := by

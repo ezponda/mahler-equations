@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseOmit
 noncomputable section
 namespace I4Base
@@ -51,7 +52,7 @@ theorem rowEval (hs : PrimeSet S) (sat : Saturated C) (u : constantCoeff D = 1)
   · intro a _ h
     simp [c,h]
 
-theorem regionIdeal (arith : I4Dispersa.PureTarget) (hs : PrimeSet S) (sat : Saturated C)
+theorem regionIdeal [ExternalInput.Evertse] (arith : I4Dispersa.PureTarget) (hs : PrimeSet S) (sat : Saturated C)
     (u : constantCoeff D = 1) (z : PowerSeries.constantCoeff f = 0)
     (e : applyOp S D f = PowerSeries.X) (x : K) (hx : InDisc x) :
     ∃ y : C → ℂ, Values (translates C f) x y ∧

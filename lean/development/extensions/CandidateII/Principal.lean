@@ -1,6 +1,7 @@
 import CandidateII.Bridge.Twin
 import CandidateII.Bridge.Hyper
 import CandidateII.Bridge.LocNonzero
+import CandidateII.Bridge.HolomorphicMain
 
 /-!
 # The principal theorems of Article II, in one file
@@ -11,9 +12,8 @@ follows Theorem 5.6. The proofs only call the development. To check a statement,
 the proofs need not be read.
 
 Statements of the article that this file does not restate: the other examples, Sections 2 and 3 except
-Proposition 2.4, Section 5 except Corollaries 5.1 and 5.2 and Theorem 5.6, and Section 6. Some of them are
-checked elsewhere in the project and some are not (Corollary 5.13, Proposition 6.5 and the examples of
-Section 5.4, among others). The coverage table of the project lists every statement with its status.
+Proposition 2.4, Section 5 except Corollaries 5.1 and 5.2 and Theorem 5.6, and Section 6. They are proved
+elsewhere in the project, some of them in part. The coverage table of the project lists every statement with its status.
 
 In the comments of each theorem:
 
@@ -295,6 +295,11 @@ indices, inputs and chosen nodes, are algebraically independent over `K`.
 
 Uses: OpenAI library (through Theorem A.1).
 Difference: `K` is any algebraic closure of `ℚ` with a map to `ℂ`; the paper has `K ⊂ ℂ`.
+Difference: `F` is the formal solution, a power series in `z` and in the increments of the parameters. In the paper
+`F^{[r,s]}` is a Taylor coefficient of the solution that is holomorphic in `z` and the parameters. That solution exists and is unique, and its
+Taylor coefficients give the same numbers: `holomorphic_solution_exists`, `solution_unique_at_fixed_parameters` and
+`value_of_holomorphic_solution`. `independence_for_holomorphic_solutions` and `rank_for_holomorphic_solutions` are the two
+assertions for that solution.
 The form with ordinary derivatives in `z` is `CandidateII.Bridge.main_ordinary`. -/
 theorem main_theorem_independence [Algebra K ℂ]
     (hq : 2 ≤ q) (hqℓ : Nat.Coprime q ℓ)
@@ -320,7 +325,7 @@ with the pivot condition at `α^{q^H}` for the indices and nodes of the list; fo
 equations give `u = b + M ξ`, and `trdeg_K K(u) = rank M`, `I_K(u) = (λ(Y - b) : λM = 0)`.
 
 Uses: OpenAI library (through Theorem A.1).
-Difference: `K` as in the first assertion. -/
+Difference: `K` and `F` as in the first assertion. -/
 theorem main_theorem_rank [Algebra K ℂ]
     (hq : 2 ≤ q) (hqℓ : Nat.Coprime q ℓ)
     (t : Data ℓ q I G) (residual : tests (AlgebraicClosure (ZMod ℓ)) t)
@@ -358,6 +363,7 @@ finite place, for the values in `Ω`. For an infinite place the two theorems abo
 Uses: OpenAI library (through Theorem A.1).
 Difference: the paper takes the completion `ℂ_v` for a place `v` of a number field `E`; here `Ω` is any
 complete ultrametric normed field extension of `ℚ_p`, `p` any prime, with a map `K → Ω`.
+Difference: `F` is the formal solution, as in the Main Theorem; the values are the sums in `Ω` of its coefficients `F^{[r,s]}`, power series in `z` over `K`.
 The last clause of the remark, Corollary 5.1 at these places, is `corollary_5_1_finite`. -/
 theorem remark_4_5_finite {Ω : Type} [NormedField Ω] [CompleteSpace Ω] [Algebra K Ω]
     {p : ℕ} [Fact p.Prime] [NormedAlgebra ℚ_[p] Ω] [IsUltrametricDist Ω]
@@ -611,7 +617,7 @@ variable {q ℓ : ℕ} [Fact ℓ.Prime] {I : Type} {G : I → Type} [∀ c, None
 arbitrary. The numbers `W_i(α^n)` are `ev (W q (S i).symbol) (α^n) = ∑' k, (W_i)_k (α^n)^k`.
 
 Uses: OpenAI library (through Theorem A.1).
-Difference: `K` as in `main_theorem_independence`. -/
+Difference: `K` and `F` as in `main_theorem_independence`. -/
 theorem theorem_5_6_infinite [Algebra K ℂ]
     (hq : 2 ≤ q) (hqℓ : Nat.Coprime q ℓ)
     (t : Data ℓ q I G) (residual : tests (AlgebraicClosure (ZMod ℓ)) t)
@@ -653,7 +659,7 @@ theorem theorem_5_6_infinite [Algebra K ℂ]
 /-- **Theorem 5.6** (Mixed weights; label `mixed:weights`) at a finite place.
 
 Uses: OpenAI library (through Theorem A.1).
-Difference: `Ω` as in `remark_4_5_finite`; the paper takes `ℂ_v`. -/
+Difference: `Ω` and `F` as in `remark_4_5_finite`; the paper takes `ℂ_v`. -/
 theorem theorem_5_6_finite {Ω : Type} [NormedField Ω] [CompleteSpace Ω] [Algebra K Ω]
     {p : ℕ} [Fact p.Prime] [NormedAlgebra ℚ_[p] Ω] [IsUltrametricDist Ω]
     (hq : 2 ≤ q) (hqℓ : Nat.Coprime q ℓ)

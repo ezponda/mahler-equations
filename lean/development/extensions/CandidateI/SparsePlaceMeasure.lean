@@ -3,7 +3,7 @@ import CandidateI.SparsePlaceFirst
 /-!
 # Corollary `sp:finite` of Article I: no relations, and the lower bound, at a contracting place
 
-Article I, `paper/sparse.tex`, end of the proof of Theorem `sp:t` and proof of Corollary
+Article I, `papers/I/sparse.tex`, end of the proof of Theorem `sp:t` and proof of Corollary
 `sp:finite`. The identity `Q P(α, Y) = W(Y) V(Y)` is the stable one (`Boxes.eventualExact`); it is
 evaluated at `g(α)` in the field of the place, with `|Q|_v ≥ Q⁻¹`, `|q₀|_v ≤ q₀` and the bound for
 `V(g(α))` from the integrality of `V`.

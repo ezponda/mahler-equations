@@ -4,7 +4,7 @@ import CandidateI.Thin.CompSeries
 /-!
 # Proposition `thinrank` for the printed tails
 
-Article I-R9, Proposition `thinrank` (`paper/thin.tex`), with the objects of the printed proof:
+Article I, Proposition `thinrank` (`papers/I/thin.tex`), with the objects of the printed proof:
 tails `y° = (y_σ)_{σ < s}` (`s = t − r`) and `f° = (f_ρ)_{ρ < r}`, rotations `ζ_0, …, ζ_{k'}`
 (`k = k' + 1`), `F_{i,ρ} = f_ρ(ζ_i z)`, operators `(i, μ)`, `|μ| ≤ d`, acting by `F_i^μ`
 (`Fop`), `𝓔`, `𝒩 = A`, clean indices `Cl`, `L = (k+1)d`, `𝒫 = (𝓔 + 𝒯_L) ∩ [0,R)` (`pfSet`).

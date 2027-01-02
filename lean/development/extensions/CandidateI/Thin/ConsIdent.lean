@@ -4,7 +4,7 @@ import CandidateI.Thin.ConsPowers
 /-!
 # Corollary `steps` (Corollary 9.5) as printed, for the functions `F_l(z^n)`
 
-Article I, `paper/thin.tex`, Corollary `steps` and its proof, case `j = 0`. The solution
+Article I, `papers/I/thin.tex`, Corollary `steps` and its proof, case `j = 0`. The solution
 `F ∈ zK[[z]]` of `F(z) = Θ(z) + ∑_i a_i F(z^{b_i})` is `F_B` for the symbol with the single entry
 `1/P` at the seed `Θ`, `P = 1 − ∑_i a_i X^{ν(b_i)}` (`action_single_eq`, by the uniqueness of
 normalized solutions, `ArticleI.uniqueness`), and `F(z^n)` is `F` of `X^{ν(n)}/P`

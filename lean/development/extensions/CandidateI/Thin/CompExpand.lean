@@ -3,7 +3,7 @@ import Mathlib
 /-!
 # Lemma `thincomp`(iii): expanding the differences
 
-Article I-R9, proof of Lemma `thincomp`(iii) (`paper/thin.tex`): "Expanding the product into
+Article I, proof of Lemma `thincomp`(iii) (`papers/I/thin.tex`): "Expanding the product into
 monomials `∏_i F_i^{μ_i}`, each with `|μ_i| ≤ d`". Factors are indexed by pairs `(i, ρ)`
 (`F i ρ` is the entry `ρ` of `F_{i+1}`, so `F 0 = F_1`); a monomial is the product over a multiset
 of pairs, and `spanM F b` is the span of the monomials with at most `b i` factors of index `i`.

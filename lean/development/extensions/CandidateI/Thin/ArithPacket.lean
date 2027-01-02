@@ -2,7 +2,7 @@ import CandidateI.Thin.CompClasses
 import CandidateI.Thin.ArithTransfer
 
 /-!
-# Lemma `thintransfer` (Article I-R9): the first packet with nonzero observation
+# Lemma `thintransfer` (Article I): the first packet with nonzero observation
 
 Printed (thin.tex, proof of Lemma `thintransfer`, "The first packet"): `ob(U) ≠ 0`; let `𝒞_*`
 be the first packet with `⟨U⟩_{𝒞_*} ≠ 0`, `n_0 = min 𝒞_*`, `k_* = max 𝒞_* < JH + G`. Through

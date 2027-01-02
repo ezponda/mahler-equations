@@ -5,7 +5,7 @@ import CandidateI.Thin.TraceChoice
 /-!
 # Enlarging `S` in Corollary 16.2 (`firstpowers`)
 
-Article I, Section 16, first step of the proof of Corollary 16.2 (`grids.tex`, lines 88 to 89): "Enlarge `S`
+Article I, Section 16, first step of the proof of Corollary 16.2 (`grids.tex`): "Enlarge `S`
 by the primes up to `N`. This changes neither `B` nor `Δ`."
 
 For `S ⊆ T` the entries of `B` are read over `T` by `widenSymbol`, and polynomials by `widen`. This file

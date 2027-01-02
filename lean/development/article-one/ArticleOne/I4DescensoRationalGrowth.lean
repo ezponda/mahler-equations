@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoAtoms
 import ArticleOne.I4DescensoCommonPlace
 
@@ -211,14 +212,14 @@ theorem auxiliarySupply : AuxiliarySupply := by
   exact ⟨⟨S,hs,many,J,A,p,growth,rat,span⟩⟩
 
 open NumberField in
-theorem operatorIndependenceAtMarked {K₀ : Type} [Field K₀] [NumberField K₀]
+theorem operatorIndependenceAtMarked [ExternalInput.Evertse] {K₀ : Type} [Field K₀] [NumberField K₀]
     (j : K₀ →+* ArticleI.K) (α : K₀) (e : ℕ) (ι : ArticleI.K →+* ℂ)
     (mark : Mark.Condition (ι.comp j) α e) (I : Type) [Fintype I] :
     Rotation.IndependenceFor (I := I) operatorSeries ι (ι (j α)) :=
   independenceAtMarkedOfModels j α e ι mark auxiliarySupply I
 
 open ArticleI NumberField Filter Mesh in
-theorem rationalShortMeasure {K₀ : Type} [Field K₀] [NumberField K₀]
+theorem rationalShortMeasure [ExternalInput.Evertse] {K₀ : Type} [Field K₀] [NumberField K₀]
     {S : Alphabet} {α : K₀} [Fintype J] [Nonempty J] (hs : PrimeSet S) (many : 2 ≤ S.card)
     (D : ℕ) (dp : 0 < D) (A : Data S J)
     (weights : RationalBands.representedWeights S hs A.kind A.c)

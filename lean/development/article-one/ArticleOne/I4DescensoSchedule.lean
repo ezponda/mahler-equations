@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoOneStepFull
 import ArticleOne.I4DescensoScale
 namespace I4Descenso
@@ -9,7 +10,7 @@ variable {K : Type*} [Field K] [NumberField K] {α : K}
 
 def entryAt (ρ U : ℝ) := ⌈4*exp ((1+ρ)*U)⌉₊
 
-theorem schedule (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
+theorem schedule [ExternalInput.Evertse] (hs : PrimeSet S) (h : Parameters S.card D ρ δ m η)
     (dp : 0 < D) (A : Data S I) (growth : A.WeightBound p)
     (ne : α ≠ 0) (v₀ : InfinitePlace K) (lt : v₀ α < 1) :
     ∃ (C : ℕ) (ε T₀ : ℝ), 0 < ε ∧

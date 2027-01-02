@@ -1,14 +1,14 @@
 import AppendixA.Descent.Glue
 
 /-!
-# Run 167 · Hilbert-function comparisons used in Lemma A.2
+# Hilbert-function comparisons used in Lemma A.2
 
 * `totalDegree_aeval_le`: substituting polynomials of degree `≤ q` multiplies degrees by `≤ q`;
 * `hilb_le_of_comap`: an algebra map with `φ⁻¹(J) = I` sending degree `≤ m` into degree `≤ M`
   gives `h_I(m) ≤ h_J(M)`;
 * `finrank_sup_le`: dimension of a finite sum of subspaces;
 * `compare_scaled`: `h_I(m) ≤ c · h_J(e m)` for all `m` gives `dim I ≤ dim J`, and at equal
-  dimension `d`, `deg I ≤ c e^d deg J` (mult.tex 126, 143–145: "comparing leading terms").
+  dimension `d`, `deg I ≤ c e^d deg J` (mult.tex 155, 181–185: "comparing leading terms").
 -/
 
 noncomputable section

@@ -1,7 +1,7 @@
 import AppendixA.Hilbert.Restrict
 
 /-!
-# Run 160 · additivity of the degree and Bézout's sum (mult.tex 84–95)
+# Additivity of the degree and Bézout's sum (mult.tex 113–124)
 
 * `degreeAdd : DegreeAddStatement C σ`: for distinct primes of one dimension `d`,
   `deg (∩ P) = Σ deg P`.
@@ -194,7 +194,7 @@ theorem degreeAdd [Fintype σ] : DegreeAddStatement C σ := by
   · obtain ⟨r, hr, -, h⟩ := add_poly S hne d hS
     rw [deg_eq hr, h]
 
-/-- **Elementary Bézout** (mult.tex 84–95), both halves. Any field. -/
+/-- **Elementary Bézout** (mult.tex 113–124), both halves. Any field. -/
 theorem bezoutStatement [Fintype σ] : BezoutStatement C σ := by
   intro X Q e d hX hd hQ he _
   refine ⟨bezout_pure hX hd hQ he, fun S hS => ?_⟩

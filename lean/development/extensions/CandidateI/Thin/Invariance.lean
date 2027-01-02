@@ -3,7 +3,7 @@ import CandidateI.Thin.Families
 /-!
 # Lemma `thininv` (invariance of the limiting support), parts (a) and (b), first assertion
 
-Article I-R9, Section `thindef` (`paper/thin.tex`).
+Article I, Section `thindef` (`papers/I/thin.tex`).
 
 ## Model
 * Symbols are vectors `u = (u_Θ)_Θ` of formal power series in the variables `X_ℓ`, `ℓ ∈ S`, with

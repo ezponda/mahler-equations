@@ -5,7 +5,7 @@ import ArticleOne.I4ContactoAngleScoreComplete
 /-!
 # Lemma 7.1 (`score`): separation by phases
 
-Article I, Section 7.1 (`phases.tex`, lines 30 to 39). `‖x‖` is the distance to the nearest integer,
+Article I, Section 7.1 (`phases.tex`). `‖x‖` is the distance to the nearest integer,
 written `|x - round x|`. The development proves the probabilistic part for sampled signs
 (`I4Contacto.Angles.scoreSamplingPrinciple`) and passes to a list of functions; here the conclusion
 is the printed condition (shifts) for the set `𝓝`, at any real scale.

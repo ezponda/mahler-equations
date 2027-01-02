@@ -4,7 +4,7 @@ import CandidateI.PrincipalNotation
 /-!
 # Lemma 11.1 (`carry`): tied valuations
 
-Article I, Section 11 (`filters.tex`, lines 23 to 88). The development uses the valuation bound for
+Article I, Section 11 (`filters.tex`). The development uses the valuation bound for
 the filters inside its own construction (`I4Descenso.carry`). Here the lemma is stated for the printed
 list of boxes:
 

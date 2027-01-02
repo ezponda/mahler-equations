@@ -2,7 +2,7 @@ import CandidateI.Thin.ArithPacketPlace
 import CandidateI.Thin.CompPrinted
 
 /-!
-# Lemma `thintransfer` (Article I-R9): the series half
+# Lemma `thintransfer` (Article I): the series half
 
 Printed (thin.tex, proof of Lemma `thintransfer`, end of "The first packet", quoting the last step
 of the proof of Lemma `transfer`): through degree `2JH` the `u_n` have a common integer

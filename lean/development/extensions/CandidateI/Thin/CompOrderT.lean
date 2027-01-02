@@ -4,7 +4,7 @@ import CandidateI.Thin.CompPrinted
 /-!
 # The order bound for the tails of the tuple (`thintuple`)
 
-Article I-R9, proof of Lemma `thincomp`(iii) (`paper/thin.tex`). The tuple of the text is
+Article I, proof of Lemma `thincomp`(iii) (`papers/I/thin.tex`). The tuple of the text is
 `𝐲, 𝐟(ζ_i z) − 𝐟(z)` (`2 ≤ i ≤ k`), here `gT y f ζ` on `Fin s ⊕ (Fin k' × Fin r)` with `k = k' + 1`
 (`ζ_1` is `ζ ⟨0, _⟩`). Its prefixes are `gT τy τf ζ`, so its tails are `𝐲° = 𝐲 − τ_𝐲` and
 `F_{i+1} − F_1` with `F_i = 𝐟°(ζ_i z)`, `𝐟° = 𝐟 − τ_𝐟`.

@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoAllPlaces
 import ArticleOne.I4BaseJetFunctions
 import ArticleOne.I4BaseOperators
@@ -58,10 +59,10 @@ theorem markedPoint_iff (a : K) (e : ℕ) :
       (by change σ (E.symm _) ≠ _; rw [← eqInv,← hb₀]; exact h₂)
     simpa only [AlgHom.comp_apply,AlgEquiv.coe_toAlgHom,← eqInv] using bound
 
-theorem markedAtPoint (a : K) (e : ℕ) (mark : printedMark a e) (S : Alphabet) :
+theorem markedAtPoint [ExternalInput.Evertse] (a : K) (e : ℕ) (mark : printedMark a e) (S : Alphabet) :
     AtPoint S a := I4Descenso.markedSpecialization ((markedPoint_iff a e).mpr mark) S
 
-theorem Operators.markedRank {S : Alphabet} {L : Labels} {I : Type} [Fintype I]
+theorem Operators.markedRank [ExternalInput.Evertse] {S : Alphabet} {L : Labels} {I : Type} [Fintype I]
     (hs : PrimeSet S) (A : I → L → ArticleI.RowRing S)
     (reg : ∀ i j, ArticleI.Manuscript.RegularOperator S (A i j)) {a : K} {e : ℕ}
     (mark : printedMark a e) :
@@ -79,7 +80,7 @@ def OpeningCases {I : Type} (f : I → Series) (a : K) : Prop :=
 
 /-- The basis, matrix and rational remainder work simultaneously in the
 three opening cases and at every marked complex point. -/
-theorem uniformLiftingAtOpeningOrMark {I : Type} [Fintype I] (opening : OpeningTheorem)
+theorem uniformLiftingAtOpeningOrMark [ExternalInput.Evertse] {I : Type} [Fintype I] (opening : OpeningTheorem)
     (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i)) :
     ∃ (J : Type) (fin : Fintype J) (B : @Disc.Presentation K _ embed rational I f J fin),
       ∀ a (ha : InDisc a), (OpeningCases f a ∨ ∃ e, printedMark a e) → B.LiftsAt a ha := by

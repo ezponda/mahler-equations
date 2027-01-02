@@ -3,7 +3,7 @@ import CandidateI.Thin.CompPrinted
 /-!
 # `thinrank_printed`: Proposition `thinrank` from the data of the list tails
 
-Article I-R9, Proposition `thinrank` (`paper/thin.tex`), instantiated with the objects of
+Article I, Proposition `thinrank` (`papers/I/thin.tex`), instantiated with the objects of
 `CompPrinted`: `k = k' + 1`, `t = s + r`, `L = (k + 1)d`, `𝒫 = pfSet 𝓔 A L R`, packets `pk`,
 operators `(i, μ)` acting by `F_i^μ`, `D_λ = Dlam`, `R_d = dim Y_d` with `Y_d` the span of the
 observations of the columns `z^j (y°)^ν (f°)^μ`. Hypotheses: the pairwise conclusion of

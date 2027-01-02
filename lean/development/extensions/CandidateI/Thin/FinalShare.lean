@@ -4,7 +4,7 @@ import Exact.SectionFamily
 /-!
 # Theorem `thin` of Article I: the share of `p` in the symbols of the fixed functions
 
-Article I, `paper/thin.tex`, Section `thinplan`, "The share of `p` in `𝐲`". The section family
+Article I, `papers/I/thin.tex`, Section `thinplan`, "The share of `p` in `𝐲`". The section family
 (property (F2) of Section `rotinv`, `ArticleI.sectionFamily`) gives an operator `D` with
 `X_p ∣ 1 - D` clearing the functions fixed by the rotations of `p`-power order. The rationality
 criterion for symbols (`actionCriterion`) transfers the property to the given symbols:

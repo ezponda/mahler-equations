@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BasePrimitiveSeeds
 import ArticleOne.I4BaseMain
 
@@ -39,7 +40,7 @@ private theorem transcendentalValue (sp : Specializes (fun _ : Unit => f) α)
   rw [read]
   exact ((algebraicIndependent_iff_ker_eq_bot).mpr ideal).transcendental ()
 
-private theorem markedSingleton (sol : SolutionOn S f) {e : ℕ} (h : printedMark α e) :
+private theorem markedSingleton [ExternalInput.Evertse] (sol : SolutionOn S f) {e : ℕ} (h : printedMark α e) :
     Specializes (fun _ : Unit => f) α := by
   let j := I4Descenso.pointInclusion α
   let x := I4Descenso.pointGenerator α
@@ -48,7 +49,7 @@ private theorem markedSingleton (sol : SolutionOn S f) {e : ℕ} (h : printedMar
 
 /-- The algebraic-value test of scalar, in the fixed complex inclusion.
 The polynomial branch receives the Part III theorem explicitly. -/
-theorem scalarValue (hs : PrimeSet S) {P : MvPolynomial S K} (hp : P ≠ 0)
+theorem scalarValue [ExternalInput.Evertse] (hs : PrimeSet S) {P : MvPolynomial S K} (hp : P ≠ 0)
     (A : L → MvPolynomial S K) (z : PowerSeries.constantCoeff f = 0)
     (eq : applyOp S P f = expression S L A) (hx : InDisc α)
     (cover : (∃ e, printedMark α e) ∨ (∃ R : K[X], applyOp S P f = (R : Series) ∧ A3)) :

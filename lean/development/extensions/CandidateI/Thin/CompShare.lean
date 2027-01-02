@@ -4,7 +4,7 @@ import Exact.Recurrence
 /-!
 # The share of `p` in a symbol whose denominator is `1` at `X_p = 0`
 
-Article I, `paper/thin.tex`, paragraph "The share of `p` in `𝐲`": if a reduced denominator `D`
+Article I, `papers/I/thin.tex`, paragraph "The share of `p` in `𝐲`": if a reduced denominator `D`
 of an entry `U` of a symbol satisfies `X_x ∣ 1 − D`, then on the support of `U`
 `log s(a) ≤ C₁ + a_x C₂`. Proof: `U = M + (1 − D) U`, and every monomial of `1 − D` raises the
 exponent of `x` by at least `1`; induction on `a_x`. No geometric expansion is needed.

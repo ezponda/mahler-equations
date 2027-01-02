@@ -1,13 +1,14 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.NamedCompositions
 import CandidateI.Thin.ConsMain
 
 /-!
 # Corollaries `liftdegree` and `homlift` (2.5, 2.6) with the four printed cases
 
-Article I, `paper/operators.tex`, Corollaries `liftdegree` and `homlift`: the presentation lifts
+Article I, `papers/I/operators.tex`, Corollaries `liftdegree` and `homlift`: the presentation lifts
 at every `α` with `0 < |α| < 1` (given complex embedding) in each of the printed cases: the
 hypothesis of Theorem A(1), the marked points (`mark`), polynomial solutions (Theorem A(3)), the
-hypothesis of Theorem `thin` (finite trace at a prime). LD's
+hypothesis of Theorem `thin` (finite trace at a prime). The
 `CandidateI.NamedCompositions.liftdegree_printed` and `homlift_printed` take the last case as
 `SublistsSpecialize f α`; here it is the finite trace of the list (`FiniteTraceFamily`), through
 `Cons.sublistsSpecialize_thin_case` (Theorem `thin` (a), `thin_ac_proved`).
@@ -38,7 +39,7 @@ theorem sublists_of_finiteTrace {f : I → Series} (h : FiniteTraceFamily f) {a 
 variable [Fintype I]
 
 /-- **Corollary 2.5 (`liftdegree`)**, the four printed cases. -/
-theorem liftdegree_cases (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i)) :
+theorem liftdegree_cases [ExternalInput.Evertse] [ExternalInput.Logarithms] (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i)) :
     ∃ (J : Type) (fin : Fintype J) (B : @Disc.Presentation K _ embed rational I f J fin),
       ∀ a (ha : InDisc a), (CandidateI.Lifts.TwoDirections f ∨ (∃ e, printedMark a e) ∨
         (∀ i, ∃ S, PolynomialSolution S (f i)) ∨ FiniteTraceFamily f) →
@@ -52,7 +53,7 @@ theorem liftdegree_cases (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f 
   · exact Or.inr (Or.inr (Or.inr (sublists_of_finiteTrace ft ha)))
 
 /-- **Corollary 2.6 (`homlift`)**, the four printed cases. -/
-theorem homlift_cases (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i))
+theorem homlift_cases [ExternalInput.Evertse] [ExternalInput.Logarithms] (f : I → Series) (hf : ∀ i, ∃ S, SolutionOn S (f i))
     (a : K) (ha : InDisc a)
     (hyp : CandidateI.Lifts.TwoDirections f ∨ (∃ e, printedMark a e) ∨
       (∀ i, ∃ S, PolynomialSolution S (f i)) ∨ FiniteTraceFamily f)

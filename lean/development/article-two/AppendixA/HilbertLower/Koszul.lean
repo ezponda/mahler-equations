@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# Koszul relations and a determinant congruence (mult.tex 318–341)
+# Koszul relations and a determinant congruence (mult.tex 411–435)
 
 For a sequence `y` whose initial segments are regular, every `v` with `∑ vᵢ yᵢ = 0` lies in the span
 of the Koszul relations `yⱼ eᵢ − yᵢ eⱼ`. If `U y = V y` and every entry of `V y` lies in an ideal `J`,
@@ -118,7 +118,7 @@ theorem koszul (y : Fin n → R)
     have := sub_mem hv' hwk
     rwa [add_sub_cancel_right] at this
 
-/-- Cofactor form of the Koszul relation (mult.tex 333–341). -/
+/-- Cofactor form of the Koszul relation (mult.tex 428–435). -/
 lemma cofactor (W : Matrix (Fin n) (Fin n) R) (k : Fin n) (J : Ideal R) (y : Fin n → R)
     (hW : ∀ l, l ≠ k → ∑ t, W l t * y t ∈ J) (i j : Fin n) :
     (W.updateRow k (Pi.single i 1)).det * y j -

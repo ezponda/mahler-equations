@@ -4,7 +4,7 @@ import CandidateI.Thin.FinalThin
 /-!
 # Lemma `thintransfer` of Article I for the adapted list: the order of choices
 
-Article I, `paper/thin.tex`, table "Order of choices" (Section `thinplan`) and Lemma
+Article I, `papers/I/thin.tex`, table "Order of choices" (Section `thinplan`) and Lemma
 `thintransfer`. The table is realized as the existential witnesses of `TransferBoundHypothesis`:
 
 * List: `q`, `c` (from `RankShape`);

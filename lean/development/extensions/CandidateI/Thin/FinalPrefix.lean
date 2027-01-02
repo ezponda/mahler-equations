@@ -3,7 +3,7 @@ import CandidateI.Thin.FinalShape
 /-!
 # Theorem `thin` of Article I: the prefixes and the coefficients of the tails
 
-Article I, `paper/thin.tex`, Section `thinplan` (Tails) and Lemma `thintransfer`.
+Article I, `papers/I/thin.tex`, Section `thinplan` (Tails) and Lemma `thintransfer`.
 
 * `symbol_growth`: the coefficients of a regular symbol have logarithmic cost over a fixed finite
   set of algebraic constants.

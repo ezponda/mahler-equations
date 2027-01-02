@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseOmit
 noncomputable section
 namespace I4Base
@@ -80,7 +81,7 @@ theorem dropColumns (sat : Saturated C) (sub : U ⊆ C) :
 theorem pair (size : S.card ≤ 2) (U : Region S) {x : K} (hx : InDisc x) :
     Conclusion (translates U f) x := first S v.primes size x hx _ _ (v.sol U)
 
-theorem reciprocal (U : Region S) {b : ℕ} (hb : 2 ≤ b) :
+theorem reciprocal [ExternalInput.Evertse] (U : Region S) {b : ℕ} (hb : 2 ≤ b) :
     Conclusion (translates U f) (1/(b:K)) := second S v.primes b hb _ _ (v.sol U)
 end VectorData
 end I4Base

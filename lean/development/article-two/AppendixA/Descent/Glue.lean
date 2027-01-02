@@ -2,15 +2,15 @@ import AppendixA.Descent.Induction
 import AppendixA.Hilbert.Additivity
 
 /-!
-# Run 163 · Theorem A.1 from Lemmas A.2, A.4 and A.6 (mult.tex 408–448)
+# Theorem A.1 from Lemmas A.2, A.4 and A.6 (mult.tex 509–542)
 
 `estimate_of` proves `A152.MultiplicityEstimate` from `KollarStatement` (through the cut
 `A158.cut`), `SeparationStatement` and `CompareStatement`, by instantiating the descent
 `A163.DescentData` (copy of the inherited one, universe-polymorphic) with
 
 * varieties: primes `V ≠ ⊥` with `deg V ≤ B_{codim V} = C₀^{codim²}` (the invariant that
-  excludes `E = 𝔸ⁿ`, mult.tex 436–437);
-* contact `μ(V)`, finite because `y` is algebraically independent (mult.tex 75).
+  excludes `E = 𝔸ⁿ`, mult.tex 541–542);
+* contact `μ(V)`, finite because `y` is algebraically independent (mult.tex 104).
 -/
 
 noncomputable section
@@ -75,7 +75,7 @@ lemma mu_ne_top {t : ℕ} {y : Fin t → PowerSeries E}
   rw [Ne, nu, PowerSeries.order_eq_top]
   exact hy Q hQ0
 
-/-- A point has contact at most `1`: it lies on some `x = a` (mult.tex 75–78). -/
+/-- A point has contact at most `1`: it lies on some `x = a` (mult.tex 104–107). -/
 lemma mu_le_one_of_dimN_zero {t : ℕ} (y : Fin t → PowerSeries E)
     {V : Ideal (MvPolynomial (Option (Fin t)) E)} (hV : V.IsPrime) (h0 : dimN V = 0) :
     mu (arcOf y) V ≤ 1 := by

@@ -1,7 +1,7 @@
 import AppendixA.Cut.Statement
 
 /-!
-# Lemma A.4 of Article II-R10 (`mult:cut`): cutting with a prescribed order
+# Lemma A.4 of Article II (`mult:cut`): cutting with a prescribed order
 
 `StableII.cutHT` is the lemma with the loss `HT` printed in the stable paper:
 for an arc `γ`, an irreducible `X ⊆ 𝔸ⁿ` of degree `H` (also the ambient space,

@@ -1,4 +1,6 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.Principal
+import CandidateI.Direct
 
 /-!
 # The principal theorems of Article I, in one file
@@ -8,35 +10,37 @@ order of the article: abstract, introduction, then by number. The proofs only ca
 To check a statement, compare it with the PDF; the proofs need not be read. In the comments of each
 theorem:
 
-* "Uses:" names the external input of the paper that the proof reaches: input (a), Evertse's
+* "Uses:" names the published input that the statement has as an argument: input (a), Evertse's
   theorem, or input (b), linear forms in logarithms (both in Section 3), or none.
 * "Difference:" marks each point where the formal statement is not literally the printed one.
 
-**External inputs.** In place of (a) the Lean proofs use an imported proof of a subspace theorem
-(`I4Descenso.arithmetic`), and in place of (b) a proof of Matveev's bound (`Port103.realQ`). So
-neither is a hypothesis here, except in `finite_trace_linear_bound`. The authors have not reviewed the imported
-proof of the subspace theorem. It is used in `rank_preservation` (2), `symbols_values_of_pisot_salem`, `symbols_values_at_common_place`,
-`symbols_values_of_strict_cover`, `lower_bound_of_strict_cover` and `common_place_of_contracting_place`. `MahlerEquations/ArticleI/PublishedInputs.lean`
-proves the same theorems with (a) or (b) as a hypothesis and without the imported proofs.
+**External inputs.** Input (a) is the instance argument `[ExternalInput.Evertse]`, and input (b) is `[ExternalInput.Logarithms]`
+(`MahlerEquations/ArticleI/ExternalInputs.lean`: two classes whose only field is the published statement). A theorem without these
+arguments uses neither. `PublishedInputs.lean`, in the same folder, gives the same theorems with the published statement as an ordinary
+hypothesis.
 
-**Theorem 9.2 (b)** is stated here from Lemma 3.3, which is a hypothesis. In
-`PublishedInputs.lean` it is proved from input (a), and also without hypotheses, through the same imported
-subspace theorem.
+**Theorem 9.2.** `finite_trace_three_assertions` has (a), (b) and (c) from input (a). Only (b) needs the input: `finite_trace_values_and_bound` has
+(a) and (c) without it, and `finite_trace_linear_bound` has (b) from Lemma 3.3, as an ordinary hypothesis.
 
-**Not restated in this file:** Theorems 10.1 (`descent`) and 13.4 (`scalarcells`), Corollary 8.3
-(`twodirections`), the results of Section 16, and the second assertion of Corollary 17.3
-(`singleorbit`). Of the lemmas, propositions and other corollaries of the article, only the ones in
-the next list are here.
+**Conductors.** Three theorems assume that `S` contains the primes of the conductors of the seeds: the two on strict covers, with the hypothesis
+`conductors`, and `band_independence_at_place`, where it is a field of `Data`, as Section 10 asks. No other theorem on symbols assumes it.
+
+These results are in `Results.lean`: the measure of Theorem 10.1, Theorem 13.4, Corollary 8.3, Section 16, the second assertion of Corollary 17.3,
+and the lemmas, propositions and corollaries that are not in the next list.
 
 ## The statements
 
 * `opening_series_relations`: Abstract, first paragraph.
 * `smooth_exponent_series_transcendental`: Section 1.3, transcendence of `∑ (2/3)^{2^a 3^b}`.
 * `functional_rank_eq_class_rank`: Section 1, "Functional rank", every finite list in `𝓕`.
-* `rank_preservation`: Theorem A (`toc:rank`).
+* `rank_preservation`: Theorem A (`toc:rank`), the three cases in one statement.
+* `rank_preservation_case_one`, `rank_preservation_case_two`, `rank_preservation_case_three`: Theorem A (1), (2) and (3),
+  each with the input of that case only.
 * `valuation_weights_rank_and_ideal`: Theorem B (`valrank`).
 * `valuation_polynomials_rank`, `valuation_monomials_algebraicIndependent`: Corollary 1.1 (`valuation`).
 * `smooth_lambert_sums_algebraicIndependent`, `smooth_lambert_sums_one_half`: Corollary 1.2 (`smoothlambert`).
+* `infinite_prime_sets`: Corollary 1.3 (`infiniteprimes`).
+* `infinite_lambert_subsums`: Abstract, fourth paragraph, continuum many independent sums.
 * `exists_symbols`: Lemma 3.1 (`seed`), existence, for a list: every finite list in `𝓕` is a list
   `F_{B_i}`. (Uniqueness: `I4Base.PrimitiveSeeds.action_injective`.)
 * `symbols_functional_rank`, `symbols_values_of_pisot_salem`, `symbols_values_at_common_place`: Theorem 2.1 (a), (b), (c) (`main`).
@@ -46,7 +50,9 @@ the next list are here.
 * `lower_bound_of_strict_cover`, `lower_bound_of_two_prime_faces`: Theorem 8.1 (`localbound`), its two cases.
 * `lower_bound_of_common_prime`: Section 8, the bound with one common prime (`commonprime`).
 * `rank_preservation_of_finite_trace`: Theorem 9.2 as stated in the introduction, for `f_i ∈ 𝓕`.
-* `finite_trace_values_and_bound`, `finite_trace_linear_bound`: Theorem 9.2 (`thin`), (a) and (c), and (b).
+* `finite_trace_values_and_bound`, `finite_trace_linear_bound`: Theorem 9.2 (`thin`), (a) and (c), and (b) from Lemma 3.3.
+* `finite_trace_three_assertions`: Theorem 9.2 (`thin`), (a), (b) and (c).
+* `band_independence_at_place`: Theorem 10.1 (`descent`), first assertion.
 * `polynomial_seed_values`, `polynomial_seed_lower_bound`: Theorem 14.1 (`sp:t`), values and lower bound.
 * `three_prime_series_transcendental`: the series displayed after Theorem 14.1.
 * `polynomial_seed_values_at_place`, `polynomial_seed_lower_bound_at_place`: Corollary 14.4 (`sp:finite`), values and lower bound.
@@ -63,6 +69,7 @@ the next list are here.
 * `let _ := φ.toAlgebra` makes the target of `φ` a `K`-algebra through `φ`; after it, the two items
   above are read in that target.
 * `Submodule.span K (Set.range v)` is the span of `v_1, …, v_t`, `Module.finrank` its dimension.
+* `∀ᶠ T in Filter.atTop, P T`: `P T` holds for every sufficiently large `T`.
 * `s.factorization p` is `ν_p(s)`. `Real.posLog` is `log⁺`. `(n : Cardinal)` is the number `n`.
 * `(∑ i, C (c i) * X i) - C k` is the affine form `∑ c_i Y_i - k`.
 * `Transcendental K x`, `AlgebraicIndependent K x`: `x` is transcendental over `K`; the family `x`
@@ -112,13 +119,14 @@ Places and values.
 * `Place E`: an infinite or finite place of the number field `E`
   (`article-one/ArticleOne/I4DescensoChart.lean` 8).
 * `evaluationField v`: `ℂ`, or the completion of the algebraic closure of `E_v`. At a finite place
-  the absolute value is Mathlib's, a fixed positive power of the one of the paper; `|α|_v < 1` and
-  the bounds below, whose constants depend on `v`, have the same meaning for both
-  (`article-one/ArticleOne/I4DescensoAllPlaces.lean` 11).
+  the absolute value is Mathlib's, the one of the paper to a fixed power, at least 1. So `|α|_v < 1`
+  means the same for both, and a lower bound below implies the one of the paper with the same
+  constants (`finite_place_normalization`)
+  (`article-one/ArticleOne/I4DescensoAllPlaces.lean` 12).
 * `Absolute φ (φ α) f y`: `∑ φ([z^n] f) φ(α)^n` converges absolutely and its sum is `y`; that is,
   `y = f(α)` in the embedding `φ` (`article-one/ArticleOne/I4ContactoEval.lean` 9).
 * `PlaceRealization F`: for each place `v` of `F` an isometric embedding `inclusion v` of the
-  completion `F_v` in `evaluationField v` (`article-one/ArticleOne/I4DescensoAllPlaces.lean` 50).
+  completion `F_v` in `evaluationField v` (`article-one/ArticleOne/I4DescensoAllPlaces.lean` 51).
 * `completionEmbedding v`: `F → F_v`; at an infinite place the target is `ℂ`
   (`article-one/ArticleOne/I4DescensoCompletion.lean` 16).
 * `haff R`: `h_aff(R)`, the absolute logarithmic height of the coefficients of `R` and `1`
@@ -152,9 +160,33 @@ Symbols (Section 2).
   (`extensions/CandidateI/Thin/FinalStatement.lean` 53).
 * `sumsAtMost N d`: the sums of at most `d` elements of `N`, with repetitions
   (`article-one/ArticleOne/I4ContactoDense.lean` 11).
-* `Functional.formalMap`: `K[[z]] → E((z))` (`article-one/ArticleOne/I4BaseCoeffExtension.lean` 206).
-* `CoeffExtension.rationalLaurent`: `E(z) → E((z))` (`article-one/ArticleOne/I4BaseCoeffExtension.lean` 139).
-* `Functional.constMap`: `K → E(z)`, the constants (`article-one/ArticleOne/I4BaseCoeffExtension.lean` 195).
+* `Functional.formalMap`: `K[[z]] → E((z))` (`article-one/ArticleOne/I4BaseCoeffExtension.lean` 200).
+* `CoeffExtension.rationalLaurent`: `E(z) → E((z))` (`article-one/ArticleOne/I4BaseCoeffExtension.lean` 137).
+* `Functional.constMap`: `K → E(z)`, the constants (`article-one/ArticleOne/I4BaseCoeffExtension.lean` 189).
+
+Band condition (Section 10), `extensions/CandidateI/AnyBasis/Descent.lean`.
+* `AnyBasis.Bases`: an integral basis of the functions on the units modulo each conductor, as in the article (61). One exists for every
+  conductor: `nonempty_integralBasis` (54).
+* `AnyBasis.Data bases S I`: for each `i` a type and rational weights `c_i(s)`; the primes of the conductors are in `S` (82).
+* `Data.series A i`: `F_i(z) = ∑_{s ∈ M_S} c_i(s) Θ_i(z^s)` (90).
+* `Data.Bounded A p`: for `s ≤ X` the weights and a common denominator are at most `(X + 2)^p` (98).
+* `Data.Spans A T U`: for each type, the rows `(c_i(s))_i` with `s ∈ M_S`, `T ≤ log s ≤ U`, span the whole space (104).
+
+Infinite sets of primes (Corollary 1.3), `extensions/CandidateI/InfinitePrimes/`.
+* `Large P`: `P` is a set of primes, `∑_{p ∈ P} 1/p = ∞`, and its upper density relative to the primes is one
+  (`extensions/CandidateI/InfinitePrimes/Reserve.lean` 15).
+* `Index P`: the nonempty sets `S` of primes, finite or infinite, with `S \ P` finite
+  (`extensions/CandidateI/InfinitePrimes/Selection.lean` 21).
+* `count b S n`: the coefficient of `z^n` in `G_S` (`b = false`) or in `T_S` (`b = true`)
+  (`extensions/CandidateI/InfinitePrimes/Counts.lean` 14).
+* `value z b S`: the sum of `count b S n · z^n`, that is, `G_S(z)` or `T_S(z)`
+  (`extensions/CandidateI/InfinitePrimes/Counts.lean` 127).
+* `Separate P φ z b`, `Joint P φ z`: the values of one family, or of the two together, are algebraically independent over `K`
+  (`extensions/CandidateI/InfinitePrimes/Places.lean` 55).
+* `Smooth S d`: `d ∈ M_S`, that is, `d ≥ 1` and all its prime divisors are in `S`
+  (`extensions/CandidateI/InfinitePrimes/Lambert.lean` 10).
+* `PisotSalem α e`: the condition (PS) of the article at `α` for the exponent `e`
+  (`extensions/CandidateI/Printed/Mark.lean` 28).
 
 Valuation weights (Section 1).
 * `I6B.Bases S`: the elements of `S` are pairwise coprime integers `≥ 2` (`article-one/ArticleOne/BWeights.lean`
@@ -176,6 +208,8 @@ open ArticleI ArticleI.Manuscript I4Base I4Contacto I4Descenso MvPolynomial Numb
 open I4Base.Operators (action)
 open CandidateI.PrincipalNotation
 open CandidateI.Thin.Final (listSupport limitingSupport trace haff idealForms)
+open CandidateI.InfinitePrimes (Large Index Separate Joint Smooth)
+open CandidateI.Printed (PisotSalem)
 open scoped Classical IntermediateField ComplexConjugate
 
 namespace MahlerEquations.ArticleI
@@ -217,7 +251,7 @@ theorem smooth_exponent_series_transcendental :
 transcendence degree of `K(z)(f_1, …, f_t)` over `K(z)` is the rank of the list. The `f_i` are given
 by their equations, as in `rank_preservation`.
 Uses: none.
-Difference: classes are taken in `K[[z]]` modulo rational functions, as in `rank_preservation`. -/
+Difference: classes are taken in `K[[z]]` modulo rational functions, and not in `K((z))/K(z)`. The rank is the same: `class_rank_eq_laurent`. -/
 theorem functional_rank_eq_class_rank {I : Type} [Fintype I]
     (S : I → Alphabet) (hS : ∀ i, PrimeSet (S i))
     (f R : I → Series) (P : ∀ i, MvPolynomial (S i) K) (hP : ∀ i, P i ≠ 0)
@@ -232,16 +266,16 @@ end Opening
 
 /-! ## Theorem A -/
 
-/-- **Theorem A** (Rank preservation in three cases; label `toc:rank`).
+/-- **Theorem A** (Rank preservation at algebraic points; label `toc:rank`).
 `P_i((V_p)_{p ∈ S_i}) f_i = R_i` with `f_i ∈ 𝓕`, `S = S_1 ∪ ⋯ ∪ S_t`. The space in (1) is
 `L(P_1) + ⋯ + L(P_t) ⊂ ℚ^S`. The two equalities of the first part and the ideal are the last three
 clauses; the first clause says that `y_i = f_i(α)`. In the second part nothing is assumed about `β`
 in the complex embedding.
-Uses: (1) none; (2) input (a); (3) input (b).
-Difference: classes are taken in `K[[z]]` modulo rational functions, not in `K((z))/K(z)`, which
-gives the same dimension for power series.
+Uses: input (a) and input (b). Case (1) needs neither, case (2) needs (a) and case (3) needs (b): see `rank_preservation_case_one`,
+`rank_preservation_case_two` and `rank_preservation_case_three`.
+Difference: classes are taken in `K[[z]]` modulo rational functions, not in `K((z))/K(z)`. The rank is the same: `class_rank_eq_laurent`.
 Difference: the contracting place may belong to any number field `E`; the paper has `E = ℚ(β)`. -/
-theorem rank_preservation {I : Type} [Fintype I]
+theorem rank_preservation [ExternalInput.Evertse] [ExternalInput.Logarithms] {I : Type} [Fintype I]
     (S : I → Alphabet) (hS : ∀ i, PrimeSet (S i))
     (f R : I → Series) (P : ∀ i, MvPolynomial (S i) K) (hP : ∀ i, P i ≠ 0)
     (hf : ∀ i, PowerSeries.constantCoeff (f i) = 0)
@@ -281,7 +315,71 @@ theorem rank_preservation {I : Type} [Fintype I]
             RegularValue (∑ i, c i • f i) β k ∧ Q = (∑ i, C (c i) * X i) - C k}) :=
   CandidateI.Principal.theorem_A S hS f R P hP hf hR equation
 
-/-! ## Theorem B and Corollaries 1.1 and 1.2 -/
+/-- **Theorem A (1)** (Rank preservation at algebraic points; label `toc:rank`): the exponent differences of all the operators together span
+at most two dimensions. The conclusion holds at every contracting place of every nonzero algebraic point. The given complex embedding, for
+`0 < |α| < 1`, is the case `β = α`, `φ = embed`.
+Uses: none.
+Difference: classes are taken in `K[[z]]` modulo rational functions, not in `K((z))/K(z)`. The rank is the same: `class_rank_eq_laurent`.
+Difference: the contracting place may belong to any number field `E`; the paper has `E = ℚ(β)`. -/
+theorem rank_preservation_case_one {I : Type} [Fintype I] (S : I → Alphabet) (hS : ∀ i, PrimeSet (S i))
+    (f R : I → Series) (P : ∀ i, MvPolynomial (S i) K) (hP : ∀ i, P i ≠ 0)
+    (hf : ∀ i, PowerSeries.constantCoeff (f i) = 0) (hR : ∀ i, AllowedRHS (R i))
+    (equation : ∀ i, applyOp (S i) (P i) (f i) = R i)
+    (two_directions : Module.finrank ℚ ↥(⨆ i, CandidateI.Width.diffSpan
+      (widen (Finset.subset_biUnion_of_mem S (Finset.mem_univ i)) (P i))) ≤ 2)
+    (β : K) (nz : β ≠ 0) (E : Type) [Field E] [NumberField E] (v : Place E)
+    (φ : K →+* evaluationField v) (lt : ‖φ β‖ < 1) :
+    let _ := φ.toAlgebra
+    ∃ y : I → evaluationField v, (∀ i, Absolute φ (φ β) (f i) (y i)) ∧
+      Algebra.trdeg K (IntermediateField.adjoin K (Set.range y)) = R1.functionalDegree f ∧
+      R1.functionalDegree f =
+        (Module.finrank K (Submodule.span K (Set.range fun i => cl (f i))) : Cardinal) ∧
+      RingHom.ker (aeval y : MvPolynomial I K →ₐ[K] evaluationField v).toRingHom =
+        Ideal.span {Q | ∃ (c : I → K) (k : K),
+          RegularValue (∑ i, c i • f i) β k ∧ Q = (∑ i, C (c i) * X i) - C k} :=
+  CandidateI.Direct.theorem_A_1 S hS f R P hP hf hR equation two_directions β nz E v φ lt
+
+/-- **Theorem A (2)** (Rank preservation at algebraic points; label `toc:rank`): the condition (PS) at `α`, in the given complex embedding.
+Uses: input (a).
+Difference: classes are taken in `K[[z]]` modulo rational functions, not in `K((z))/K(z)`. The rank is the same: `class_rank_eq_laurent`. -/
+theorem rank_preservation_case_two [ExternalInput.Evertse] {I : Type} [Fintype I] (S : I → Alphabet) (hS : ∀ i, PrimeSet (S i))
+    (f R : I → Series) (P : ∀ i, MvPolynomial (S i) K) (hP : ∀ i, P i ≠ 0)
+    (hf : ∀ i, PowerSeries.constantCoeff (f i) = 0) (hR : ∀ i, AllowedRHS (R i))
+    (equation : ∀ i, applyOp (S i) (P i) (f i) = R i)
+    (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1) (e : ℕ) (he : 1 ≤ e) (integral : IsIntegral ℤ ((embed α)⁻¹ ^ e))
+    (conjugates : ∀ z : ℂ, IsConjRoot ℚ ((embed α)⁻¹ ^ e) z →
+      z ≠ (embed α)⁻¹ ^ e → z ≠ conj ((embed α)⁻¹ ^ e) → ‖z‖ ≤ 1) :
+    ∃ y : I → ℂ, (∀ i, Absolute embed (embed α) (f i) (y i)) ∧
+      Algebra.trdeg K (IntermediateField.adjoin K (Set.range y)) = R1.functionalDegree f ∧
+      R1.functionalDegree f =
+        (Module.finrank K (Submodule.span K (Set.range fun i => cl (f i))) : Cardinal) ∧
+      RingHom.ker (aeval y : MvPolynomial I K →ₐ[K] ℂ).toRingHom =
+        Ideal.span {Q | ∃ (c : I → K) (k : K),
+          RegularValue (∑ i, c i • f i) α k ∧ Q = (∑ i, C (c i) * X i) - C k} :=
+  CandidateI.Direct.theorem_A_2 S hS f R P hP hf hR equation α nz lt e he integral conjugates
+
+/-- **Theorem A (3)** (Rank preservation at algebraic points; label `toc:rank`): polynomial right-hand sides. The conclusion holds at every
+contracting place of every nonzero algebraic point. The given complex embedding is the case `β = α`, `φ = embed`.
+Uses: input (b).
+Difference: classes are taken in `K[[z]]` modulo rational functions, not in `K((z))/K(z)`. The rank is the same: `class_rank_eq_laurent`.
+Difference: the contracting place may belong to any number field `E`; the paper has `E = ℚ(β)`. -/
+theorem rank_preservation_case_three [ExternalInput.Logarithms] {I : Type} [Fintype I] (S : I → Alphabet) (hS : ∀ i, PrimeSet (S i))
+    (f : I → Series) (P : ∀ i, MvPolynomial (S i) K) (hP : ∀ i, P i ≠ 0)
+    (hf : ∀ i, PowerSeries.constantCoeff (f i) = 0) (R : I → Polynomial K)
+    (equation : ∀ i, applyOp (S i) (P i) (f i) = R i)
+    (β : K) (nz : β ≠ 0) (E : Type) [Field E] [NumberField E] (v : Place E)
+    (φ : K →+* evaluationField v) (lt : ‖φ β‖ < 1) :
+    let _ := φ.toAlgebra
+    ∃ y : I → evaluationField v, (∀ i, Absolute φ (φ β) (f i) (y i)) ∧
+      Algebra.trdeg K (IntermediateField.adjoin K (Set.range y)) = R1.functionalDegree f ∧
+      R1.functionalDegree f =
+        (Module.finrank K (Submodule.span K (Set.range fun i => cl (f i))) : Cardinal) ∧
+      RingHom.ker (aeval y : MvPolynomial I K →ₐ[K] evaluationField v).toRingHom =
+        Ideal.span {Q | ∃ (c : I → K) (k : K),
+          RegularValue (∑ i, c i • f i) β k ∧ Q = (∑ i, C (c i) * X i) - C k} :=
+  CandidateI.Direct.theorem_A_3 S hS f P hP hf R equation β nz E v φ lt
+
+/-! ## Theorem B and Corollaries 1.1, 1.2 and 1.3 -/
 
 section Valuations
 variable {S : Alphabet} {I : Type} [Fintype I]
@@ -345,13 +443,59 @@ theorem smooth_lambert_sums_one_half :
 
 end Valuations
 
+/-- **Corollary 1.3** (Infinite prime sets; label `infiniteprimes`). `Large P`: `P` is a set of primes, its upper density relative to the primes is one and `∑_{p ∈ P} 1/p = ∞`.
+The families are indexed by `Index P`, the nonempty sets `S` of primes with `S \ P` finite. `Separate P φ (φ α) b` says that the values `G_S(α)` (`b = false`), or `T_S(α)`
+(`b = true`), are algebraically independent over `K`, where `K` is embedded by `φ`; `Joint P φ (φ α)` says it of the two families together.
+The clauses, for one `P` and every nonzero algebraic `α`:
+(1) each family, at every place of `ℚ(α)` and for every embedding `φ` of `K` in the field of that place with `|φ(α)| < 1`;
+(2) both together at one contracting place, if there is one, for embeddings `σ v` fixed in advance that extend the one of `ℚ(α)`;
+(3) the same when only the existence of a contracting place is given: the embedding is part of the conclusion;
+(4) both together in the given complex embedding, under the condition of Theorem A (2);
+(5) the family `T_S` in the given complex embedding, if `|α| < 1`. It is a case of (1);
+(6) both together at `α = 1/b`, `b ≥ 2` an integer.
+Uses: input (a) for the joint statements (2), (3), (4), (6), and input (b) for the family `G_S` in (1). The choice of `P` uses neither (`InfinitePrimes.exists_selected`), and
+neither does the family `T_S` in (1) and (5) (`InfinitePrimes.finite_T_place`, `InfinitePrimes.separate_complex_T`).
+Difference: in (1) the embedding is arbitrary; the article fixes one. -/
+theorem infinite_prime_sets [ExternalInput.Evertse] [ExternalInput.Logarithms] :
+    ∃ P : Set ℕ, Large P ∧
+      (∀ α : K, α ≠ 0 →
+        (∀ (v : Place ℚ⟮α⟯) (φ : K →+* evaluationField v), ‖φ α‖ < 1 →
+          ∀ b : Bool, Separate P φ (φ α) b) ∧
+        (∀ (r : PlaceRealization ℚ⟮α⟯)
+          (σ : (v : Place ℚ⟮α⟯) → K →+* evaluationField v),
+          (∀ v (x : ℚ⟮α⟯), σ v (x : K) = r.inclusion v (completionEmbedding v x)) →
+          (∃ v, ‖σ v α‖ < 1) → ∃ v, ‖σ v α‖ < 1 ∧ Joint P (σ v) (σ v α)) ∧
+        ((∃ v : Place ℚ⟮α⟯, mag v (pointGenerator α) < 1) →
+          ∃ (v : Place ℚ⟮α⟯) (φ : K →+* evaluationField v),
+            (∀ x : ℚ⟮α⟯, φ (x : K) = evaluationInclusion v (completionEmbedding v x)) ∧
+            mag v (pointGenerator α) < 1 ∧ ‖φ α‖ < 1 ∧ Joint P φ (φ α)) ∧
+        (‖embed α‖ < 1 → (∃ e : ℕ, 1 ≤ e ∧ PisotSalem α e) → Joint P embed (embed α)) ∧
+        (‖embed α‖ < 1 → Separate P embed (embed α) true)) ∧
+      (∀ b : ℤ, 2 ≤ b → Joint P embed (1 / (b : ℂ))) :=
+  CandidateI.Direct.corollary_1_3
+
+/-- **Abstract**, fourth paragraph, last two sentences. There is a set `P` of primes of upper relative density one such that, for every algebraic `α` with `0 < |α| < 1`, the sums
+of `α^d / (1 - α^d)` over the integers `d` all of whose prime factors lie in `S` (`Smooth S d`) are algebraically independent over `K` as `S` ranges over all nonempty subsets of `P`.
+There are `2^ℵ₀` of these sets (`Cardinal.continuum`). The last clause is the case `α = 1/2`: the sums of `1/(2^d - 1)` over the same `d`, subsums of the Erdős–Borwein series.
+Uses: none. -/
+theorem infinite_lambert_subsums :
+    ∃ P : Set ℕ, Large P ∧ Cardinal.mk {S : Set ℕ // S.Nonempty ∧ S ⊆ P} = Cardinal.continuum ∧
+      (∀ α : K, α ≠ 0 → ‖embed α‖ < 1 →
+        let u : {S : Set ℕ // S.Nonempty ∧ S ⊆ P} → ℕ → ℂ := fun S d =>
+          if Smooth S.val d then embed α ^ d / (1 - embed α ^ d) else 0
+        (∀ S, Summable (u S)) ∧ AlgebraicIndependent K fun S => ∑' d, u S d) ∧
+      let w : {S : Set ℕ // S.Nonempty ∧ S ⊆ P} → ℕ → ℝ := fun S d =>
+        if Smooth S.val d then 1 / ((2 : ℝ) ^ d - 1) else 0
+      (∀ S, Summable (w S)) ∧ AlgebraicIndependent K fun S => ((∑' d, w S d : ℝ) : ℂ) :=
+  CandidateI.Direct.abstract_infinite_subsums
+
 /-! ## Theorem 2.1 -/
 
 section Operators
 variable {S : Alphabet} {L : Labels} {I : Type} [Fintype I]
 
-/-- **From `𝓕` to symbols** (existence part of Lemma 3.1, label `seed`, for a list and over a common
-alphabet): every finite list in `𝓕`, given by equations as in `rank_preservation`, is a list `F_{B_i}` with
+/-- **Lemma 3.1, existence** (Uniqueness of the seed expansion; label `seed`), for a list and over a
+common alphabet: every finite list in `𝓕`, given by equations as in `rank_preservation`, is a list `F_{B_i}` with
 regular symbols over one finite set of primes `T`, which contains the primes of all the conductors. The rank of the
 list is the rank of the classes of the symbols. So the theorems below on `F_{B_i}` apply to every
 list in `𝓕`.
@@ -368,8 +512,8 @@ theorem exists_symbols
       Module.finrank K (Submodule.span K (Set.range fun i => cl (f i))) = Operators.classRank B :=
   CandidateI.Principal.symbols_of_list S hS f R P hP hf hR equation
 
-/-- **Theorem 2.1 (a)** (Rank of a list of rational operators, functions; label `main`), with the
-ideal of relations. The base field is `E(z)` for any field `E ⊇ K`: `E = K` and `E = ℂ` are the two
+/-- **Theorem 2.1 (a)** (Rank of a list of rational operators; label `main`). Functions, with
+the ideal of relations. The base field is `E(z)` for any field `E ⊇ K`: `E = K` and `E = ℂ` are the two
 cases of the paper. `F i` is `F_{B_i}` in `E((z))`, `A` is the polynomial vector `C` of the paper,
 and `r` is the rational function `F_C`.
 Uses: none. -/
@@ -388,10 +532,10 @@ theorem symbols_functional_rank (hS : PrimeSet S) (B : I → L → RowRing S)
         P = (∑ i, C (Functional.constMap (c i)) * X i) - C r} :=
   CandidateI.Principal.theorem_2_1_a hS B reg E
 
-/-- **Theorem 2.1 (b)** (Rank of a list of rational operators, Pisot-Salem condition (PS); label
-`main`), with the ideal of relations. `(embed α)⁻¹ ^ e` is `β_e`.
+/-- **Theorem 2.1 (b)** (Rank of a list of rational operators; label `main`). Pisot-Salem
+condition (PS), with the ideal of relations. `(embed α)⁻¹ ^ e` is `β_e`.
 Uses: input (a). -/
-theorem symbols_values_of_pisot_salem (hS : PrimeSet S) (B : I → L → RowRing S)
+theorem symbols_values_of_pisot_salem [ExternalInput.Evertse] (hS : PrimeSet S) (B : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (B i j))
     (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1) (e : ℕ) (he : 1 ≤ e)
     (integral : IsIntegral ℤ ((embed α)⁻¹ ^ e))
@@ -404,13 +548,13 @@ theorem symbols_values_of_pisot_salem (hS : PrimeSet S) (B : I → L → RowRing
       RingHom.ker (aeval y : MvPolynomial I K →ₐ[K] ℂ).toRingHom = Ideal.span (idealForms B α) :=
   CandidateI.Principal.theorem_2_1_b hS B reg α nz lt e he integral conjugates
 
-/-- **Theorem 2.1 (c)** (Rank of a list of rational operators, one place for all lists; label
-`main`), with the ideal of relations. `r` is the realization of `ℚ(α)` at every place, and `σ v` is
+/-- **Theorem 2.1 (c)** (Rank of a list of rational operators; label `main`). One place for
+all lists, with the ideal of relations. `r` is the realization of `ℚ(α)` at every place, and `σ v` is
 the embedding of `K` at `v` that extends it. The place `v` is chosen before `S` and the list.
 Uses: input (a).
-Difference: `r` and `σ` are arbitrary at every place; the paper takes the given complex
-realization at the initial place. -/
-theorem symbols_values_at_common_place (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1)
+Difference: `r` and `σ` are arbitrary at every place. The paper takes the given complex embedding at the initial place, which is one
+of these choices: `exists_realization_of_embed`. -/
+theorem symbols_values_at_common_place [ExternalInput.Evertse] (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1)
     (r : PlaceRealization ℚ⟮α⟯) (σ : (v : Place ℚ⟮α⟯) → K →+* evaluationField v)
     (extends_r : ∀ v (x : ℚ⟮α⟯), σ v (x : K) = r.inclusion v (completionEmbedding v x)) :
     ∃ v : Place ℚ⟮α⟯, ‖σ v α‖ < 1 ∧
@@ -482,7 +626,7 @@ Uses: input (a).
 Difference: `conductors` states as a hypothesis the convention of Section 2 of the paper, which
 enlarges `S` to contain the primes dividing every conductor used. By `exists_symbols` every list in
 `𝓕` has symbols that satisfy it. -/
-theorem symbols_values_of_strict_cover (hS : PrimeSet S) (B : I → L → RowRing S)
+theorem symbols_values_of_strict_cover [ExternalInput.Evertse] (hS : PrimeSet S) (B : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (B i j))
     (conductors : ∀ h : Label, some h ∈ L → h.level.primeFactors ⊆ S)
     {ι : Type} [Fintype ι] (b : ι → S → ℝ) (hb : ∀ i p, 0 ≤ b i p) (hb₁ : ∀ i, ∑ p, b i p ≤ 1)
@@ -510,7 +654,7 @@ label `localbound`).
 Uses: input (a).
 Difference: the contracting place may belong to any number field `E`; the paper has `E = ℚ(α)`.
 Difference: `conductors` is a hypothesis, as in `symbols_values_of_strict_cover`. -/
-theorem lower_bound_of_strict_cover (hS : PrimeSet S) (B : I → L → RowRing S)
+theorem lower_bound_of_strict_cover [ExternalInput.Evertse] (hS : PrimeSet S) (B : I → L → RowRing S)
     (reg : ∀ i j, RegularOperator S (B i j))
     (conductors : ∀ h : Label, some h ∈ L → h.level.primeFactors ⊆ S)
     {ι : Type} [Fintype ι] (b : ι → S → ℝ) (hb : ∀ i p, 0 ≤ b i p) (hb₁ : ∀ i, ∑ p, b i p ≤ 1)
@@ -600,8 +744,8 @@ end Supports
 section FiniteTrace
 variable {S : Alphabet} {L : Labels} {I : Type} [Fintype I]
 
-/-- **Theorem 9.2 as stated in the introduction** (Finite trace): the conclusions of Theorem A for
-`f_i ∈ 𝓕`, given by equations as in `rank_preservation`. The limiting support of the list is defined by
+/-- **Theorem 9.2 as stated in the introduction** (Finite trace of the limiting support): the
+conclusions of Theorem A for `f_i ∈ 𝓕`, given by equations as in `rank_preservation`. The limiting support of the list is defined by
 symbols `B_i` with `f_i = F_{B_i}`. The first clause says that such symbols exist. The second holds
 for any choice of them, so it does not need Lemma 9.1, by which the trace does not depend on the
 choice.
@@ -631,7 +775,7 @@ theorem rank_preservation_of_finite_trace
             RegularValue (∑ i, c i • f i) α k ∧ Q = (∑ i, C (c i) * X i) - C k} :=
   CandidateI.Principal.theorem_9_2_introduction S hS f R P hP hf hR equation
 
-/-- **Theorem 9.2 (a), (c)** (Finite trace; label `thin`), for a list of symbols.
+/-- **Theorem 9.2 (a), (c)** (Finite trace of the limiting support; label `thin`), for a list of symbols.
 Uses: none.
 Difference: the contracting place may belong to any number field `E`; the paper has `E = ℚ(α)`.
 Difference: `R(y) ≠ 0` is a separate clause, because `0⁻¹ = 0` in Lean. -/
@@ -655,10 +799,11 @@ theorem finite_trace_values_and_bound (hS : PrimeSet S) (B : I → L → RowRing
           Real.posLog ‖eval₂Hom (φ.comp (algebraMap E₀ K)) y R‖⁻¹ ≤ C * (1 + haff R) ^ (1 + ε)) :=
   CandidateI.Principal.theorem_9_2_ac hS B reg p hp finite_trace α nz E v φ lt
 
-/-- **Theorem 9.2 (b)** (Finite trace; label `thin`), from Lemma 3.3 (Minimal sums; label `ev`).
+/-- **Theorem 9.2 (b)** (Finite trace of the limiting support; label `thin`), from Lemma 3.3
+(Minimal sums; label `ev`).
 Uses: input (a), only through the hypothesis `lemma_ev`.
 Difference: Lemma 3.3 is a hypothesis of this theorem; the paper proves it from input (a). The theorem
-without this hypothesis is `finite_trace_linear_bound_unconditional`, in `PublishedInputs.lean`.
+without this hypothesis is `finite_trace_linear_bound_of_evertse`, in `PublishedInputs.lean`.
 Difference: the place and the clause `R(y) ≠ 0` are as in `finite_trace_values_and_bound`. -/
 theorem finite_trace_linear_bound
     -- Lemma 3.3 (Minimal sums), as printed, for every finite set of primes
@@ -684,6 +829,57 @@ theorem finite_trace_linear_bound
 
 end FiniteTrace
 
+/-- **Theorem 9.2** (Finite trace of the limiting support; label `thin`), for a list of symbols: the values exist, and (a), (b), (c) hold.
+Uses: input (a), for (b) only: `finite_trace_values_and_bound` has (a) and (c) without it.
+Difference: the contracting place may belong to any number field `E`; the paper has `E = ℚ(α)`.
+Difference: clauses (b) and (c) say `R(y) ≠ 0` explicitly, because in Lean `0⁻¹ = 0`. -/
+theorem finite_trace_three_assertions [ExternalInput.Evertse] {S : Alphabet} {L : Labels} {I : Type} [Fintype I]
+    (hS : PrimeSet S) (B : I → L → RowRing S) (reg : ∀ i j, RegularOperator S (B i j))
+    (p : ℕ) (hp : p.Prime) (finite_trace : (trace B p).Finite)
+    (α : K) (nz : α ≠ 0) (E : Type) [Field E] [NumberField E] (v : Place E)
+    (φ : K →+* evaluationField v) (lt : ‖φ α‖ < 1) :
+    let _ := φ.toAlgebra
+    ∃ y : I → evaluationField v, (∀ i, Absolute φ (φ α) (I4Base.Operators.action hS (B i)) (y i)) ∧
+      -- (a)
+      (Algebra.trdeg K (IntermediateField.adjoin K (Set.range y)) =
+          (Operators.classRank B : Cardinal) ∧
+        RingHom.ker (aeval y : MvPolynomial I K →ₐ[K] evaluationField v).toRingHom =
+          Ideal.span (idealForms B α)) ∧
+      -- (b)
+      (∀ u : ℕ, 1 ≤ u → ∀ (E₀ : IntermediateField ℚ K) [NumberField E₀],
+        ∃ C : ℝ, ∀ R : MvPolynomial I E₀, R.totalDegree ≤ u →
+          MvPolynomial.map (algebraMap E₀ K) R ∉ Ideal.span (idealForms B α) →
+          eval₂Hom (φ.comp (algebraMap E₀ K)) y R ≠ 0 ∧
+          Real.posLog ‖eval₂Hom (φ.comp (algebraMap E₀ K)) y R‖⁻¹ ≤ C * (1 + haff R)) ∧
+      -- (c)
+      (∀ u : ℕ, 1 ≤ u → ∀ (E₀ : IntermediateField ℚ K) [NumberField E₀],
+        ∀ ε : ℝ, 0 < ε → ∃ C : ℝ, ∀ R : MvPolynomial I E₀, R.totalDegree ≤ u →
+          MvPolynomial.map (algebraMap E₀ K) R ∉ Ideal.span (idealForms B α) →
+          eval₂Hom (φ.comp (algebraMap E₀ K)) y R ≠ 0 ∧
+          Real.posLog ‖eval₂Hom (φ.comp (algebraMap E₀ K)) y R‖⁻¹ ≤ C * (1 + haff R) ^ (1 + ε)) :=
+  CandidateI.Direct.theorem_9_2 hS B reg p hp finite_trace α nz E v φ lt
+
+/-- **Theorem 10.1** (Degree descent under the band condition; label `descent`), first assertion: at some contracting place of `ℚ(α)` the
+series converge absolutely and their values are algebraically independent over the field of all algebraic numbers. `α` is the point of the
+article, `0 < |α| < 1` in the given complex embedding. `A` is the list of Section 10: for each `i` a type (`ι`, or a conductor, a vector of its
+integral basis and an order) and rational weights `c_i(s)`, and `A.series i` is `F_i`. `growth`: for `s ≤ X` the weights and a common denominator
+are at most `(X + 2)^p`. `band`: for every sufficiently large `T` and each type, the rows `(c_i(s))_i` with `T ≤ log s ≤ T^B` span the whole
+space. The measure of Theorem 10.1 is `band_measure` in `Results.lean`.
+Uses: input (a).
+Difference: `r` and `σ`, the embeddings at the places, are arbitrary, as in `symbols_values_at_common_place`.
+Difference: `bases` is any choice of integral bases for the conductors, and the list is not empty. -/
+theorem band_independence_at_place [ExternalInput.Evertse] {bases : CandidateI.AnyBasis.Bases} {S : Alphabet} {I : Type} [Fintype I]
+    [Nonempty I] (hS : PrimeSet S) (A : CandidateI.AnyBasis.Data bases S I) {p : ℕ} (growth : A.Bounded p)
+    {B : ℝ} (hB : 1 < B) (band : ∀ᶠ T : ℝ in Filter.atTop, A.Spans T (T ^ B))
+    (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1)
+    (r : PlaceRealization ℚ⟮α⟯) (σ : (v : Place ℚ⟮α⟯) → K →+* evaluationField v)
+    (extends_r : ∀ v (x : ℚ⟮α⟯), σ v (x : K) = r.inclusion v (completionEmbedding v x)) :
+    ∃ v : Place ℚ⟮α⟯, ‖σ v α‖ < 1 ∧
+      let _ := (σ v).toAlgebra
+      ∃ y : I → evaluationField v,
+        (∀ i, Absolute (σ v) (σ v α) (PowerSeries.map (algebraMap ℚ K) (A.series i)) (y i)) ∧ AlgebraicIndependent K y :=
+  CandidateI.Direct.theorem_10_1 hS A growth hB band α nz lt r σ extends_r
+
 /-! ## Theorem 14.1 and Corollary 14.4 -/
 
 section Sparse
@@ -692,7 +888,7 @@ variable {S : Alphabet} {I : Type} [Fintype I]
 /-- **Theorem 14.1** (Values for polynomial right-hand sides; label `sp:t`), rank and relations.
 `ξ i = β_i + F_{B_i}(α)`, and `u i` is the series of `F_{B_i}(α)`.
 Uses: input (b). -/
-theorem polynomial_seed_values (hS : PrimeSet S) (B : I → RowRing S) (reg : ∀ i, RegularOperator S (B i))
+theorem polynomial_seed_values [ExternalInput.Logarithms] (hS : PrimeSet S) (B : I → RowRing S) (reg : ∀ i, RegularOperator S (B i))
     (β : I → K) (α : K) (nz : α ≠ 0) (lt : ‖embed α‖ < 1) :
     let u : I → (S →₀ ℕ) → ℂ := fun i a =>
       embed (MvPowerSeries.coeff a (B i)) * embed α ^ index S a
@@ -714,7 +910,7 @@ independent over `E`.
 Uses: input (b).
 Difference: `A(ξ) ≠ 0` is a separate clause, because `log 0 = 0` in Lean.
 Difference: `E` is a number field with any embedding `τ` in `ℂ`, not only the given one. -/
-theorem polynomial_seed_lower_bound (hS : PrimeSet S) (E : Type) [Field E] [NumberField E]
+theorem polynomial_seed_lower_bound [ExternalInput.Logarithms] (hS : PrimeSet S) (E : Type) [Field E] [NumberField E]
     (τ : E →+* ℂ) (B : I → MvPowerSeries S E)
     (reg : ∀ i, ∃ N D : MvPolynomial S E, D.coeff 0 = 1 ∧ (D : MvPowerSeries S E) * B i = N)
     (independent : ∀ (c : I → E) (Q : MvPolynomial S E), ∑ i, c i • B i = Q → ∀ i, c i = 0)
@@ -735,7 +931,7 @@ theorem polynomial_seed_lower_bound (hS : PrimeSet S) (E : Type) [Field E] [Numb
 `G(z) = z + G(z²) + G(z³) + G(z⁵)`: its sum is transcendental. The quotient of factorials is an
 integer. That the sum is this value is `CandidateI.PascalTriple.pascal_two_thirds_triples`.
 Uses: input (b). -/
-theorem three_prime_series_transcendental :
+theorem three_prime_series_transcendental [ExternalInput.Logarithms] :
     Summable (fun t : ℕ × ℕ × ℕ =>
       (((t.1 + t.2.1 + t.2.2).factorial /
         (t.1.factorial * t.2.1.factorial * t.2.2.factorial) : ℕ) : ℂ) *
@@ -750,7 +946,7 @@ theorem three_prime_series_transcendental :
 rank and relations.
 Uses: input (b).
 Difference: the contracting place may belong to any number field `E`; the paper has `E = ℚ(α)`. -/
-theorem polynomial_seed_values_at_place (hS : PrimeSet S) (B : I → RowRing S) (reg : ∀ i, RegularOperator S (B i))
+theorem polynomial_seed_values_at_place [ExternalInput.Logarithms] (hS : PrimeSet S) (B : I → RowRing S) (reg : ∀ i, RegularOperator S (B i))
     (β : I → K) (α : K) (nz : α ≠ 0) (E : Type) [Field E] [NumberField E] (v : Place E)
     (φ : K →+* evaluationField v) (lt : ‖φ α‖ < 1) :
     let _ := φ.toAlgebra
@@ -772,7 +968,7 @@ The data lie in the number field `E ⊂ K`.
 Uses: input (b).
 Difference: `A(ξ) ≠ 0` is a separate clause, because `log 0 = 0` in Lean.
 Difference: the contracting place may belong to any number field `E₁`; the paper has `ℚ(α)`. -/
-theorem polynomial_seed_lower_bound_at_place (hS : PrimeSet S) (E : IntermediateField ℚ K) [NumberField E]
+theorem polynomial_seed_lower_bound_at_place [ExternalInput.Logarithms] (hS : PrimeSet S) (E : IntermediateField ℚ K) [NumberField E]
     (B : I → MvPowerSeries S E)
     (reg : ∀ i, ∃ N D : MvPolynomial S E, D.coeff 0 = 1 ∧ (D : MvPowerSeries S E) * B i = N)
     (independent : ∀ (c : I → E) (Q : MvPolynomial S E), ∑ i, c i • B i = Q → ∀ i, c i = 0)
@@ -825,7 +1021,7 @@ is chosen before `S` and the list. With the rank in `functional_rank_eq_class_ra
 the sentence of the abstract on one place for all lists.
 Uses: input (a).
 Difference: `r` and `σ` are arbitrary at every place, as in `symbols_values_at_common_place`. -/
-theorem common_place_of_contracting_place (α : K) (nz : α ≠ 0)
+theorem common_place_of_contracting_place [ExternalInput.Evertse] (α : K) (nz : α ≠ 0)
     (r : PlaceRealization ℚ⟮α⟯) (σ : (v : Place ℚ⟮α⟯) → K →+* evaluationField v)
     (extends_r : ∀ v (x : ℚ⟮α⟯), σ v (x : K) = r.inclusion v (completionEmbedding v x))
     (v₀ : Place ℚ⟮α⟯) (lt : ‖σ v₀ α‖ < 1) :
@@ -843,7 +1039,11 @@ theorem common_place_of_contracting_place (α : K) (nz : α ≠ 0)
 end
 end MahlerEquations.ArticleI
 
-/-! ## The same theorems under the numbers of the article -/
+/-! ## The same theorems under the numbers of the article
+
+If a number has several names here, each has one part of the statement: `corollary_1_1`, `corollary_1_2`, `theorem_14_1` and `corollary_14_4` are the
+first part. `corollary_17_3` is the first assertion; the second is `transfer_along_orbit` in `Results.lean`. `theorem_9_2_b` has Lemma 3.3 as a
+hypothesis; `theorem_9_2` does not. -/
 
 namespace MahlerEquations.ArticleI
 
@@ -876,5 +1076,11 @@ namespace MahlerEquations.ArticleI
 @[inherit_doc polynomial_seed_lower_bound_at_place] alias corollary_14_4_measure := polynomial_seed_lower_bound_at_place
 @[inherit_doc valuation_weights_at_place] alias corollary_15_4 := valuation_weights_at_place
 @[inherit_doc common_place_of_contracting_place] alias corollary_17_3 := common_place_of_contracting_place
+@[inherit_doc rank_preservation_case_one] alias theorem_A_1 := rank_preservation_case_one
+@[inherit_doc rank_preservation_case_two] alias theorem_A_2 := rank_preservation_case_two
+@[inherit_doc rank_preservation_case_three] alias theorem_A_3 := rank_preservation_case_three
+@[inherit_doc infinite_prime_sets] alias corollary_1_3 := infinite_prime_sets
+@[inherit_doc finite_trace_three_assertions] alias theorem_9_2 := finite_trace_three_assertions
+@[inherit_doc band_independence_at_place] alias theorem_10_1_independence := band_independence_at_place
 
 end MahlerEquations.ArticleI

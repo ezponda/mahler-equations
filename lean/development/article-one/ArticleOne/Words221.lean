@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.Strict212
 import ArticleOne.I4ContactoAffinePlace
 noncomputable section
@@ -65,7 +66,7 @@ theorem words (R : MvPolynomial S K) (p : S) (L : ℕ)
     exact Nat.mul_le_mul la hb
 termination_by e p
 decreasing_by rw [← ee,Finsupp.add_apply];omega
-theorem strict {α : K} (hs : PrimeSet S) (R : I → MvPolynomial S K)
+theorem strict [ExternalInput.Evertse] {α : K} (hs : PrimeSet S) (R : I → MvPolynomial S K)
     (p : S) (L : ℕ) (hp : 1 < p.val) (hl : p.val ≤ L)
     (cost : ∀ i, ∀ a ∈ (R i).support, 0 < a p ∧ index S a ≤ L)
     (f : I → Series) (norm : ∀ i, PowerSeries.constantCoeff (f i) = 0)
@@ -100,7 +101,7 @@ theorem strict {α : K} (hs : PrimeSet S) (R : I → MvPolynomial S K)
   obtain ⟨s,h⟩ := II212.single a p L hp hl w φ nz lt
   obtain ⟨E,field,contains⟩ := I4Contacto.commonField s
   exact h E contains 1 (Or.inr rfl) (Extension.complex φ E)
-theorem strictFromWords {α : K} (hs : PrimeSet S) (R : I → MvPolynomial S K)
+theorem strictFromWords [ExternalInput.Evertse] {α : K} (hs : PrimeSet S) (R : I → MvPolynomial S K)
     (q : ℕ) (p : S) (hp : p.val ∣ q)
     (letters : ∀ i, ∀ a ∈ (R i).support, q ∣ index S a)
     (f : I → Series) (norm : ∀ i, PowerSeries.constantCoeff (f i) = 0)

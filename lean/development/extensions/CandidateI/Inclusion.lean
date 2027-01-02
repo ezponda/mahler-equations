@@ -3,7 +3,7 @@ import CandidateI.TwoForms
 /-!
 # Proposition `diffspan` as an inclusion, and `twoforms` (iv) ⇒ (i)
 
-Printed statement (I-R9-rc1, Proposition `diffspan`): for `fᵢ` satisfying
+Printed statement (Article I, Proposition `diffspan`): for `fᵢ` satisfying
 equations `Pᵢ(V) fᵢ = Rᵢ` as in Theorem A, with normal forms written in a common
 alphabet `S`, the least common multiple `Δ` (normalized by `Δ(0) = 1`) of the
 reduced denominators of all entries of the symbols satisfies

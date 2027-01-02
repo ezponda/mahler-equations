@@ -1,10 +1,10 @@
 import Mathlib
 
 /-!
-# Run 192 · the arc in a valued algebraically closed field
+# The arc in a valued algebraically closed field
 
 `ArcVal C Ω`: a valuation subring `V` of `Ω` and an injective `ι : C[[z]] → Ω` with image in
-`V`, units to units and `v(ι z) = γ < 1` (precision P1 of round 188; built in `Cut.lean` by
+`V`, units to units and `v(ι z) = γ < 1` (built in `Cut.lean` by
 Chevalley's extension theorem). Here:
 
 * `val_eq`: `v(ι f) = γ^{ord f}`; `val_le_of_order`, `order_of_val`;
@@ -178,7 +178,7 @@ def toRes : C →+* IsLocalRing.ResidueField V :=
       map_add' := fun a b => Subtype.ext (map_add _ a b) }
 
 include hC in
-/-- **The separating linear form** (precision P3 of round 188). -/
+/-- **The separating linear form**. -/
 theorem sep [Infinite C] {σ : Type*} [Fintype σ] (δ : σ → Ω) (hδ : ∀ i, V.valuation (δ i) ≤ 1)
     (uc : σ → C) :
     ∃ ℓ : MvPolynomial σ C, ℓ ≠ 0 ∧ ∀ b : σ → C, eval b ℓ ≠ 0 →

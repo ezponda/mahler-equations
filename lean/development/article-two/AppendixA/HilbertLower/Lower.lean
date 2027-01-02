@@ -2,9 +2,9 @@ import AppendixA.HilbertLower.Count
 import AppendixA.HilbertLower.Interp
 
 /-!
-# Lemma A.5, lower bound (mult.tex 234–240, proof 269–354; in the form used here)
+# Lemma A.5, lower bound (mult.tex 318–325, proof 361–452; in the form used here)
 
-`A152.HilbertLowerStatement` as locked in run 152. The route differs from the printed one in one point: no
+`A152.HilbertLowerStatement`. The route differs from the printed one in one point: no
 separability of the generic fibre is used. Any linear Noether normalization (`A173.noether`) works; the
 Bezoutian of `n` combinations of the equations interpolates the whole local algebra at each isolated zero
 over `F = \overline{C(t)}` (`A186.interp`), with the bound `n(b−1)` in place of the printed `r(b−1)`.
@@ -94,7 +94,7 @@ lemma eval₂_X_eq {R A : Type*} [CommRing R] [CommRing A] {σ : Type*} (φ : A 
   refine Finset.sum_congr rfl fun α _ => ?_
   rw [eval₂_monomial, monomial_eq, C_1, one_mul]
 
-/-- **Lemma A.5, lower bound** (mult.tex 234–240), as locked in run 152. -/
+/-- **Lemma A.5, lower bound** (mult.tex 318–325). -/
 theorem hilbertLower (C : Type u) [Field C] (σ : Type v) [Fintype σ] [IsAlgClosed C] :
     HilbertLowerStatement C σ := by
   classical

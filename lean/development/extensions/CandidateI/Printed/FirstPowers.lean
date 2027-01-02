@@ -1,10 +1,11 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import CandidateI.PlaceCompositions
 import CandidateI.Thin.ConsMain
 
 /-!
 # Corollary 16.2 (`firstpowers`): the first `N` powers
 
-Article I, Section 16 (`grids.tex`, lines 67 to 87). Let `D = max_{e ∈ E_Δ} s(e)`, `N ≥ 1`. In each case of
+Article I, Section 16 (`grids.tex`). Let `D = max_{e ∈ E_Δ} s(e)`, `N ≥ 1`. In each case of
 Proposition 16.1 the values `F_B(α^n)`, `1 ≤ n ≤ N`, have transcendence degree `N - ⌊N/D⌋` over `K`; those
 with `D ∤ n` form a transcendence basis; the equations
 `∑_{e ∈ E_Δ} δ_e F_B(α^{n s(e)}) = R_Δ(α^n)`, `1 ≤ n ≤ N/D`, generate the ideal of relations. The same
@@ -193,7 +194,7 @@ theorem first_powers_two_directions (hd : Bridge.dim P.support ≤ 2) (nz : α �
 
 /-- **Corollary 16.2, values, second case**: only the `ι`-entry of `B` is nonzero. Uses: input (b), through
 Theorem A(3). -/
-theorem first_powers_iota (iota : ∀ j : Λ, j.val ≠ none → B j = 0) (nz : α ≠ 0) (lt : ‖φ α‖ < 1) :
+theorem first_powers_iota [ExternalInput.Logarithms] (iota : ∀ j : Λ, j.val ≠ none → B j = 0) (nz : α ≠ 0) (lt : ‖φ α‖ < 1) :
     ValueConclusion φ α (action hs B) P (index S a) N :=
   values_of_specialization hs B den num eq red P lcm unit a ha pa N sub φ lt fun _ hT =>
     PlaceCompositions.spec_iota Port103.realQ hs B P (by rintro rfl; simp at unit)

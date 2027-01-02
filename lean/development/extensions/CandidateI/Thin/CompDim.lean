@@ -3,7 +3,7 @@ import CandidateI.Thin.CompIndep
 /-!
 # Lemma `thincomp`(iii), first assertion: `dim X_0`
 
-Article I-R9, proof of Lemma `thincomp`(iii) (`paper/thin.tex`): "Taking only `λ = 0` and the
+Article I, proof of Lemma `thincomp`(iii) (`papers/I/thin.tex`): "Taking only `λ = 0` and the
 series `z^j (y°)^ν` themselves, the same argument shows that their observations are independent,
 which gives `dim X_0`." With `V_0` spanned by a finite family `g` (printed: `z^j (y°)^ν`,
 `j ∈ 𝓔`, `|ν| ≤ d`), the order bound for `g` and the clean-support hypotheses of

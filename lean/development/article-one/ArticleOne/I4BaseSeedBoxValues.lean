@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseSeedBoxRows
 
 noncomputable section
@@ -44,7 +45,7 @@ theorem localValue (hs : PrimeSet S) {x : K} (eq : Equation (S := S) h f)
   rw [same]
   exact right
 
-theorem boundarySpecializes (hs : PrimeSet S) (eq : Equation (S := S) h f)
+theorem boundarySpecializes [ExternalInput.Evertse] (hs : PrimeSet S) (eq : Equation (S := S) h f)
     (N : S → ℕ) (m : ℕ) {x : K} (ha : InDisc x) (regime : Regime S h x) :
     Specializes (jets N f m ∘ rimInclusion) x := by
   rcases regime with ⟨e,mark⟩ | size | ⟨imp,a3⟩
@@ -54,7 +55,7 @@ theorem boundarySpecializes (hs : PrimeSet S) (eq : Equation (S := S) h f)
   · subst h
     exact (a3 S hs x ha _ _ (fun i => jetPolynomial hs eq (rimInclusion i))).1
 
-theorem boundaryIndependentValue (hs : PrimeSet S) (sn : S.Nonempty)
+theorem boundaryIndependentValue [ExternalInput.Evertse] (hs : PrimeSet S) (sn : S.Nonempty)
     (eq : Equation (S := S) h f) {x : K} (ha : InDisc x) (regime : Regime S h x)
     {y : Grid N × Fin m → ℂ} (vals : Values (jets N f m) x y) :
     AlgebraicIndependent K (y ∘ rimInclusion) := by
@@ -79,7 +80,7 @@ theorem boundaryIndependentValue (hs : PrimeSet S) (sn : S.Nonempty)
 
 /-- All the Euler orders before the dilation scaling, with explicit generators
 on the interior at each order. -/
-theorem jetsAt (hs : PrimeSet S) (sn : S.Nonempty) (eq : Equation (S := S) h f)
+theorem jetsAt [ExternalInput.Evertse] (hs : PrimeSet S) (sn : S.Nonempty) (eq : Equation (S := S) h f)
     (N : S → ℕ) (m : ℕ) {x : K} (ha : InDisc x) (regime : Regime S h x) :
     ∃ (y : Grid N × Fin m → ℂ) (b : Grid N × Fin m → K),
       Values (jets N f m) x y ∧

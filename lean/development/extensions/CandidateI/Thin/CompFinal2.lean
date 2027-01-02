@@ -4,8 +4,8 @@ import CandidateI.Thin.CompTails
 /-!
 # `thinrank_tails`: Proposition `thinrank` for the tails of dilation `≥ B`
 
-Article I-R9, Section `thinplan` ("The share of `p` in `𝐲`", "Tails") and Proposition
-`thinrank` (`paper/thin.tex`). `thinrank_order` with the tails `𝐲° = tailB (E_𝐲) B`,
+Article I, Section `thinplan` ("The share of `p` in `𝐲`", "Tails") and Proposition
+`thinrank` (`papers/I/thin.tex`). `thinrank_order` with the tails `𝐲° = tailB (E_𝐲) B`,
 `𝐟° = tailB (E_𝐟) B` at `B = H/M^{|S|+2}`, and the support hypotheses discharged by `tails_hyT`
 (from (F2) on the supports of `𝐲`, `c ≤ c_y/2`) and `tails_hfT`.
 

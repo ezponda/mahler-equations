@@ -3,7 +3,7 @@ import AppendixA.HilbertUpper.Base
 import OAI.Algebra.Foundations.PolynomialCatenaryT
 
 /-!
-# Integrality over a Noether normalization and the dimension count (mult.tex 280–290)
+# Integrality over a Noether normalization and the dimension count (mult.tex 372–382)
 
 For `A = C[x]/I` and `z` from `A173.noether` (the cover `C[y]_{≤m} ⊆ Σ_{g∈G} g·C[z]_{≤m}`), every element of
 `A` is integral over `C[t]` (`t ↦ z`). For `I = ⨅ S` with `S` a finite set of primes of the same dimension
@@ -118,7 +118,7 @@ lemma integral_mod {I p : Ideal (MvPolynomial σ C)} (hIp : I ≤ p) {e : ℕ}
 
 variable {S : Finset (Ideal (MvPolynomial σ C))}
 
-/-- mult.tex 280–290: `#z = d`, and `z` is algebraically independent modulo every `p ∈ S`. -/
+/-- mult.tex 372–382: `#z = d`, and `z` is algebraically independent modulo every `p ∈ S`. -/
 theorem dims (hSp : ∀ p ∈ S, p.IsPrime) (hne : S.Nonempty) {d : ℕ} (hd : ∀ p ∈ S, dim p = d)
     {e : ℕ} (zh : Fin e → MvPolynomial σ C)
     (hz : AlgebraicIndependent C fun j => Ideal.Quotient.mk (S.inf id) (zh j))

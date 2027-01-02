@@ -1,4 +1,5 @@
 import CandidateII.Principal
+import CandidateII.Zeros.Opening
 
 /-!
 # The principal theorems of Article II, in one file
@@ -8,10 +9,9 @@ order of the article, except that Remark 4.5 follows the Main Theorem and the ex
 follows Theorem 5.6. The proofs only call the development. To check a statement, compare it with the PDF;
 the proofs need not be read.
 
-Statements of the article that this file does not restate: the other examples, Sections 2 and 3 except
-Proposition 2.4, Section 5 except Corollaries 5.1 and 5.2 and Theorem 5.6, and Section 6. See Results.lean for Corollary 5.13
-and the finite-set description in Proposition 6.5.
-Computing the centres is outside the scope of the formalization.
+The test on zeros of page 2 and the holomorphic solution of (1.2) are at the end. Statements of the article that this file does not restate:
+the other examples, Sections 2 and 3 except Proposition 2.4, Section 5 except Corollaries 5.1 and 5.2 and Theorem 5.6, and Section 6.
+`Results.lean` names those that are proved as printed. `COVERAGE.md` lists every statement with its status.
 
 In the comments of each theorem:
 
@@ -44,7 +44,7 @@ The equations (Section 1.1).
 * `solves t c (v,w) g F` (`article-two/Core/Frozen.lean` 68): `F` is the solution of (1.2), as a series in `z` and in the
   increments `u`, `η` of `v`, `w`. Spelled out in `solves_iff`.
 * `constP K p`, `subst d F` (`article-two/Core/Frozen.lean` 55, 66): the polynomial `p(z)` as such a series; `F(z^d)`.
-* `hassePair r s F` (`article-two/Core/Euler.lean` 66): the coefficient `F^{[r,s]} = [u^r η^s] F`, a series in `z`.
+* `hassePair r s F` (`article-two/Core/Euler.lean` 63): the coefficient `F^{[r,s]} = [u^r η^s] F`, a series in `z`.
 * `theta` (`article-two/Core/Euler.lean` 11): `θ = z d/dz`; `theta^[j]` is its `j`-th iterate.
 
 The hypotheses (Sections 1.2 and 1.3).
@@ -265,6 +265,11 @@ indices, inputs and chosen nodes, are algebraically independent over `K`.
 
 Uses: OpenAI library (through Theorem A.1).
 Difference: `K` is any algebraic closure of `ℚ` with a map to `ℂ`; the paper has `K ⊂ ℂ`.
+Difference: `F` is the formal solution, a power series in `z` and in the increments of the parameters. In the paper
+`F^{[r,s]}` is a Taylor coefficient of the solution that is holomorphic in `z` and the parameters. That solution exists and is unique, and its
+Taylor coefficients give the same numbers: `holomorphic_solution_exists`, `solution_unique_at_fixed_parameters` and
+`value_of_holomorphic_solution`. `independence_for_holomorphic_solutions` and `rank_for_holomorphic_solutions` are the two
+assertions for that solution.
 The form with ordinary derivatives in `z` is `CandidateII.Bridge.main_ordinary`. -/
 theorem independence_with_pivot [Algebra K ℂ]
     (hq : 2 ≤ q) (hqℓ : Nat.Coprime q ℓ)
@@ -289,7 +294,7 @@ with the pivot condition at `α^{q^H}` for the indices and nodes of the list; fo
 equations give `u = b + M ξ`, and `trdeg_K K(u) = rank M`, `I_K(u) = (λ(Y - b) : λM = 0)`.
 
 Uses: OpenAI library (through Theorem A.1).
-Difference: `K` as in the first assertion. -/
+Difference: `K` and `F` as in the first assertion. -/
 theorem rank_and_ideal_without_pivot [Algebra K ℂ]
     (hq : 2 ≤ q) (hqℓ : Nat.Coprime q ℓ)
     (t : Data ℓ q I G) (residual : tests (AlgebraicClosure (ZMod ℓ)) t)
@@ -327,6 +332,7 @@ finite place, for the values in `Ω`. For an infinite place the two theorems abo
 Uses: OpenAI library (through Theorem A.1).
 Difference: the paper takes the completion `ℂ_v` for a place `v` of a number field `E`; here `Ω` is any
 complete ultrametric normed field extension of `ℚ_p`, `p` any prime, with a map `K → Ω`.
+Difference: `F` is the formal solution, as in the Main Theorem; the values are the sums in `Ω` of its coefficients `F^{[r,s]}`, power series in `z` over `K`.
 The last clause of the remark, Corollary 5.1 at these places, is `lifting_of_relations_at_finite_place`. -/
 theorem main_theorem_at_finite_place {Ω : Type} [NormedField Ω] [CompleteSpace Ω] [Algebra K Ω]
     {p : ℕ} [Fact p.Prime] [NormedAlgebra ℚ_[p] Ω] [IsUltrametricDist Ω]
@@ -565,7 +571,7 @@ variable {q ℓ : ℕ} [Fact ℓ.Prime] {I : Type} {G : I → Type} [∀ c, None
 arbitrary. The numbers `W_i(α^n)` are `ev (W q (S i).symbol) (α^n) = ∑' k, (W_i)_k (α^n)^k`.
 
 Uses: OpenAI library (through Theorem A.1).
-Difference: `K` as in `independence_with_pivot`. -/
+Difference: `K` and `F` as in `independence_with_pivot`. -/
 theorem mixed_weights [Algebra K ℂ]
     (hq : 2 ≤ q) (hqℓ : Nat.Coprime q ℓ)
     (t : Data ℓ q I G) (residual : tests (AlgebraicClosure (ZMod ℓ)) t)
@@ -605,7 +611,7 @@ theorem mixed_weights [Algebra K ℂ]
 /-- **Theorem 5.6** (Mixed weights; label `mixed:weights`) at a finite place.
 
 Uses: OpenAI library (through Theorem A.1).
-Difference: `Ω` as in `main_theorem_at_finite_place`; the paper takes `ℂ_v`. -/
+Difference: `Ω` and `F` as in `main_theorem_at_finite_place`; the paper takes `ℂ_v`. -/
 theorem mixed_weights_at_finite_place {Ω : Type} [NormedField Ω] [CompleteSpace Ω] [Algebra K Ω]
     {p : ℕ} [Fact p.Prime] [NormedAlgebra ℚ_[p] Ω] [IsUltrametricDist Ω]
     (hq : 2 ≤ q) (hqℓ : Nat.Coprime q ℓ)
@@ -757,6 +763,155 @@ theorem multiplicity_estimate_logarithmic.{u} :
 
 end Multiplicity
 
+end MahlerEquations.ArticleII
+
+/-! ## The test on zeros of page 2 -/
+
+namespace MahlerEquations.ArticleII
+open Metric
+
+/-- **Two substitutions and a test on zeros** (page 2, label `main:zerotest`). `q ≥ 2`, `ℓ` is a prime that does not divide `q`,
+`A` and `B` have coefficients in `ℤ_(ℓ)` (`good`), `Ā = 1 - z` and `B̄(1) ≠ 0` (`red` is the reduction modulo `ℓ`), and `F` is the
+solution of `F(z) = z/(1-z) + A(z) F(z^q) + B(z) F(z^{qℓ})`, `F(0) = 0`. Then (i) and (ii) are equivalent.
+
+(i) For every algebraic `α` with `0 < |α| < 1` the values `(θ^j F)(α^n)`, `j ≥ 0`, `n ≥ 1`, `(n,q) = 1`, are algebraically independent
+over the algebraic numbers. Each point is considered separately.
+
+(ii) There is no pair `(β,k)`, `k ≥ 0`, with `0 < |β| < 1` and `A(β) = B(β^{ℓ^k}) = 0`.
+
+Uses: OpenAI library. Difference: none in the assertion. `F` is taken as a holomorphic function on the open unit disc; it exists and is
+unique there (`zero_test_solution`, `zero_test_solution_unique` in `Results.lean`). `zero_test_finite` bounds `k`. -/
+theorem zero_test {q ℓ : ℕ} [Fact ℓ.Prime] (hq : 2 ≤ q) (hqℓ : ¬ ℓ ∣ q) {A B : Polynomial ℚ}
+    (hA : good ℓ A) (hB : good ℓ B) (redA : red (ZMod ℓ) A = 1 - Polynomial.X)
+    (redB : (red (ZMod ℓ) B).eval 1 ≠ 0) {F : ℂ → ℂ}
+    (holomorphic : DifferentiableOn ℂ F (ball 0 1)) (zero : F 0 = 0)
+    (equation : ∀ z : ℂ, ‖z‖ < 1 →
+      F z = z / (1 - z) + Polynomial.aeval z A * F (z ^ q) + Polynomial.aeval z B * F (z ^ (q * ℓ))) :
+    (∀ α : ℂ, IsAlgebraic ℚ α → 0 < ‖α‖ → ‖α‖ < 1 →
+      AlgebraicIndependent (algebraicClosure ℚ ℂ) (fun u : ℕ × {n : ℕ // 0 < n ∧ Nat.Coprime n q} =>
+        (fun (G : ℂ → ℂ) (z : ℂ) => z * deriv G z)^[u.1] F (α ^ u.2.val))) ↔
+    ¬ ∃ (β : ℂ) (k : ℕ), 0 < ‖β‖ ∧ ‖β‖ < 1 ∧ Polynomial.aeval β A = 0 ∧
+      Polynomial.aeval (β ^ (ℓ ^ k)) B = 0 :=
+  CandidateII.Zeros.zero_test hq hqℓ hA hB redA redB ⟨holomorphic, zero, equation⟩
+
+end MahlerEquations.ArticleII
+
+/-! ## The holomorphic solution of (1.2)
+
+The Main Theorem above takes the solution of (1.2) as a power series in `z` and in the increments of the parameters. Here the solution
+is the holomorphic function of the article. -/
+
+namespace MahlerEquations.ArticleII
+open Metric CandidateII.Bridge
+
+section Holomorphic
+variable {q ℓ : ℕ} [Fact ℓ.Prime] {I : Type} {G : I → Type}
+
+omit [Fact ℓ.Prime] in
+/-- **The holomorphic solution of (1.2)** (Section 1.1, label `ext:system`) for the index `c`, the input `g = p/(1-z^a)^b` and the parameters
+in the polydisc of radius `ρ` around `(v₀, w₀)`: what `HolomorphicSolution` says. `AnalyticOnNhd ℂ` on an open set of `ℂ³` means
+holomorphic in the three variables together. -/
+theorem holomorphic_solution_iff (t : Data ℓ q I G) (c : I) (g : G c) (v₀ w₀ : ℂ) (ρ : ℝ) (Φ : ℂ → ℂ → ℂ → ℂ) :
+    HolomorphicSolution t c g v₀ w₀ ρ Φ ↔ 0 < ρ ∧
+      AnalyticOnNhd ℂ (fun p : (ℂ × ℂ) × ℂ => Φ p.1.1 p.1.2 p.2) ((ball 0 1 ×ˢ ball v₀ ρ) ×ˢ ball w₀ ρ) ∧
+      (∀ v ∈ ball v₀ ρ, ∀ w ∈ ball w₀ ρ, Φ 0 v w = 0) ∧
+      ∀ z ∈ ball (0 : ℂ) 1, ∀ v ∈ ball v₀ ρ, ∀ w ∈ ball w₀ ρ,
+        Φ z v w = Polynomial.aeval z (t.p c g) / (1 - z ^ t.a c g) ^ t.b c g +
+          (Polynomial.aeval z (t.A c) + w * Polynomial.aeval z (t.D c)) * Φ (z ^ q) v w +
+          v * Polynomial.aeval z (t.B c) * Φ (z ^ (q * ℓ)) v w +
+          ℓ * ∑ d ∈ t.more c, Polynomial.aeval z (t.P c d) * Φ (z ^ (q * d)) v w :=
+  ⟨fun h => ⟨h.pos, h.holomorphic, h.zero, h.equation⟩, fun h => ⟨h.1, h.2.1, h.2.2.1, h.2.2.2⟩⟩
+
+/-- **Only holomorphy in `z` is assumed.** `Φ` is the holomorphic solution as soon as, for each `(v, w)` in the polydisc, `Φ(·, v, w)` is
+holomorphic in `|z| < 1`, vanishes at `0` and satisfies (1.2). For fixed `(v, w)` there is exactly one such function on the disc
+(`solution_unique_at_fixed_parameters`, `holomorphic_solution_exists`). Holomorphy in the three variables together follows. -/
+theorem holomorphic_solution_iff_at_fixed_parameters (hq : 2 ≤ q) (t : Data ℓ q I G) (c : I) (g : G c) (v₀ w₀ : ℂ) (ρ : ℝ) (Φ : ℂ → ℂ → ℂ → ℂ) :
+    HolomorphicSolution t c g v₀ w₀ ρ Φ ↔ 0 < ρ ∧ ∀ v ∈ ball v₀ ρ, ∀ w ∈ ball w₀ ρ,
+      DifferentiableOn ℂ (fun z => Φ z v w) (ball 0 1) ∧ Φ 0 v w = 0 ∧
+      ∀ z ∈ ball (0 : ℂ) 1,
+        Φ z v w = Polynomial.aeval z (t.p c g) / (1 - z ^ t.a c g) ^ t.b c g +
+          (Polynomial.aeval z (t.A c) + w * Polynomial.aeval z (t.D c)) * Φ (z ^ q) v w +
+          v * Polynomial.aeval z (t.B c) * Φ (z ^ (q * ℓ)) v w +
+          ℓ * ∑ d ∈ t.more c, Polynomial.aeval z (t.P c d) * Φ (z ^ (q * d)) v w :=
+  ⟨fun h => ⟨h.pos, fun _ hv _ hw => let s := h.at_parameters hv hw; ⟨s.holomorphic, s.zero, s.equation⟩⟩,
+    fun h => .of_pointwise t hq h.1 fun v hv w hw => let s := h.2 v hv w hw; ⟨s.1, s.2.1, s.2.2⟩⟩
+
+variable {K : Type} [Field K] [CharZero K] [Algebra.IsAlgebraic ℚ K] [IsAlgClosed K] [Algebra K ℂ] [∀ c, Nonempty (G c)]
+
+/-- **Main Theorem, independence, for the holomorphic solutions** (label `ext:class`, first assertion). As `independence_with_pivot`, but
+`Φ b g` is the solution of (1.2), holomorphic in `z` and the parameters around the node `(v, w)` of `b`. The observation
+is written out: `F^{[r,s]}(z) = (r! s!)⁻¹ ∂_v^r ∂_w^s Φ(z, v, w)` at the node, then `j` times `θ = z d/dz`, then the value at `α^n`.
+
+Uses: OpenAI library (through Theorem A.1).
+Difference: `K` is any algebraic closure of `ℚ` with a map to `ℂ`; the paper has `K ⊂ ℂ`. The solution exists and is unique:
+`holomorphic_solution_exists`, `solution_unique_at_fixed_parameters`. -/
+theorem independence_for_holomorphic_solutions (hq : 2 ≤ q) (hqℓ : Nat.Coprime q ℓ)
+    (t : Data ℓ q I G) (residual : tests (AlgebraicClosure (ZMod ℓ)) t)
+    (j : K →+* PadicAlgCl ℓ) (N : I → Set (K × K)) (permitted : ∀ c, ∀ x ∈ N c, ‖j x.1‖ = 1 ∧ ‖j x.2‖ < 1)
+    -- the solutions
+    (ρ : ∀ b : Block N, G b.1 → ℝ) (Φ : ∀ b : Block N, G b.1 → ℂ → ℂ → ℂ → ℂ)
+    (solution : ∀ b g, HolomorphicSolution t b.1 g (algebraMap K ℂ b.2.val.1) (algebraMap K ℂ b.2.val.2) (ρ b g) (Φ b g))
+    -- the point
+    (α : K) (hα0 : 0 < ‖algebraMap K ℂ α‖) (hα1 : ‖algebraMap K ℂ α‖ < 1)
+    -- the pivot condition (1.3) for each index and chosen node
+    (piv : ∀ b : Block N, ∀ i : ℕ, ∃ d, vertex t b.1 b.2.val d ∧ ∀ n : ℕ, 0 < n → Nat.Coprime n q →
+      (weight t b.1 b.2.val d).eval (α ^ (q ^ i * n)) ≠ 0) :
+    AlgebraicIndependent K (fun z : Index q G N =>
+      let b := z.val.1
+      let (g, n, k, r, s) := z.val.2
+      (fun (f : ℂ → ℂ) (z : ℂ) => z * deriv f z)^[k]
+        (fun z => ((r.factorial : ℂ) * s.factorial)⁻¹ *
+          iteratedDeriv r (fun v => iteratedDeriv s (fun w => Φ b g z v w) (algebraMap K ℂ b.2.val.2)) (algebraMap K ℂ b.2.val.1))
+        (algebraMap K ℂ α ^ n)) :=
+  main_holomorphic (C := AlgebraicClosure (ZMod ℓ)) t N j α hq hqℓ residual hα0 hα1 permitted ρ Φ solution
+    (fun b i => by simpa only [Nat.zero_add] using piv b i)
+
+open Matrix MvPolynomial in
+/-- **Main Theorem, rank at every point, for the holomorphic solutions** (label `ext:class`, second assertion). As
+`rank_and_ideal_without_pivot`, but the solutions `Φ b g` are the holomorphic ones. `val H x` is the number that the tuple `x = (b, g, n, j, r, s)`
+prescribes at `α^{q^H}`: `F^{[r,s]}(z) = (r! s!)⁻¹ ∂_v^r ∂_w^s Φ(z, v, w)` at the node, then `j` times `θ = z d/dz`, then the value at
+`α^{q^H n}`. In `hval`, which only defines `val`, the order `j` is the variable `k`. The list is `u_k = val (i k) (z k)`.
+
+Uses: OpenAI library (through Theorem A.1).
+Difference: `K` as in the first assertion. -/
+theorem rank_for_holomorphic_solutions (hq : 2 ≤ q) (hqℓ : Nat.Coprime q ℓ)
+    (t : Data ℓ q I G) (residual : tests (AlgebraicClosure (ZMod ℓ)) t)
+    (j : K →+* PadicAlgCl ℓ) (N : I → Set (K × K)) (permitted : ∀ c, ∀ x ∈ N c, ‖j x.1‖ = 1 ∧ ‖j x.2‖ < 1)
+    -- the solutions
+    (ρ : ∀ b : Block N, G b.1 → ℝ) (Φ : ∀ b : Block N, G b.1 → ℂ → ℂ → ℂ → ℂ)
+    (solution : ∀ b g, HolomorphicSolution t b.1 g (algebraMap K ℂ b.2.val.1) (algebraMap K ℂ b.2.val.2) (ρ b g) (Φ b g))
+    -- the point
+    (α : K) (hα0 : 0 < ‖algebraMap K ℂ α‖) (hα1 : ‖algebraMap K ℂ α‖ < 1)
+    -- the observations
+    (val : ℕ → Index q G N → ℂ)
+    (hval : ∀ H x, val H x =
+      let b := x.val.1
+      let (g, n, k, r, s) := x.val.2
+      (fun (f : ℂ → ℂ) (z : ℂ) => z * deriv f z)^[k]
+        (fun z => ((r.factorial : ℂ) * s.factorial)⁻¹ *
+          iteratedDeriv r (fun v => iteratedDeriv s (fun w => Φ b g z v w) (algebraMap K ℂ b.2.val.2)) (algebraMap K ℂ b.2.val.1))
+        (algebraMap K ℂ α ^ (q ^ H * n)))
+    -- the finite list `u`
+    (m : ℕ) (z : Fin m → Index q G N) (i : Fin m → ℕ) :
+    (∃ H, ∀ k, i k ≤ H ∧ pivot t N α H (z k).val.1) ∧
+    ∀ H, (∀ k, i k ≤ H ∧ pivot t N α H (z k).val.1) →
+      -- `ξ` is the list of the `d` observations `e a` at `α^{q^H}`; `b` and `M` have entries in `K`
+      ∃ (d : ℕ) (e : Fin d ↪ Index q G N) (b : Fin m → K) (M : Matrix (Fin m) (Fin d) K),
+        -- `ξ` involves only indices and nodes that occur in `u`
+        (∀ a, ∃ k, (e a).val.1 = (z k).val.1) ∧
+        -- `b` and `M` come from applying the equations and their derivatives `H - i_k` times to `u_k`
+        (∀ k, let R := II105.advance (row t N α) (i k) (z k) (H - i k)
+          b k = R.1 ∧ (∀ a, M k a = R.2 (e a)) ∧ ↑R.2.support ⊆ Set.range e) ∧
+        -- `u = b + M ξ`
+        (∀ k, val (i k) (z k) = algebraMap K ℂ (b k) + ∑ a, algebraMap K ℂ (M k a) * val H (e a)) ∧
+        -- the transcendence degree
+        Algebra.trdeg K (IntermediateField.adjoin K (Set.range fun k => val (i k) (z k))) = M.rank ∧
+        -- the ideal of relations
+        RingHom.ker (aeval (R := K) fun k => val (i k) (z k)) =
+          Ideal.span {p | ∃ lam : Fin m → K, M.transpose *ᵥ lam = 0 ∧ p = ∑ k, C (lam k) * (X k - C (b k))} :=
+  main_holomorphic_rank (k := AlgebraicClosure (ZMod ℓ)) t N j α hq hqℓ residual hα0 hα1 permitted ρ Φ solution val hval m z i
+
+end Holomorphic
 end MahlerEquations.ArticleII
 
 /-! ## The same theorems under the numbers of the article -/

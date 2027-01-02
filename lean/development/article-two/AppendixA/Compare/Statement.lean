@@ -1,12 +1,12 @@
 import AppendixA.Compare.Finite
 
 /-!
-# Run 167 · Lemma A.2 (`mult:compare`, mult.tex 99–168) in the locked statement
+# Lemma A.2 (`mult:compare`, mult.tex 129–208) in the locked statement
 
 `compareStatement`: the locked `A152.CompareStatement` for an algebraically closed field.
-Inputs: `comp_props` (components of `u⁻¹V`, mult.tex 111–126), `mu_le_mu_W` (orders, 148–159),
-`dimN_le_W` (finiteness, 129–136), `hilb_W_le` (degree, 140–146), `exists_comp_notMem`
-(choice of `U`, 161–167). No hypothesis beyond the printed ones.
+Inputs: `comp_props` (components of `u⁻¹V`, mult.tex 140–155), `mu_le_mu_W` (orders, 188–199),
+`dimN_le_W` (finiteness, 158–165), `hilb_W_le` (degree, 170–186), `exists_comp_notMem`
+(choice of `U`, 201–207). No hypothesis beyond the printed ones.
 -/
 
 noncomputable section

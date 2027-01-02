@@ -1,9 +1,10 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4BaseAnalytic
 namespace I4Base
 open ArticleI ArticleI.Manuscript
 variable {S : Alphabet} {I : Type} [Fintype I]
 
-theorem jointPureDeriv (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
+theorem jointPureDeriv [ExternalInput.Evertse] (arith : I4Dispersa.PureTarget) (hs : PrimeSet S)
     (T : I → Finset S) (ne : ∀ i, (T i).Nonempty) (inj : Function.Injective T)
     (f : I → Series) (hf : ∀ i, PascalOn (T i) (f i))
     (x : K) (hx : InDisc x) (m : ℕ) :

@@ -4,7 +4,7 @@ import TwoBases
 /-!
 # Remark 2.9 (`coprimei`): coprime bases in condition (i)
 
-Article I, Section 2 (`operators.tex`, lines 399 to 415). The two primes of the face in Theorem 2.8
+Article I, Section 2 (`operators.tex`). The two primes of the face in Theorem 2.8
 are replaced by coprime integers `b, b' > 1`: if every supported dilation is `w b^r b'^k` with
 `1 ≤ w ≤ C`, the conclusions of Theorem 8.1 hold as under the condition of Theorem 2.8, at every
 contracting place, and in particular those of Theorem 2.8 at the given complex embedding.

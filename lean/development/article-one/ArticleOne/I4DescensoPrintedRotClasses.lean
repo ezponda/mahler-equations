@@ -1,3 +1,4 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoRotationAction
 import ArticleOne.I4DescensoMarkedEndpoint
 import ArticleOne.I4DescensoPlaceRank
@@ -68,7 +69,7 @@ theorem markedTransport {K₀ I : Type} [Field K₀] [NumberField K₀]
     (fun τ _ hg => mapOperatorSeries τ hg)
     (fun a root _ hg => operatorStability hg mark.exponent_pos root) source
 
-theorem independenceAtMarked {K₀ : Type} [Field K₀] [NumberField K₀]
+theorem independenceAtMarked [ExternalInput.Evertse] {K₀ : Type} [Field K₀] [NumberField K₀]
     (j : K₀ →+* K) (α : K₀) (e : ℕ) (ι : K →+* ℂ)
     (mark : Mark.Condition (ι.comp j) α e) (I : Type) [Fintype I] :
     Rotation.IndependenceFor (I := I) operatorSeries ι (ι (j α)) := by
@@ -80,7 +81,7 @@ theorem independenceAtMarked {K₀ : Type} [Field K₀] [NumberField K₀]
 
 /-- Rank and the affine relation ideal at the prescribed marked embedding,
 using the printed route for the rotation step. -/
-theorem markedRankAndIdeal {K₀ I : Type} [Field K₀] [NumberField K₀] [Fintype I]
+theorem markedRankAndIdeal [ExternalInput.Evertse] {K₀ I : Type} [Field K₀] [NumberField K₀] [Fintype I]
     (j : K₀ →+* K) (α : K₀) (e : ℕ) (ι : K →+* ℂ)
     (mark : Mark.Condition (ι.comp j) α e) (f : I → Series) (mem : ∀ i, f i ∈ operatorSeries) :
     Specialization.RankAndIdeal ι f (j α) (fun i => Specialization.value ι (f i) (ι (j α))) := by

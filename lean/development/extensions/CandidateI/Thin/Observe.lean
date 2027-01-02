@@ -3,7 +3,7 @@ import Mathlib
 /-!
 # Lemma `thincomp` (9.10): observations and compressed multiplication, abstract form
 
-Article I-R9, Section `thinranksec` (`paper/thin.tex`).
+Article I, Section `thinranksec` (`papers/I/thin.tex`).
 
 * `ob C α A = (Σ_{n ∈ C c} [z^n]A α^n)_c`, a linear map `K⟦z⟧ → K^𝔆` for classes
   `C : ι → Finset ℕ` (the printed packets `𝒞 ∈ 𝔆`).

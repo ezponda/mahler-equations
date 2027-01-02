@@ -3,7 +3,7 @@ import ArticleOne.I4ContactoAngleFejer
 /-!
 # Random phase sums over a finite probability space (proof of Lemma `thinpack`)
 
-Article I-R9, Section `thinpacksec`. The printed proof takes independent uniform
+Article I, Section `thinpacksec`. The printed proof takes independent uniform
 `t_1, ..., t_N ∈ ℝ/ℤ` and the sums `Z_j = Σ_i e(t_i + j φ_i)`; it uses
 `E|Z_j|² = N`, `E|Z_j|⁴ = 2N² − N` and the Paley–Zygmund inequality to find `t`
 for which at least `9H/32` integers `j ∈ [0, H]` have `|Z_j| ≥ √N/2`.

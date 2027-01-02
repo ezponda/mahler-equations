@@ -6,7 +6,7 @@ import CandidateI.Thin.ArithPsi
 /-!
 # Theorem `thin` of Article I: the first count of Lemma `shortmultiple`
 
-Article I, `paper/thin.tex`, proof of Lemma `thintransfer`, first condition of Lemma
+Article I, `papers/I/thin.tex`, proof of Lemma `thintransfer`, first condition of Lemma
 `shortmultiple` ("as in the construction step of the proof of Lemma `transfer`"). `countShape`
 proves `CountShape` with
 

@@ -1,7 +1,7 @@
 import AppendixA.HilbertLower.Dim
 
 /-!
-# Isolation over a field containing `C[t]` (mult.tex 292–304, in the form used here)
+# Isolation over a field containing `C[t]` (mult.tex 385–397, in the form used here)
 
 `ι : C[t] → F` injective, `ρ : C[x] → F[x]` the coefficient map, `ℓ_j = ρ(ẑ_j) − ι(t_j)`. For every
 zero `a ∈ F^σ` of `ρ(⨅S)` and of the `ℓ_j`, the maximal ideal of `a` is a minimal prime of
@@ -37,7 +37,7 @@ lemma eval_rho_aeval (zh : Fin e → MvPolynomial σ k) (a : σ → F)
 
 variable {ι}
 
-/-- Isolation of the zeros of `I_F` (mult.tex 292–304, in the form used here). -/
+/-- Isolation of the zeros of `I_F` (mult.tex 385–397, in the form used here). -/
 theorem isolated (hι : Function.Injective ι) (Fs : Finset (MvPolynomial σ k))
     {S : Finset (Ideal (MvPolynomial σ k))}
     (hS : (↑S : Set (Ideal (MvPolynomial σ k))) ⊆ (Ideal.span (Fs : Set (MvPolynomial σ k))).minimalPrimes)

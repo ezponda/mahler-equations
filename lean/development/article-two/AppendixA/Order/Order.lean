@@ -1,9 +1,9 @@
 import AppendixA.Order.Basic
 
 /-!
-# Run 158 · orders `ν` and minima `μ` along an arc (mult.tex 70–77)
+# Orders `ν` and minima `μ` along an arc (mult.tex 98–106)
 
-Generalizes the inherited `MahlerII.Mult` calculus (Lean-II-R6, `Cut.lean`) from `Fin n` to an
+Generalizes the inherited `MahlerII.Mult` calculus (an earlier version, `Cut.lean`) from `Fin n` to an
 arbitrary index type and to `A152.mu` (an infimum over the ideal).
 -/
 
@@ -67,7 +67,7 @@ lemma mu_span_singleton (F : MvPolynomial σ C) : mu arc (Ideal.span {F}) = nu a
   obtain ⟨c, rfl⟩ := Ideal.mem_span_singleton'.1 hG
   rw [nu_mul]; exact le_add_self
 
-/-- Every element of `I(X) + (Q)` has order at least `w` (mult.tex 214). -/
+/-- Every element of `I(X) + (Q)` has order at least `w` (mult.tex 288). -/
 lemma le_nu_of_mem_sup {X : Ideal (MvPolynomial σ C)} {Q : MvPolynomial σ C} {w : ℕ∞}
     (hX : w ≤ mu arc X) (hQ : w ≤ nu arc Q) :
     ∀ R ∈ X ⊔ Ideal.span {Q}, w ≤ nu arc R := by
@@ -78,7 +78,7 @@ lemma le_nu_of_mem_sup {X : Ideal (MvPolynomial σ C)} {Q : MvPolynomial σ C} {
   have h2 : w ≤ nu arc (c * Q) := by rw [nu_mul]; exact hQ.trans le_add_self
   exact (le_min h1 h2).trans (nu_add arc _ _)
 
-/-- Weighted product of primes (mult.tex 214–222); inherited `cut_from_prime_product`. -/
+/-- Weighted product of primes (mult.tex 288–296); inherited `cut_from_prime_product`. -/
 theorem cut_from_prime_product {k : ℕ} (P : Fin k → Ideal (MvPolynomial σ C))
     (a : Fin k → ℕ) (J : Ideal (MvPolynomial σ C)) (hprod : (∏ j, P j ^ a j) ≤ J)
     (N : ℕ) (hN : ∑ j, a j ≤ N) (w : ℕ∞) (hw : 0 < w) (hJ : ∀ Q ∈ J, w ≤ nu arc Q) :

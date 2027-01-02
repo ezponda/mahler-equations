@@ -1,0 +1,1253 @@
+PUBLIC MahlerEquations.ArticleI.abstract_statement | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.active_boxes | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.affine_elimination | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.angle_stage | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.area_bound | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.band_independence | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.band_independence_algebraic | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.band_independence_at_place | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.band_independence_at_place_of_evertse | propext, Classical.choice, Quot.sound | (a) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.band_measure | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.band_measure_displayed | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.band_series_summable | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.band_series_summable_complex | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.class_rank_eq_laurent | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.coefficient_of_prime_divisors | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.coefficient_window | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.common_place_any_field | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.common_place_of_contracting_place | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.common_place_of_contracting_place_of_evertse | propext, Classical.choice, Quot.sound | (a) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.common_prime | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.composite_base | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.compression_list | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.conjectureC_iff_independent_basis | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.conjectureC_of_extension_of_evertse | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.conjectureL_iff_conjectureC | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.convex_regions | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.convex_regions_functions | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.convex_regions_pisot_salem | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.convex_regions_polynomial | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.coprime_bases_values | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.coprime_bases_values_complex | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_13_3 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.corollary_14_4 | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.corollary_14_4_measure | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.corollary_15_1 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_15_4 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_16_10 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_16_11 | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.corollary_16_12 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_16_8_1 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_16_8_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_16_8_3 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_16_8_4 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_17_3 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.corollary_1_1 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_1_1_monomials | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_1_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_1_2_half | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_1_3 | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.corollary_2_5 | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.corollary_2_6 | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.corollary_8_3 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.corollary_9_5 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.derivatives_finite_trace | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.derivatives_symbols | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.dim_iff_equations | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.dim_iff_lcm | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.dim_iff_two_base_operator | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.dim_of_equations | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.divisor_series | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.edge_detection | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.elimination_after_rotation | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.equations_of_common_denominator | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.euler_derivatives_polynomial | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.euler_derivatives_rank_and_ideal | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.evertseCorollary_iff | propext, Classical.choice, Quot.sound | (a) as one side of an equivalence | none
+PUBLIC MahlerEquations.ArticleI.example_six_ten_fifteen | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.exists_realization_of_embed | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.exists_symbols | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.exponent_differences | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.exponent_span_of_dvd | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.exponent_span_of_solution | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.face_criterion | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.families_of_regions | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.families_of_regions_printed | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.finite_place_normalization | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.finite_trace_ac | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.finite_trace_linear_bound | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.finite_trace_linear_bound_of_evertse | propext, Classical.choice, Quot.sound | (a) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.finite_trace_theorem | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.finite_trace_three_assertions | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.finite_trace_three_assertions_of_evertse | propext, Classical.choice, Quot.sound | (a) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.finite_trace_values_and_bound | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.first_powers_derivatives_functions | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.first_powers_derivatives_pisot_salem | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.first_powers_derivatives_trace | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.first_powers_derivatives_two_directions | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.first_powers_finite_trace | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.first_powers_functions | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.first_powers_pisot_salem | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.first_powers_polynomial | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.first_powers_polynomial_seed | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.first_powers_trace | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.first_powers_two_directions | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.four_conditions | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.four_conditions_b_not_a | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.four_conditions_c_not_b | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.four_conditions_d_not_c | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.functional_rank | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.functional_rank_eq_class_rank | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.further_places | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.further_places_criterion | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.homogeneous_lifting | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.identity_excluding_invariance | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.increment_tests | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.indecomposable_exponents | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.independence_from_density | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.infinite_lambert_subsums | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.infinite_prime_sets | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.infinite_prime_sets_of_inputs | propext, Classical.choice, Quot.sound | (a) as a hypothesis, (b) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.infinite_trace | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.introduction_value | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.joint_seeds | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lambert_sum_transcendental | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.leading_term_detected | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.lemma_10_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_10_3 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_11_2 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.lemma_12_1 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.lemma_13_1 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.lemma_13_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_14_3 | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.lemma_15_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_15_3 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_16_7_1 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_16_7_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_2_4 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_3_1 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_3_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_3_3 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.lemma_4_1_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_5_10 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_5_3 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_5_4 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_5_5 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_5_6 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_5_8 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_5_9 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_6_1 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_6_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_7_1 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_7_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_7_3 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_7_4 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_9_10 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_9_13 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_9_14_i | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_9_14_ii | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_9_6 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_9_7 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.lemma_9_8 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lemma_9_9 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lifting_without_degree_increase | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.limiting_support_closed | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.limiting_support_empty_iff | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.limiting_support_extend | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.limiting_support_monomial | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.limiting_support_mul | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.limiting_support_of_classes | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.limiting_support_sup | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.linear_pluennecke | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.linear_pluennecke_lower | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.linear_rank_at_rational_points | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.logarithmBound_iff | propext, Classical.choice, Quot.sound | (b) as one side of an equivalence | none
+PUBLIC MahlerEquations.ArticleI.lower_bound_of_common_prime | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.lower_bound_of_pisot_salem | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.lower_bound_of_strict_cover | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.lower_bound_of_strict_cover_of_evertse | propext, Classical.choice, Quot.sound | (a) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.lower_bound_of_two_prime_faces | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.mahler_form | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.minimal_sums | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.moved_points_complex | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.moved_points_convergence | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.moved_points_joint | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.moved_points_joint_two_adic | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.moved_points_joint_two_adic_independent | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.moved_points_one | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.moved_points_opposite | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.moved_points_two_adic | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.nested_scales | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.nested_scales_effective | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.nested_scales_one | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.nested_scales_persist | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.nested_scales_persist_from_one | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.nested_scales_timing | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.no_multiple | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.not_two_dilations | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.one_base | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.one_base_pascal | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.one_descent_step | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.one_elimination_step | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.one_elimination_step_zero_slope | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.opening_grid | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.opening_series_relations | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.opening_values | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.opening_values_two_adic | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.orbit_converse | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.orbit_criterion | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.orbit_relation | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.order_of_contact | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.order_of_contact_fixed_space | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.ordered_factorizations | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.ordered_factorizations_of_any_set | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.ordered_factorizations_support | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.ordinary_derivatives_of_finite_trace | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.ordinary_derivatives_polynomial | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.ordinary_derivatives_rank | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.packet_lemma | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.packets_of_families | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.pairwise_coprime_bases | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.pairwise_coprime_classes | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.parameter_derivatives | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.partition_of_denominator | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.partition_of_denominator_values | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.periodic_weights | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.periodic_weights_at_place | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.periodicity_test | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.pisot_salem_integer_reciprocal | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.pisot_salem_sqrt_two | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.pisot_salem_test | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.pole_check | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.polynomial_seed_lower_bound | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.polynomial_seed_lower_bound_at_place | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.polynomial_seed_lower_bound_at_place_of_logarithms | propext, Classical.choice, Quot.sound | (b) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.polynomial_seed_lower_bound_of_logarithms | propext, Classical.choice, Quot.sound | (b) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.polynomial_seed_measure | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.polynomial_seed_values | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.polynomial_seed_values_at_place | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.polynomial_seed_values_at_place_of_logarithms | propext, Classical.choice, Quot.sound | (b) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.polynomial_seed_values_of_logarithms | propext, Classical.choice, Quot.sound | (b) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.prefix_estimate | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.prime_set_values_converge | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.private_factors | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.product_formula_gap | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.products_of_all_but_one_prime | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.proposition_16_5 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.proposition_17_1 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.proposition_17_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.proposition_5_2 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.proposition_8_5 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.proposition_9_12 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.proposition_9_3 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rank_after_compression | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rank_iff_lifting | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rank_of_list | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rank_of_list_for_choice | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation_case_one | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation_case_three | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation_case_three_of_logarithms | propext, Classical.choice, Quot.sound | (b) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation_case_two | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation_case_two_of_evertse | propext, Classical.choice, Quot.sound | (a) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation_of_finite_trace | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation_of_inputs | propext, Classical.choice, Quot.sound | (a) as a hypothesis, (b) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation_pisot_salem | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation_polynomial | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation_polynomial_at_place | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation_two_directions | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rank_preservation_two_directions_at_place | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rank_upper_bound | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rank_upper_bound_at_place | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rational_operator_criterion | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rational_operators_band | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rational_series_iff | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.ray_minors | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rectangle_derivatives_pisot_salem | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.rectangle_functions | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rectangle_ordinary_derivatives_pisot_salem | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.rectangle_values | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rectangle_values_polynomial | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.restricted_lambert_sum_of_any_set | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rotated_copies | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rotated_differences | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rotated_differences_in_class | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rotated_differences_several | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rotated_differences_solution | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.rotation_of_classes | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.scalar_functional_transcendental | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.scalar_rational_iff | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.scalar_values_at_place | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.scalar_values_pisot_salem | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.scalar_values_polynomial | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.score_bound | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.seed_expansion_criterion | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.seed_expansion_exists | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.seed_expansion_unique | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.seed_lemma | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.series_after_14_1 | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.several_bases | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.several_bases_linear_bound | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.short_multiples | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.short_relations | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.short_relations_at_one_scale | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.short_relations_of_evertse | propext, Classical.choice, Quot.sound | (a) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.simultaneous_elimination | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.simultaneous_phases | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.simultaneous_phases_of_families | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.single_series | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.single_series_pisot_salem | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.small_exponent_moduli | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.small_exponent_residues | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.small_weights | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.small_weights_outside | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.smooth_exponent_series_transcendental | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.smooth_lambert_sums_algebraicIndependent | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.smooth_lambert_sums_one_half | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.span_eq_span_lcm | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.sparse_contact_from_logarithms | propext, Classical.choice, Quot.sound | (b) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.sparse_contact_printed | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.specialization_from_packets | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.symbols_functional_rank | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.symbols_of_list | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.symbols_values_at_common_place | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.symbols_values_at_common_place_of_evertse | propext, Classical.choice, Quot.sound | (a) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.symbols_values_of_pisot_salem | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.symbols_values_of_pisot_salem_of_evertse | propext, Classical.choice, Quot.sound | (a) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.symbols_values_of_strict_cover | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.symbols_values_of_strict_cover_of_evertse | propext, Classical.choice, Quot.sound | (a) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.symbols_values_of_two_prime_faces | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.taylor_gap | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.taylor_gap_ultrametric | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.theorem_10_1_independence | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.theorem_10_1_measure | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.theorem_14_1 | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.theorem_14_1_measure | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.theorem_2_1_a | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.theorem_2_1_b | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.theorem_2_1_c | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.theorem_2_8 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.theorem_5_1 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.theorem_6_3 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.theorem_8_1_cover | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.theorem_8_1_face | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.theorem_9_2 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.theorem_9_2_ac | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.theorem_9_2_b | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.theorem_9_2_introduction | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.theorem_A | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.theorem_A_1 | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.theorem_A_2 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.theorem_A_3 | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.theorem_B | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.three_bases | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.three_halves_contracts | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.three_prime_area | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.three_prime_family | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.three_prime_series_transcendental | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.three_prime_series_transcendental_of_logarithms | propext, Classical.choice, Quot.sound | (b) as a hypothesis | none
+PUBLIC MahlerEquations.ArticleI.tied_valuations | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.trace_bound_attained | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.trace_finite_of_rays | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.trace_finite_of_restriction | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.trace_of_derivative_symbols | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.trace_recognition | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.trace_theorem_from_short_relations | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.transfer_along_orbit | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+PUBLIC MahlerEquations.ArticleI.transfer_to_polynomials | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.twisted_products | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.two_base_operator_example | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.two_exponent_directions | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.two_thirds_contracts | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.uniform_contact | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.unions_of_subspaces_stabilize | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.unions_of_subspaces_unique | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.valuation_monomials_algebraicIndependent | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.valuation_polynomials_rank | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.valuation_weights_at_place | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.valuation_weights_finite_place | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.valuation_weights_rank_and_ideal | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.width_mul | propext, Classical.choice, Quot.sound | none | none
+PUBLIC MahlerEquations.ArticleI.zero_estimate_of_fixed_list | propext, Classical.choice, Quot.sound | none | none
+COVERED AffineElimination.affine_elimination | theorem | Common.Degree | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.Manuscript.boxFilter | theorem | FilterMultiplicity | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.Manuscript.boxPolynomialFactor | theorem | FilterFibres | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.Manuscript.nearWindowBox_covers | theorem | WindowNearBoxes | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.Manuscript.nearWindowBox_factorization | theorem | WindowNearBoxes | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.Manuscript.windowChooseUniformFilters | theorem | WindowUniformFilters | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.Manuscript.windowNearBox_powerBounds | theorem | WindowNearSize | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.R2D1.noSimultaneousSmallValues | theorem | ArticleIFrozen.DegreeIteration | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.atomsSpan | theorem | PrimitiveReduction | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.converges | theorem | Exact.Convergence | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.emptyAlphabetContact | theorem | Exact.FreeBlock | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.growthSolution | theorem | Exact.Growth | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.integralBasis | theorem | IntegralBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.integralSeedBasis | theorem | IntegralBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.pascalRectangles | theorem | Joint | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.primitiveFibreSpace | theorem | IntegralBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.primitiveFree | theorem | Exact.Characters | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.scalarRational | theorem | Exact.Divisibility | propext, Classical.choice, Quot.sound | none | none
+COVERED ArticleI.separatedNonzero | theorem | Exact.Gap | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.Bridge.localOfPlane | theorem | Bridge | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.Bridge.twoRays | theorem | Bridge | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.Denominator.supportOfDenominator | theorem | Denominator | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.FirstPowers.firstPowers | theorem | FirstPowers | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.Symbols.ofFractions | theorem | Symbols | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.TwoBases.atPlaceOfCone | theorem | TwoBases | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.TwoBases.coneLocalAtPlace | theorem | TwoBases | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.TwoBases.effectiveFaceAngles | theorem | TwoBases | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.TwoBases.faceAvailableOfScore | theorem | TwoBases | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.TwoBases.faceLocalAtPlace | theorem | TwoBases | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.TwoBases.frequentPrime | theorem | TwoBases | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.TwoBases.specializes | theorem | TwoBases | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.TwoBases.supportOfCone | theorem | TwoBases | propext, Classical.choice, Quot.sound | none | none
+COVERED BetaI.TwoBases.supportOfTranslates | theorem | TwoBases | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.A1.atPlaceVarying | theorem | CandidateI.Directions | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.A1.complexVarying | theorem | CandidateI.Directions | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.A1.diffspan | theorem | CandidateI.Directions | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.A1.twoMonomials | theorem | CandidateI.Directions | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Algebraic.exists_dvd_aeval | theorem | CandidateI.Algebraic | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Algebraic.support_aeval_pair | theorem | CandidateI.Algebraic | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Algebraic.twoMonomial_multiple | theorem | CandidateI.Algebraic | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.AnyBasis.IntegralBasis | structure | CandidateI.AnyBasis.Descent | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.AnyBasis.band_independence | theorem | CandidateI.AnyBasis.Descent | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.AnyBasis.band_independence_algebraic | theorem | CandidateI.AnyBasis.Descent | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.AnyBasis.band_measure | theorem | CandidateI.AnyBasis.Descent | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.AnyBasis.band_measure_displayed | theorem | CandidateI.AnyBasis.Descent | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.AnyBasis.single_series | theorem | CandidateI.AnyBasis.Descent | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.AnyBasis.single_series_pisot_salem | theorem | CandidateI.AnyBasis.Descent | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.AnyBasis.summable_series | theorem | CandidateI.AnyBasis.Descent | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.AnyBasis.summable_series_complex | theorem | CandidateI.AnyBasis.Descent | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.BridgeDescent.summable_input | theorem | CandidateI.DescentMeasure | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.BridgeFixed.fixedspace_printed | theorem | CandidateI.BridgeFixed | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.BridgeFixed.mem_fixedMod_iff | theorem | CandidateI.BridgeFixed | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.BridgeGrid.classRank_omitted | theorem | CandidateI.BridgeGrid | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.BridgeOrbit.orbit_converse | theorem | CandidateI.BridgeOrbit | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.BridgeOrbit.orbit_converse_monoid | theorem | CandidateI.BridgeOrbit | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.CommonPrime.commonPrime_printed | theorem | CandidateI.CommonPrime | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.CommonPrime.commonPrime_printed_mem | theorem | CandidateI.CommonPrime | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Direct.abstract_infinite_subsums | theorem | CandidateI.InfinitePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Direct.card_nonempty_subsets | theorem | CandidateI.InfinitePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Direct.coefficient_of_prime_divisors | theorem | CandidateI.InfinitePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Direct.corollary_1_3 | theorem | CandidateI.InfinitePrimes | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+COVERED CandidateI.Direct.exponent_differences | theorem | CandidateI.Direct.Parts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Direct.limitingSupport_euler | theorem | CandidateI.Direct.Section9 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Direct.persist_one | theorem | CandidateI.Direct.Section9 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Direct.rank_list_choice | theorem | CandidateI.Direct.Section9 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Direct.rotated_difference | theorem | CandidateI.Direct.Parts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Direct.theorem_10_1 | theorem | CandidateI.Direct | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Direct.theorem_9_2 | theorem | CandidateI.Direct | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Direct.theorem_A_1 | theorem | CandidateI.Direct | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Direct.theorem_A_2 | theorem | CandidateI.Direct | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Direct.theorem_A_3 | theorem | CandidateI.Direct | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Direct.timing_effective | theorem | CandidateI.Direct.Effective | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Direct.timing_explicit | theorem | CandidateI.Direct.Section9 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Direct.trace_euler | theorem | CandidateI.Direct.Section9 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Enlarge.diffSpace_rename | theorem | CandidateI.Enlarge | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Enlarge.dim_of_operator_any | theorem | CandidateI.Enlarge | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Enlarge.finrank_diffSpace_rename_eq | theorem | CandidateI.Enlarge | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Enlarge.iff_operator_printed | theorem | CandidateI.Enlarge | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.EquivCL.proposition_17_1 | theorem | CandidateI.EquivCL | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Examples.not_three | theorem | CandidateI.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Examples.not_two_dilations | theorem | CandidateI.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Examples.twobases_Q_ne_zero | theorem | CandidateI.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Examples.twobases_product | theorem | CandidateI.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Examples.twobases_rational | theorem | CandidateI.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Examples.twobases_zero | theorem | CandidateI.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.FacePrinted.action_coeff | theorem | CandidateI.FacePrinted | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.FacePrinted.faceLocal_printed | theorem | CandidateI.FacePrinted | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.FacePrinted.face_printed | theorem | CandidateI.FacePrinted | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Forms.equations_of_clearing | theorem | CandidateI.Forms | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Forms.exists_lcm | theorem | CandidateI.Forms | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Forms.span_lcm | theorem | CandidateI.Forms | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Forms.twodirections | theorem | CandidateI.Forms | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.GridConvex.grid_convex | theorem | CandidateI.GridConvex | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.GridConvex.grid_convex_functions | theorem | CandidateI.GridFunctions | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.GridConvex.grid_convex_iota | theorem | CandidateI.GridConvex | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.GridConvex.grid_convex_marked | theorem | CandidateI.GridConvex | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.GridConvex.rowAt_apply | theorem | CandidateI.GridConvex | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Inclusion.diffspan | theorem | CandidateI.Inclusion | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Inclusion.dim_of_equations | theorem | CandidateI.Inclusion | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.Index | definition | CandidateI.InfinitePrimes.Selection | propext | none | none
+COVERED CandidateI.InfinitePrimes.Joint | definition | CandidateI.InfinitePrimes.Places | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.Large | definition | CandidateI.InfinitePrimes.Reserve | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.Separate | definition | CandidateI.InfinitePrimes.Places | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.assemble | theorem | CandidateI.InfinitePrimes.Transfer | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.continuous_value | theorem | CandidateI.InfinitePrimes.Counts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.converges | theorem | CandidateI.InfinitePrimes.Counts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.count | definition | CandidateI.InfinitePrimes.Counts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.count_bound | theorem | CandidateI.InfinitePrimes.Counts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.exists_selected | theorem | CandidateI.InfinitePrimes.Places | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.finite_G_place | theorem | CandidateI.InfinitePrimes.Finite | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.InfinitePrimes.finite_T_complex | theorem | CandidateI.InfinitePrimes.Finite | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.finite_T_place | theorem | CandidateI.InfinitePrimes.Finite | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.finite_joint | theorem | CandidateI.InfinitePrimes.Finite | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.full_rank | theorem | CandidateI.InfinitePrimes.Rank | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.hasSum_lambert | theorem | CandidateI.InfinitePrimes.Lambert | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.joint_common | theorem | CandidateI.InfinitePrimes.Places | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.InfinitePrimes.joint_complex | theorem | CandidateI.InfinitePrimes.Places | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.InfinitePrimes.joint_exists | theorem | CandidateI.InfinitePrimes.Places | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.InfinitePrimes.joint_reciprocal | theorem | CandidateI.InfinitePrimes.Places | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.InfinitePrimes.ordered_count | theorem | CandidateI.InfinitePrimes.Counts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.paired_rank | theorem | CandidateI.InfinitePrimes.Rank | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.reserve | theorem | CandidateI.InfinitePrimes.Reserve | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.select | theorem | CandidateI.InfinitePrimes.Selection | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.InfinitePrimes.separate_at | theorem | CandidateI.InfinitePrimes.Places | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.InfinitePrimes.simultaneous | theorem | CandidateI.InfinitePrimes.Transfer | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.LambertForm.card_smooth_divisors | theorem | CandidateI.LambertForm | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.LambertForm.hasSum_lambert | theorem | CandidateI.LambertForm | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.LambertForm.smoothlambert_half | theorem | CandidateI.LambertForm | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.LambertForm.smoothlambert_printed | theorem | CandidateI.LambertForm | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Lifts.homlift | theorem | CandidateI.Lifts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Lifts.homogeneousOfLifts | theorem | CandidateI.Lifts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Lifts.liftdegree | theorem | CandidateI.Lifts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Lifts.specializes | theorem | CandidateI.Lifts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Lifts.twoDirections_of_varying | theorem | CandidateI.Lifts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Moved.moved | theorem | CandidateI.Moved | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Moved.transcendental_value | theorem | CandidateI.Moved | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.MovedPoints.coeff_rat | theorem | CandidateI.MovedPoints | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.MovedPoints.movedpoints_four | theorem | CandidateI.MovedPoints | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.MovedPoints.movedpoints_one | theorem | CandidateI.MovedPoints | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.MovedPoints.movedpoints_one_printed | theorem | CandidateI.MovedPointsRoots | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.MovedPoints.movedpoints_three | theorem | CandidateI.MovedPointsComplex | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.MovedPoints.root_mem_range | theorem | CandidateI.MovedPointsRoots | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.MovedPoints.transcendental_congr | theorem | CandidateI.MovedPointsComplex | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.MovedPoints.values_rescale | theorem | CandidateI.MovedPoints | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Nested.one | theorem | CandidateI.Nested | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Nested.persist | theorem | CandidateI.Nested | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.OnePlace.onePlace_printed | theorem | CandidateI.OnePlaceFinite | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Opening.classes_rank | theorem | CandidateI.Opening.Pascal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.coeff_divisorSeries_finset | theorem | CandidateI.Opening.Divisors | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.enlarge_polynomial | theorem | CandidateI.Opening.ShortExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.enlarge_rank | theorem | CandidateI.Opening.ShortExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.lambert_combination | theorem | CandidateI.Opening.LambertRank | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Opening.lambert_linear_rank | theorem | CandidateI.Opening.LambertRank | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Opening.lift_example | theorem | CandidateI.Opening.ShortExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.numerators_class | theorem | CandidateI.Opening.Pascal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.numerators_rank | theorem | CandidateI.Opening.Pascal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.opening_divisors | theorem | CandidateI.Opening.Divisors | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.opening_divisors_operator | theorem | CandidateI.Opening.Divisors | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.opening_grid | theorem | CandidateI.Opening.Grid | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.opening_matrix | theorem | CandidateI.Opening.PascalPlaces | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.opening_numerator | theorem | CandidateI.Opening.Divisors | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.opening_numerator_identity | theorem | CandidateI.Opening.Divisors | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.opening_ordered | theorem | CandidateI.Opening.Ordered | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.opening_pas | theorem | CandidateI.Opening.Pascal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.opening_two_adic | theorem | CandidateI.Opening.PascalPlaces | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.ordered_denominators | theorem | CandidateI.Opening.Grid | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.ordered_independent | theorem | CandidateI.Opening.Ordered | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Opening.ordered_limiting | theorem | CandidateI.Opening.Grid | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.ordered_symbol | theorem | CandidateI.Opening.Grid | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.ordered_symbols | theorem | CandidateI.Opening.Ordered | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.powers_no_recurrence | theorem | CandidateI.Opening.ShortExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.scalar_linear_rank | theorem | CandidateI.Opening.ScalarRank | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Opening.two_adic_place | theorem | CandidateI.Opening.PascalPlaces | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.values_at_place | theorem | CandidateI.Opening.PascalPlaces | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Opening.variable_coefficient | theorem | CandidateI.Opening.ShortExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Orbits.Criterion.orbitcriterion | theorem | CandidateI.Orbits.Criterion | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Orbits.MarkedBound.markedbound | theorem | CandidateI.Orbits.MarkedBound | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Orbits.MovedJoint.movedjoint | theorem | CandidateI.Orbits.MovedJoint | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Orbits.MovedTwoAdic.movedjoint_two | theorem | CandidateI.Orbits.MovedTwoAdic | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Orbits.MovedTwoAdic.movedpoints_two | theorem | CandidateI.Orbits.MovedTwoAdic | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Orbits.MovedValues.combination_absolute | theorem | CandidateI.Orbits.MovedValues | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Orbits.MovedValues.value_absolute | theorem | CandidateI.Orbits.MovedValues | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Orbits.RotDiff.rotdiff_two | theorem | CandidateI.Orbits.RotDiffSeveral | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Orbits.SingleOrbit.singleorbit_transfer | theorem | CandidateI.Orbits.SingleOrbit | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Orbits.SmallWeights.bandfailure | theorem | CandidateI.Orbits.SmallWeights | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Orbits.SmallWeights.relations_eq | theorem | CandidateI.Orbits.SmallWeights | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Orbits.orbit_iff | theorem | CandidateI.Orbits | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Orbits.orbit_iff_monoid | theorem | CandidateI.Orbits | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Orbits.orbit_relation | theorem | CandidateI.Orbits | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.PairconesPrinted.strictLocal_printed | theorem | CandidateI.PairconesPrinted | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.PascalAbstract.pascal_abstract | theorem | CandidateI.PascalAbstract | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.PascalAbstract.pascal_abstract_G | theorem | CandidateI.PascalAbstract | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.PascalMultinomial.pascal_coeff | theorem | CandidateI.PascalMultinomial | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.PascalMultinomial.pascal_two_thirds_printed | theorem | CandidateI.PascalMultinomial | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.PascalTriple.pascal_two_thirds_triples | theorem | CandidateI.PascalTriple | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.PascalTriple.triples_transcendental | theorem | CandidateI.PascalTriple | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Petridis.iterate_le | theorem | CandidateI.Petridis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Petridis.lower_bound | theorem | CandidateI.Petridis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Petridis.sum_maps | theorem | CandidateI.Petridis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.PlaceCompositions.firstpowers_iota | theorem | CandidateI.PlaceCompositions | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.PlaceCompositions.rectangle_iota | theorem | CandidateI.PlaceCompositions | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.PlaceCompositions.rectangle_iota_euler | theorem | CandidateI.PlaceCompositions | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.PlaceCompositions.rectangle_small | theorem | CandidateI.PlaceCompositions | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.PlaceCompositions.scalar_marked | theorem | CandidateI.PlaceCompositions | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.PlaceCompositions.scalar_polynomial | theorem | CandidateI.PlaceCompositions | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Places.absolute | theorem | CandidateI.Places | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Places.atPlaceValues | theorem | CandidateI.Places | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Places.atPlaceVaryingValues | theorem | CandidateI.Places | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Places.scalarAtPlace | theorem | CandidateI.Places | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Places.scalarComplex | theorem | CandidateI.Places | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Powers.rational_iff | theorem | CandidateI.Powers | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.PowersCases.basis_of | theorem | CandidateI.PowersCases | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.PowersCases.degree_of | theorem | CandidateI.PowersCases | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.PowersCases.ideal_of | theorem | CandidateI.PowersCases | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Principal.abstract_statement | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Principal.corollary_15_4 | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Principal.corollary_17_3 | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Principal.series_after_14_1 | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Principal.symbols_of_list | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Principal.theorem_14_1 | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Principal.theorem_14_1_measure | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Principal.theorem_2_1_c | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Principal.theorem_2_8 | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Principal.theorem_5_1 | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Principal.theorem_6_3 | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Principal.theorem_8_1_cover | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Principal.theorem_8_1_face | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Principal.theorem_9_2_introduction | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Principal.theorem_B | theorem | CandidateI.Principal | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Descent.detect_row | theorem | CandidateI.Printed.Descent | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Printed.Descent.every_step | theorem | CandidateI.Printed.Descent | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Printed.Descent.plus_sign | theorem | CandidateI.Printed.Descent | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Descent.signed_lemma | theorem | CandidateI.Printed.Descent | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Printed.Elimination.elimination_after_rotation | theorem | CandidateI.Printed.Rotation | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Elimination.simultaneous_elimination | theorem | CandidateI.Printed.Elimination | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Face.euler_face | theorem | CandidateI.Printed.FaceCorollaries | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Face.homlift_face | theorem | CandidateI.Printed.FaceCorollaries | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Face.liftdegree_face | theorem | CandidateI.Printed.FaceCorollaries | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Face.ordinary_face | theorem | CandidateI.Printed.FaceCorollaries | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FirstPowers.first_powers_finite_trace | theorem | CandidateI.Printed.FirstPowersPrinted | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FirstPowers.first_powers_marked | theorem | CandidateI.Printed.FirstPowersPrinted | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Printed.FirstPowers.first_powers_of_z | theorem | CandidateI.Printed.FirstPowersPrinted | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FirstPowers.first_powers_only_iota | theorem | CandidateI.Printed.FirstPowersPrinted | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Printed.FirstPowers.first_powers_two | theorem | CandidateI.Printed.FirstPowersPrinted | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FirstPowers.jets_finite_trace | theorem | CandidateI.Printed.JetsPrinted | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FirstPowers.jets_marked | theorem | CandidateI.Printed.JetsPrinted | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Printed.FirstPowers.jets_of_z | theorem | CandidateI.Printed.JetsPrinted | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FirstPowers.jets_two | theorem | CandidateI.Printed.JetsPrinted | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FirstPowers.printed_values | theorem | CandidateI.Printed.FirstPowersPrinted | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FourConditions.b_iff_c | theorem | CandidateI.Printed.FourConditionsChain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FourConditions.c_invariant | theorem | CandidateI.Printed.FourConditionsChain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FourConditions.chain | theorem | CandidateI.Printed.FourConditionsChain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FourConditions.d_iff_equations | theorem | CandidateI.Printed.FourConditionsChain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FourConditions.d_of_span | theorem | CandidateI.Printed.FourConditionsChain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FourConditions.first_example | theorem | CandidateI.Printed.FourConditionsChain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FourConditions.second_example | theorem | CandidateI.Printed.FourConditions | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.FourConditions.third_example | theorem | CandidateI.Printed.FourConditions | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Invariants.fixed_iff | theorem | CandidateI.Printed.RotationInvariants | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Invariants.fixed_inter | theorem | CandidateI.Printed.RotationInvariants | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Invariants.increment_high | theorem | CandidateI.Printed.RotationInvariants | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Invariants.increment_mem | theorem | CandidateI.Printed.RotationInvariants | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Invariants.rotate_mem | theorem | CandidateI.Printed.RotationInvariants | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Invariants.rotated_copies_inside | theorem | CandidateI.Printed.RotationInvariants | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.SparseBands.bandfailure_weights | theorem | CandidateI.Printed.SparseBands | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.SparseBands.series_not_action | theorem | CandidateI.Printed.SparseOutside | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Twists.indecomposable_iff | theorem | CandidateI.Printed.ExampleMonoid | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Twists.operator_of_rays | theorem | CandidateI.Printed.TwoOperator | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Twists.twist_product_example | theorem | CandidateI.Printed.TwistExample | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Twists.two_dilations | theorem | CandidateI.Printed.Twists | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Unions.unions_stabilize | theorem | CandidateI.Printed.Subspaces | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.Unions.unique_irredundant | theorem | CandidateI.Printed.Subspaces | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.anglestage | theorem | CandidateI.Printed.Angles | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.area_printed | theorem | CandidateI.Printed.Area | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.blockShare_vertices | theorem | CandidateI.Printed.Partition | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.carry_active | theorem | CandidateI.Printed.Carry | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.carry_no_multiple | theorem | CandidateI.Printed.Carry | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.coprime_bases | theorem | CandidateI.Printed.CoprimeBases | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.coprime_bases_complex | theorem | CandidateI.Printed.CoprimeBases | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.coprime_independent | theorem | CandidateI.Printed.Classes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.det_ne_zero_of_transversal | theorem | CandidateI.Printed.Dominance | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.direction | theorem | CandidateI.Printed.EdgeRay | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.edge_detection | theorem | CandidateI.Printed.EdgeRay | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.edge_mem | theorem | CandidateI.Printed.Cover | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.face_example | theorem | CandidateI.Printed.FaceExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.face_example_share | theorem | CandidateI.Printed.FaceExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.jets_functional | theorem | CandidateI.Printed.RectangleFunctions | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.mark_test | theorem | CandidateI.Printed.Mark | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.noface | theorem | CandidateI.Printed.Cover | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.not_face | theorem | CandidateI.Printed.FaceExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.partition_cover | theorem | CandidateI.Printed.Partition | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.partition_values | theorem | CandidateI.Printed.Partition | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Printed.pascal_at_two_thirds | theorem | CandidateI.Printed.FaceRemarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.pole_check | theorem | CandidateI.Printed.PoleTest | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.powers_two_three | theorem | CandidateI.Printed.FaceRemarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.privfactors | theorem | CandidateI.Printed.Classes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.ratcriterion | theorem | CandidateI.Printed.Seeds | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.ray_minors | theorem | CandidateI.Printed.RayMinors | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.rays | theorem | CandidateI.Printed.Cover | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Printed.rays_anchors | theorem | CandidateI.Printed.Cover | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.rectangle_functions | theorem | CandidateI.Printed.RectangleFunctions | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.region_edge | theorem | CandidateI.Printed.Cover | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.score | theorem | CandidateI.Printed.Score | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.seed_criterion | theorem | CandidateI.Printed.Seeds | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.seed_example | theorem | CandidateI.Printed.Seeds | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.seed_existence | theorem | CandidateI.Printed.Seeds | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.seed_printed | theorem | CandidateI.Printed.Seeds | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.short_multiples | theorem | CandidateI.Printed.ShortMultiples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.singleplace | theorem | CandidateI.Printed.Mark | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.singleplace_further | theorem | CandidateI.Printed.Mark | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.tied_valuations | theorem | CandidateI.Printed.Carry | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.two_prime_powers | theorem | CandidateI.Printed.FaceRemarks | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.two_shares | theorem | CandidateI.Printed.Cover | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Printed.wing_width | theorem | CandidateI.Printed.PartitionExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.wings_joint | theorem | CandidateI.Printed.PartitionExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.wings_multiplicity | theorem | CandidateI.Printed.PartitionExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Printed.wings_product | theorem | CandidateI.Printed.PartitionExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.RotDiff.allowed_geom | theorem | CandidateI.RotDiff | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.RotDiff.rotdiff | theorem | CandidateI.RotDiff | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.RotDiff.rotdiff_solution | theorem | CandidateI.RotDiff | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.RotDiffTwo.moved_step | theorem | CandidateI.RotDiffTwo | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Scales.coeff_last | theorem | CandidateI.Scales | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Scales.exists_cols | theorem | CandidateI.Scales | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Scales.last_bound | theorem | CandidateI.Scales | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Scales.timing | theorem | CandidateI.Scales | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Scales.transfer | theorem | CandidateI.Scales | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Scales.tree | theorem | CandidateI.Scales | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Scales.two_bound | theorem | CandidateI.Scales | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.ConjectureC | definition | CandidateI.Sections.InfiniteTrace | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.algebraic_over_two | theorem | CandidateI.Sections.SmallClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.approximation_of_evertse | theorem | CandidateI.Sections.InfiniteTraceInputs | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Sections.binomialBasis_apply | theorem | CandidateI.Sections.BinomialBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.binomialProduct_linearIndependent | theorem | CandidateI.Sections.BinomialBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.chebyshev | theorem | CandidateI.Sections.PrimeEstimates | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.coefficient_matrix_rank | theorem | CandidateI.Sections.ExtendedBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.common_prime_shifts | theorem | CandidateI.Sections.CommonPrimeShifts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.composite_coprime | theorem | CandidateI.Sections.CompositeBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.composite_not_prime | theorem | CandidateI.Sections.CompositeBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.conjectureC_of_extension_of_evertse | theorem | CandidateI.Sections.InfiniteTraceInputs | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Sections.conjectureL_iff_conjectureC | theorem | CandidateI.Sections.MahlerForm | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.data_field | theorem | CandidateI.Sections.DataField | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.face_bound_not_power | theorem | CandidateI.Sections.PolynomialApproximation | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.first_coefficient | theorem | CandidateI.Sections.SparseClosed | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Sections.fredholm_dilate | theorem | CandidateI.Sections.SparseExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.independent_over_closure | theorem | CandidateI.Sections.IndependenceOverClosure | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.infinite_trace | theorem | CandidateI.Sections.InfiniteTrace | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.lemma_14_3 | theorem | CandidateI.Sections.ContactPrintedInputs | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Sections.lemma_14_3_of_gap | theorem | CandidateI.Sections.ContactPrinted | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.lemma_9_13_choices | theorem | CandidateI.Sections.PacketTransfer | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.lemma_9_13_field | theorem | CandidateI.Sections.PacketTransferField | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.lemma_9_7 | theorem | CandidateI.Sections.ShortRelationsInputs | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Sections.mahler_form | theorem | CandidateI.Sections.MahlerForm | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.mem_of_constantEquation | theorem | CandidateI.Sections.MahlerForm | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.mem_periodicSequences | theorem | CandidateI.Sections.ExtendedBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.noRelations_of_evertse | theorem | CandidateI.Sections.ShortRelationsInputs | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Sections.normalized_modulus | theorem | CandidateI.Sections.Normalization | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.normalized_size | theorem | CandidateI.Sections.Normalization | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.one_not_divisible | theorem | CandidateI.Sections.SmallClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.one_prime_gap | theorem | CandidateI.Sections.SmallClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.pairs_bound | theorem | CandidateI.Sections.PrimeEstimates | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.pascal_class | theorem | CandidateI.Sections.SparseExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.pascal_equation | theorem | CandidateI.Sections.SparseExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.periodic_classes_extend | theorem | CandidateI.Sections.ExtendedBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.polynomial_classes_extend | theorem | CandidateI.Sections.ExtendedBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.polynomial_side | theorem | CandidateI.Sections.SparseExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.product_differences | theorem | CandidateI.Sections.SmallClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.product_exponent | theorem | CandidateI.Sections.SmallClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.ratio_bound | theorem | CandidateI.Sections.SparseRatioInputs | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Sections.ratio_of_gap | theorem | CandidateI.Sections.SparseRatio | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.symbol_series | theorem | CandidateI.Sections.SparseExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.theorem_9_2_of_noRelations | theorem | CandidateI.Sections.ShortRelations | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.three_prime_family | theorem | CandidateI.Sections.ThreePrime | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.three_relative_area | theorem | CandidateI.Sections.ThreePrimeMore | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Sections.vec_sum | theorem | CandidateI.Sections.SmallClauses | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.SmoothLambert.TS_eq | theorem | CandidateI.SmoothLambert | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.SmoothLambert.smoothlambert | theorem | CandidateI.SmoothLambert | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.SmoothLambert.smoothlambert_all | theorem | CandidateI.SmoothLambert | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.SmoothLambert.weightClasses | theorem | CandidateI.SmoothLambert | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.SmoothSeries.op_action | theorem | CandidateI.SmoothSeries | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.SmoothSeries.smooth_two_thirds | theorem | CandidateI.SmoothSeries | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.SparsePlace.measureAtPlace | theorem | CandidateI.SparsePlaceCorollary | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.SparsePlace.seedAtEmbedding | theorem | CandidateI.SparsePlaceCorollary | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.SparsePlace.seedAtPlace | theorem | CandidateI.SparsePlaceCorollary | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.SparsePlace.symbolValue_absolute | theorem | CandidateI.SparsePlaceCorollary | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.SparsePlace.thirdAtFinitePlace | theorem | CandidateI.SparsePlaceRank | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.SparsePlace.thirdAtPlace | theorem | CandidateI.SparsePlaceRank | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.SparsePlace.thirdAtPlaceVarying | theorem | CandidateI.SparsePlaceRank | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Text.AfterScalar.common_factors | theorem | CandidateI.Text.AfterScalar | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.AfterScalar.example_two_three_five | theorem | CandidateI.Text.AfterScalar | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.AfterScalar.finite_trace | theorem | CandidateI.Text.AfterScalar | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.AfterScalar.no_primes | theorem | CandidateI.Text.AfterScalar | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.AfterScalar.two_directions | theorem | CandidateI.Text.AfterScalar | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.AuxiliaryList.auxiliary_classes_independent | theorem | CandidateI.Text.AuxiliaryList | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.AuxiliaryList.original_coordinates | theorem | CandidateI.Text.AuxiliaryList | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.AuxiliaryList.types_separate | theorem | CandidateI.Text.AuxiliaryList | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.ClearedLift.cleared_lift | theorem | CandidateI.Text.ClearedLift | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+COVERED CandidateI.Text.EntireSeries.converges_locally_uniformly | theorem | CandidateI.Text.EntireSeries | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.EntireSeries.entire | theorem | CandidateI.Text.EntireSeries | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.FamiliesThreshold.conditions_eventually | theorem | CandidateI.Text.FamiliesThreshold | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.FamiliesThreshold.families_iii_of_rate | theorem | CandidateI.Text.FamiliesThreshold | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.FamiliesThreshold.rate_exists | theorem | CandidateI.Text.FamiliesThreshold | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.FirstCoefficient.estimates | theorem | CandidateI.Text.FirstCoefficient | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.FirstCoefficient.first_coefficient | theorem | CandidateI.Text.FirstCoefficient | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Text.FiveWeights.first_four | theorem | CandidateI.Text.FiveWeights | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.FiveWeights.rank_five_real | theorem | CandidateI.Text.FiveWeights | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.FiveWeights.rank_five_two_adic | theorem | CandidateI.Text.FiveWeights | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.FullSimplex.no_support_criterion | theorem | CandidateI.Text.FullSimplex | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.FullSimplex.ordered_symbol | theorem | CandidateI.Text.FullSimplex | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.FullSimplex.solution_symbol | theorem | CandidateI.Text.FullSimplex | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.LeastRank.closure_span | theorem | CandidateI.Text.LeastRank | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.LeastRank.dependent_of_relation | theorem | CandidateI.Text.LeastRank | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.LeastRank.least_rank | theorem | CandidateI.Text.LeastRank | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Linear.box_rank | theorem | CandidateI.Text.Linear | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Linear.box_saturated | theorem | CandidateI.Text.Linear | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Linear.card_erode_box | theorem | CandidateI.Text.Linear | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Linear.linear_of_dim_one | theorem | CandidateI.Text.Linear | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Linear.linear_of_two_bases | theorem | CandidateI.Text.Linear | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Linear.two_by_two | theorem | CandidateI.Text.Linear | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.MidpointDissection.entropy | theorem | CandidateI.Text.MidpointDissection | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.MidpointDissection.iterated | theorem | CandidateI.Text.MidpointDissection | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.MidpointDissection.midpoint | theorem | CandidateI.Text.MidpointDissection | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.MidpointDissection.uncovered | theorem | CandidateI.Text.MidpointDissection | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.NotAWeight.large_coefficient | theorem | CandidateI.Text.NotAWeight | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.NotAWeight.not_rational | theorem | CandidateI.Text.NotAWeight | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.NotAWeight.not_weight | theorem | CandidateI.Text.NotAWeight | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.NotAWeight.small_weight | theorem | CandidateI.Text.NotAWeight | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.OpeningList.opening_list | theorem | CandidateI.Text.OpeningList | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Text.OrbitDerivatives.family_independent | theorem | CandidateI.Text.OrbitDerivatives | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.OrbitDerivatives.orbit_derivatives | theorem | CandidateI.Text.OrbitDerivatives | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.OrbitDerivatives.separate | theorem | CandidateI.Text.OrbitDerivatives | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.OrbitDerivatives.value_derivative | theorem | CandidateI.Text.OrbitDerivatives | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Remainders.exists_order | theorem | CandidateI.Text.Remainders | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Remainders.opening_remainders | theorem | CandidateI.Text.Remainders | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Remainders.rank_of_remainders | theorem | CandidateI.Text.Remainders | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Remainders.remainder | definition | CandidateI.Text.Remainders | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Remainders.remainder_spec | theorem | CandidateI.Text.Remainders | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Remainders.remainder_unique | theorem | CandidateI.Text.Remainders | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.Remainders.zero_remainder_iff | theorem | CandidateI.Text.Remainders | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.RotatedCoefficients.coefficient | theorem | CandidateI.Text.RotatedCoefficients | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.RotatedCoefficients.euler_equation | theorem | CandidateI.Text.RotatedCoefficients | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.RotatedCoefficients.opposite_F | theorem | CandidateI.Text.RotatedCoefficients | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.RotatedCoefficients.opposite_difference | theorem | CandidateI.Text.RotatedCoefficients | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.RotatedCoefficients.ordinary_combination | theorem | CandidateI.Text.RotatedCoefficients | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.RotationSearch.TestData.system_finite | theorem | CandidateI.Text.RotationSearch | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.RotationSearch.exists_testData | theorem | CandidateI.Text.RotationSearch | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.RotationSearch.level_finite | theorem | CandidateI.Text.RotationSearch | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.RotationSearch.passes_iff | theorem | CandidateI.Text.RotationSearch | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.RotationSearch.search_terminates | theorem | CandidateI.Text.RotationSearch | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SmoothSupport.binomial_bound | theorem | CandidateI.Text.SmoothSupport | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SmoothSupport.coefficient | theorem | CandidateI.Text.SmoothSupport | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SmoothSupport.count | theorem | CandidateI.Text.SmoothSupport | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SmoothSupport.gaps_tend_to_zero | theorem | CandidateI.Text.SmoothSupport | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SmoothSupport.mem_support_iff | theorem | CandidateI.Text.SmoothSupport | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SmoothSupport.power_of_two_between | theorem | CandidateI.Text.SmoothSupport | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SolutionF235.at_three_halves | theorem | CandidateI.Text.SolutionF235 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Text.SolutionF235.at_two_thirds | theorem | CandidateI.Text.SolutionF235 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Text.SolutionF235.exists_unique | theorem | CandidateI.Text.SolutionF235 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SolutionF235.fixed_point | theorem | CandidateI.Text.SolutionF235 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SolutionF235.fixed_point_opposite | theorem | CandidateI.Text.SolutionF235 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SolutionF235.not_rational | theorem | CandidateI.Text.SolutionF235 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SolutionFTilde.at_places | theorem | CandidateI.Text.SolutionFTilde | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SolutionFTilde.exists_unique | theorem | CandidateI.Text.SolutionFTilde | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SolutionFTilde.large_power_of_two | theorem | CandidateI.Text.SolutionFTilde | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SolutionFTilde.not_rational | theorem | CandidateI.Text.SolutionFTilde | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SolutionFTilde.support | theorem | CandidateI.Text.SolutionFTilde | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SolutionFTilde.transcendental | theorem | CandidateI.Text.SolutionFTilde | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SparseExample.fredholm_combinations | theorem | CandidateI.Text.SparseExample | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SparseExample.joint_list | theorem | CandidateI.Text.SparseExample | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Text.SparseExample.multinomial_symbol | theorem | CandidateI.Text.SparseExample | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Text.SparseExample.operator_on_geometric_seed | theorem | CandidateI.Text.SparseExample | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.SparseExample.polynomial_operators_absorbed | theorem | CandidateI.Text.SparseExample | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Text.SparseExample.symbol_one_sub_two_mul | theorem | CandidateI.Text.SparseExample | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Text.TwoArguments.functional_rank | theorem | CandidateI.Text.TwoArguments | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Text.TwoArguments.relation_descends | theorem | CandidateI.Text.TwoArguments | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.divides | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.exists_unique | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.hundred_values | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.jointly_independent | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.limiting_support | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.mark_fails | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.no_face | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.no_strict_cover | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.not_polynomial | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.plane | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.region | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.support | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.symbol | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.transcendental_two_thirds | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoBasesThreePrimes.values | theorem | CandidateI.Text.TwoBasesThreePrimes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoSeeds.multiples_all_residues | theorem | CandidateI.Text.TwoSeeds | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoSeeds.occupied_residues | theorem | CandidateI.Text.TwoSeeds | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoSeeds.two_seeds | theorem | CandidateI.Text.TwoSeeds | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Text.TwoSeeds.value_transcendental | theorem | CandidateI.Text.TwoSeeds | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Thin.Arith.cFin | definition | CandidateI.Thin.ArithGap | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.cInf | definition | CandidateI.Thin.ArithGap | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.choose_sub_le | theorem | CandidateI.Thin.ArithCount | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.conditions_le | theorem | CandidateI.Thin.ArithCount | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.count_margin | theorem | CandidateI.Thin.ArithCount | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.count_step | theorem | CandidateI.Thin.ArithCount | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.count_step_printed | theorem | CandidateI.Thin.ArithCount | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.finite_support_fin | theorem | CandidateI.Thin.ArithGap | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.floor_exp | theorem | CandidateI.Thin.ArithCount | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.gapDelta | definition | CandidateI.Thin.ArithGap | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.gaplemma_one | theorem | CandidateI.Thin.ArithGap | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.gaplemma_one_ultra | theorem | CandidateI.Thin.ArithGap | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.gaplemma_two | theorem | CandidateI.Thin.ArithGap | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.nlogFin | definition | CandidateI.Thin.ArithGap | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.nlogInf | definition | CandidateI.Thin.ArithGap | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.trunc_clear | theorem | CandidateI.Thin.ArithTrunc | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.trunc_eventually | theorem | CandidateI.Thin.ArithTrunc | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.trunc_large | theorem | CandidateI.Thin.ArithTrunc | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Arith.trunc_printed | theorem | CandidateI.Thin.ArithTrunc | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Choice.exists_finite_trace_of_A1_any | theorem | CandidateI.Thin.TraceChoice | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Choice.exists_trace_point_of_A1_any | theorem | CandidateI.Thin.TraceChoice | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Choice.trace_eq_of_action_eq | theorem | CandidateI.Thin.TraceChoice | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Choice.trace_finite_iff_of_action_eq | theorem | CandidateI.Thin.TraceChoice | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Comp.finrank_span_ob_comp | theorem | CandidateI.Thin.CompObs | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Comp.finrank_span_ob_pk | theorem | CandidateI.Thin.CompObs | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Comp.one_le_of_X_dvd | theorem | CandidateI.Thin.CompShare | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Comp.share_core | theorem | CandidateI.Thin.CompShare | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Comp.share_of_section | theorem | CandidateI.Thin.CompShare | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.V_action | theorem | CandidateI.Thin.ConsIdent | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.action_single_eq | theorem | CandidateI.Thin.ConsIdent | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.corollary_9_5 | theorem | CandidateI.Thin.FromInput | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Thin.Cons.euler_equation | theorem | CandidateI.Thin.ConsEuler | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.example_6_10_15 | theorem | CandidateI.Thin.ConsExample | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.example_6_10_15_N | theorem | CandidateI.Thin.ConsExample | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.firstpowers_of_thin | theorem | CandidateI.Thin.ConsPowers | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.firstpowers_thin_case | theorem | CandidateI.Thin.ConsMain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.homlift_cases | theorem | CandidateI.Thin.ConsPrinted | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+COVERED CandidateI.Thin.Cons.homlift_thin_case | theorem | CandidateI.Thin.ConsMain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.inv_support | theorem | CandidateI.Thin.ConsSteps2 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.liftdegree_cases | theorem | CandidateI.Thin.ConsPrinted | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+COVERED CandidateI.Thin.Cons.liftdegree_thin_case | theorem | CandidateI.Thin.ConsMain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.limitingSupport_eq_empty_iff_printed | theorem | CandidateI.Thin.ConsInv | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.limitingSupport_eq_of_printed | theorem | CandidateI.Thin.ConsInv | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.limitingSupport_monomial | theorem | CandidateI.Thin.ConsInv | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.limitingSupport_mul_sub | theorem | CandidateI.Thin.ConsInv | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.listSupport_inverse | theorem | CandidateI.Thin.ConsSteps2 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.rankAndIdeal_of_partA | theorem | CandidateI.Thin.ConsBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.steps_inverse | theorem | CandidateI.Thin.ConsSteps2 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.steps_printed_euler | theorem | CandidateI.Thin.ConsEuler | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.steps_symbols | theorem | CandidateI.Thin.ConsIdent | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.sublistsSpecialize_thin_case | theorem | CandidateI.Thin.ConsMain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.theta_V | theorem | CandidateI.Thin.ConsEuler | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.theta_basisSeed | theorem | CandidateI.Thin.ConsEuler | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.thinDilates_of_thin | theorem | CandidateI.Thin.ConsPowers | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.trace_comp | theorem | CandidateI.Thin.ConsLifts | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.trace_inverse | theorem | CandidateI.Thin.ConsSteps2 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.trace_mono | theorem | CandidateI.Thin.ConsBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Cons.trace_sub_of_mul | theorem | CandidateI.Thin.ConsBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Fam.dil_embDomain | theorem | CandidateI.Thin.InvarianceS | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Fam.eventually_mem | theorem | CandidateI.Thin.Families | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Fam.lam_sup | theorem | CandidateI.Thin.Invariance | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Fam.limSupport | definition | CandidateI.Thin.Families | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Fam.limSupport_closed | theorem | CandidateI.Thin.Families | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Fam.limSupport_compact | theorem | CandidateI.Thin.Families | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Fam.limSupport_extend | theorem | CandidateI.Thin.InvarianceS | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Fam.packets_of_input | theorem | CandidateI.Thin.FromInput | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Thin.Fam.phases_fam | theorem | CandidateI.Thin.PhasesFam | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Fam.phases_packets_of_input | theorem | CandidateI.Thin.FromInput | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Thin.Final.Theorem92 | definition | CandidateI.Thin.FinalStatement | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Final.Theorem92AC | definition | CandidateI.Thin.FinalStatement | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Final.countShape | theorem | CandidateI.Thin.FinalCount | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Final.limitingSupport_eq | theorem | CandidateI.Thin.FinalStatement | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Final.listSupport_smooth | theorem | CandidateI.Thin.FinalBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Final.partA_from_adapted | theorem | CandidateI.Thin.FinalThin | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Final.rankShape | theorem | CandidateI.Thin.FinalRank | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Final.shareP | theorem | CandidateI.Thin.FinalRank | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Final.thin_ac_proved | theorem | CandidateI.Thin.FinalMain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Final.widen_action | theorem | CandidateI.Thin.FinalBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Final.widen_coeff | theorem | CandidateI.Thin.FinalBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Final.widen_coeff_zero | theorem | CandidateI.Thin.FinalBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Final.widen_support | theorem | CandidateI.Thin.FinalBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Scope.trace_common | theorem | CandidateI.Thin.TraceFace | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Scope.trace_face | theorem | CandidateI.Thin.TraceFace | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Scope.trace_face_finite | theorem | CandidateI.Thin.TraceFace | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Scope2.exists_finite_trace_of_dim | theorem | CandidateI.Thin.TraceScope2 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Scope2.exists_trace_point_of_dim | theorem | CandidateI.Thin.TraceScope2 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.Scope2.trace_point_of_dim | theorem | CandidateI.Thin.TraceScope2 | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.TraceTest.good_of_denominator | theorem | CandidateI.Thin.TraceTest | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.TraceTest.trace_finite | theorem | CandidateI.Thin.TraceTest | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.TraceTest.trace_finite_fin | theorem | CandidateI.Thin.TraceTest | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.TraceTest.trace_finite_of_monomial | theorem | CandidateI.Thin.TraceTest | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.TraceTest.trace_finite_of_restriction | theorem | CandidateI.Thin.TraceTest | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.TraceTest.trace_sub | theorem | CandidateI.Thin.TraceTest | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.choose_lower | theorem | CandidateI.Thin.Rank | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.exponent_eq | theorem | CandidateI.Thin.Rank | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.nr_at | theorem | CandidateI.Thin.NoRelations | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.nr_of_noBad | theorem | CandidateI.Thin.Timing | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.paley | theorem | CandidateI.Thin.Moments | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.phases | theorem | CandidateI.Thin.PhasesFam | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.rank_explicit | theorem | CandidateI.Thin.Rank | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.second | theorem | CandidateI.Thin.Moments | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Thin.theorem_9_2 | theorem | CandidateI.Thin.FromInput | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Timing.abs_det_le | theorem | CandidateI.Cramer | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Timing.coeff_lower | theorem | CandidateI.Cramer | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Timing.coeff_upper | theorem | CandidateI.Cramer | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Timing.cramer_coeff | theorem | CandidateI.Cramer | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Timing.prod_dvd_det | theorem | CandidateI.Cramer | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Torsion.map_value | theorem | CandidateI.Torsion | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Torsion.transcendental_complex | theorem | CandidateI.Torsion | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Torsion.transcendental_of_moved | theorem | CandidateI.Torsion | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Torsion.transcendental_value | theorem | CandidateI.Torsion | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Attained.attained | theorem | CandidateI.Trace.Attained | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.AxisPair.cross_mul | theorem | CandidateI.Trace.AxisPair | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.AxisPair.cross_support | theorem | CandidateI.Trace.AxisPair | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.AxisPair.cross_trace | theorem | CandidateI.Trace.AxisPair | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.AxisPair.product_trace | theorem | CandidateI.Trace.AxisPair | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.AxisPair.reduced | theorem | CandidateI.Trace.AxisPair | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Components.components_le | theorem | CandidateI.Trace.Components | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Cover.cross_cover | theorem | CandidateI.Trace.Cover | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Cover.cross_limiting | theorem | CandidateI.Trace.Cover | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Cover.cross_support | theorem | CandidateI.Trace.Cover | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Cover.cross_trace | theorem | CandidateI.Trace.Cover | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Examples.pair_traces | theorem | CandidateI.Trace.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Examples.simplex_traces | theorem | CandidateI.Trace.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Examples.weight_limiting | theorem | CandidateI.Trace.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Examples.weight_symbol | theorem | CandidateI.Trace.Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Invariance.excluding_invariance | theorem | CandidateI.Trace.Invariance | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Invariance.excluding_invariance_printed | theorem | CandidateI.Trace.Invariance | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Invariance.slowRotation | definition | CandidateI.Trace.Invariance | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.MinimumWeight.minimum_weight | theorem | CandidateI.Trace.MinimumWeight | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.NoCover.three_bases | theorem | CandidateI.Trace.NoCover | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.OneStep.invariant_constant | theorem | CandidateI.Trace.OneStep | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.OneStep.moves_positive | theorem | CandidateI.Trace.OneStep | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.OneStep.one_step | theorem | CandidateI.Trace.OneStep | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.OneStep.positive_step | theorem | CandidateI.Trace.OneStep | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.OneStep.zero_moves | theorem | CandidateI.Trace.OneStep | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Ordinary.classRank_eulerList | theorem | CandidateI.Trace.Ordinary | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Ordinary.ordinary_derivatives | theorem | CandidateI.Trace.Ordinary | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.PacketLemma.fourth_moment | theorem | CandidateI.Trace.PacketLemma | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.PacketLemma.packet_lemma | theorem | CandidateI.Trace.PacketLemma | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.PrintedFamilies.famChoice_of_printed | theorem | CandidateI.Trace.PrintedFamilies | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.PrintedFamilies.families | theorem | CandidateI.Trace.PrintedFamilies | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.PrintedFamilies.printedChoice_exists | theorem | CandidateI.Trace.PrintedFamilies | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.RankList.compression_list | theorem | CandidateI.Trace.RankList | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.RankList.compression_of_phases | theorem | CandidateI.Trace.RankList | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.RankList.rank_list | theorem | CandidateI.Trace.RankList | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Recognize.recognize | theorem | CandidateI.Trace.Recognize | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.Slopes.increments | theorem | CandidateI.Trace.Slopes | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.ThreeBases.bound_comparison | theorem | CandidateI.Trace.ThreeBases | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.ThreeBases.cross_costs | theorem | CandidateI.Trace.ThreeBases | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.ThreeBases.products_but_one | theorem | CandidateI.Trace.ThreeBases | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.ThreeBases.three_bases_criteria | theorem | CandidateI.Trace.ThreeBases | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.TransferField.transfer | theorem | CandidateI.Trace.TransferField | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.TwoDirections.common_of_lcm | theorem | CandidateI.Trace.TwoDirections | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.TwoDirections.scope_A1 | theorem | CandidateI.Trace.TwoDirections | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.TwoDirections.scope_two | theorem | CandidateI.Trace.TwoDirections | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Trace.TwoDirections.trace_two | theorem | CandidateI.Trace.TwoDirections | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.TwoForms.operator_of_dim | theorem | CandidateI.TwoForms | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.TwoForms.twoOp_eq_iterate | theorem | CandidateI.TwoForms | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.TwoForms.twoOp_index | theorem | CandidateI.TwoForms | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.ValuePlace.corollary_15_4 | theorem | CandidateI.ValuePlaceMain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.ValuePlace.integralIndependentAt_finite | theorem | CandidateI.ValuePlaceIndep | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.ValuePlace.theorem_B_at | theorem | CandidateI.ValuePlaceMain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.ValuePlace.valfinite_of_integral | theorem | CandidateI.ValuePlaceMain | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.base_algebra | theorem | CandidateI.Values.OneBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.base_four | theorem | CandidateI.Values.OneBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.base_four_rational | theorem | CandidateI.Values.OneBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.basis_values | theorem | CandidateI.Values.ConjectureBound | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.covered | theorem | CandidateI.Values.Density | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.dependence_identity_complex | theorem | CandidateI.Values.ConjectureBound | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.exists_basis | theorem | CandidateI.Values.ConjectureBound | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.exists_divisor | theorem | CandidateI.Values.OneBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.face_scales | theorem | CandidateI.Values.DensityFace | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.fraction_le | theorem | CandidateI.Values.Density | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.independent_of_integers | theorem | CandidateI.Values.Density | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.independent_of_pairs | theorem | CandidateI.Values.Density | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.independent_of_unbounded | theorem | CandidateI.Values.Density | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.mahlerEquation_iff | theorem | CandidateI.Values.OneBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.pascal_no_equation | theorem | CandidateI.Values.OneBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.rankEquality_iff_independent | theorem | CandidateI.Values.ConjectureBound | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.rank_le | theorem | CandidateI.Values.ConjectureBound | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.rank_le_at_place | theorem | CandidateI.Values.ConjectureBound | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.rational_of_divisor | theorem | CandidateI.Values.OneBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.strict_cover_density | theorem | CandidateI.Values.Closing | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Values.support_plane | theorem | CandidateI.Values.OneBase | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.threeHalves_contracts | theorem | CandidateI.Values.Contracting | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.threeHalves_rank | theorem | CandidateI.Values.Contracting | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED CandidateI.Values.threeHalves_unique | theorem | CandidateI.Values.Contracting | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.twoThirds_contracts | theorem | CandidateI.Values.Contracting | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.twoThirds_not_exchanged | theorem | CandidateI.Values.Closing | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.twoThirds_places | theorem | CandidateI.Values.Contracting | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.twoThirds_two_places | theorem | CandidateI.Values.Contracting | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Values.two_directions_scales | theorem | CandidateI.Values.DensityFace | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Weights.corollary_16_10 | theorem | CandidateI.Weights.Rotations | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Weights.corollary_16_10_box | theorem | CandidateI.Weights.Rotations | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Weights.corollary_16_10_example | theorem | CandidateI.Weights.Rotations | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Weights.corollary_16_10_place | theorem | CandidateI.Weights.Rotations | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Weights.corollary_16_10_rotations | theorem | CandidateI.Weights.Rotations | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Weights.corollary_16_11_first | theorem | CandidateI.Weights.ParameterDerivatives | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED CandidateI.Weights.corollary_16_11_second | theorem | CandidateI.Weights.ParameterDerivatives | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Weights.corollary_16_12 | theorem | CandidateI.Weights.JointSeeds | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Weights.entire_16_11 | theorem | CandidateI.Weights.ParameterDerivatives | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Width.const_of_dvd | theorem | CandidateI.Width | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Width.mem_diffSpace_of_dvd | theorem | CandidateI.Width | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Width.mem_diffSpan_of_dvd | theorem | CandidateI.Width | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Width.span_support_eq_iSup | theorem | CandidateI.Width | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.Width.width_mul | theorem | CandidateI.Width | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.ZeroSlope.zeroSlope | theorem | CandidateI.ZeroSlope | propext, Classical.choice, Quot.sound | none | none
+COVERED CandidateI.ZeroSlope.zeroSlope_rot | theorem | CandidateI.ZeroSlope | propext, Classical.choice, Quot.sound | none | none
+COVERED Check103.minimal | theorem | ArticleOne.Subspace103 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED ExternalInput.Evertse | structure | MahlerEquations.ArticleI.ExternalInputs | propext, Classical.choice, Quot.sound | (a) | none
+COVERED ExternalInput.Logarithms | structure | MahlerEquations.ArticleI.ExternalInputs | propext, Classical.choice, Quot.sound | (b) | none
+COVERED I4Base.First.Box.main | theorem | ArticleOne.I4BaseDominant | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.First.measure | theorem | ArticleOne.I4BaseMeasure | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.First.scaleFree | theorem | ArticleOne.I4BaseNoRelation | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.FunctionalPart | definition | ArticleOne.I4BaseArticleR4 | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.FunctionalRelations | definition | ArticleOne.I4BaseArticleR4 | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Moduli.residues | theorem | ArticleOne.I4BaseMod | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Moduli.spMod | theorem | ArticleOne.I4BaseSaving | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Norm.atScale_with_product | theorem | ArticleOne.I4BaseNormScaleProduct | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Norm.sectionNum_with_product | theorem | ArticleOne.I4BaseNormScaleProduct | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Operators.actionRank | theorem | ArticleOne.I4BaseOperators | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Operators.commonVector | theorem | ArticleOne.I4BaseOperators | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Operators.eulerRankIdeal | theorem | ArticleOne.I4BaseJetsR4 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Base.Operators.functions | theorem | ArticleOne.I4BaseOperators | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Operators.markedRank | theorem | ArticleOne.I4BaseMain | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Base.Operators.onePlace | theorem | ArticleOne.I4BaseMainPlace | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Base.Operators.onePlaceAt | theorem | ArticleOne.I4BaseMainPlace | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Base.Operators.ordinaryRankGenerators | theorem | ArticleOne.I4BaseJetsR4 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Base.PrimitiveSeeds.action_injective | theorem | ArticleOne.I4BasePrimitiveSeeds | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.PrimitiveSeeds.scalarAfterEnlargement | theorem | ArticleOne.I4BasePrimitiveSeeds | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.PrimitiveSeeds.scalarForm | theorem | ArticleOne.I4BasePrimitiveSeeds | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.PrimitiveSeeds.scalarFunctionalTranscendental | theorem | ArticleOne.I4BasePrimitiveScalar | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Reduction.Model.evaluated | theorem | ArticleOne.I4BaseCuts | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Reduction.Model.tau | theorem | ArticleOne.I4BaseTau | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Reduction.avoidCleared | theorem | ArticleOne.I4BaseExclude | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Reduction.onBasis | theorem | ArticleOne.I4BaseOnBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.SeedBox.jetsAt | theorem | ArticleOne.I4BaseSeedBoxValues | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Base.SeedBox.jointRectangleAt | theorem | ArticleOne.I4BaseJointSeedBox | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.SeedBox.ordinaryAt | theorem | ArticleOne.I4BaseSeedBoxJets | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Base.Valuation.binomialProduct_span | theorem | ArticleOne.I4BaseValuationBinomial | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Valuation.valuationClassRank | theorem | ArticleOne.I4BaseValuationRank | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Valuation.valuationSeries_action | theorem | ArticleOne.I4BaseValuationSymbol | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.Valuation.valuationSymbol_binomial | theorem | ArticleOne.I4BaseValuationSymbol | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.VectorData.criterion | theorem | ArticleOne.I4BaseReduced | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.VectorData.dropColumns | theorem | ArticleOne.I4BaseReduced | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.VectorData.kernel | theorem | ArticleOne.I4BaseReduced | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.VectorData.rank | theorem | ArticleOne.I4BaseReduced | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.markedPoint_iff | theorem | ArticleOne.I4BaseMain | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.pascalBoxes | theorem | ArticleOne.I4BaseExamples | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Base.uniformClearedLiftingAtOpeningOrMark | theorem | ArticleOne.I4BaseLiftCleared | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Contacto.Angles.scoreSamplingPrinciple | theorem | ArticleOne.I4ContactoAngleScoreComplete | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Contacto.fixedorderByGrlexMinors | theorem | ArticleOne.I4ContactoFixedOrderByGrlex | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Contacto.orderStepByGrlexMinors | theorem | ArticleOne.I4ContactoFixedOrderByGrlex | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.Bands.exponent | definition | ArticleOne.I4DescensoBands | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.Bands.fixedHeight | theorem | ArticleOne.I4DescensoBands | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.Bands.shortBands | theorem | ArticleOne.I4DescensoBands | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.Columns.poles | definition | ArticleOne.I4DescensoTheorem | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.IndependentRoutes.functionalDegree | theorem | ArticleOne.I4DescensoIndependentRoutes | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Descenso.Lambert.intBase | theorem | ArticleOne.I4DescensoLambertBase | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Descenso.Mark.Condition.finite | theorem | ArticleOne.I4DescensoMark | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.Mark.Condition.image | theorem | ArticleOne.I4DescensoMark | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.Mark.Condition.infinite | theorem | ArticleOne.I4DescensoMark | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.Mark.Condition.invIntegral | theorem | ArticleOne.I4DescensoMark | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.Parameters | structure | ArticleOne.I4DescensoUniform | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.Pieces.full | theorem | ArticleOne.I4DescensoSeriesCost | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.PrintedRotation.independenceAtMarked | theorem | ArticleOne.I4DescensoPrintedRotClasses | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Descenso.PrintedRotation.markedRankAndIdeal | theorem | ArticleOne.I4DescensoPrintedRotClasses | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Descenso.PrintedRotation.markedTransport | theorem | ArticleOne.I4DescensoPrintedRotClasses | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.PrintedRotation.rotclasses | definition | ArticleOne.I4DescensoPrintedRotClasses | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.PrintedRotation.rotclasses_apply | theorem | ArticleOne.I4DescensoPrintedRotClasses | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.RationalBands.typedRank | theorem | ArticleOne.I4DescensoRationalBands | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.Scalar.markOnePlace | theorem | ArticleOne.I4DescensoScalarDescent | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.atomCover | theorem | ArticleOne.I4DescensoAtoms | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.auxiliarySupply | theorem | ArticleOne.I4DescensoRationalGrowth | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.ceiling | theorem | ArticleOne.I4DescensoCeiling | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.commonZero | theorem | ArticleOne.I4DescensoPlaces | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.crtClear | theorem | ArticleOne.I4DescensoCRT | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.dataRationalGrowth | theorem | ArticleOne.I4DescensoRationalGrowth | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.degreeIndex | theorem | ArticleOne.I4DescensoRationalGrowth | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.evalCost | theorem | ArticleOne.I4DescensoTransfer | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.familyCoeffCosts | theorem | ArticleOne.I4DescensoRationalGrowth | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.filterAtQ | theorem | ArticleOne.I4DescensoCarry | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.filterNonzero | theorem | ArticleOne.I4DescensoDetectE | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.gradientFormula | theorem | ArticleOne.I4DescensoGradient | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.longSeparation | theorem | ArticleOne.I4DescensoBandSchedule | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Descenso.meshBoxes | theorem | ArticleOne.I4DescensoMesh | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.meshes | theorem | ArticleOne.I4DescensoMesh | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.oneCover | theorem | ArticleOne.I4DescensoCover | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.onestep | theorem | ArticleOne.I4DescensoOneStepFull | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Descenso.pieces | theorem | ArticleOne.I4DescensoSeriesCost | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.prefixEstimateAtContracting | theorem | ArticleOne.I4DescensoPrefix | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Descenso.rankAtCommonPlace | theorem | ArticleOne.I4DescensoPlaceRank | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Descenso.schedule | theorem | ArticleOne.I4DescensoSchedule | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Descenso.shortMeasure | theorem | ArticleOne.I4DescensoBandSchedule | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I4Descenso.smallUpper | theorem | ArticleOne.I4DescensoAtQ | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.Boxes.Witness | definition | ArticleOne.I4DispersaEventual | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.Boxes.eventualExact | theorem | ArticleOne.I4DispersaEventual | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.Boxes.valBound | theorem | ArticleOne.I4DispersaValueV | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.Boxes.valSmall | theorem | ArticleOne.I4DispersaValueV | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.Scheme.costSmall | theorem | ArticleOne.I4DispersaSameScheme | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.actualContact | theorem | ArticleOne.I4DispersaActual | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.basisAt | theorem | ArticleOne.I4DispersaBasis | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.contactAtScale | theorem | ArticleOne.I4DispersaAtScale | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.grouped | theorem | ArticleOne.I4DispersaPolar | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.liftContact | theorem | ArticleOne.I4DispersaLift | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.majority | theorem | ArticleOne.I4DispersaMajority | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.realPiece | theorem | ArticleOne.I4DispersaRepresentation | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.remainder | theorem | ArticleOne.I4DispersaRemainder | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.shiftW | theorem | ArticleOne.I4DispersaShiftW | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.uniformJ | theorem | ArticleOne.I4DispersaUniformJ | propext, Classical.choice, Quot.sound | none | none
+COVERED I4Dispersa.uniqueGood | theorem | ArticleOne.I4DispersaGood | propext, Classical.choice, Quot.sound | none | none
+COVERED I4R4Final.functional | theorem | ArticleOne.I4R4Final | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.Elim.contact13B | theorem | ArticleOne.BContact | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.Elim.next_height | theorem | ArticleOne.BCost | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.Elim.next_mod | theorem | ArticleOne.BCost | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.Elim.rotated_split | theorem | ArticleOne.BApply | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.Elim.sizes | theorem | ArticleOne.BCost | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.Elim.uniform_normal | theorem | ArticleOne.BUniform | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.Weight.enlarge_seq | theorem | ArticleOne.BEnlarge | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.all_prime_monomials | theorem | ArticleOne.BInfinite | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.all_zeros | theorem | ArticleOne.BAllZeros | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.article_I_B | theorem | ArticleOne.BArticle | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.atom_int | theorem | ArticleOne.BAtoms | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.atom_span | theorem | ArticleOne.BAtoms | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.auxiliary | theorem | ArticleOne.BAuxiliary | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.band_data | theorem | ArticleOne.BBandData | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.band_upper | theorem | ArticleOne.BCard | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.bill_size | theorem | ArticleOne.BBillSize | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.cap_bound | theorem | ArticleOne.BCommonMod | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.common_masks | theorem | ArticleOne.BArticle | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.common_step | theorem | ArticleOne.BStep | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.corollary_13_1 | theorem | ArticleOne.BArticle | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.corollary_1_1 | theorem | ArticleOne.BCorollary | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.descent | theorem | ArticleOne.BSingle | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.detected | theorem | ArticleOne.BDetect | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.dil_shift | theorem | ArticleOne.BWeights | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.effective | theorem | ArticleOne.BEffective | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.envelope | theorem | ArticleOne.BEnvelope | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.finite_budget | theorem | ArticleOne.BRadius | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.functional | theorem | ArticleOne.BAnalytic | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.functional_B | theorem | ArticleOne.BRank | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.functional_K | theorem | ArticleOne.BFunction | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.impossible | theorem | ArticleOne.BImpossible | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.independent_values | theorem | ArticleOne.BEnlarge | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.inner_lower | theorem | ArticleOne.BCard | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.insert_base | theorem | ArticleOne.BEnlarge | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.integer_relation | theorem | ArticleOne.BIntRelation | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.integral_basis | theorem | ArticleOne.BIntegral | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.integral_independent | theorem | ArticleOne.BIndependent | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.lattice_exists | theorem | ArticleOne.BLattice | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.monomials_all | theorem | ArticleOne.BCorollary | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.multiple_inj | theorem | ArticleOne.BCollision | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.one_base | theorem | ArticleOne.BSingle | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.periodic_rational | theorem | ArticleOne.BFunction | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.radius_fit | theorem | ArticleOne.BRadius | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.rank_ideal | theorem | ArticleOne.BConclusion | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.rotations | theorem | ArticleOne.BBlocks | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.simultaneous_period | theorem | ArticleOne.BRecurrence | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.single_order | theorem | ArticleOne.BOrder | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.test13A | theorem | ArticleOne.BPeriod | propext, Classical.choice, Quot.sound | none | none
+COVERED I6B.two_means | theorem | ArticleOne.BTwoMeans | propext, Classical.choice, Quot.sound | none | none
+COVERED I6bA2.atIntegerReciprocal | theorem | ArticleOne.I6bA2Examples | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I6bA2.atPisotReciprocal | theorem | ArticleOne.I6bA2Examples | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I6bA2.atPowerCondition | theorem | ArticleOne.I6bA2Marked | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I6bA2.atSalemReciprocal | theorem | ArticleOne.I6bA2Examples | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I6bA2.atSqrtTwoReciprocal | theorem | ArticleOne.I6bA2Examples | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED I6bA2.integerRootMark | theorem | ArticleOne.I6bA2Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED I6bA2.markedPoint_iff | theorem | ArticleOne.I6bA2Marked | propext, Classical.choice, Quot.sound | none | none
+COVERED I6bA2.pisotRootMark | theorem | ArticleOne.I6bA2Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED I6bA2.salemRootMark | theorem | ArticleOne.I6bA2Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED I6bA2.sqrtTwoReciprocalMark | theorem | ArticleOne.I6bA2Examples | propext, Classical.choice, Quot.sound | none | none
+COVERED II221.strictFromWords | theorem | ArticleOne.Words221 | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED MahlerEquations.ArticleI.EvertseCorollary | definition | MahlerEquations.ArticleI.ExternalInputs | propext, Classical.choice, Quot.sound | (a) | none
+COVERED MahlerEquations.ArticleI.LogarithmBound | definition | MahlerEquations.ArticleI.ExternalInputs | propext, Classical.choice, Quot.sound | (b) | none
+COVERED Port103.euler | theorem | ArticleOne.Endpoints | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED Port103.measure | theorem | ArticleOne.Endpoints | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED Port103.ordinary | theorem | ArticleOne.Endpoints | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED Port103.sparse | theorem | ArticleOne.Endpoints | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED StableI.Closed.commonPlace | theorem | StableI.Closures | propext, Classical.choice, Quot.sound | (a) as an instance argument | none
+COVERED StableI.Closed.functionalVarying | theorem | StableI.Closures | propext, Classical.choice, Quot.sound | none | none
+COVERED StableI.Closed.pascalCube | theorem | StableI.Closures | propext, Classical.choice, Quot.sound | (a) as an instance argument, (b) as an instance argument | none
+COVERED StableI.Closed.sparseGap | theorem | StableI.Closures | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED StableI.Closed.thirdVarying | theorem | StableI.Closures | propext, Classical.choice, Quot.sound | (b) as an instance argument | none
+COVERED StableI.Face.effectiveFaceAngles | theorem | StableI.Face.Chain | propext, Classical.choice, Quot.sound | none | none
+COVERED StableI.Face.elementaryRayMultipliers | theorem | StableI.Face.RayMultipliers | propext, Classical.choice, Quot.sound | none | none
+COVERED StableI.Face.faceAvailableOfScore | theorem | StableI.Face.Chain | propext, Classical.choice, Quot.sound | none | none
+COVERED StableI.Face.rayQuotientCommonElementary | theorem | StableI.Face.RayMultipliers | propext, Classical.choice, Quot.sound | none | none
+COVERED StableI.Face.specializes | theorem | StableI.Face.ChainFinal | propext, Classical.choice, Quot.sound | none | none
+TOTAL 371 public theorems, 881 declarations cited in the coverage table, 111938 constants in their closure

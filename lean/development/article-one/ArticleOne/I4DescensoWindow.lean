@@ -1,10 +1,11 @@
+import MahlerEquations.ArticleI.ExternalInputs
 import ArticleOne.I4DescensoCaps
 import ArticleOne.I4DescensoBoxes
 namespace I4Descenso
 open ArticleI Finset Filter PowerSeries Layout
 noncomputable section
 
-theorem groupedExpansion (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
+theorem groupedExpansion [ExternalInput.Evertse] (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
     (ρ C : ℝ) (hp : 0 < ρ) (hc : 1 ≤ C) (tiny : (2*(D:ℝ)+5)*ρ < 1/2) :
     ∀ᶠ Q : ℕ in atTop, ∀ {u w cut n i : ℕ} {L : Layout N B D} {F : Factors N},
       Local S L F Q u w cut ρ C → u*Q-w ≤ n → n ≤ u*Q+w → i ≤ n →
@@ -27,7 +28,7 @@ theorem groupedExpansion (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
 /-- Finite expansion of products with repetitions labelled separately.
 The output is the extracted series, before identifying its low part with
 J₋(0) times the translated polynomial evaluated on the full input. -/
-theorem signedProducts (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
+theorem signedProducts [ExternalInput.Evertse] (S : Alphabet) (hs : PrimeSet S) (B D N : ℕ)
     (ρ C : ℝ) (hp : 0 < ρ) (hc : 1 ≤ C) (tiny : (2*(D:ℝ)+5)*ρ < 1/2) :
     ∀ᶠ Q : ℕ in atTop, ∀ {u w cut : ℕ} {J : Type} [Fintype J]
       (L : J → Layout N B D) (F : J → Factors N) (c : J → ℚ),

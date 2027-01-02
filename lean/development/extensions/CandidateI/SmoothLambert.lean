@@ -1,7 +1,7 @@
 import ArticleOne.BCorollary
 
 /-!
-# Corollary `smoothlambert` of Article I-R9 (Lambert sums with restricted prime factors)
+# Corollary `smoothlambert` of Article I (Lambert sums with restricted prime factors)
 
 For a finite set `S` of primes the printed series is
 `T_S(z) = Σ_{d ∈ M_S} z^d/(1-z^d) = Σ_{n ≥ 1} (Π_{p ∈ S} (1 + ν_p(n))) z^n`; `TS S z` is the

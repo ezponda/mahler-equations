@@ -3,7 +3,7 @@ import CandidateI.Thin.CompClasses
 /-!
 # Lemma `thincomp`(ii): the twist by the rotations
 
-Article I-R9, proof of Lemma `thincomp`(ii) (`paper/thin.tex`).
+Article I, proof of Lemma `thincomp`(ii) (`papers/I/thin.tex`).
 
 * `coeff_X_pow_mul_rescale`: `coef_n(z^j g(ζz)) = ζ^{n−j} coef_n(z^j g)` for `j ≤ n`.
 * `ob_twist`: if `ζ^{n−j}` takes one value `ω(𝒞)` on the indices `n ∈ 𝒞` where `z^j g` has a
